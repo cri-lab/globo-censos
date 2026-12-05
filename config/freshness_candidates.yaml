@@ -265,8 +265,8 @@ candidates:
     source: "Isle of Man Government, interim Census 2026 (census night 26 April 2026)"
     url: https://www.gov.im/news/2026/may/22/households-must-complete-and-return-their-census-form/
     reference: 2026-04-26
-    status: unknown
-    searched: "2026-11-26: no results published yet (the 2021 report came eight months after census night); the 2021 census stays"
+    status: todo
+    searched: "2026-11-26: no results published yet (the 2021 report came eight months after census night); the 2021 census stays. 2026-12-06: still no results (web search; the Statistics Isle of Man census page lists 2021 as the latest census); gov.im rejects automated clients, so the report will need a manual download as in 2021"
   - country: FO
     modes: [birthplace, nationality]
     source: "Hagstova, population register IB01041 (birth country) and IB01051 (citizenship), monthly to October 2026"
