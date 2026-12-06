@@ -166,24 +166,24 @@ button { font: inherit; color: inherit; }
 .mode-btn-extra { padding: 5px 10px 5px 18px; }
 .mode-btn-extra .mode-name { font-weight: 400; font-size: 12.5px; }
 
-/* Legend card (bottom left) */
+/* Bottom-left corner: legend and settings buttons, their windows side by side above them */
 #legend-card {
   position: absolute; left: var(--gap); bottom: calc(var(--gap) + 18px); z-index: 2;
-  width: var(--legend-w); max-height: calc(100% - 52px - 4 * var(--gap) - 18px);
-  display: flex; flex-direction: column; overflow: hidden;
+  max-width: calc(100% - 2 * var(--gap));
+  display: flex; flex-direction: column; gap: 8px; pointer-events: none;
 }
-.card-toggle {
-  display: flex; align-items: center; gap: 8px; width: 100%; padding: 10px 14px;
-  border: 0; background: transparent; cursor: pointer; font-weight: 600; text-align: left;
+.corner-panels { display: flex; align-items: flex-end; gap: 8px; min-height: 0; flex: 1 1 auto; }
+.corner-panel { width: var(--legend-w); max-height: var(--panel-max, 50vh); overflow-y: auto; overscroll-behavior: contain; padding: 12px 14px; pointer-events: auto; }
+.corner-panel[hidden] { display: none; }
+.corner-buttons { display: flex; gap: 8px; pointer-events: auto; align-self: flex-start; }
+.corner-btn {
+  width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; padding: 0;
+  border: 1px solid var(--glass-border); cursor: pointer; color: inherit;
 }
-.card-toggle span { flex: 1; }
-.card-toggle .icon:last-child { transform: rotate(90deg); transition: transform 0.2s var(--ease); color: var(--text-dim); }
-#legend-card.collapsed .card-toggle .icon:last-child { transform: rotate(-90deg); }
-.card-body { overflow-y: auto; padding: 0 14px 12px; }
-#legend-card.collapsed { width: auto; }
-#legend-card.collapsed .card-body { display: none; }
+.corner-btn.active { color: var(--accent, #4aa3ff); box-shadow: inset 0 0 0 1.5px currentColor; }
+.hatch-legend { margin-top: 6px; }
+.settings h3 { margin-top: 14px; }
 #legend h2, .settings h2 { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-faint); margin: 2px 0 6px; }
-.settings { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--glass-border); }
 .settings h3 { font-size: 12.5px; font-weight: 500; margin: 10px 0 4px; }
 .settings label.check { display: flex; align-items: center; gap: 8px; margin: 12px 0 2px; font-size: 12.5px; cursor: pointer; }
 .settings label.check input { accent-color: var(--accent, #4aa3ff); width: 15px; height: 15px; margin: 0; }
@@ -355,8 +355,9 @@ button { font: inherit; color: inherit; }
   .rail { flex-direction: row; width: auto; justify-content: space-between; }
   .rail-btn { flex: 1; padding: 7px 0 6px; }
   .flyout { width: auto; }
-  #legend-card { bottom: auto; top: calc(var(--gap) + 112px); max-height: calc(100% - 112px - 96px - 3 * var(--gap)); }
-  #legend-card.collapsed { width: auto; right: auto; }
+  #legend-card { bottom: auto; top: calc(var(--gap) + 112px); max-height: calc(100% - 112px - 96px - 3 * var(--gap)); flex-direction: column-reverse; }
+  .corner-panels { align-items: flex-start; }
+  .corner-panel { width: min(var(--legend-w), calc(50vw - 2 * var(--gap))); }
   #detail {
     top: auto; left: 0; right: 0; bottom: 0; width: auto; height: 85vh;
     border-radius: var(--radius) var(--radius) 0 0; padding-bottom: env(safe-area-inset-bottom);
@@ -424,7 +425,13 @@ button { font: inherit; color: inherit; }
 .tl-slider { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; margin: 0; accent-color: var(--accent); height: 16px; cursor: pointer; }
 .tl-ends { display: flex; justify-content: space-between; color: var(--text-faint); font-size: 11px; font-variant-numeric: tabular-nums; padding: 0 2px; }
 .fact.stale .fact-value, .fact.stale .fact-sub { color: var(--stale); }
-.tt-stale { color: var(--stale); font-size: 11.5px; margin-top: 2px; }
+.tt-toptitle { color: var(--text-faint); font-size: 11px; margin-top: 6px; }
+.tt-top { margin-top: 3px; display: grid; row-gap: 2px; }
+.tt-row { display: grid; grid-template-columns: 10px 1fr auto; column-gap: 7px; align-items: baseline; font-size: 12.5px; }
+.tt-row:not(.chip) { padding-left: 17px; grid-template-columns: 1fr auto; color: var(--text-faint); }
+.tt-row.chip::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--chip); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2); transform: translateY(1px); }
+.tt-share { font-variant-numeric: tabular-nums; padding-left: 10px; }
+.detail-age { font-size: 12px; margin: 2px 0 0; font-weight: 500; }
 .detail-years { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin: -2px 0 10px; }
 .detail-years .fact-label { margin-right: 4px; }
 .year-chip { border: 1px solid var(--glass-border); background: rgba(255, 255, 255, 0.05); border-radius: 999px; padding: 2px 9px;

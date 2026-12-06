@@ -262,8 +262,24 @@ export function addBasemapLabels(map: MapLibreMap): void {
   });
 }
 
+/** Basemap layers by the switch that shows them in the settings window (user decision 2026-12-07). */
+export const BASEMAP_GROUPS = {
+  terrain: [RELIEF_LAYER, "basemap-urban"],
+  water: ["basemap-sea", "basemap-water", "basemap-rivers", "basemap-seas"],
+  roads: ["basemap-roads"],
+  places: ["basemap-countries", "basemap-city-dots", "basemap-places"],
+} as const;
+export type BasemapGroup = keyof typeof BASEMAP_GROUPS;
+
 export function setBasemapVisible(map: MapLibreMap, visible: boolean): void {
   for (const id of BASEMAP_LAYERS) {
+    if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", visible ? "visible" : "none");
+  }
+}
+
+/** Shows or hides one group of basemap layers. */
+export function setBasemapGroupVisible(map: MapLibreMap, group: BasemapGroup, visible: boolean): void {
+  for (const id of BASEMAP_GROUPS[group]) {
     if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", visible ? "visible" : "none");
   }
 }

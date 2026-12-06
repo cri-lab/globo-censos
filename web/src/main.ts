@@ -10,7 +10,7 @@ import "./style.css";
 import { t, tMaybe } from "./i18n";
 import { DEFAULT_THRESHOLD, type ModePayload } from "./styling";
 import { formatShare, panelModel, sharesOfPopulation } from "./panel";
-import { sourceKind, tooltipModel } from "./tooltip";
+import { sourceKind, tooltipModel, type TooltipRow } from "./tooltip";
 import { dataConfig, devGeojsonUrl, devModeUrl, devPropsUrl, devSearchUrl, devTilesUrl } from "./data-urls";
 import { fold, parseIndex, search, type IndexedRow } from "./search";
 import { readState, writeState, type ViewState } from "./urlstate";
@@ -37,7 +37,7 @@ import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
 import { dataGroup, resolveKeys } from "./unified";
 import { mergeHome } from "./regroup";
-import { STALE_YEARS, coverageByYear, fadeColor, payloadAsOf, regionYears, sliderRange, staleBy, validAt, type CoverageYear } from "./timeline";
+import { STALE_YEARS, ageLevel, coverageByYear, payloadAsOf, regionYears, sliderRange, validAt, type CoverageYear } from "./timeline";
 import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeHistory, decodeMode, type EncodedHistory, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
 import { detectSoftwareRendering } from "./gpu";
@@ -45,7 +45,7 @@ import { OUTLINE_MINZOOM, SELECTED_OUTLINE, countryBorderPaint, regionOutlinePai
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
 import { nativeSpec, restLabel, wholePopulationPayload } from "./nonnative";
-import { BASEMAP, RELIEF_LAYER, addBasemapLabels, addBasemapOver, addBasemapUnder, setBasemapVisible } from "./basemap";
+import { BASEMAP, BASEMAP_GROUPS, RELIEF_LAYER, addBasemapLabels, addBasemapOver, addBasemapUnder, setBasemapGroupVisible, type BasemapGroup } from "./basemap";
 import { LEGEND_SAMPLE, NATION_FAMILY_LABEL, colorFor, homeNationColor, nationName, nationsWithColors } from "./palette";
 import {
   NODATA_BASE_COLOR,
@@ -58,7 +58,6 @@ import {
   PATTERN_RATIO,
   drawNoDataHatch,
   drawNotCoveredHatch,
-  patternId,
 } from "./hatch";
 import { THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP, clampThreshold, formatPercent, hatchSteps } from "./legend";
 import { icon, type IconName } from "./icons";
@@ -435,9 +434,10 @@ function resolveLayer(d: DrawnLayer): void {
   });
 }
 
-/** Reference year for fading old figures: the timeline year, or its right end (newest figures); null when closed. */
-function staleRef(): number | null {
-  return timelineOpen ? asOf ?? timelineRange?.max ?? null : null;
+/** Reference year of the data age colours (user decision 2026-12-07): the timeline year, else the current year. */
+const CURRENT_YEAR = new Date().getFullYear();
+function ageRef(): number {
+  return timelineOpen && asOf !== null ? asOf : CURRENT_YEAR;
 }
 
 /** Country code of every feature of a collection, built once (newest.ts caches its group keys by this array). */
@@ -529,19 +529,9 @@ function paintLayer(d: DrawnLayer): FeaturePaint[] {
   }
   const { payloads } = d.data.split;
   const payloadOf = (key: string, i: number) => payloadAt(d.data, i, key);
-  const ref = staleRef();
   return d.keys.map((key, i) => {
     if (key === null) return { ...EMPTY_PAINT };
     if (d.future?.[i]) return { fill: NODATA_BASE_COLOR, pattern: NODATA_PATTERN_ID, hatchOpacity: 1, v: 1 };
-    // Timeline (Q84): figures far older than the year picked are faded (their year is red in tooltip and panel).
-    if (ref !== null && staleBy(d.years?.[i], ref) > 0) {
-      const p = paintFor(wholePopulationPayload(payloadOf(key, i), key, populationOf(payloads[i])?.value), threshold, key, regionIdOf(payloads[i]));
-      if (!p.pattern || !p.hatchColor) return { fill: fadeColor(p.fill), pattern: p.pattern, hatchOpacity: p.hatchOpacity, v: 1 };
-      const hatch = fadeColor(p.hatchColor);
-      const pattern = patternId(hatch, p.hatchLevel);
-      ensurePattern(pattern, hatch, p.hatchLevel);
-      return { fill: fadeColor(p.fill), pattern, hatchOpacity: p.hatchOpacity, v: 1 };
-    }
     // Whole population (user decision 2026-11-29): foreign-only tables ranked over the region's total population.
     const payload = wholePopulationPayload(payloadOf(key, i), key, populationOf(payloads[i])?.value);
     const p = paintFor(payload, threshold, key, regionIdOf(payloads[i]));
@@ -1459,62 +1449,102 @@ function buildModeRail(): void {
   setFlyout(null); // the map comes first; the variants open from the mode buttons
 }
 
-/** Bottom-left card: legend plus the setting that changes it (hatch threshold). */
+/**
+ * Bottom-left corner (user decision 2026-12-07): two round buttons, legend and settings, each opening its own window
+ * above them. Both can be open at once: they sit side by side, the legend first, so opening one moves the other to
+ * the right instead of covering it. `collapsed` on the card = legend closed; `settings-open` = settings open.
+ */
 const legendBox = el("div");
 legendBox.id = "legend";
+const legendPanel = el("div", undefined, "corner-panel glass");
+const settingsPanel = el("div", undefined, "corner-panel glass settings");
+const hatchLegendBox = el("div", undefined, "hatch-legend");
+let legendBtn: HTMLButtonElement;
+let settingsBtn: HTMLButtonElement;
 function setLegendOpen(open: boolean): void {
   legendCard.classList.toggle("collapsed", !open);
+  legendPanel.hidden = !open;
   if (open) updateNationLegend();
-  legendCard.querySelector(".card-toggle")?.setAttribute("aria-expanded", String(open));
+  legendBtn?.setAttribute("aria-expanded", String(open));
+  legendBtn?.classList.toggle("active", open);
+  fitLegend();
+}
+function setSettingsOpen(open: boolean): void {
+  legendCard.classList.toggle("settings-open", open);
+  settingsPanel.hidden = !open;
+  settingsBtn?.setAttribute("aria-expanded", String(open));
+  settingsBtn?.classList.toggle("active", open);
   fitLegend();
 }
 
-/** Desktop: keep the open legend below the mode rail (its body scrolls) instead of growing over it. */
+/** Desktop: keep the open windows below the mode rail (their bodies scroll) instead of growing over it. */
 function fitLegend(): void {
   if (SMALL_SCREEN.matches) {
-    legendCard.style.maxHeight = "";
+    legendCard.style.removeProperty("--panel-max");
     return;
   }
   const rail = modesBox.querySelector(".rail");
   if (!rail) return;
   const gap = 12;
-  const card = legendCard.getBoundingClientRect();
-  const room = card.bottom - rail.getBoundingClientRect().bottom - gap;
-  legendCard.style.maxHeight = `${Math.max(120, Math.floor(room))}px`;
+  // The windows end above the round buttons; their top stays below the mode rail.
+  const buttons = legendCard.querySelector(".corner-buttons")?.getBoundingClientRect();
+  if (!buttons) return;
+  const room = buttons.top - 8 - rail.getBoundingClientRect().bottom - gap;
+  legendCard.style.setProperty("--panel-max", `${Math.max(120, Math.floor(room))}px`);
 }
 window.addEventListener("resize", fitLegend);
 
+function cornerButton(name: IconName, label: string): HTMLButtonElement {
+  const b = el("button", undefined, "corner-btn glass");
+  b.type = "button";
+  b.title = label;
+  b.setAttribute("aria-label", label);
+  b.append(icon(name, 20));
+  return b;
+}
+
 function buildLegendCard(): void {
   legendCard.replaceChildren();
-  legendCard.classList.add("glass");
-  const toggle = el("button", undefined, "card-toggle");
-  toggle.type = "button";
-  toggle.setAttribute("aria-controls", "legend-body");
-  toggle.append(icon("legend", 18), el("span", t("legend.toggle")), icon("chevron", 16));
-  toggle.addEventListener("click", () => {
+  legendCard.classList.remove("glass");
+  const panels = el("div", undefined, "corner-panels");
+  legendPanel.replaceChildren(legendBox);
+  legendPanel.id = "legend-body";
+  settingsPanel.replaceChildren(el("h2", t("settings.heading")));
+  settingsPanel.id = "settings-body";
+  buildThresholdControl(settingsPanel);
+  settingsPanel.append(hatchLegendBox);
+  buildBasemapControl(settingsPanel);
+  panels.append(legendPanel, settingsPanel);
+  const buttons = el("div", undefined, "corner-buttons");
+  legendBtn = cornerButton("legend", t("legend.heading"));
+  legendBtn.setAttribute("aria-controls", "legend-body");
+  legendBtn.addEventListener("click", () => {
     setLegendOpen(legendCard.classList.contains("collapsed"));
-    if (cardsOverlap()) setFlyout(null); // the card the user just opened wins
+    if (cardsOverlap()) setFlyout(null); // the window the user just opened wins
   });
-  const body = el("div", undefined, "card-body");
-  body.id = "legend-body";
-  const settings = el("div", undefined, "settings");
-  settings.append(el("h2", t("settings.heading")));
-  buildThresholdControl(settings);
-  buildBasemapControl(settings);
-  body.append(legendBox, settings);
-  legendCard.append(toggle, body);
+  settingsBtn = cornerButton("settings", t("settings.heading"));
+  settingsBtn.setAttribute("aria-controls", "settings-body");
+  settingsBtn.addEventListener("click", () => {
+    setSettingsOpen(!legendCard.classList.contains("settings-open"));
+    if (cardsOverlap()) setFlyout(null);
+  });
+  buttons.append(legendBtn, settingsBtn);
+  legendCard.append(panels, buttons);
   renderLegend(legendBox);
-  setLegendOpen(!SMALL_SCREEN.matches);
-  // On short windows the open legend grows over the mode flyout: start with the mode list readable.
-  if (cardsOverlap()) setLegendOpen(false);
+  renderHatchLegend();
+  setSettingsOpen(false);
+  setLegendOpen(false);
 }
 
 /** True when the mode flyout and the open legend card cover each other (short windows). */
 function cardsOverlap(): boolean {
-  if (flyout.hidden || legendCard.classList.contains("collapsed")) return false;
+  if (flyout.hidden) return false;
   const a = flyout.getBoundingClientRect();
-  const b = legendCard.getBoundingClientRect();
-  return a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
+  return [legendPanel, settingsPanel].some((panel) => {
+    if (panel.hidden) return false;
+    const b = panel.getBoundingClientRect();
+    return a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
+  });
 }
 
 function swatch(image: ImageData, base: string): HTMLCanvasElement {
@@ -1533,40 +1563,49 @@ function swatch(image: ImageData, base: string): HTMLCanvasElement {
   return c;
 }
 
-/** Whether the current mode draws a foreign-only table somewhere (legend note on the whole-population ranking). */
-function kindHasForeignOnly(): boolean {
-  return currentKind === "birthplace" || currentKind === "nationality";
+// Reference basemap layers on/off by group (basemap.ts BASEMAP_GROUPS), remembered per viewer when the browser
+// allows it. The former single switch ("orbis.basemap" = "off") turns every group off.
+const BASEMAP_KEY = "orbis.basemap";
+const basemapOn = ((): Record<BasemapGroup, boolean> => {
+  const out = Object.fromEntries(Object.keys(BASEMAP_GROUPS).map((g) => [g, true])) as Record<BasemapGroup, boolean>;
+  try {
+    const old = localStorage.getItem(BASEMAP_KEY);
+    for (const g of Object.keys(out) as BasemapGroup[]) {
+      const v = localStorage.getItem(`${BASEMAP_KEY}.${g}`);
+      out[g] = v === null ? old !== "off" : v !== "off";
+    }
+  } catch {
+    /* storage blocked: everything on */
+  }
+  return out;
+})();
+function applyBasemap(): void {
+  for (const g of Object.keys(basemapOn) as BasemapGroup[]) setBasemapGroupVisible(map, g, basemapOn[g]);
 }
 
-// Reference basemap on/off (basemap.ts), remembered per viewer when the browser allows it.
-const BASEMAP_KEY = "orbis.basemap";
-let basemapOn = ((): boolean => {
-  try {
-    return localStorage.getItem(BASEMAP_KEY) !== "off";
-  } catch {
-    return true;
-  }
-})();
-
 function buildBasemapControl(parent: HTMLElement): void {
-  const label = el("label", undefined, "check");
-  const box = el("input");
-  box.type = "checkbox";
-  box.checked = basemapOn;
-  box.setAttribute("aria-describedby", "basemap-help");
-  box.addEventListener("change", () => {
-    basemapOn = box.checked;
-    try {
-      localStorage.setItem(BASEMAP_KEY, basemapOn ? "on" : "off");
-    } catch {
-      /* private window: the choice lasts for this visit */
-    }
-    setBasemapVisible(map, basemapOn);
-  });
-  label.append(box, el("span", t("basemap.toggle")));
+  parent.append(el("h3", t("basemap.heading")));
+  for (const g of Object.keys(BASEMAP_GROUPS) as BasemapGroup[]) {
+    const label = el("label", undefined, "check");
+    const box = el("input");
+    box.type = "checkbox";
+    box.checked = basemapOn[g];
+    box.setAttribute("aria-describedby", "basemap-help");
+    box.addEventListener("change", () => {
+      basemapOn[g] = box.checked;
+      try {
+        localStorage.setItem(`${BASEMAP_KEY}.${g}`, box.checked ? "on" : "off");
+      } catch {
+        /* private window: the choice lasts for this visit */
+      }
+      setBasemapGroupVisible(map, g, box.checked);
+    });
+    label.append(box, el("span", t(`basemap.${g}` as const)));
+    parent.append(label);
+  }
   const help = el("p", t("basemap.help"), "help");
   help.id = "basemap-help";
-  parent.append(label, help);
+  parent.append(help);
 }
 
 function buildThresholdControl(parent: HTMLElement): void {
@@ -1586,7 +1625,7 @@ function buildThresholdControl(parent: HTMLElement): void {
     threshold = clampThreshold(Number(slider.value));
     out.textContent = formatPercent(threshold);
     slider.setAttribute("aria-valuetext", out.textContent);
-    renderLegend(legendBox);
+    renderHatchLegend();
     scheduleRepaint();
   });
   slider.setAttribute("aria-valuetext", out.textContent ?? "");
@@ -1659,7 +1698,7 @@ function updateNationLegend(): void {
 
 function renderLegend(legend: HTMLElement): void {
   legend.replaceChildren();
-  legend.append(el("h2", t("legend.heading")), yearsLegendRow);
+  legend.append(el("h2", t("legend.heading")));
   const row = (text: string, ...swatches: HTMLElement[]): void => {
     const d = el("div", undefined, swatches.length ? "legend-row" : "legend-row legend-text");
     d.append(...swatches, el("span", text));
@@ -1697,8 +1736,13 @@ function renderLegend(legend: HTMLElement): void {
   legend.append(families, nationLegend);
   nationLegendKey = "";
   updateNationLegend();
-  if (kindHasForeignOnly()) row(t("legend.foreignonly"));
-  row(t("legend.hatch").replace("{share}", formatPercent(threshold)));
+  row(t("legend.nodata"), swatch(drawNoDataHatch(), NODATA_BASE_COLOR));
+  row(t("legend.notcovered"), swatch(drawNotCoveredHatch(), NOT_COVERED_BASE_COLOR));
+}
+
+/** Hatch legend of the settings window: how the hatching grows with the threshold picked (updates live). */
+function renderHatchLegend(): void {
+  hatchLegendBox.replaceChildren(el("p", t("legend.hatch").replace("{share}", formatPercent(threshold)), "legend-text"));
   const ramp = el("div", undefined, "legend-ramp");
   for (const step of hatchSteps(threshold)) {
     const wrap = el("figure");
@@ -1706,9 +1750,7 @@ function renderLegend(legend: HTMLElement): void {
     wrap.append(swatch(drawHatch(LEGEND_SAMPLE.hatch, step.level), LEGEND_SAMPLE.fill), el("figcaption", formatPercent(step.fromShare)));
     ramp.append(wrap);
   }
-  legend.append(ramp);
-  row(t("legend.nodata"), swatch(drawNoDataHatch(), NODATA_BASE_COLOR));
-  row(t("legend.notcovered"), swatch(drawNotCoveredHatch(), NOT_COVERED_BASE_COLOR));
+  hatchLegendBox.append(ramp);
 }
 
 /** Region panel: slides in from the right; on small screens a bottom sheet with a drag handle. */
@@ -1787,7 +1829,16 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   const head = el("div", undefined, "detail-head");
   const titles = el("div");
   const name = String(props.name_en || props.name || props.region_id);
-  titles.append(el("h2", name), el("p", t(mode.label), "detail-mode"));
+  const title = el("h2", name);
+  titles.append(title, el("p", t(mode.label), "detail-mode"));
+  // Data age (user decision 2026-12-07): the title takes the age colour, with a line saying how old the data is.
+  const age = future ? null : ageLevel(model.year, ageRef());
+  if (age) {
+    title.style.color = age.color;
+    const line = el("p", t("age.older").replace("{n}", String(age.years)), "detail-age");
+    line.style.color = age.color;
+    titles.append(line);
+  }
   if (foundPlace && foundPlace !== name) titles.append(el("p", t("search.found_in").replace("{place}", foundPlace), "detail-found"));
   const close = iconButton("close", t("panel.close"), "icon-btn");
   close.addEventListener("click", closeDetail);
@@ -1818,11 +1869,7 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   const pop = populationOf(props);
   if (pop) fact(t("population.label"), formatCount(pop.value), sourceLink(pop.sourceId, populationWhen(pop)));
   if (model.year !== null) {
-    const late = staleBy(model.year, staleRef());
-    fact(t("panel.year"), String(model.year), late
-      ? t("timeline.stale").replace("{n}", String(late)).replace("{year}", String(staleRef()))
-      : sourceKind(model.sourceId, model.year));
-    if (late) facts.lastElementChild!.classList.add("stale");
+    fact(t("panel.year"), String(model.year), sourceKind(model.sourceId, model.year));
   }
   if (facts.childElementCount) scroll.append(facts);
   const yearsRow = regionYearsRow(props, layer, model.year);
@@ -1950,14 +1997,12 @@ function regionYearsRow(props: Record<string, unknown>, layer: DrawnLayer, shown
   return row;
 }
 
-// Layer of the last region found: the next lookup (the pointer has usually moved a few pixels) tries it alone first.
-let lastHitLayer: DrawnLayer | null = null;
-/** Data region drawn under a point, with its layer. */
 /** Whether a screen point is on a lake (drawn as water above the regions: no tooltip or panel there). */
 function onLake(point: { x: number; y: number }): boolean {
   return !!map.getLayer(LAKES_LAYER) && map.queryRenderedFeatures([point.x, point.y], { layers: [LAKES_LAYER] }).length > 0;
 }
 
+/** Data region drawn under a point (the topmost drawn one), with its layer. */
 function regionAt(point: { x: number; y: number }): { id: number; props: Record<string, unknown>; layer: DrawnLayer } | null {
   if (onLake(point)) return null;
   // Features not drawn in the current mode stay in the tiles (transparent, feature-state): skip them.
@@ -1973,13 +2018,11 @@ function regionAt(point: { x: number; y: number }): { id: number; props: Record<
     }
     return null;
   };
-  // Performance: "Newest data" draws up to five levels per area; querying them all decodes every candidate
-  // feature of every level. Drawn regions of different layers never overlap, so a hit in the last layer is the
-  // answer; only a miss queries the other layers.
-  const last = lastHitLayer && drawn.includes(lastHitLayer) ? lastHitLayer : null;
-  const hit = (last && find([last])) ?? find(last ? drawn.filter((d) => d !== last) : drawn);
-  lastHitLayer = hit?.layer ?? lastHitLayer;
-  return hit;
+  // One query over every drawn layer: MapLibre returns the features top first, so where a coarser level is drawn
+  // under a finer one (Spain's provinces under its municipalities, for the countries without municipal figures)
+  // the region on top, the one the viewer sees, wins. (Checking the last layer hit first returned the province
+  // under the municipality: user report 2026-12-07, Alcobendas.)
+  return find(drawn);
 }
 
 function worldAt(point: { x: number; y: number }): MapGeoJSONFeature | undefined {
@@ -2070,7 +2113,7 @@ map.on("load", async () => {
   map.addLayer({ id: "borders-core", type: "line", source: BORDERS_SOURCE, layout: { "line-join": "round", "line-cap": "round" },
     paint: countryBorderPaint("core") as never });
   addBasemapLabels(map);
-  setBasemapVisible(map, basemapOn);
+  applyBasemap();
   // Credits stay folded into the (i) button until the viewer opens them: MapLibre unfolds them on every new
   // source credit (the basemap's arrive while it loads), so the open state is ours (`attrib-open`, style.css).
   const attrib = document.querySelector(".maplibregl-ctrl-attrib");
@@ -2084,14 +2127,33 @@ map.on("load", async () => {
   // Its four lines are built once and only their text changes (no new DOM per region).
   let hoverKey = "";
   const tipBox = document.createElement("div");
-  const tipLines = ["tt-region", "tt-mode", "tt-detail", "tt-stale", "tt-pop"].map((cls) => {
+  const tipLines = ["tt-region", "tt-mode", "tt-detail", "tt-toptitle", "tt-pop"].map((cls) => {
     const line = document.createElement("div");
     line.className = cls;
     tipBox.append(line);
     return line;
   });
+  // Largest groups (top 5 + "Other"), rebuilt per region, between the heading and the population line.
+  const tipTop = document.createElement("div");
+  tipTop.className = "tt-top";
+  tipLines[3].after(tipTop);
   hover.setDOMContent(tipBox);
-  const showTooltip = (lines: [string, string][], at: Parameters<Popup["setLngLat"]>[0], chip?: string): void => {
+  const showTop = (rows: TooltipRow[]): void => {
+    tipTop.replaceChildren(...rows.map((r) => {
+      const row = document.createElement("div");
+      row.className = r.color ? "tt-row chip" : "tt-row";
+      if (r.color) row.style.setProperty("--chip", r.color);
+      const label = document.createElement("span");
+      label.textContent = r.label;
+      const share = document.createElement("span");
+      share.className = "tt-share";
+      share.textContent = r.share;
+      row.append(label, share);
+      return row;
+    }));
+    tipTop.hidden = rows.length === 0;
+  };
+  const showTooltip = (lines: [string, string][], at: Parameters<Popup["setLngLat"]>[0], chip?: string, regionColor?: string, top: TooltipRow[] = []): void => {
     for (const line of tipLines) {
       const text = lines.find(([cls]) => cls === line.className)?.[1];
       line.textContent = text ?? "";
@@ -2101,6 +2163,8 @@ map.on("load", async () => {
     const detailLine = tipLines[2];
     detailLine.classList.toggle("chip", !!chip);
     if (chip) detailLine.style.setProperty("--chip", chip);
+    tipLines[0].style.color = regionColor ?? "";
+    showTop(top);
     hover.setLngLat(at);
     if (!hover.isOpen()) hover.addTo(map);
   };
@@ -2154,9 +2218,7 @@ map.on("load", async () => {
       const at = propsAt(hit.layer.data, hit.id, hit.layer.keys[hit.id]);
       const m = tooltipModel(future ? { ...at, [tipMode.key]: null } : at, tipMode);
       if (future) m.detail = t("timeline.notyet").replace("{year}", String(asOf));
-      const late = staleBy(hit.layer.years?.[hit.id], staleRef());
-      const staleLine: [string, string][] = late
-        ? [["tt-stale", t("timeline.stale").replace("{n}", String(late)).replace("{year}", String(staleRef()))]] : [];
+      const age = future ? null : ageLevel(parsePayload(at[tipMode.key])?.year, ageRef());
       const fs = focus ? focusShares[drawn.indexOf(hit.layer)]?.[hit.id] : undefined;
       if (focus && fs !== undefined) {
         m.detail = fs ? t("focus.tooltip").replace("{group}", focus.label).replace("{share}", formatShare(fs.share))
@@ -2164,8 +2226,12 @@ map.on("load", async () => {
         m.color = fs ? focusColor(focus.color, fs.share, focus.max) : NODATA_BASE_COLOR;
       }
       const pop = populationOf(props);
-      showTooltip([["tt-region", m.region], ["tt-mode", m.mode], ["tt-detail", m.detail], ...staleLine,
-        ...(pop ? [["tt-pop", populationLine(pop)] as [string, string]] : [])], e.lngLat, m.color);
+      // With the top groups listed, the "Largest group" line is left out (it is the first row); focus mode keeps it.
+      const listed = !focus && !future && m.top.length > 0;
+      showTooltip([["tt-region", m.region], ["tt-mode", m.mode], ...(listed ? [] : [["tt-detail", m.detail] as [string, string]]),
+        ...(listed && m.topTitle ? [["tt-toptitle", m.topTitle] as [string, string]] : []),
+        ...(pop ? [["tt-pop", populationLine(pop)] as [string, string]] : [])], e.lngLat, listed ? undefined : m.color,
+        age?.color, listed ? m.top : []);
     } else {
       const status = props.coverage === "no_data" ? t("legend.nodata") : t("tooltip.notcovered");
       showTooltip([["tt-region", String(props.name ?? "")], ["tt-detail", status]], e.lngLat);

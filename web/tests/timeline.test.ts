@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { coverageByYear, fadeColor, regionYears, sliderRange, staleBy, validAt } from "../src/timeline.ts";
+import { ageLevel, coverageByYear, regionYears, sliderRange, validAt } from "../src/timeline.ts";
 import { resolveKeys } from "../src/unified.ts";
 
 test("figures count from their reference year on; today's view counts everything", () => {
@@ -10,16 +10,13 @@ test("figures count from their reference year on; today's view counts everything
   assert.equal(validAt(null, 2021), false);
 });
 
-test("figures more than ten years older than the reference year are stale", () => {
-  assert.equal(staleBy(2011, 2021), 0);
-  assert.equal(staleBy(2011, 2026), 15);
-  assert.equal(staleBy(2011, null), 0);
-});
-
-test("fading moves a colour towards grey and leaves other formats alone", () => {
-  assert.equal(fadeColor("#ff0000", 1, "#808080"), "#808080");
-  assert.equal(fadeColor("#ff0000", 0, "#808080"), "#ff0000");
-  assert.equal(fadeColor("rgba(1,2,3,0.5)"), "rgba(1,2,3,0.5)");
+test("data age colours: yellow from 2 years, orange from 3, red from 5 (France 2023 seen from 2026 = orange)", () => {
+  assert.equal(ageLevel(2025, 2026), null);
+  assert.equal(ageLevel(2024, 2026)?.years, 2);
+  assert.equal(ageLevel(2023, 2026)?.years, 3);
+  assert.equal(ageLevel(2021, 2026)?.years, 5);
+  assert.equal(ageLevel(2011, 2026)?.years, 5);
+  assert.equal(ageLevel(null, 2026), null);
 });
 
 test("coverage counts countries with valid figures and the recent ones among them", () => {

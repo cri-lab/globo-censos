@@ -1,7 +1,20 @@
 {
-  "_comment": "Timeline (QUESTIONS.md Q84). Design values, easy to change: figures more than stale_years older than the chosen year are faded on the map (fade_amount of the way towards fade_to) and their year shown in red in the tooltip and panel. start_year (user decision 2026-12-03): the slider always starts there; older figures (a 1991 or 1999 census) are not a slider position of their own, they are what a country shows at start_year, with their real year.",
+  "_comment": "Timeline (QUESTIONS.md Q84). Design values, easy to change. stale_years: the coverage bar of the slider counts figures at most this old as recent. age_levels (user decision 2026-12-07): the place name in the tooltip and the panel title take the colour of the first level whose `years` the data age reaches (reference year minus data year; the reference is the timeline year, or the current year in today's view). No fading of the map colours. start_year (user decision 2026-12-03): the slider always starts there; older figures (a 1991 or 1999 census) are what a country shows at start_year, with their real year.",
   "start_year": 2000,
   "stale_years": 10,
-  "fade_to": "#b4b4b4",
-  "fade_amount": 0.6
+  "age_levels": [
+    {
+      "years": 5,
+      "color": "#ff5a4f"
+    },
+    {
+      "years": 3,
+      "color": "#ff9a3c"
+    },
+    {
+      "years": 2,
+      "color": "#ffd84a"
+    }
+  ],
+  "tooltip_top": 5
 }

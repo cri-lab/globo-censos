@@ -35,6 +35,11 @@ export const ICONS = {
     ["path", "M10 6h10M10 12h10M10 18h10"],
   ],
   close: [["path", "M6 6l12 12M18 6 6 18"]],
+  settings: [
+    ["path", "M4 7h9M17 7h3M4 17h3M11 17h9"],
+    ["circle", 15, 7, 2.2],
+    ["circle", 9, 17, 2.2],
+  ],
   search: [
     ["circle", 10.5, 10.5, 6.5],
     ["path", "M15.5 15.5 21 21"],

@@ -3,8 +3,9 @@
  *
  * The slider picks a year Y: every country draws, in each mode, its newest official figures with a reference year up
  * to Y ("valid as of Y"; unified.ts resolveKeys). Countries publish in different years, so each keeps its own year;
- * figures far older than Y (more than `stale_years`) are faded on the map and their year is shown in red, so the
- * reader takes them with a grain of salt. Nothing is ever interpolated or carried forward under another year.
+ * the age of the figures (Y, or the current year in today's view, minus their year) colours the place name in the
+ * tooltip and the panel title (`age_levels`, user decision 2026-12-07). Nothing is ever interpolated or carried forward
+ * under another year.
  */
 import config from "./timeline.json" with { type: "json" };
 
@@ -15,27 +16,20 @@ export function validAt(year: number | null | undefined, asOf: number | null): b
   return asOf === null || (typeof year === "number" && year <= asOf);
 }
 
-/** Years by which figures of `year` predate the reference year, when that is more than STALE_YEARS (else 0). */
-export function staleBy(year: number | null | undefined, ref: number | null, staleYears = STALE_YEARS): number {
-  if (ref === null || typeof year !== "number") return 0;
-  const gap = ref - year;
-  return gap > staleYears ? gap : 0;
+export interface AgeLevel {
+  years: number;
+  color: string;
 }
+/** Age levels, oldest first (timeline.json `age_levels`). */
+export const AGE_LEVELS: AgeLevel[] = [...config.age_levels].sort((a, b) => b.years - a.years);
+/** Categories listed in the hover tooltip before "Other" (timeline.json `tooltip_top`). */
+export const TOOLTIP_TOP: number = config.tooltip_top;
 
-function parseHex(hex: string): [number, number, number] | null {
-  const m = /^#([0-9a-f]{6})$/i.exec(hex.trim());
-  if (!m) return null;
-  const n = parseInt(m[1], 16);
-  return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
-}
-
-/** `color` moved `amount` of the way towards the neutral fade colour (stale figures); other formats unchanged. */
-export function fadeColor(color: string, amount: number = config.fade_amount, to: string = config.fade_to): string {
-  const a = parseHex(color);
-  const b = parseHex(to);
-  if (!a || !b) return color;
-  const mix = a.map((c, k) => Math.round(c + (b[k] - c) * amount));
-  return `#${mix.map((c) => c.toString(16).padStart(2, "0")).join("")}`;
+/** Age level of figures of `year` seen from the reference year `ref` (the first level the age reaches), or null. */
+export function ageLevel(year: number | null | undefined, ref: number, levels: AgeLevel[] = AGE_LEVELS): AgeLevel | null {
+  if (typeof year !== "number") return null;
+  const age = ref - year;
+  return levels.find((l) => age >= l.years) ?? null;
 }
 
 export interface CoverageYear {
