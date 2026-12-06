@@ -2142,3 +2142,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; EE. UU. religión 2000 espera un sí explícito; Feroe espera ficheros del usuario; Bielorrusia espera al Archive; condados ingleses y concelhos aplazados a sesión atendida).
+
+### 2026-12-06 06:05 → 06:10 — turno nocturno (tarea programada) · 0 tareas
+- Sin cambios desde la sesión de las 05:35: QUESTIONS.md sin tocar desde las 01:51 y ningún fichero de `web/src`, `config`, `pipeline`, `data/processed`, `tests` ni `docs` modificado desde entonces.
+- Ficheros sin commit de sesiones anteriores, **dejados como están** (mismos motivos que a las 23:04): Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133).
+- Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
+- Resumen de la noche enviado con `notify.ps1` (06:00 o más tarde).
+- Commit: solo esta entrada.
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; EE. UU. religión 2000 espera un sí explícito; Feroe espera ficheros del usuario; Bielorrusia espera al Archive; condados ingleses y concelhos aplazados a sesión atendida).
