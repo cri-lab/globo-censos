@@ -2104,3 +2104,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Tareas libres revisadas: Gales escolar (línea de Fase 0c, Q86 ya respondida) y los puntos «Dato actual» y «Años intermedios» de la lista de respuestas los está recorriendo la sesión interactiva y exigen editar `config/categories.yaml` y `web/src/*.json`, con cambios suyos sin commit: no los tomé.
 - Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429**. Nota: Q107.6 (ya respondida, recomendación aceptada) concluyó que el censo 2019 **no** publica ciudadanía por óblast, lo que contradice la premisa de Q82; si el Archive vuelve a responder, comprobar primero si ese boletín existe antes de implementar nada.
 - Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
+
+### 2026-12-06 03:35 → 03:40 — turno nocturno (tarea programada) · 0 tareas
+- **Sesión interactiva activa a la vez** (ficheros modificados hasta las 03:15): tiene sin commit Países Bajos Q108.1 (`transform_cbs_netherlands_timeline*.py`, procesados de `nederland_cbs_statline*`, `tests/test_timeline_sources.py`) con cambios en `config/`, `web/src/`, `docs/data-freshness.md` y PROGRESS.md, además de Malta/Feroe. **No toqué ninguno de esos ficheros.**
+- Sin respuestas nuevas en QUESTIONS.md que no esté aplicando ya la sesión interactiva.
+- Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
+- Commit: solo esta entrada (añadida al índice sobre la versión de HEAD, sin incluir los cambios de la sesión interactiva en PROGRESS.md).
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; EE. UU. religión 2000 espera un sí explícito; Feroe espera ficheros del usuario; Bielorrusia espera al Archive; condados ingleses y concelhos aplazados a sesión atendida).
