@@ -2062,3 +2062,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos (uno por portal, cliente normal): `statbank.hagstova.fo` **403** (Q133), `nso.gov.mt` **403** (Malta), WFS de `www.ideandorra.ad` **503** (Andorra, geometría ATASCADA).
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-06 01:05 → 01:10 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (sin cambios desde `7d8f932`). Sin tareas «EN CURSO (sesión interactiva)». Desde el turno anterior hay un commit nuevo de otra sesión (`c74883a`, 00:50: Isla de Man, censo 2026 aún sin publicar; informe de actualidad regenerado). Siguen sin aparecer la nacionalidad actual de Bélgica en `data/raw/belgique/` (Q63) ni `ZENSUS_TOKEN` (Q75).
+- Ficheros sin commit de sesiones anteriores, **dejados como están**: Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133).
+- Reintentos (uno por portal, cliente normal): `statbank.hagstova.fo` **403** (Q133), `nso.gov.mt` **403** (Malta), WFS de `www.ideandorra.ad` **503** (Andorra, geometría ATASCADA).
+- Commit: solo esta entrada.
+- Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
