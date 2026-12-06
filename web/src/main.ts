@@ -36,6 +36,7 @@ import { FOCUS_ZERO, buildGroups, focusColor, groupShare, searchGroups, type Gro
 import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
 import { dataGroup, resolveKeys } from "./unified";
+import { mergeHome } from "./regroup";
 import { STALE_YEARS, coverageByYear, fadeColor, payloadAsOf, regionYears, sliderRange, staleBy, validAt, type CoverageYear } from "./timeline";
 import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeHistory, decodeMode, type EncodedHistory, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
@@ -289,6 +290,11 @@ function loadCollection(file: string): Promise<LoadedCollection> {
   return p;
 }
 
+/** Country code of a feature (region-code prefix such as "EL"), for the merged born-in-the-country category. */
+function countryOfProps(props: Record<string, unknown> | undefined): string | null {
+  return props && typeof props.country === "string" ? props.country : null;
+}
+
 /** Fetch one mode's breakdowns of a collection (once) into its payloads, before painting that mode. */
 function ensureMode(col: LoadedCollection, key: string): Promise<void> {
   if (!col.modes.has(key)) return Promise.resolve();
@@ -298,7 +304,7 @@ function ensureMode(col: LoadedCollection, key: string): Promise<void> {
       .then((r) => r.json() as Promise<EncodedMode>)
       .then((enc) => {
         decodeMode(enc).forEach((payload, i) => {
-          if (payload) col.split.payloads[i][key] = payload;
+          if (payload) col.split.payloads[i][key] = mergeHome(payload, key, countryOfProps(col.split.payloads[i]));
         });
       });
     col.loadedModes.set(key, p);
@@ -312,7 +318,8 @@ function ensureHistory(col: LoadedCollection, key: string): Promise<void> {
   if (!p) {
     p = fetch(devModeUrl(col.file, `${key}.history`, DATA))
       .then((r) => r.json() as Promise<EncodedHistory>)
-      .then((enc) => void col.history.set(key, decodeHistory(enc)));
+      .then((enc) => void col.history.set(key, decodeHistory(enc).map((list, i) =>
+        list?.map((p) => mergeHome(p, key, countryOfProps(col.split.payloads[i])) as ModePayload))));
     col.loadedHistory.set(key, p);
   }
   return p;

@@ -17,6 +17,9 @@
 #            the rest of the category is non-native.
 #   unranked: non-native categories without a country (e.g. Canada's non-permanent residents): they count in
 #            the non-native share but never give a region its colour or hatch.
+#   merge:   place-of-birth variables only (default true): the web shows every native category as ONE category
+#            named after the reporting country ("Greece"), user decision 2026-12-07 (regrouping for display;
+#            the data keep the published categories). false when the list holds several countries.
 #   foreign_only: true -> the variable only covers the foreign-born population (no natives in the
 #            table): the shade cannot be computed and is drawn at full strength.
 # Everything else that is not residual (palette.yaml) is non-native: foreign countries, "abroad",
@@ -223,7 +226,8 @@ sources:
   europa/eurostat_census2001_citizenship_timeline:   # Eurostat, 2001 census round by citizenship (timeline, Q125)
     citizenship_country: {native: ["Bulgaria", "Romania"], neutral: ["Not published (total minus the published citizenships)", "Others"]}
   europa/eurostat_census2001_birth_timeline:   # Eurostat, 2001 census round by country of birth (timeline, Q125)
-    country_of_birth: {native: ["Austria", "Bulgaria", "Greece", "Italy", "Romania", "Slovakia"], neutral: ["Not published (total minus the published countries of birth)", "Others"]}
+    # merge: false: the native list holds one country per region (each already named after itself)
+    country_of_birth: {native: ["Austria", "Bulgaria", "Greece", "Italy", "Romania", "Slovakia"], neutral: ["Not published (total minus the published countries of birth)", "Others"], merge: false}
   danmark/dst_bef5_timeline:   # BEF5 older years, 1 Jan (timeline, Q84/Q125)
     country_of_birth: {native: ["Denmark"]}
   liechtenstein/statistik_bevoelkerungsstand:   # Amt für Statistik, permanent population 31 Dec 2025 (Q58)

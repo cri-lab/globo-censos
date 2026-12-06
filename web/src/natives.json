@@ -2,6 +2,7 @@
  "albania/instat_census2011_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Shqiptare",
     "Shqiptare dhe tjetër"
@@ -12,6 +13,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Shqiperi"
    ],
@@ -23,6 +25,7 @@
  "albania/instat_census2023": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Shqipëri"
    ],
@@ -32,6 +35,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Shqipëri"
    ],
@@ -43,6 +47,7 @@
  "andorra/estadistica_poblacio": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "ANDORRANS"
    ],
@@ -52,6 +57,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "ANDORRA"
    ],
@@ -63,6 +69,7 @@
  "armenia/armstat_census2001_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Armenia"
    ],
@@ -72,6 +79,7 @@
   },
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "RA"
    ],
@@ -83,6 +91,7 @@
  "armenia/armstat_census2011_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Հայաստան"
    ],
@@ -92,6 +101,7 @@
   },
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "ք. Երևան",
     "Արագածոտն",
@@ -113,6 +123,7 @@
  "armenia/armstat_census2022": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Հայաստան"
    ],
@@ -122,6 +133,7 @@
   },
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "ք. Երևան",
     "Արագածոտն",
@@ -143,6 +155,7 @@
  "armenia/armstat_ilcs2024": {
   "country_of_birth_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Yerevan",
     "RA Regions (Marzes)"
@@ -155,6 +168,7 @@
  "belgique/statbel_origin2000_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Belge d'origine belge",
     "Belge ayant une origine étrangère"
@@ -165,6 +179,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Né en Belgique"
    ],
@@ -176,6 +191,7 @@
  "bih/bhas_census2013": {
   "foreign_citizenship_country": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -183,6 +199,7 @@
   },
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Republika Srpska",
     "Brčko Distrikt BiH",
@@ -206,6 +223,7 @@
  "canada/census2021_profile": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Canadian citizens"
    ],
@@ -215,6 +233,7 @@
   },
   "immigrant_place_of_birth": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -222,6 +241,7 @@
   },
   "immigrant_status_place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Non-immigrants"
    ],
@@ -235,6 +255,7 @@
  "canada/census_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Canadian citizens",
     "Canadian citizenship"
@@ -245,6 +266,7 @@
   },
   "immigrant_place_of_birth": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -252,6 +274,7 @@
   },
   "immigrant_status_place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Non-immigrants",
     "Non-immigrant population"
@@ -266,6 +289,7 @@
  "cesko/czso_census1991_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Státní občanství ČR"
    ],
@@ -275,6 +299,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Narození v ČR celkem"
    ],
@@ -288,6 +313,7 @@
  "cesko/czso_census2001_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Česká republika"
    ],
@@ -299,6 +325,7 @@
  "cesko/czso_census2011_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "státní občanství České republiky"
    ],
@@ -313,6 +340,7 @@
  "cesko/czso_cizinci": {
   "foreign_citizenship_country": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -322,6 +350,7 @@
  "crna_gora/monstat_census2011_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Državljani Crne Gore"
    ],
@@ -333,6 +362,7 @@
  "crna_gora/monstat_census2023": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Državljanstvo Crne Gore",
     "Državljanstvo Crne Gore i strane države"
@@ -343,6 +373,7 @@
   },
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Državljanstvo Crne Gore",
     "Državljanstvo Crne Gore i strane države"
@@ -355,6 +386,7 @@
  "cyprus/cystat_census1992_timeline": {
   "citizenship_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Cypriots"
    ],
@@ -368,6 +400,7 @@
  "cyprus/cystat_census2001_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Cyprus"
    ],
@@ -377,6 +410,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Cyprus"
    ],
@@ -388,6 +422,7 @@
  "cyprus/cystat_census2011_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "CYPRIOTS*"
    ],
@@ -397,6 +432,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "CYPRUS"
    ],
@@ -408,6 +444,7 @@
  "cyprus/cystat_census2021": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "CYPRIOTS *"
    ],
@@ -417,6 +454,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "CYPRUS"
    ],
@@ -428,6 +466,7 @@
  "danmark/dst_bef5": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Denmark"
    ],
@@ -439,6 +478,7 @@
  "danmark/dst_bef5_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Denmark"
    ],
@@ -450,6 +490,7 @@
  "danmark/dst_folk1b": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Denmark"
    ],
@@ -461,6 +502,7 @@
  "danmark/dst_folk1b_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Denmark"
    ],
@@ -472,6 +514,7 @@
  "danmark/dst_folk1c": {
   "country_of_origin": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Denmark"
    ],
@@ -483,6 +526,7 @@
  "danmark/dst_folk1c_timeline": {
   "country_of_origin": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Denmark"
    ],
@@ -494,6 +538,7 @@
  "deutschland/destatis_azr2025": {
   "foreign_citizenship_country": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -503,6 +548,7 @@
  "deutschland/destatis_azr_timeline": {
   "foreign_citizenship_country": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -512,6 +558,7 @@
  "deutschland/destatis_mz2025": {
   "country_of_birth_migration_status": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "ohne Migrationshintergrund",
     "Deutsche ohne eigene Migrationserfahrung",
@@ -525,6 +572,7 @@
  "deutschland/regionalstatistik_citizenship_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "deutsch"
    ],
@@ -536,6 +584,7 @@
  "deutschland/zensus2011_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Deutschland"
    ],
@@ -548,6 +597,7 @@
   },
   "citizenship_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Deutschland"
    ],
@@ -559,6 +609,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Deutschland"
    ],
@@ -571,6 +622,7 @@
   },
   "country_of_birth_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Deutschland"
    ],
@@ -584,6 +636,7 @@
  "eeuu/acs1_2006_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "U.S. citizen, born in the United States",
     "U.S. citizen, born in Puerto Rico or U.S. Island Areas",
@@ -596,6 +649,7 @@
   },
   "nativity_place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Native"
    ],
@@ -607,6 +661,7 @@
  "eeuu/acs1_2025": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "U.S. citizen, born in the United States",
     "U.S. citizen, born in Puerto Rico or U.S. Island Areas",
@@ -619,6 +674,7 @@
   },
   "foreign_born_place_of_birth": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -626,6 +682,7 @@
   },
   "nativity_place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Native"
    ],
@@ -637,6 +694,7 @@
  "eeuu/acs5_2024": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "U.S. citizen, born in the United States",
     "U.S. citizen, born in Puerto Rico or U.S. Island Areas",
@@ -649,6 +707,7 @@
   },
   "foreign_born_place_of_birth": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -656,6 +715,7 @@
   },
   "nativity_place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Native"
    ],
@@ -667,6 +727,7 @@
  "eeuu/acs5_2024_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "U.S. citizen, born in the United States",
     "U.S. citizen, born in Puerto Rico or U.S. Island Areas",
@@ -679,6 +740,7 @@
   },
   "nativity_place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Native"
    ],
@@ -690,6 +752,7 @@
  "eeuu/census_decennial_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Native: Born in state of residence",
     "Native: Born in other state in the United States",
@@ -704,6 +767,7 @@
   },
   "nativity_place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Native"
    ],
@@ -715,6 +779,7 @@
  "eire/cso_census_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Irish",
     "Irish-Algerian",
@@ -778,6 +843,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Ireland"
    ],
@@ -789,6 +855,7 @@
  "eire/cso_pea25": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Ireland"
    ],
@@ -800,6 +867,7 @@
  "eire/cso_saps2022": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Ireland"
    ],
@@ -809,6 +877,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Ireland"
    ],
@@ -820,6 +889,7 @@
  "eire/cso_saps2022_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Ireland"
    ],
@@ -829,6 +899,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Ireland"
    ],
@@ -840,6 +911,7 @@
  "ellada/elstat_census1991_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Ελληνική",
     "Ελληνική και ΗΠΑ",
@@ -853,6 +925,7 @@
   },
   "citizenship_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Ελληνική (1)"
    ],
@@ -866,6 +939,7 @@
  "ellada/elstat_census2001_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Ελληνική (1)"
    ],
@@ -879,6 +953,7 @@
  "ellada/elstat_census2011_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Ελλάδα(1)"
    ],
@@ -888,6 +963,7 @@
   },
   "citizenship_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Ελλάδα(1)"
    ],
@@ -897,6 +973,7 @@
   },
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Περιφέρεια Ανατολικής Μακεδονίας και Θράκης",
     "Περιφέρεια Κεντρικής Μακεδονίας",
@@ -920,6 +997,7 @@
  "eslovenia/surs_foreigners": {
   "foreign_citizenship_country": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -929,6 +1007,7 @@
  "eslovenia/surs_foreigners_timeline": {
   "foreign_citizenship_country": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -938,6 +1017,7 @@
  "eslovenia/surs_register": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Slovenija"
    ],
@@ -949,6 +1029,7 @@
  "espana/ine_censo2001_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "España"
    ],
@@ -958,6 +1039,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "España"
    ],
@@ -969,6 +1051,7 @@
  "espana/ine_censo_anual": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Española"
    ],
@@ -978,6 +1061,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "España"
    ],
@@ -989,6 +1073,7 @@
  "espana/ine_ecp": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Española"
    ],
@@ -998,6 +1083,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "España"
    ],
@@ -1009,6 +1095,7 @@
  "espana/ine_ecp_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Española"
    ],
@@ -1018,6 +1105,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "España"
    ],
@@ -1029,6 +1117,7 @@
  "espana/ine_padron2000_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Españoles"
    ],
@@ -1038,6 +1127,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "NACIDOS EN ESPAÑA"
    ],
@@ -1049,6 +1139,7 @@
  "estonia/stat_census_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Eesti kodakondsus"
    ],
@@ -1058,6 +1149,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Eesti"
    ],
@@ -1071,6 +1163,7 @@
  "estonia/stat_register": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Eesti"
    ],
@@ -1080,6 +1173,7 @@
   },
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Eesti kodakondsus"
    ],
@@ -1089,6 +1183,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Eesti"
    ],
@@ -1100,6 +1195,7 @@
  "estonia/stat_register_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Eesti"
    ],
@@ -1109,6 +1205,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Eesti"
    ],
@@ -1120,6 +1217,7 @@
  "europa/eurostat_cens_21cob_r3": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Reporting country"
    ],
@@ -1131,6 +1229,7 @@
  "europa/eurostat_cens_21ctz_r3": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Reporting country"
    ],
@@ -1142,6 +1241,7 @@
  "europa/eurostat_census2001_birth_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": false,
    "native": [
     "Austria",
     "Bulgaria",
@@ -1161,6 +1261,7 @@
  "europa/eurostat_census2001_citizenship_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Bulgaria",
     "Romania"
@@ -1176,6 +1277,7 @@
  "europa/eurostat_migr_pop1ctz": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Reporting country"
    ],
@@ -1189,6 +1291,7 @@
  "europa/eurostat_migr_pop1ctz_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Reporting country"
    ],
@@ -1202,6 +1305,7 @@
  "europa/eurostat_migr_pop1ctz_y2000_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Reporting country"
    ],
@@ -1213,6 +1317,7 @@
   },
   "citizenship_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Reporting country"
    ],
@@ -1226,6 +1331,7 @@
  "europa/eurostat_migr_pop3ctb": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Reporting country"
    ],
@@ -1239,6 +1345,7 @@
  "europa/eurostat_migr_pop3ctb_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Reporting country"
    ],
@@ -1252,6 +1359,7 @@
  "europa/eurostat_migr_pop3ctb_y2000_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Slovenia"
    ],
@@ -1265,6 +1373,7 @@
  "europa/eurostat_migr_pop_groups": {
   "citizenship_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Reporting country"
    ],
@@ -1276,6 +1385,7 @@
   },
   "country_of_birth_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Reporting country"
    ],
@@ -1289,6 +1399,7 @@
  "faroe/hagstova_census2011": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Faroese/Danish",
     "Dual Faroese/Danish and other"
@@ -1299,6 +1410,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Faroe Islands"
    ],
@@ -1310,6 +1422,7 @@
  "faroe/hagstova_register": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Denmark"
    ],
@@ -1319,6 +1432,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Faroe Islands"
    ],
@@ -1330,6 +1444,7 @@
  "france/insee_rp1999_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Français de naissance",
     "Français par acquisition"
@@ -1340,6 +1455,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Nés en France"
    ],
@@ -1353,6 +1469,7 @@
  "france/insee_rp2023": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Français"
    ],
@@ -1362,6 +1479,7 @@
   },
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Français de naissance",
     "Français par acquisition"
@@ -1372,6 +1490,7 @@
   },
   "citizenship_country_detailed": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Français de naissance",
     "Français par acquisition"
@@ -1382,6 +1501,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Non immigré"
    ],
@@ -1391,6 +1511,7 @@
   },
   "country_of_birth_detailed": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Non immigré"
    ],
@@ -1402,6 +1523,7 @@
  "france/insee_rp_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Français"
    ],
@@ -1411,6 +1533,7 @@
   },
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Français de naissance",
     "Français par acquisition"
@@ -1421,6 +1544,7 @@
   },
   "citizenship_country_detailed": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Français de naissance",
     "Français par acquisition"
@@ -1431,6 +1555,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Non immigrés"
    ],
@@ -1440,6 +1565,7 @@
   },
   "country_of_birth_detailed": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Non immigrés"
    ],
@@ -1451,6 +1577,7 @@
  "georgia/geostat_census2002_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "საქართველოს მოქალაქეობის მქონე"
    ],
@@ -1462,6 +1589,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "საქართველოში"
    ],
@@ -1475,6 +1603,7 @@
  "georgia/geostat_census2014_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "საქართველო",
     "ორმაგი მოქალაქეობა"
@@ -1485,6 +1614,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "საქართველო"
    ],
@@ -1496,6 +1626,7 @@
  "georgia/geostat_census2024_migration": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "საქართველო",
     "ორმაგი მოქალაქეობა"
@@ -1506,6 +1637,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "საქართველო"
    ],
@@ -1517,6 +1649,7 @@
  "gibraltar/census2001_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Gibraltarian"
    ],
@@ -1526,6 +1659,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Gibraltar"
    ],
@@ -1537,6 +1671,7 @@
  "gibraltar/census2022": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Gibraltarian"
    ],
@@ -1546,6 +1681,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Gibraltar"
    ],
@@ -1557,6 +1693,7 @@
  "greenland/statgl_bexst8g": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Greenland"
    ],
@@ -1568,6 +1705,7 @@
  "greenland/statgl_bexst8g2000_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Greenland"
    ],
@@ -1579,6 +1717,7 @@
  "greenland/statgl_bexst8g_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Greenland"
    ],
@@ -1590,6 +1729,7 @@
  "guernsey/census2001_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Guernsey"
    ],
@@ -1601,6 +1741,7 @@
  "guernsey/ecensus": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Guernsey"
    ],
@@ -1612,6 +1753,7 @@
  "hrvatska/dzs_census2001_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Hrvatsko, svega"
    ],
@@ -1621,6 +1763,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Rođeni na području Republike Hrvatske - svega"
    ],
@@ -1632,6 +1775,7 @@
  "hrvatska/dzs_census2011_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Hrvatsko, svega"
    ],
@@ -1641,6 +1785,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Rođeni u Republici Hrvatskoj, svega"
    ],
@@ -1652,6 +1797,7 @@
  "hrvatska/dzs_census2021": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Hrvatsko, svega"
    ],
@@ -1663,6 +1809,7 @@
  "island/hagstofa": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Iceland"
    ],
@@ -1672,6 +1819,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Iceland"
    ],
@@ -1683,6 +1831,7 @@
  "island/hagstofa_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Iceland"
    ],
@@ -1692,6 +1841,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Iceland"
    ],
@@ -1703,6 +1853,7 @@
  "isle_of_man/census2021": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Manx"
    ],
@@ -1712,6 +1863,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Isle of Man"
    ],
@@ -1723,6 +1875,7 @@
  "italia/istat_census2001_timeline": {
   "foreign_citizenship_country": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -1732,6 +1885,7 @@
  "italia/istat_rcs": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Italia"
    ],
@@ -1741,6 +1895,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Italia"
    ],
@@ -1752,6 +1907,7 @@
  "italia/istat_rcs_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Italia"
    ],
@@ -1761,6 +1917,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Italia"
    ],
@@ -1772,6 +1929,7 @@
  "italia/istat_seriestoriche_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Popolazione residente meno stranieri residenti"
    ],
@@ -1783,6 +1941,7 @@
  "jersey/statsjersey_census2021_report": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Jersey"
    ],
@@ -1794,6 +1953,7 @@
  "kosovo/kas_census2011_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Kosovë"
    ],
@@ -1803,6 +1963,7 @@
   },
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Komuna dhe vendbanimi i njëjtë me vendin aktual të banimit të zakonshëm",
     "Komuna e njëjtë me vendin aktual të banimit të zakonshëm, por vendbanimi i ndryshëm",
@@ -1816,6 +1977,7 @@
  "kosovo/kas_census2024": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Kosovë",
     "Shtetesi Kosovare dhe tjetër"
@@ -1826,6 +1988,7 @@
   },
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Komuna dhe vendbanimi i njëjtë me vendin aktual të banimit të zakonshëm",
     "Komuna e njëjtë me vendin aktual të banimit të zakonshëm, por vendbanimi i ndryshëm",
@@ -1839,6 +2002,7 @@
  "latvija/csp_census_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Latvijas pilsoņi"
    ],
@@ -1848,6 +2012,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Latvija"
    ],
@@ -1859,6 +2024,7 @@
  "latvija/csp_register": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Latvijas pilsoņi"
    ],
@@ -1868,6 +2034,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Latvija"
    ],
@@ -1879,6 +2046,7 @@
  "latvija/csp_register_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Latvijas pilsoņi"
    ],
@@ -1888,6 +2056,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Latvija"
    ],
@@ -1899,6 +2068,7 @@
  "latvija/csp_y2000_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Latvijas pilsoņi"
    ],
@@ -1908,6 +2078,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Latvija"
    ],
@@ -1921,6 +2092,7 @@
  "liechtenstein/statistik_bevoelkerungsstand": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Liechtenstein"
    ],
@@ -1932,6 +2104,7 @@
  "liechtenstein/statistik_timeline": {
   "citizenship_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Liechtenstein"
    ],
@@ -1941,6 +2114,7 @@
   },
   "country_of_birth_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Liechtenstein"
    ],
@@ -1954,6 +2128,7 @@
  "lietuva/lsd_census_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Lietuvos Respublikos"
    ],
@@ -1965,6 +2140,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Lietuva"
    ],
@@ -1976,6 +2152,7 @@
  "lietuva/lsd_register": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Lietuva"
    ],
@@ -1987,6 +2164,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Lietuva"
    ],
@@ -1998,6 +2176,7 @@
  "lietuva/lsd_register_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Lietuva"
    ],
@@ -2009,6 +2188,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Lietuva"
    ],
@@ -2020,6 +2200,7 @@
  "luxembourg/statec_census_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Luxembourgish"
    ],
@@ -2031,6 +2212,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Luxembourg"
    ],
@@ -2042,6 +2224,7 @@
  "luxembourg/statec_communes": {
   "citizenship_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Luxembourgeoise"
    ],
@@ -2053,6 +2236,7 @@
   },
   "country_of_birth_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Luxembourg"
    ],
@@ -2066,6 +2250,7 @@
  "luxembourg/statec_lustat": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Luxembourg"
    ],
@@ -2079,6 +2264,7 @@
  "magyarorszag/ksh_census2001_2011_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Magyarország"
    ],
@@ -2092,6 +2278,7 @@
  "magyarorszag/ksh_census2011_birthplace_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Magyarország",
     "Magyarországon született"
@@ -2106,6 +2293,7 @@
  "moldova/bns_census2004_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Cetăţeni ai Republicii Moldova"
    ],
@@ -2117,6 +2305,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Republica Moldova"
    ],
@@ -2130,6 +2319,7 @@
  "moldova/bns_census2014_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Cetăţeni ai Republicii Moldova"
    ],
@@ -2141,6 +2331,7 @@
  "moldova/bns_rpl2024_migration": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Republic of Moldova",
     "Republic of Moldova and another country"
@@ -2151,6 +2342,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "born in the country with both parents also born in the country",
     "born in the country with one parent born in another country",
@@ -2164,6 +2356,7 @@
  "monaco/census2000_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Monégasque"
    ],
@@ -2175,6 +2368,7 @@
  "monaco/imsee_census2025": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Monégasque"
    ],
@@ -2186,6 +2380,7 @@
  "nederland/cbs_statline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Nederlands"
    ],
@@ -2195,6 +2390,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Nederland"
    ],
@@ -2204,6 +2400,7 @@
   },
   "country_of_origin": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Nederland"
    ],
@@ -2215,6 +2412,7 @@
  "nederland/cbs_statline_older_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Nederlands"
    ],
@@ -2226,6 +2424,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Nederland"
    ],
@@ -2235,6 +2434,7 @@
   },
   "country_of_origin": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Nederlandse achtergrond"
    ],
@@ -2246,6 +2446,7 @@
  "norge/ssb": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Norway"
    ],
@@ -2257,6 +2458,7 @@
  "norge/ssb_05185": {
   "foreign_born_country_of_birth": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -2266,6 +2468,7 @@
  "norge/ssb_05185_timeline": {
   "foreign_born_country_of_birth": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -2275,6 +2478,7 @@
  "norge/ssb_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Norway"
    ],
@@ -2286,6 +2490,7 @@
  "osterreich/statistik_austria_bevstand": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Österreich"
    ],
@@ -2297,6 +2502,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Österreich"
    ],
@@ -2310,6 +2516,7 @@
  "osterreich/statistik_austria_bevstand_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Österreich"
    ],
@@ -2323,6 +2530,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Österreich"
    ],
@@ -2336,6 +2544,7 @@
  "osterreich/statistik_austria_vz2001_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Österreich"
    ],
@@ -2349,6 +2558,7 @@
  "polska/gus_census2002_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "wyłącznie polskie",
     "polskie i inne"
@@ -2361,6 +2571,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Urodzeni w Polsce"
    ],
@@ -2376,6 +2587,7 @@
  "polska/gus_census2011_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Posiadający obywatelstwo polskie"
    ],
@@ -2387,6 +2599,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Polska"
    ],
@@ -2400,6 +2613,7 @@
  "polska/udsc_statuses": {
   "residence_permit_citizenship_country": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -2409,6 +2623,7 @@
  "portugal/ine_census2001_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Portuguesa",
     "Portuguesa e outra"
@@ -2419,6 +2634,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Portuguesa"
    ],
@@ -2430,6 +2646,7 @@
  "portugal/ine_census2011_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Portugal",
     "Dupla nacionalidade portuguesa e outra"
@@ -2440,6 +2657,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Portugal"
    ],
@@ -2451,6 +2669,7 @@
  "portugal/ine_estimativas": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Portugal"
    ],
@@ -2462,6 +2681,7 @@
   },
   "country_of_birth_group": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Portugal"
    ],
@@ -2475,6 +2695,7 @@
  "portugal/ine_foreign_residents": {
   "residence_permit_citizenship_country": {
    "foreign_only": true,
+   "merge": true,
    "native": [],
    "neutral": [],
    "partly_native": [],
@@ -2484,6 +2705,7 @@
  "romania/ins_census2011_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "CETATENI ROMANI"
    ],
@@ -2495,6 +2717,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "ROMANIA"
    ],
@@ -2504,6 +2727,7 @@
   },
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "LOCALITATEA DE RECENZARE",
     "ALTA LOCALITATE DIN JUDETUL DE RECENZARE: Municipii si orase",
@@ -2519,6 +2743,7 @@
  "romania/ins_census2021": {
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Localitatea de recenzare",
     "Alta localitate din judetul de recenzare: Rural",
@@ -2534,6 +2759,7 @@
  "russia/rosstat_vpn2002_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "граждане России"
    ],
@@ -2545,6 +2771,7 @@
  "russia/rosstat_vpn2010_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "граждане России"
    ],
@@ -2556,6 +2783,7 @@
  "russia/rosstat_vpn2020": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "граждане России"
    ],
@@ -2567,6 +2795,7 @@
  "russia/rosstat_vpn2020_birthplace": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Российская Федерация"
    ],
@@ -2580,6 +2809,7 @@
  "san_marino/statistica_cittadinanza": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Sammarinesi"
    ],
@@ -2591,6 +2821,7 @@
  "severna_makedonija/makstat_census2002_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Државјанин на Република Македонија",
     "Државјанин на Република Македонија и на друга држава"
@@ -2603,6 +2834,7 @@
  "severna_makedonija/makstat_census2021": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Државјани на Република Северна Македонија",
     "Државјани на Република Северна Македонија и друга држава"
@@ -2613,6 +2845,7 @@
   },
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Вкупно родени во РС Македонија"
    ],
@@ -2624,6 +2857,7 @@
  "slovensko/susr_census_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Slovenská republika"
    ],
@@ -2637,6 +2871,7 @@
  "slovensko/susr_register": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Slovenská republika"
    ],
@@ -2646,6 +2881,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Slovenská republika"
    ],
@@ -2657,6 +2893,7 @@
  "srbija/rzs_census2011_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Републике Србије",
     "Републике Србије и друге државе"
@@ -2667,6 +2904,7 @@
   },
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Рођени у Републици Србији"
    ],
@@ -2678,6 +2916,7 @@
  "srbija/rzs_census2022": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Држављанство Републике Србије",
     "Држављанство Републике Србије и друге државе"
@@ -2688,6 +2927,7 @@
   },
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Рођени у Републици Србији"
    ],
@@ -2699,6 +2939,7 @@
  "suomi/statfi_vaerak": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Finland"
    ],
@@ -2708,6 +2949,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Finland"
    ],
@@ -2717,6 +2959,7 @@
   },
   "country_of_origin": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Finland"
    ],
@@ -2728,6 +2971,7 @@
  "suomi/statfi_vaerak_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Finland"
    ],
@@ -2737,6 +2981,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Finland"
    ],
@@ -2746,6 +2991,7 @@
   },
   "country_of_origin": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Finland"
    ],
@@ -2757,6 +3003,7 @@
  "sverige/scb": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Swedish citizenship"
    ],
@@ -2766,6 +3013,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Sweden"
    ],
@@ -2777,6 +3025,7 @@
  "sverige/scb_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Sweden"
    ],
@@ -2788,6 +3037,7 @@
  "switzerland/bfs_statpop": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Switzerland"
    ],
@@ -2797,6 +3047,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "In Switzerland"
    ],
@@ -2808,6 +3059,7 @@
  "switzerland/bfs_statpop_birth": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Switzerland"
    ],
@@ -2822,6 +3074,7 @@
  "switzerland/bfs_statpop_timeline": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Switzerland"
    ],
@@ -2831,6 +3084,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "In Switzerland"
    ],
@@ -2842,6 +3096,7 @@
  "switzerland/bfs_vz2000_timeline": {
   "citizenship": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Schweizer"
    ],
@@ -2851,6 +3106,7 @@
   },
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Gleiche Gemeinde, gleicher Kanton",
     "Andere Gemeinde, gleicher Kanton",
@@ -2867,6 +3123,7 @@
  "turkey/tuik_adnks_t4": {
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Born in the province of residence",
     "Born in a different province"
@@ -2879,6 +3136,7 @@
  "uk/nisra_census2001_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Northern Ireland",
     "England",
@@ -2893,6 +3151,7 @@
  "uk/nisra_census2011_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Northern Ireland",
     "England",
@@ -2905,6 +3164,7 @@
   },
   "passports_held": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "United Kingdom only",
     "United Kingdom and Ireland only",
@@ -2922,6 +3182,7 @@
  "uk/nisra_census2021": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Europe: United Kingdom: England",
     "Europe: United Kingdom: Northern Ireland",
@@ -2934,6 +3195,7 @@
   },
   "passports_held": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "United Kingdom only",
     "United Kingdom and Ireland only",
@@ -2953,6 +3215,7 @@
  "uk/nomis_aps_nm17": {
   "citizenship_aps": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Percentage of population who are white UK national",
     "Percentage of population who are ethnic minority UK national"
@@ -2965,6 +3228,7 @@
   },
   "country_of_birth_aps": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Percentage of population who are white UK born",
     "Percentage of population who are ethnic minority UK born"
@@ -2979,6 +3243,7 @@
  "uk/nomis_census1991_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "United Kingdom"
    ],
@@ -2990,6 +3255,7 @@
  "uk/nrs_census2001_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "England",
     "Scotland",
@@ -3005,6 +3271,7 @@
  "uk/nrs_census2011_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Europe: United Kingdom: England",
     "Europe: United Kingdom: Northern Ireland",
@@ -3020,6 +3287,7 @@
  "uk/nrs_census2022": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Europe: United Kingdom: England",
     "Europe: United Kingdom: Northern Ireland",
@@ -3033,6 +3301,7 @@
   },
   "passports_held": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "UK"
    ],
@@ -3046,6 +3315,7 @@
  "uk/ons_census2001_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "England",
     "Scotland",
@@ -3061,6 +3331,7 @@
  "uk/ons_census2021_ew": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Europe: United Kingdom"
    ],
@@ -3070,6 +3341,7 @@
   },
   "passports_held": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Europe: United Kingdom",
     "British Overseas Territories"
@@ -3084,6 +3356,7 @@
  "uk/ons_census2021_ew_timeline": {
   "country_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "England",
     "Northern Ireland",
@@ -3099,6 +3372,7 @@
  "ukraine/ukrstat_census2001": {
   "citizenship_country": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "citizens of Ukraine"
    ],
@@ -3108,6 +3382,7 @@
   },
   "place_of_birth": {
    "foreign_only": false,
+   "merge": true,
    "native": [
     "Autonomous Republic of Crimea",
     "Vinnytsia region",

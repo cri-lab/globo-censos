@@ -41,6 +41,9 @@ function shortLabels(sourceId: string, variable: string): Map<string, string> {
 
 /** English name of a category of a source and variable (short form of a path); the published name when there is none. */
 export function categoryLabel(sourceId: string | null | undefined, variable: string, category: string): string {
+  // categories merged for display (regroup.ts: "__home__:Greece", "__continent__:Asian") show their own name
+  const merged = /^__(home|continent)__:(.*)$/.exec(category);
+  if (merged) return merged[2];
   if (!sourceId) return category;
   const en = LABELS[sourceId]?.[variable]?.[category];
   if (en === undefined) return shortLabel(category, [category]);

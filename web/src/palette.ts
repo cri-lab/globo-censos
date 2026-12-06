@@ -55,6 +55,8 @@ export const REST_CATEGORY = "__rest_of_population__";
 
 export function colorFor(modeKey: string | undefined, category: string, sourceId?: string, regionId?: string): string {
   if (category === REST_CATEGORY) return homeNationColor(sourceId, regionId) ?? PALETTE.families.home.color;
+  // born in the reporting country, merged into one category named after it (regroup.ts)
+  if (category.startsWith("__home__:")) return homeNationColor(sourceId, regionId) ?? nationColorByName(category.slice(9)) ?? PALETTE.families.home.color;
   if (modeKey && isAbroad(modeKey, category, sourceId)) return PALETTE.modes[modeKey].abroad_colors![category];
   const m = modeKey ? PALETTE.modes[modeKey] : undefined;
   // Home categories that do not name the nation ("Reporting country", "Native"...): the source country's colour.
@@ -126,3 +128,9 @@ export function nationName(id: string, explicit?: string): string {
 
 /** Sample colours for the legend's ramp and hatching swatches (families "europe" and "home" of config/palette.yaml). */
 export const LEGEND_SAMPLE = { fill: PALETTE.families.europe.color, hatch: PALETTE.families.home.color };
+
+/** Nation colour by English country name ("Greece" -> nations.greece), for categories merged at display time. */
+export function nationColorByName(name: string): string | undefined {
+  const id = name.toLowerCase().replace(/&/g, "and").replace(/[^a-z]+/g, "_").replace(/^_|_$/g, "");
+  return PALETTE.nations?.[id];
+}

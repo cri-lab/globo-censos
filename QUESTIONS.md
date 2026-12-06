@@ -1274,3 +1274,9 @@ Respuesta:
 - **C)** Nada: Italia sigue con el dato nacional en 2000.
 **Recomendación**: A. Las dos cifras salen del mismo censo, y es el único dato regional italiano anterior a 2001.
 Respuesta: **A** («Yes, option A», 2026-12-06). Aplicada: `italia/istat_seriestoriche_timeline`, 19 regiones NUTS 2 (Marche y Emilia-Romaña en «no data» por el traspaso de siete comuni en 2009, nota a) de la tavola 2.24).
+
+## Q144 — Agrupaciones de visualización: nacidos en el país y vista continental · RESPONDIDA (decisión del usuario, 2026-12-07) · 2026-12-07
+Contexto: el usuario pidió en la sesión interactiva (regla 3, aprobación de agrupaciones):
+1. Fundir todas las categorías de nacidos dentro del país que informa (Grecia 2011 por región, Kosovo, Suiza grandes regiones…) en una sola con el nombre del país («Greece 97 %»), nunca «reporting country».
+2. Vista continental (interruptor) en país de nacimiento y nacionalidad: European (incluido el propio país), American (sin Norte/Sur), African, Asian, Oceanian; Armenia y Georgia europeas; Turquía, Azerbaiyán, Kazajistán asiáticos enteros; Egipto africano entero.
+Respuesta: aprobadas las dos (sesión del 2026-12-07). Solo cambian la visualización; los datos procesados quedan como los publica cada censo.

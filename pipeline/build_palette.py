@@ -258,6 +258,8 @@ def build_natives(cfg: dict) -> dict:
                 "foreign_only": bool(spec.get("foreign_only", False)),
                 "partly_native": list(spec.get("partly_native", [])),
                 "unranked": list(spec.get("unranked", [])),
+                # place-of-birth modes: merge the native categories into one named after the country (web regroup.ts)
+                "merge": bool(spec.get("merge", True)),
             }
     return out
 
