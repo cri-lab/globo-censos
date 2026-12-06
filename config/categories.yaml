@@ -16410,6 +16410,14 @@ deutschland/destatis_zensus2022_religion:
   - en: Other, none, not stated
     original: Sonstige, keine, ohne Angabe
     status: ok
+deutschland/regionalstatistik_citizenship_timeline:
+  citizenship:
+  - en: Foreign citizenship
+    original: ausländisch
+    status: ok
+  - en: German citizenship
+    original: deutsch
+    status: ok
 deutschland/zensus2011_timeline:
   citizenship_country:
   - en: Afghanistan

@@ -522,6 +522,17 @@
    "unranked": []
   }
  },
+ "deutschland/regionalstatistik_citizenship_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "deutsch"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "deutschland/zensus2011_timeline": {
   "citizenship_country": {
    "foreign_only": false,

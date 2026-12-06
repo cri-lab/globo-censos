@@ -1097,6 +1097,28 @@
    ]
   },
   {
+   "source_id": "deutschland/regionalstatistik_citizenship_timeline",
+   "title": "Regionaldatenbank Deutschland — population by citizenship, 31 Dec 2000 (table 12411-03-02-4)",
+   "reference": "31 Dec 2000 (stored as year 2000, the timeline step of the year 2000, QUESTIONS.md Q125).",
+   "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0), as stated by the Regionaldatenbank for its data; cited as \"© Statistische Ämter des Bundes und der Länder, Regionaldatenbank Deutschland, 12411-03-02-4\".",
+   "url": "https://www.regionalstatistik.de/genesis/online",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2000"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "deutschland/zensus2011_timeline",
    "title": "Destatis / Statistische Ämter des Bundes und der Länder — Zensus 2011 by area (Zensusdatenbank, timeline)",
    "reference": "9 May 2011 (Zensus 2011 reference day).",
@@ -4021,7 +4043,7 @@
    "title": "Statistics Portugal (INE) — religion in the 1991 census (historical census series)",
    "downloaded": "2026-12-06",
    "licence": "INE's terms of use of its portal and database, which ask for the source to be cited (\"Fonte: INE\") (as ../ine_estimativas/SOURCE.md; exact terms to be confirmed in Phase 7). The figures are shown citing INE.",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "religion/religion"
    ],

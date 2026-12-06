@@ -842,3 +842,20 @@ def test_portugal_religion_1991():
     nation = d[d["level"] == "NUTS0"].set_index("category")["value"]
     assert (units.sort_index() == nation.sort_index()).all()
     assert labels["religion"]["Sem religião"].startswith("No religion, no answer or not asked")
+
+
+import transform_regionalstatistik_germany_citizenship_timeline as de00  # noqa: E402
+
+
+@pytest.mark.skipif(not de00.have_raw(), reason="see download_regionalstatistik_germany_citizenship_timeline.py")
+def test_germany_citizenship_2000():
+    df = _df(de00)
+    d = _check(df, [2000], "deutschland/")
+    nat = _national(d, "citizenship")
+    assert nat["deutsch"] == 74991972 and nat["ausländisch"] == 7267568
+    have = set(d["region_id"])
+    assert {"DE21", "DED2", "DEA2"} <= have and len(have & {r for r in have if len(r) == 4}) == 38
+    # today's Kreise with no figure for their present territory stay 'no data'
+    nd = set(df[(df["category"] == schema.NO_DATA_CATEGORY)]["region_id"])
+    assert {"DE91C", "DEA2D", "DEG0R", "DE80J", "DE80O"} <= nd and not {"DE91C", "DEG0R"} & have
+    assert d[d["region_id"] == "DED42"]["value"].sum() == 417201   # Erzgebirgskreis, recomputed for 2000
