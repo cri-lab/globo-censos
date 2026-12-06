@@ -35,9 +35,11 @@ Geography: each year is published in that year's municipalities (537 in 2000, 50
 2016, 352 in 2021; 342 in the LAU 2024 geometry). Boundary changes come from CBS's "Gebieden; overzicht vanaf 1830" (70739ned): every
 municipality's notes list each merger (herindeling), border change (grenswijziging), abolition, creation and code
 or name change with its date and the municipalities involved. All changes dated after 1 January of the reference
-year and up to 1 January 2024 (the LAU 2024 geometry) link the municipalities involved, whatever the number of
-inhabitants moved; the linked groups (connected components) are therefore territorially closed: the union of a
-group's municipalities of the reference year is exactly the union of its 2024 municipalities. Then:
+year and up to 1 January 2024 (the LAU 2024 geometry) link the municipalities involved, except the changes CBS notes
+as moving no inhabitants on their date ("... met 0 inwoners"; IGNORE_EMPTY_CHANGES, QUESTIONS.md Q108.1 answered
+2026-12-06); the linked groups (connected components) are therefore closed for the population: the persons of a
+group's municipalities of the reference year live in its 2024 municipalities. (A change with no inhabitants on its
+date may still have had a few residents in the reference year; CBS records none.) Then:
   LAU    a 2024 municipality gets data only when it is alone in its group (unchanged territory, possibly renamed or
          renumbered, or an exact union of whole older municipalities): the exact sum of the group's older
          municipalities (register counts, no rounding).
@@ -70,9 +72,9 @@ GEOMETRY_DATE = date(2024, 1, 1)  # LAU 2024: the 342 municipalities of 1 Januar
 MAX_CSV_BYTES = 20_000_000
 VARIABLE_ORIGIN = "country_of_origin"
 EXTRA_EN = {"Canada en overig Noord-Amerika": "Canada and other North America", "Overig Europa": "Other Europe"}
-# False (strict, default): every change links its municipalities. True: changes that moved no inhabitants on their
-# date (CBS note "... met 0 inwoners") are ignored (diagnostic only; not used for the published file).
-IGNORE_EMPTY_CHANGES = False
+# True (Q108.1, 2026-12-06): changes that moved no inhabitants on their date (CBS note "... met 0 inwoners") are
+# ignored. False: strict, every change links its municipalities.
+IGNORE_EMPTY_CHANGES = True
 
 # variable -> table spec. leaf_groups: CategoryGroupID of the leaves; extra: other leaf codes; continent: group ->
 # continent code (for the English label of "Overig <continent>").

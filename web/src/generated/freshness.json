@@ -283,6 +283,15 @@
      "levels": "NUTS0 (1)"
     }
    ],
+   "nationality": [
+    {
+     "years": "2013",
+     "kind": "census",
+     "variable": "foreign_citizenship_country",
+     "source_id": "bih/bhas_census2013",
+     "levels": "NUTS0 (1), NUTS2 (3)"
+    }
+   ],
    "language": [
     {
      "years": "2013",
@@ -838,7 +847,7 @@
      "kind": "census",
      "variable": "citizenship_country",
      "source_id": "cesko/czso_census2011_timeline",
-     "levels": "NUTS2 (3), NUTS3 (7)"
+     "levels": "NUTS0 (1), NUTS2 (3), NUTS3 (7)"
     }
    ],
    "language": [
@@ -1623,6 +1632,13 @@
      "kind": "population register, 1 Jan",
      "variable": "country_of_birth",
      "source_id": "greenland/statgl_bexst8g",
+     "levels": "NUTS0 (1), kommune (6)"
+    },
+    {
+     "years": "2000",
+     "kind": "population register, 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "greenland/statgl_bexst8g2000_timeline",
      "levels": "NUTS0 (1), kommune (6)"
     },
     {
@@ -2692,7 +2708,7 @@
      "kind": "population register (CBS), 1 Jan",
      "variable": "country_of_birth",
      "source_id": "nederland/cbs_statline_older_timeline",
-     "levels": "LAU (334), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
+     "levels": "LAU (340), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
     }
    ],
    "ethnicity": [
@@ -2708,7 +2724,7 @@
      "kind": "population register (CBS), 1 Jan",
      "variable": "country_of_origin",
      "source_id": "nederland/cbs_statline_older_timeline",
-     "levels": "LAU (307), NUTS0 (1), NUTS2 (10), NUTS3 (35)"
+     "levels": "LAU (320), NUTS0 (1), NUTS2 (12), NUTS3 (36)"
     }
    ],
    "nationality": [
@@ -2724,14 +2740,16 @@
      "kind": "population register (CBS), 1 Jan",
      "variable": "citizenship_country",
      "source_id": "nederland/cbs_statline_older_timeline",
-     "levels": "LAU (334), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
-    },
+     "levels": "LAU (340), NUTS0 (1), NUTS2 (12), NUTS3 (40)"
+    }
+   ],
+   "religion": [
     {
-     "years": "2016",
-     "kind": "population register (CBS), 1 Jan",
-     "variable": "citizenship_country",
-     "source_id": "nederland/cbs_statline_timeline",
-     "levels": "NUTS2 (2)"
+     "years": "2025",
+     "kind": "CBS survey, average 2021–, aged 15+",
+     "variable": "religion",
+     "source_id": "nederland/cbs_religion2025",
+     "levels": "NUTS0 (1), NUTS2 (12), NUTS3 (30)"
     }
    ]
   },

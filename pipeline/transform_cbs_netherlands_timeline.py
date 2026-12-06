@@ -7,10 +7,10 @@ Writes  <out-dir>/nederland_cbs_statline_timeline.parquet and the .labels_en.jso
 
 Only what nederland/cbs_statline_older_timeline (84727NED, every municipality, same variable) does not cover
 (QUESTIONS.md Q112.2): a region and year with data there is left out here, so no region, mode and year has two
-sources, and a year left with no region at all is not written. With the current files this keeps only Groningen
-(NL11) and Friesland (NL12) for 2016: 84727NED leaves both out because of a border change between Het Hogeland and
-Schiermonnikoog on 1 January 2021 (no inhabitants moved; the older source links every change), while this table's
-province rows are kept since no province border with inhabitants changed there.
+sources, and a year left with no region at all is not written. With the current files nothing is left: since the
+older source ignores the boundary changes that moved no inhabitants (Q108.1, 2026-12-06) it also covers Groningen
+(NL11) and Friesland (NL12) in 2016, the last two province rows this table added. With no data row left, main()
+removes the processed files instead of writing an empty source (kept as a script in case the coverage changes).
 
 Nationality (citizenship_country) on 1 January, same categories, residuals and checks as transform_cbs_netherlands.py,
 for the Netherlands (NUTS 0) and the 12 provinces (NUTS 2 regions of NUTS 2024, one each). Municipalities are left
@@ -124,6 +124,11 @@ def main(argv: list[str] | None = None) -> int:
     args.out_dir.mkdir(parents=True, exist_ok=True)
     df, labels = transform()
     out = args.out_dir / f"{STEM}.parquet"
+    if (df["category"] == schema.NO_DATA_CATEGORY).all():
+        for f in (out, args.out_dir / f"{STEM}.labels_en.json"):
+            f.unlink(missing_ok=True)
+        print("nothing left that", older.SOURCE_ID, "does not cover: no file written")
+        return 0
     df.to_parquet(out, index=False)
     (args.out_dir / f"{STEM}.labels_en.json").write_text(
         json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")

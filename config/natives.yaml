@@ -187,8 +187,6 @@ sources:
     country_of_birth: {native: ["Nederland"]}
     citizenship_country: {native: ["Nederlands"]}
     country_of_origin: {native: ["Nederland"]}   # herkomstland: own, mother's or father's country of birth
-  nederland/cbs_statline_timeline:   # older years for the timeline (Q84), provinces
-    citizenship_country: {native: ["Nederlands"]}
   italia/istat_rcs:
     country_of_birth: {native: ["Italia"]}
     citizenship_country: {native: ["Italia"]}

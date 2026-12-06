@@ -180,14 +180,10 @@ import transform_cbs_netherlands_timeline as nl  # noqa: E402
 
 @pytest.mark.skipif(not (nl.RAW / "85644NED.2021.data.json").is_file(), reason="run download_cbs_netherlands_timeline.py")
 def test_netherlands():
-    df, labels = nl.transform()
-    d = _check(df, [2016], "nederland/")
-    # only what nederland/cbs_statline_older_timeline does not cover (Q112.2): Groningen and Friesland in 2016
-    assert set(d["level"]) == {"NUTS2"}
-    assert set(d["region_id"]) == {"NL11", "NL12"}
-    covered = nl.older.regions_with_data(nl.VARIABLE)
-    assert not any(r in covered[y] for r, y in zip(d["region_id"], d["year"]))   # no region-year in both sources
-    assert "Nederlands" in labels["citizenship_country"]
+    df, _ = nl.transform()
+    # only what nederland/cbs_statline_older_timeline does not cover (Q112.2): nothing since Q108.1 (that source also
+    # covers Groningen and Friesland in 2016 once the changes without inhabitants are ignored)
+    assert df.empty or (df["category"] == schema.NO_DATA_CATEGORY).all()
 
 
 import transform_csp_latvia_timeline as lv  # noqa: E402
