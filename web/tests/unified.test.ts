@@ -107,3 +107,20 @@ test("UK nations choose their main variable apart: Northern Ireland keeps its ce
   assert.equal(dataGroup({ country: "UK", region_id: "TLC" }), "UK");
   assert.equal(dataGroup({ country: "DE", region_id: "DE111" }), "DE");
 });
+
+test("today's view (asOf null): each country draws its newest figures, not the first variable in priority order", () => {
+  const p = [{ country: "DE" }, { country: "DE" }];
+  const years: Record<string, number> = { census: 2011, survey: 2025 };
+  const base = {
+    props: p,
+    hasData: () => true,
+    hasPayload: () => true,
+    versionOf: () => null,
+    yearOf: (k: string) => years[k] ?? null,
+  };
+  assert.deepEqual(resolveKeys({ ...base, keys: ["census", "survey"], asOf: null }), ["survey", "survey"]);
+  // a variant picked by the user still wins
+  assert.deepEqual(resolveKeys({ ...base, keys: ["census", "survey"], asOf: null, priorityFirst: true }), ["census", "census"]);
+  // at a timeline year, figures after it do not count
+  assert.deepEqual(resolveKeys({ ...base, keys: ["census", "survey"], asOf: 2015 }), ["census", "census"]);
+});

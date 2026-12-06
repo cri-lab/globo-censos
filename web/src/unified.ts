@@ -124,7 +124,9 @@ export function resolveKeys(input: ResolveInput): (string | null)[] {
   const unversioned = (key: string, i: number): boolean => versionOf(key) !== null && props[i].boundary_version == null;
   for (const members of countryGroups(props)) {
     const chosen =
-      (asOf !== null && yearOf && !input.priorityFirst ? newestKey(keys, members, inVersion, hasData, yearOf) : undefined) ??
+      // Newest figures first (Q48/Q58), also in today's view (asOf null): a country whose newest figures are in a
+      // lower-priority variable (Germany: Microcensus 2025 vs Zensus 2011) draws that variable.
+      (yearOf && !input.priorityFirst ? newestKey(keys, members, inVersion, hasData, yearOf) : undefined) ??
       keys.find((k) => members.some((i) => inVersion(k, i) && hasData(k, i))) ??
       keys.find((k) => members.some((i) => inVersion(k, i) && hasPayload(k, i))) ??
       keys[0];
