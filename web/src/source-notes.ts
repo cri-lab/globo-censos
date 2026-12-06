@@ -222,6 +222,8 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "uk/ons_census2021_ew_timeline", variable: "main_language", note: "note.ons2011_ew_main_language" },
   { source: "uk/nisra_census2021", note: "note.nisra2021" },
   { source: "uk/nisra_census2021", variable: "passports_held", note: "note.nisra2021_passports_held" },
+  { source: "uk/statswales_plasc", note: "note.statswales_plasc" },
+  { source: "nederland/cbs_religion2025", note: "note.cbs_religion2025" },
   { source: "uk/nrs_census2022", note: "note.nrs2022" },
   { source: "uk/nrs_census2022", variable: "main_language", note: "note.nrs2022_main_language" },
   { source: "uk/nrs_census2022", variable: "passports_held", note: "note.nrs2022_passports_held" },

@@ -3504,6 +3504,27 @@
    ]
   },
   {
+   "source_id": "nederland/cbs_religion2025",
+   "title": "CBS — Religie naar regio, 2021/2025 (custom table, March 2026)",
+   "downloaded": "2026-12-06",
+   "licence": "CC BY 4.0 (CBS, https://www.cbs.nl/en-gb/about-us/website/copyright). Workbook versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2025"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "nederland/cbs_statline",
    "title": "CBS (Statistics Netherlands) — population by nationality and by country of birth / origin, 1 January 2026",
    "downloaded": "2026-11-26",
@@ -5116,6 +5137,31 @@
    ],
    "years": [
     "2025"
+   ],
+   "boundary_versions": [
+    "UKCTRY2023",
+    "UKITL2021",
+    "UKLAD2023"
+   ]
+  },
+  {
+   "source_id": "uk/statswales_plasc",
+   "title": "Welsh Government — Pupil Level Annual School Census (PLASC): pupils aged 5 and over by ethnic background",
+   "downloaded": "2026-12-06",
+   "licence": "Open Government Licence v3.0 (Welsh Government official statistics) — files versioned.",
+   "reference": "census day in January of each academic year (the newest, 2025/26 = January 2026).",
+   "url": "https://api.stats.gov.wales/v1/fa791fd7-c5d5-4e70-b8ae-7dd9c049d2e8",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity_pupils"
+   ],
+   "levels": [
+    "ITL1",
+    "local_authority",
+    "nation"
+   ],
+   "years": [
+    "2026"
    ],
    "boundary_versions": [
     "UKCTRY2023",

@@ -52687,6 +52687,23 @@ monaco/imsee_census2025:
   - en: Ecuadorian
     original: Équatorien(ne)
     status: ok
+nederland/cbs_religion2025:
+  religion:
+  - en: Other religion or belief
+    original: Ander geloof
+    status: ok
+  - en: Islam
+    original: Islam
+    status: ok
+  - en: Not religious (100 minus all believers)
+    original: Niet gelovig (100 - Totaal gelovig)
+    status: ok
+  - en: Protestant
+    original: Protestants
+    status: ok
+  - en: Roman Catholic
+    original: Rooms-kaholiek
+    status: ok
 nederland/cbs_statline:
   citizenship_country:
   - en: Afghan
@@ -79737,6 +79754,68 @@ uk/sg_pupil_census:
   - en: White - Other
     original: White - Other
     status: ok
+uk/statswales_plasc:
+  ethnicity_pupils:
+  - en: ''
+    original: African
+    status: needs_review
+  - en: ''
+    original: Any other Asian background
+    status: needs_review
+  - en: ''
+    original: Any other Black background
+    status: needs_review
+  - en: ''
+    original: Any other Mixed background
+    status: needs_review
+  - en: ''
+    original: Any other White background
+    status: needs_review
+  - en: ''
+    original: Any other ethnic background
+    status: needs_review
+  - en: ''
+    original: Bangladeshi
+    status: needs_review
+  - en: ''
+    original: Caribbean
+    status: needs_review
+  - en: ''
+    original: Chinese or Chinese British
+    status: needs_review
+  - en: ''
+    original: Gypsy (from 2018)
+    status: needs_review
+  - en: ''
+    original: Indian
+    status: needs_review
+  - en: ''
+    original: Information not obtained
+    status: needs_review
+  - en: ''
+    original: Information refused
+    status: needs_review
+  - en: ''
+    original: Pakistani
+    status: needs_review
+  - en: ''
+    original: Roma (from 2018)
+    status: needs_review
+  - en: ''
+    original: Traveller
+    status: needs_review
+  - en: ''
+    original: White British
+    status: needs_review
+  - en: ''
+    original: White and Asian
+    status: needs_review
+  - en: ''
+    original: White and Black African
+    status: needs_review
+  - en: ''
+    original: White and Black Caribbean
+    status: needs_review
 ukraine/ukrstat_census2001:
   citizenship_country:
   - en: Armenia

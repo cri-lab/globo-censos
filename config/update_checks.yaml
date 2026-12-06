@@ -152,6 +152,10 @@ sources:
     - {kind: json, url: "https://www.nomisweb.co.uk/api/v01/dataset/NM_17_5.def.sdmx.json", fields: ["structure.keyfamilies.keyfamily.0.annotations.annotation.[annotationtitle=LastUpdated].annotationtext"], note: new Annual Population Survey quarter}
   uk/dfe_spc:   # DfE "Schools, pupils and their characteristics": the latest release slug changes with each academic year (June)
     - {kind: text, url: "https://content.explore-education-statistics.service.gov.uk/api/data-set-files?publicationId=a91d9e05-be82-474c-85ae-4913158406d0&latestOnly=true&pageSize=1", pattern: '"release":\{"slug":"[0-9-]+"', note: new academic year of the school census (pupils by ethnicity and first language)}
+  nederland/cbs_religion2025:   # CBS custom table page: a new five-year edition would come with a new page or workbook
+    - {kind: hash, url: "https://www.cbs.nl/nl-nl/maatwerk/2026/11/religie-naar-regio-2021-2025", note: CBS religion by region page changed (check for a newer five-year average)}
+  uk/statswales_plasc:   # StatsWales dataset metadata: a new revision (publish_at) each August with the January school census
+    - {kind: json, url: "https://api.stats.gov.wales/v1/fa791fd7-c5d5-4e70-b8ae-7dd9c049d2e8", fields: ["revisions.0.publish_at"], note: new PLASC year (ethnicity of pupils in Wales by local authority)}
   uk/sg_pupil_census:   # gov.scot publication page: a new "pupil-census-supplementary-statistics-<year>" xlsx each December/March (the site may answer an AWS WAF challenge: then the probe fails, retry later)
     - {kind: links, url: "https://www.gov.scot/publications/pupil-census-supplementary-statistics/", pattern: 'pupil-census-supplementary-statistics-\d{4}/', note: new edition of Scotland's pupil census supplementary statistics (ethnicity of pupils by council area)}
   cesko/czso_cizinci:   # ČSÚ local open data catalogue: a new yearly edition of dataset 290038 (290038r<NN>) appears about July
