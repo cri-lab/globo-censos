@@ -158,6 +158,7 @@ data/raw/cyprus/cystat_census2021/*.json
 # pipeline/download_statgl_greenland.py
 data/raw/greenland/statgl_bexst8g/*.json
 data/raw/greenland/statgl_bexst8g_timeline/*.json
+data/raw/greenland/statgl_bexst8g2000_timeline/*.json
 # pipeline/download_statgl_population.py (licence unclear, Q37)
 data/raw/greenland/statgl_bexstb/*.json
 

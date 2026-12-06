@@ -1,7 +1,7 @@
 """Download Census 2013 Book 2 and Book 8 tables of Bosnia and Herzegovina (BHAS, popis.gov.ba, no key).
 
 Bosnian/English edition of the ethnicity, religion and mother tongue tables (Book 2) and of the
-place-of-birth table (Book 8, Migrations), saved as-is to
+place-of-birth and foreign-citizens tables (Book 8, Migrations), saved as-is to
 data/raw/bih/bhas_census2013/ with a SOURCE.md. The licence is not stated, so the workbooks are
 not versioned (.gitignore; CLAUDE.md "Año y procedencia"); their SHA-256 are recorded in SOURCE.md.
 
@@ -32,6 +32,7 @@ TABLES = {
     "K2_T6-1_B": "mother tongue, by municipality",
     "K8_T5_B": "population by mother's residence at the time of the person's birth and sex, by entity "
                "(Book 8, Migrations)",
+    "K8_T10_B": "foreign citizens by citizenship and sex, BiH and entities (Book 8, Migrations)",
 }
 
 SOURCE_MD = """# BHAS — Census of Population, Households and Dwellings in Bosnia and Herzegovina 2013, Book 2 (ethnicity, religion, mother tongue) and Book 8 (migrations)
@@ -55,8 +56,11 @@ SOURCE_MD = """# BHAS — Census of Population, Households and Dwellings in Bosn
 - **Place of birth (K8_T5)**: the census defines the place of birth as the mother's place of residence at the time
   of the person's birth. Categories as published: Republika Srpska, Brčko District, the ten cantons of the
   Federation (its "Total" column is a subtotal and is not used), "B&H - unknown municipality/settlement", "Other
-  country" and "Unknown". Book 8 Table 10 (foreign citizens by citizenship) is not used: it covers only foreign
-  citizens (30 408), and the census tables give no count of citizens of Bosnia and Herzegovina to set it against.
+  country" and "Unknown".
+- **Foreign citizens (K8_T10)**: foreign citizens only (30 408 in BiH), by citizenship (ten European countries,
+  "other European countries", "countries out of Europe", "unknown"). The census tables give no count of citizens of
+  Bosnia and Herzegovina, so it is shown as a "foreign residents only" variant (QUESTIONS.md Q82, answered
+  2026-12-06); citizens of BiH are never derived from another table.
 """
 
 

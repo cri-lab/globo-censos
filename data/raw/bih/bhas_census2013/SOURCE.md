@@ -1,7 +1,7 @@
 # BHAS — Census of Population, Households and Dwellings in Bosnia and Herzegovina 2013, Book 2 (ethnicity, religion, mother tongue) and Book 8 (migrations)
 
 - **URL**: https://www.popis.gov.ba/popis2013/doc/KnjigaN/BOS/<table>.xlsx, where N is the book (2 or 8) (Bosnian/English edition; listed at https://www.popis.gov.ba/popis2013/knjige.php?id=2)
-- **Download date**: 2026-11-26
+- **Download date**: 2026-12-06
 - **Licence**: not stated on the download page (Agency for Statistics of Bosnia and Herzegovina, BHAS).
   Shown citing the source; permission to be requested before launch (Phase 7).
 - **Raw files not versioned** (licence not stated; CLAUDE.md "Año y procedencia"): regenerate with
@@ -17,6 +17,7 @@
   - `K2_T6_B.xlsx`: mother tongue and sex, by entity and canton (15103 bytes, SHA-256 e754637edde99c44f47f0018b402885d0e1a00a1a06142b9eeeec6bfaf2e77f6)
   - `K2_T6-1_B.xlsx`: mother tongue, by municipality (67321 bytes, SHA-256 bdc541c9302ac8152ed5029729bf5df7ac714a213cb1a7f8b8c15e55ea29f3ce)
   - `K8_T5_B.xlsx`: population by mother's residence at the time of the person's birth and sex, by entity (Book 8, Migrations) (16007 bytes, SHA-256 4c9741a559b485056ef72ca2113f6d147e82951c718bdf1b392f13095b65001f)
+  - `K8_T10_B.xlsx`: foreign citizens by citizenship and sex, BiH and entities (Book 8, Migrations) (12091 bytes, SHA-256 feebf3a3902a607e5f716257e60d44add7b0b5034b02f72d3cd269c8f0877ed0)
 - **Labels**: bilingual as published (Bosnian, then English). The census was also published in Croatian and
   Serbian editions with the same English labels; `category` keeps the Bosnian-edition label (Q13).
 - **Geography**: BiH (NUTS0 BA), entities and Brčko District (NUTS2 BA01 Federation of BiH, BA02 Republika Srpska,
@@ -26,5 +27,8 @@
 - **Place of birth (K8_T5)**: the census defines the place of birth as the mother's place of residence at the time
   of the person's birth. Categories as published: Republika Srpska, Brčko District, the ten cantons of the
   Federation (its "Total" column is a subtotal and is not used), "B&H - unknown municipality/settlement", "Other
-  country" and "Unknown". Book 8 Table 10 (foreign citizens by citizenship) is not used: it covers only foreign
-  citizens (30 408), and the census tables give no count of citizens of Bosnia and Herzegovina to set it against.
+  country" and "Unknown".
+- **Foreign citizens (K8_T10)**: foreign citizens only (30 408 in BiH), by citizenship (ten European countries,
+  "other European countries", "countries out of Europe", "unknown"). The census tables give no count of citizens of
+  Bosnia and Herzegovina, so it is shown as a "foreign residents only" variant (QUESTIONS.md Q82, answered
+  2026-12-06); citizens of BiH are never derived from another table.

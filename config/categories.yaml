@@ -1540,6 +1540,46 @@ bih/bhas_census2013:
   - en: Ukrainian
     original: Ukrajinac/Ukrajinka
     status: ok
+  foreign_citizenship_country:
+  - en: Austria
+    original: Austrija
+    status: ok
+  - en: Montenegro
+    original: Crna Gora
+    status: ok
+  - en: Croatia
+    original: Hrvatska
+    status: ok
+  - en: Macedonia FYR
+    original: Makedonija BJR
+    status: ok
+  - en: Unknown
+    original: Nepoznato
+    status: ok
+  - en: Germany
+    original: Njemačka
+    status: ok
+  - en: Other European countries
+    original: Ostale evropske države
+    status: ok
+  - en: Russian Federation
+    original: Ruska Federacija
+    status: ok
+  - en: Slovenia
+    original: Slovenija
+    status: ok
+  - en: Serbia
+    original: Srbija
+    status: ok
+  - en: Countries out of Europe
+    original: Vanevropske države
+    status: ok
+  - en: Sweden
+    original: Švedska
+    status: ok
+  - en: Switzerland
+    original: Švicarska
+    status: ok
   mother_tongue:
   - en: Albanian
     original: Albanski
@@ -41288,6 +41328,35 @@ greenland/statgl_bexst8g:
   - en: Rest of Europe
     original: Rest of Europe
     status: ok
+greenland/statgl_bexst8g2000_timeline:
+  country_of_birth:
+  - en: ''
+    original: Africa
+    status: needs_review
+  - en: ''
+    original: America
+    status: needs_review
+  - en: ''
+    original: Asia
+    status: needs_review
+  - en: ''
+    original: Denmark
+    status: needs_review
+  - en: ''
+    original: Faroe Islands
+    status: needs_review
+  - en: ''
+    original: Greenland
+    status: needs_review
+  - en: ''
+    original: Nordics
+    status: needs_review
+  - en: ''
+    original: Oceania
+    status: needs_review
+  - en: ''
+    original: Rest of Europe
+    status: needs_review
 greenland/statgl_bexst8g_timeline:
   country_of_birth:
   - en: Africa

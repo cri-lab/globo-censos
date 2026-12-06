@@ -363,6 +363,8 @@ sources:
     country_of_birth: {native: ["Greenland"]}
   greenland/statgl_bexst8g_timeline:   # older years for the timeline (Q84), same names
     country_of_birth: {native: ["Greenland"]}
+  greenland/statgl_bexst8g2000_timeline:   # 1 Jan 2000 (Q125, Q128.1), same names
+    country_of_birth: {native: ["Greenland"]}
   cyprus/cystat_census2021:
     country_of_birth: {native: ["CYPRUS"]}
     citizenship_country: {native: ["CYPRIOTS *"]}   # includes those with Cypriot as second citizenship
@@ -569,6 +571,7 @@ sources:
         - "The city of Kyiv (town's council)"
         - "The city of Sevastopol' (town's council)"
   bih/bhas_census2013:
+    foreign_citizenship_country: {foreign_only: true}   # Book 8 Table 10, foreign citizens only (Q82)
     place_of_birth:   # mother's residence at birth: every place in Bosnia and Herzegovina
       native:
         - "Republika Srpska"

@@ -13,8 +13,8 @@ table must add up too (the tests also compare it with the 2001 census source alr
 
 English labels: NSI's own English names of the same wordings in the English edition of the 2001 census tables
 (transform_nsi_bulgaria_census2001_timeline.py; "Източно-православно" = its "Източно православно"). The rows that
-edition does not have ("Юдейско", "Армено-грегорианско", "Друго и непоказано") keep the Bulgarian name as their
-English label until a translation is approved (QUESTIONS.md).
+edition does not have get the project's translation approved by the user (QUESTIONS.md Q132.2 = A, 2026-12-06):
+"Юдейско" -> "Jewish", "Армено-грегорианско" -> "Armenian Apostolic", "Друго и непоказано" -> "Other and not stated".
 
 Not available: ethnic group and mother tongue in 1992 (no official machine-readable table found), districts.
 """
@@ -40,6 +40,8 @@ LAYER = VARIABLE = "religion"
 YEARS = ["1910", "1920", "1926", "1934", "1946", "1992", "2001"]
 TOTAL_ROW, COUNTS, PERCENT = "Общо", "Брой", "Структура - %"
 # NSI's English names in the English edition of the 2001 census (Census_e/Religion.htm), by Bulgarian wording
+# Project translations of the rows NSI never published in English, approved by the user (Q132.2 = A).
+APPROVED_ENGLISH = {"Юдейско": "Jewish", "Армено-грегорианско": "Armenian Apostolic", "Друго и непоказано": "Other and not stated"}
 NSI_ENGLISH_2001 = {"Източно православно": "Eastern Orthodox", "Католическо": "Catholic", "Мюсюлманско": "Moslem",
                     "Протестантско": "Protestant"}
 
@@ -87,7 +89,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
     values = {label: cells[str(YEAR)] or 0 for label, cells in table.items()}
     parts = tl.Partitions(SOURCE_ID)
     parts.add("BG", "NUTS0", "NUTS2024", YEAR, LAYER, VARIABLE, total, values, where="StrReligion.htm 1992")
-    labels = {c: NSI_ENGLISH_2001.get(c.replace("-", " "), c) for c, v in values.items() if v}
+    labels = {c: NSI_ENGLISH_2001.get(c.replace("-", " "), APPROVED_ENGLISH.get(c, c)) for c, v in values.items() if v}
     return parts.frame(), {VARIABLE: labels}
 
 

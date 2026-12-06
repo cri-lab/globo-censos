@@ -29,7 +29,7 @@ def test_transform_regions_and_partitions():
     data = df[df["category"] != schema.NO_DATA_CATEGORY]
     assert set(data["region_id"]) == {"BA", "BA01", "BA02", "BA03"}
     sums = data.groupby(["region_id", "variable"])["share"].sum()
-    assert ((sums - 1).abs() < 1e-9).all() and len(sums) == 16
+    assert ((sums - 1).abs() < 1e-9).all() and len(sums) == 20   # 5 variables x 4 regions
     assert labels["ethnicity"]["Bošnjak/Bošnjakinja"] == "Bosniak"
     assert labels["mother_tongue"]["Bosanski"] == "Bosnian"
 
@@ -42,3 +42,16 @@ def test_birthplace_cantons_without_federation_subtotal():
     assert "Svega" not in cats and len([c for c in cats if "anton" in c]) == 10
     assert {"Republika Srpska", "Brčko Distrikt BiH", "Druga država", "Nepoznato"} <= cats
     assert labels["place_of_birth"]["Kanton Sarajevo"] == "Sarajevo Canton"
+
+
+@pytest.mark.skipif(not (bih.RAW / "K8_T10_B.xlsx").exists(), reason="run download_bhas.py")
+def test_foreign_citizens_only():
+    df, labels = bih.transform()
+    d = df[(df["variable"] == "foreign_citizenship_country") & (df["category"] != schema.NO_DATA_CATEGORY)]
+    assert set(d["region_id"]) == {"BA", "BA01", "BA02", "BA03"}
+    totals = d.groupby("region_id")["value"].sum()
+    assert totals.to_dict() == {"BA": 30408, "BA01": 21221, "BA02": 8548, "BA03": 639}
+    assert totals["BA"] == totals[["BA01", "BA02", "BA03"]].sum()
+    assert d.set_index(["region_id", "category"]).loc[("BA", "Hrvatska"), "value"] == 11207
+    assert labels["foreign_citizenship_country"]["Hrvatska"] == "Croatia"
+    assert d.groupby("region_id")["share"].sum().sub(1).abs().max() < 1e-9

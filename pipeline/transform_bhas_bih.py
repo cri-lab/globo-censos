@@ -2,7 +2,10 @@
 
 Tables T2 (ethnicity/national affiliation), T5 (religion) and T6 (mother tongue) by entity and canton,
 and Book 8 (Migrations) Table 5, place of birth (mother's residence at the time of the person's birth)
-by entity: categories = Republika Srpska, Brčko District, the ten cantons of the Federation, "BiH -
+by entity, and Book 8 Table 10, foreign citizens by citizenship (FOREIGN RESIDENTS ONLY, variable
+`foreign_citizenship_country`, base = the foreign citizens; QUESTIONS.md Q82 answered 2026-12-06: citizens of BiH
+are not in the table and are never derived): ten European countries, "Ostale evropske države", "Vanevropske
+države", "Nepoznato", under the same two-row header (no subtotal column). Place of birth categories = Republika Srpska, Brčko District, the ten cantons of the Federation, "BiH -
 unknown municipality/settlement", "Other country", "Unknown". Its two-row header (Bosnian rows, then
 English rows) puts the cantons under "Federacija Bosne i Hercegovine"; the Federation's own "Svega /
 Total" column is a subtotal, checked against the sum of the cantons and not written.
@@ -49,6 +52,7 @@ AREAS = {
 }
 TOTAL_COL, FIRST_CAT_COL = 3, 4
 BIRTHPLACE_TABLE = "K8_T5_B"
+FOREIGN_TABLE = "K8_T10_B"
 
 
 def clean(s) -> str:
@@ -146,16 +150,45 @@ def read_birthplace(path: Path, labels: dict) -> list[dict]:
     return out
 
 
+def read_foreign(path: Path, labels: dict) -> list[dict]:
+    """K8_T10: foreign citizens by citizenship, BiH and entities (same header layout as K8_T5, no subtotal)."""
+    ws = openpyxl.load_workbook(path, read_only=True).worksheets[0]
+    rows = [r for r in ws.iter_rows(values_only=True) if any(v is not None for v in r)]
+    first, cats, subtotal = birthplace_header(rows)
+    if subtotal is not None or len(cats) != 13:
+        raise ValueError(f"{path.name}: expected 13 citizenship columns and no subtotal, got {len(cats)}")
+    for _, b, e in cats:
+        labels.setdefault("foreign_citizenship_country", {})[b] = e
+    out, seen = [], set()
+    for r in rows[first:]:
+        if r[0] not in (0, 1) or not str(r[2]).startswith("Ukupno"):
+            continue
+        area = clean(str(r[1]).split("\n")[0])
+        rid, level = AREAS[area]
+        total = num(r[TOTAL_COL])
+        vals = {b: num(r[i]) for i, b, _ in cats}
+        if sum(vals.values()) != total:
+            raise ValueError(f"{path.name} {area}: partition {sum(vals.values())} != total {total}")
+        seen.add(rid)
+        out += [dict(region_id=rid, level=level, boundary_version=VERSION, year=YEAR,
+                     layer="culture", variable="foreign_citizenship_country", category=b, value=v,
+                     share=v / total, source_id=SOURCE_ID) for b, v in vals.items() if v]
+    if seen != {rid for rid, _ in AREAS.values()}:
+        raise ValueError(f"{path.name}: regions found {sorted(seen)}")
+    return out
+
+
 def transform() -> tuple[pd.DataFrame, dict]:
     labels: dict = {}
     rows: list[dict] = []
     for table, (layer, variable) in TABLES.items():
         rows += read_table(RAW / f"{table}.xlsx", layer, variable, labels)
     rows += read_birthplace(RAW / f"{BIRTHPLACE_TABLE}.xlsx", labels)
+    rows += read_foreign(RAW / f"{FOREIGN_TABLE}.xlsx", labels)
     reg = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str)
     have = {(r["variable"], r["region_id"]) for r in rows}
     gaps = []
-    for layer, variable in [*TABLES.values(), ("culture", "place_of_birth")]:
+    for layer, variable in [*TABLES.values(), ("culture", "place_of_birth"), ("culture", "foreign_citizenship_country")]:
         for level in ("NUTS0", "NUTS2"):
             for rid in reg.loc[reg["level"] == level, "region_id"]:
                 if (variable, rid) not in have:

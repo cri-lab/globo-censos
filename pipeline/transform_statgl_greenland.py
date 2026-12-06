@@ -74,8 +74,12 @@ def cells(ds: dict) -> tuple[list, list, dict, int]:
     return places, units, out, year
 
 
-def transform(ds: dict, source_id: str = SOURCE_ID) -> tuple[pd.DataFrame, float, int, int]:
-    """One extract -> (common-format rows, Greenland's total, year, number of places of birth)."""
+def transform(ds: dict, source_id: str = SOURCE_ID, gap: int = 0) -> tuple[pd.DataFrame, float, int, int]:
+    """One extract -> (common-format rows, Greenland's total, year, number of places of birth).
+
+    gap: largest accepted shortfall of the places of birth against a published total, in persons (0 = exact; only
+    where the user accepted it, QUESTIONS.md Q128.1). With a shortfall the shares are over the sum of the published
+    places of birth (nothing is added or estimated)."""
     places, units, val, year = cells(ds)
     if places[0][1] != "Total" or units[0][1] != "Total":
         raise ValueError("first place of birth / unit is not the total")
@@ -89,12 +93,13 @@ def transform(ds: dict, source_id: str = SOURCE_ID) -> tuple[pd.DataFrame, float
     for u, code, level, version, name in targets:
         total = val[u, places[0][0]]
         items = [(pname, val[u, p]) for p, pname in places[1:] if val[u, p] > 0]
-        if total <= 0 or sum(v for _, v in items) != total:
-            raise ValueError(f"{name}: categories add up to {sum(v for _, v in items)}, total {total}")
+        added = sum(v for _, v in items)
+        if total <= 0 or not 0 <= total - added <= gap:
+            raise ValueError(f"{name}: categories add up to {added}, total {total}")
         if code != COUNTRY_ID:
             sums += total
         rows += [{"region_id": code, "level": level, "boundary_version": version, "year": year,
-                  "layer": LAYER, "variable": VARIABLE, "category": pname, "value": v, "share": v / total,
+                  "layer": LAYER, "variable": VARIABLE, "category": pname, "value": v, "share": v / added,
                   "source_id": source_id} for pname, v in items]
     country = val[units[0][0], places[0][0]]
     if sums != country:
