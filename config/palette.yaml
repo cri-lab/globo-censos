@@ -599,7 +599,7 @@ modes:
       - ["Oceania: .*", oceania]
 
   culture__citizenship:   # ACS B05001 + national censuses (Europe) + Canada (status, rarely country)
-    sources: [latvija/csp_y2000, deutschland/regionalstatistik_citizenship, cesko/czso_census1991, eeuu/census_decennial, belgique/statbel_origin2000, switzerland/bfs_vz2000, france/insee_rp, canada/census, latvija/csp_census, cesko/czso_census2001, polska/gus_census2002, polska/gus_census2011, hrvatska/dzs_census2001, severna_makedonija/makstat_census2002, kosovo/kas_census2011, albania/instat_census2011, crna_gora/monstat_census2011, srbija/rzs_census2011, hrvatska/dzs_census2011, moldova/bns_census2004, moldova/bns_census2014, canada/census2021_profile, crna_gora/monstat_census2023, eeuu/acs5_2024, eeuu/acs1_2025, estonia/stat_census2021, estonia/stat_register, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, severna_makedonija/makstat_census2021, srbija/rzs_census2022, france/insee_rp2023]
+    sources: [latvija/csp_y2000, deutschland/regionalstatistik_citizenship, italia/istat_seriestoriche, cesko/czso_census1991, eeuu/census_decennial, belgique/statbel_origin2000, switzerland/bfs_vz2000, france/insee_rp, canada/census, latvija/csp_census, cesko/czso_census2001, polska/gus_census2002, polska/gus_census2011, hrvatska/dzs_census2001, severna_makedonija/makstat_census2002, kosovo/kas_census2011, albania/instat_census2011, crna_gora/monstat_census2011, srbija/rzs_census2011, hrvatska/dzs_census2011, moldova/bns_census2004, moldova/bns_census2014, canada/census2021_profile, crna_gora/monstat_census2023, eeuu/acs5_2024, eeuu/acs1_2025, estonia/stat_census2021, estonia/stat_register, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, severna_makedonija/makstat_census2021, srbija/rzs_census2022, france/insee_rp2023]
     residual: ["Citizenship unknown", "No response", "Country unknown", "Not stated"]
     rules:
       # GUS 2011 (Tab9, country only): before the nation-name rules, which would colour both groups as Poland
@@ -609,6 +609,9 @@ modes:
       # Regionaldatenbank 12411-03-02-4, 31 Dec 2000 (Germany, timeline, Q141)
       - - ["original:deutsch", home]
         - ["original:ausländisch", status_foreign]
+      # ISTAT Serie storiche, 1991 census by region (Italy, timeline, Q143)
+      - - ["original:Popolazione residente meno stranieri residenti", home]
+        - ["original:Stranieri residenti", status_foreign]
       # Census 2000 SF3 table P21 (timeline, Q125): same hues as the ACS B05001 groups below
       - - ["Native: Born in state of residence", "#d9c9a3"]
         - ["Native: Born in other state in the United States", "#cdb98a"]

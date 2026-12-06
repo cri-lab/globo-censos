@@ -209,6 +209,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "deutschland/destatis_azr_timeline", regionPrefix: "DEAZR-", note: "note.destatis_azr_derived" },
   { source: "deutschland/destatis_azr_timeline", note: "note.destatis_azr_timeline" },
   { source: "deutschland/destatis_mz2025", note: "note.destatis_mz" },
+  { source: "italia/istat_seriestoriche_timeline", note: "note.istat_seriestoriche_timeline" },
   { source: "deutschland/regionalstatistik_citizenship_timeline", note: "note.regionalstatistik_citizenship_timeline" },
   { source: "deutschland/destatis_zensus2022_religion", note: "note.destatis_zensus_religion" },
   { source: "osterreich/statistik_austria_bevstand", note: "note.statistik_austria" },

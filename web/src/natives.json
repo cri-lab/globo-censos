@@ -1769,6 +1769,17 @@
    "unranked": []
   }
  },
+ "italia/istat_seriestoriche_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "native": [
+    "Popolazione residente meno stranieri residenti"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "jersey/statsjersey_census2021_report": {
   "country_of_birth": {
    "foreign_only": false,

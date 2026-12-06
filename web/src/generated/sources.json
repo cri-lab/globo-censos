@@ -1102,7 +1102,7 @@
    "reference": "31 Dec 2000 (stored as year 2000, the timeline step of the year 2000, QUESTIONS.md Q125).",
    "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0), as stated by the Regionaldatenbank for its data; cited as \"© Statistische Ämter des Bundes und der Länder, Regionaldatenbank Deutschland, 12411-03-02-4\".",
    "url": "https://www.regionalstatistik.de/genesis/online",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship"
    ],
@@ -2786,6 +2786,26 @@
    ],
    "boundary_versions": [
     "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "italia/istat_seriestoriche_timeline",
+   "title": "ISTAT Serie storiche — foreign residents and resident population by region, 1991 census",
+   "downloaded": "2026-12-06",
+   "licence": "ISTAT's terms of use, Creative Commons Attribution 4.0 (CC BY 4.0), citing \"Fonte: Istat\".",
+   "url": "https://seriestoriche.istat.it/",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship"
+   ],
+   "levels": [
+    "NUTS2"
+   ],
+   "years": [
+    "1991"
+   ],
+   "boundary_versions": [
     "NUTS2024"
    ]
   },

@@ -1266,11 +1266,11 @@ Respuesta: «You do it please» (2026-12-06). **Alemania, hecho por el agente si
 **Recomendación**: 1.
 Respuesta:
 
-## Q143 — Italia en el año 2000 por región: extranjeros del censo de 1991 (serie histórica del ISTAT, sin bloqueo) · ABIERTA · 2026-12-06
+## Q143 — Italia en el año 2000 por región: extranjeros del censo de 1991 (serie histórica del ISTAT, sin bloqueo) · RESPONDIDA (A, 2026-12-06) · 2026-12-06
 **Contexto** (sigue a Q141). La web de series históricas del ISTAT (seriestoriche.istat.it, descarga libre, sin 403) publica en la **tavola 2.13** los **extranjeros residentes por región en el censo de 1991** (20 regiones + Bolzano y Trento = los 21 NUTS 2 actuales), y en la **tavola 2.15** los extranjeros de Italia por las principales nacionalidades en 1991. Hoy Italia, en el año 2000, solo tiene la nacionalidad a nivel país (Eurostat, 1-1-2000, más nueva que 1991). El ISTAT no publica por región en 1991 la cifra de «cittadini italiani»; la población residente por región del mismo censo está en otra tabla de la serie (tavola 39).
 **Opciones**:
 - **A)** Variable `citizenship` por región, censo 1991: «Stranieri» (tal cual) y «resto de la población residente», calculado como población residente del censo 1991 − extranjeros del censo 1991 (las dos cifras del mismo censo y la misma serie; etiqueta y nota lo dicen). Es una resta, por eso pregunto.
 - **B)** Solo extranjeros (fuente «foreign residents only», una única categoría) mostrando al lado la población residente de 1991 del mismo censo; sin resta, pero en el mapa todas las regiones tendrían la misma categoría.
 - **C)** Nada: Italia sigue con el dato nacional en 2000.
 **Recomendación**: A. Las dos cifras salen del mismo censo, y es el único dato regional italiano anterior a 2001.
-Respuesta:
+Respuesta: **A** («Yes, option A», 2026-12-06). Aplicada: `italia/istat_seriestoriche_timeline`, 19 regiones NUTS 2 (Marche y Emilia-Romaña en «no data» por el traspaso de siete comuni en 2009, nota a) de la tavola 2.24).

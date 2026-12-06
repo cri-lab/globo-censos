@@ -48125,6 +48125,14 @@ italia/istat_rcs_timeline:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+italia/istat_seriestoriche_timeline:
+  citizenship:
+  - en: Rest of the resident population (residents minus foreign residents)
+    original: Popolazione residente meno stranieri residenti
+    status: ok
+  - en: Foreign residents
+    original: Stranieri residenti
+    status: ok
 jersey/statsjersey_census2021_report:
   country_of_birth:
   - en: British Isles

@@ -389,6 +389,8 @@ sources:
                "Περιφέρεια Ηπείρου", "Περιφέρεια Θεσσαλίας", "Περιφέρεια Στερεάς Ελλάδας", "Περιφέρεια Ιόνιων Νησιών",
                "Περιφέρεια Δυτικής Ελλάδας", "Περιφέρεια Πελοποννήσου", "Περιφέρεια Αττικής", "Περιφέρεια Βόρειου Αιγαίου",
                "Περιφέρεια Νότιου Αιγαίου", "Περιφέρεια Κρήτης"]
+  italia/istat_seriestoriche_timeline:   # ISTAT Serie storiche, 1991 census by region (timeline, Q143)
+    citizenship: {native: ["Popolazione residente meno stranieri residenti"]}
   deutschland/regionalstatistik_citizenship_timeline:   # Regionaldatenbank 12411-03-02-4, 31 Dec 2000 (timeline, Q141)
     citizenship: {native: ["deutsch"]}
   deutschland/zensus2011_timeline:   # Zensus 2011, 9 May 2011 (timeline, Q84)

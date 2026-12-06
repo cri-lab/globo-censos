@@ -859,3 +859,17 @@ def test_germany_citizenship_2000():
     nd = set(df[(df["category"] == schema.NO_DATA_CATEGORY)]["region_id"])
     assert {"DE91C", "DEA2D", "DEG0R", "DE80J", "DE80O"} <= nd and not {"DE91C", "DEG0R"} & have
     assert d[d["region_id"] == "DED42"]["value"].sum() == 417201   # Erzgebirgskreis, recomputed for 2000
+
+
+import transform_istat_italy_seriestoriche_timeline as it91  # noqa: E402
+
+
+@pytest.mark.skipif(not it91.have_raw(), reason="run download_istat_italy_seriestoriche_timeline.py")
+def test_italy_citizenship_1991():
+    df = _df(it91)
+    d = _check(df, [1991], "italia/")
+    assert d["region_id"].nunique() == 19 and set(d["level"]) == {"NUTS2"}
+    pie = d[d["region_id"] == "ITC1"].set_index("category")["value"]
+    assert pie["Stranieri residenti"] == 24709 and pie.sum() == 4302565
+    nd = set(df[df["category"] == schema.NO_DATA_CATEGORY]["region_id"])
+    assert {"ITI3", "ITH5"} <= nd
