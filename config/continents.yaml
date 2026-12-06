@@ -1,0 +1,151 @@
+# Continental view (user decision 2026-12-07, QUESTIONS.md Q144): in the country-of-birth and nationality modes an
+# optional switch merges every country category into its continent, at display time only (web/src/regroup.ts).
+#
+# - continents: id -> merged category label and the palette family whose colour it takes (config/palette.yaml).
+# - families: palette families that already are a continent (categories coloured by family rules, e.g. "Italy" via
+#   the europe family when it has no nation colour of its own).
+# - exclude / rules: for the remaining categories, [regex on the English name, continent], first match wins
+#   ("Rest of Africa", "Other European", "Gambia"); `exclude` keeps categories that only say "not this continent"
+#   ("Countries out of Europe", "Non-EU countries").
+# - home_continent: continent of people born in / citizens of the reporting country, by country code; any country
+#   not listed is Europe (the reporting country counts as European, user's answer 2026-12-07).
+# - nations: continent of every nation of config/palette.yaml `nations` (categories matched to a nation).
+#   User's rules: Armenia and Georgia are Europe; Turkey, Azerbaijan and Kazakhstan are entirely Asia; Egypt is
+#   entirely Africa; the Americas are one continent (no North/South split). Russia and Cyprus: Europe (as on this map).
+# Categories with no continent (unknown, stateless, "other countries", former USSR/CIS, disputed territories,
+# residuals) stay as published.
+continents:
+  europe: {label: European, family: europe}
+  americas: {label: American, family: americas}
+  africa: {label: African, family: africa}
+  asia: {label: Asian, family: asia}
+  oceania: {label: Oceanian, family: oceania}
+
+families: [europe, americas, africa, asia, oceania]
+
+exclude: '\bexcluding (Ireland|EU)|\bout of Europe|\boutside Europe|\bnon[- ]EU|other continents|far abroad|dual nationality'
+
+rules:
+  - ['Oceania|American Samoa|Northern Mariana|Christmas Island|Norfolk Island|Pitcairn|Tokelau|Heard Island', oceania]
+  - ['\bAfric|Gambia|Tanzania|Zambia|Zimbabwe|Zaire|Congo|Malawi|Batswana|Botswana|C[ôo]te d|Ivoire|Saint Helena', africa]
+  - ['\bAsia|Middle East|Kyrgyz|\bLao\b|Palestin|\bOman|United Arab Emirates', asia]
+  - ['\bAmerica|Caribbean|Bahamas|Bonaire', americas]
+  - ['\bEurop|(?<!non-)(?<!non )\bEU ?(15|27|28)\b|European Union|Yugoslavia|Vatican|Holy See|^Lituania$|^UK \(1\)$', europe]
+
+home_continent:
+  US: americas
+  CA: americas
+
+nations:
+  northern_ireland: europe
+  scotland: europe
+  wales: europe
+  england: europe
+  uk: europe
+  ireland: europe
+  canada: americas
+  usa: americas
+  mexico: americas
+  guatemala: americas
+  el_salvador: americas
+  honduras: americas
+  cuba: americas
+  dominican_republic: americas
+  haiti: americas
+  jamaica: americas
+  colombia: americas
+  venezuela: americas
+  ecuador: americas
+  peru: americas
+  bolivia: americas
+  chile: americas
+  argentina: americas
+  brazil: americas
+  portugal: europe
+  spain: europe
+  andorra: europe
+  france: europe
+  monaco: europe
+  belgium: europe
+  netherlands: europe
+  luxembourg: europe
+  germany: europe
+  austria: europe
+  switzerland: europe
+  liechtenstein: europe
+  italy: europe
+  san_marino: europe
+  malta: europe
+  denmark: europe
+  norway: europe
+  sweden: europe
+  finland: europe
+  iceland: europe
+  estonia: europe
+  latvia: europe
+  lithuania: europe
+  poland: europe
+  czechia: europe
+  slovakia: europe
+  hungary: europe
+  slovenia: europe
+  croatia: europe
+  bosnia: europe
+  serbia: europe
+  montenegro: europe
+  kosovo: europe
+  albania: europe
+  north_macedonia: europe
+  greece: europe
+  cyprus: europe
+  bulgaria: europe
+  romania: europe
+  moldova: europe
+  ukraine: europe
+  belarus: europe
+  russia: europe
+  georgia: europe
+  armenia: europe
+  azerbaijan: asia
+  turkey: asia
+  kazakhstan: asia
+  uzbekistan: asia
+  israel: asia
+  lebanon: asia
+  syria: asia
+  iraq: asia
+  iran: asia
+  afghanistan: asia
+  jordan: asia
+  saudi_arabia: asia
+  pakistan: asia
+  bangladesh: asia
+  india: asia
+  sri_lanka: asia
+  nepal: asia
+  taiwan: asia
+  china: asia
+  japan: asia
+  korea: asia
+  vietnam: asia
+  thailand: asia
+  philippines: asia
+  indonesia: asia
+  morocco: africa
+  algeria: africa
+  tunisia: africa
+  libya: africa
+  egypt: africa
+  south_sudan: africa
+  sudan: africa
+  ethiopia: africa
+  eritrea: africa
+  somalia: africa
+  kenya: africa
+  nigeria: africa
+  ghana: africa
+  senegal: africa
+  cameroon: africa
+  south_africa: africa
+  australia: oceania
+  new_zealand: oceania

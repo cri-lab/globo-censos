@@ -34,6 +34,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 
 PALETTE_FILE = schema.ROOT / "config" / "palette.yaml"
+CONTINENTS_FILE = schema.ROOT / "config" / "continents.yaml"
+# Modes of the continental view (config/continents.yaml): country of birth and nationality variables.
+CONTINENTAL_RX = re.compile(r"birth|citizen|nationalit")
 CATEGORIES_FILE = schema.ROOT / "config" / "categories.yaml"
 OUT = schema.ROOT / "web" / "src" / "palette.json"
 NATIVES_FILE = schema.ROOT / "config" / "natives.yaml"
@@ -222,6 +225,33 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
         colors[c] = cfg["nations"][nid]["color"].lower()
         family[c] = NATION
     out = {"colors": colors, "family": family, "residual": residual}
+    cont_cfg = cfg.get("_continents")
+    if cont_cfg and CONTINENTAL_RX.search(variable):
+        # Continent of each category for the continental view; categories without one are not listed.
+        fams = set(cont_cfg["families"])
+        cont = {}
+        for c, nid in by_nation.items():
+            if nid not in cont_cfg["nations"]:
+                errors.append(f"config/continents.yaml: nation {nid!r} has no continent")
+            else:
+                cont[c] = cont_cfg["nations"][nid]
+        for c, fam in assigned.items():
+            if fam in fams:
+                cont[c] = fam
+            elif fam == HOME and abroad.get(c) in fams:
+                cont[c] = abroad[c]
+        exclude = re.compile(cont_cfg.get("exclude", "(?!)"), re.I)
+        rules = [(re.compile(rx, re.I), c) for rx, c in cont_cfg.get("rules", [])]
+        for c in [*assigned, *residual]:
+            if c in cont or assigned.get(c) in (HOME, "home_elsewhere", "status_other", "status_dual"):
+                continue
+            en = cats.get(c) or c
+            if exclude.search(en):
+                continue
+            hit = next((k for rx, k in rules if rx.search(en)), None)
+            if hit:
+                cont[c] = hit
+        out["continent"] = cont
     if abroad_colors:
         out["abroad_colors"] = abroad_colors
         out["abroad_family"] = abroad_family
@@ -236,7 +266,11 @@ def build(cfg: dict, cats_cfg: dict) -> tuple[dict, list[str]]:
         stops = ", ".join(f"{c} {i * 100 // len(sample)}% {(i + 1) * 100 // len(sample)}%" for i, c in enumerate(sample))
         families[NATION] = {"color": f"linear-gradient(90deg, {stops})",
                             "label": "Countries and peoples: own colour in every mode"}
+    cont = cfg.get("_continents")
     out = {"families": families, "modes": {}, "non_native": cfg.get("non_native", {}),
+           **({"continents": {k: {"label": v["label"], "color": families[v["family"]]["color"]}
+                              for k, v in cont["continents"].items()},
+               "home_continent": cont.get("home_continent", {})} if cont else {}),
            "nations": {nid: spec["color"].lower() for nid, spec in (cfg.get("nations") or {}).items()},
            "source_nations": cfg.get("source_nations") or {}}
     errors: list[str] = []
@@ -266,6 +300,7 @@ def build_natives(cfg: dict) -> dict:
 
 def main() -> int:
     cfg = yaml.safe_load(PALETTE_FILE.read_text(encoding="utf-8"))
+    cfg["_continents"] = yaml.safe_load(CONTINENTS_FILE.read_text(encoding="utf-8"))
     WEIGHTS.update(load_weights())
     cats_cfg = yaml.safe_load(CATEGORIES_FILE.read_text(encoding="utf-8"))
     out, errors = build(cfg, cats_cfg)

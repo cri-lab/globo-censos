@@ -28,3 +28,26 @@ test("other modes, opted-out sources and 'no data' are unchanged", () => {
   const nd = { year: 2011, source_id: "ellada/elstat_census2011_timeline", nodata: true };
   assert.equal(mergeHome(nd, "culture__place_of_birth", "EL"), nd);
 });
+
+test("continental view: countries merged by continent, largest first; unknown places kept; off again restores", async () => {
+  const { CONTINENT_PREFIX, mergeContinents, regroup, setContinental } = await import("../src/regroup.ts");
+  const rows: [string, number, number][] = [["Spain", 0.5, 50], ["China", 0.1, 10], ["France", 0.2, 20], ["Unknown", 0.2, 20]];
+  const cont: Record<string, string> = { Spain: "European", France: "European", China: "Asian" };
+  assert.deepEqual(mergeContinents(rows, (c) => cont[c]),
+    [[`${CONTINENT_PREFIX}European`, 0.7, 70], ["Unknown", 0.2, 20], [`${CONTINENT_PREFIX}Asian`, 0.1, 10]]);
+  const palette = (await import("../src/palette.json", { with: { type: "json" } })).default as unknown as
+    { modes: Record<string, { continent?: Record<string, string> }> };
+  const table = palette.modes["culture__country_of_birth__national"].continent!;
+  const asian = Object.keys(table).find((c) => table[c] === "asia")!;
+  const african = Object.keys(table).find((c) => table[c] === "africa")!;
+  const p = { year: 2025, source_id: "test/none", cats: [[asian, 0.6, 6], [african, 0.4, 4]] as [string, number, number][] };
+  const r = regroup(p, "culture__country_of_birth__national", "ES")!;
+  assert.deepEqual(r.cats!.map((c) => c[0]), [asian, african]);
+  setContinental(true);
+  try {
+    assert.deepEqual(r.cats!.map((c) => c[0]), [`${CONTINENT_PREFIX}Asian`, `${CONTINENT_PREFIX}African`]);
+    assert.equal(regroup(p, "religion__religion", "ES"), p);
+  } finally {
+    setContinental(false);
+  }
+});

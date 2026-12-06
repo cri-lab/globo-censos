@@ -7,6 +7,7 @@ import natives from "./natives.json" with { type: "json" };
 import { modeVariable } from "./categories.ts";
 import { isResidualDefault, provisionalColor } from "./styling.ts";
 import { baseSource } from "./source-alias.ts";
+import { continentColor } from "./regroup.ts";
 
 interface ModePalette {
   colors: Record<string, string>;
@@ -56,6 +57,7 @@ export const REST_CATEGORY = "__rest_of_population__";
 export function colorFor(modeKey: string | undefined, category: string, sourceId?: string, regionId?: string): string {
   if (category === REST_CATEGORY) return homeNationColor(sourceId, regionId) ?? PALETTE.families.home.color;
   // born in the reporting country, merged into one category named after it (regroup.ts)
+  if (category.startsWith("__continent__:")) return continentColor(category) ?? PALETTE.families.europe.color;
   if (category.startsWith("__home__:")) return homeNationColor(sourceId, regionId) ?? nationColorByName(category.slice(9)) ?? PALETTE.families.home.color;
   if (modeKey && isAbroad(modeKey, category, sourceId)) return PALETTE.modes[modeKey].abroad_colors![category];
   const m = modeKey ? PALETTE.modes[modeKey] : undefined;

@@ -36,7 +36,7 @@ import { FOCUS_ZERO, buildGroups, focusColor, groupShare, searchGroups, type Gro
 import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
 import { dataGroup, resolveKeys } from "./unified";
-import { mergeHome } from "./regroup";
+import { isContinental, regroup, setContinental } from "./regroup";
 import { STALE_YEARS, ageLevel, coverageByYear, payloadAsOf, regionYears, sliderRange, validAt, type CoverageYear } from "./timeline";
 import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeHistory, decodeMode, type EncodedHistory, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
@@ -303,7 +303,7 @@ function ensureMode(col: LoadedCollection, key: string): Promise<void> {
       .then((r) => r.json() as Promise<EncodedMode>)
       .then((enc) => {
         decodeMode(enc).forEach((payload, i) => {
-          if (payload) col.split.payloads[i][key] = mergeHome(payload, key, countryOfProps(col.split.payloads[i]));
+          if (payload) col.split.payloads[i][key] = regroup(payload, key, countryOfProps(col.split.payloads[i]));
         });
       });
     col.loadedModes.set(key, p);
@@ -318,7 +318,7 @@ function ensureHistory(col: LoadedCollection, key: string): Promise<void> {
     p = fetch(devModeUrl(col.file, `${key}.history`, DATA))
       .then((r) => r.json() as Promise<EncodedHistory>)
       .then((enc) => void col.history.set(key, decodeHistory(enc).map((list, i) =>
-        list?.map((p) => mergeHome(p, key, countryOfProps(col.split.payloads[i])) as ModePayload))));
+        list?.map((p) => regroup(p, key, countryOfProps(col.split.payloads[i])) as ModePayload))));
     col.loadedHistory.set(key, p);
   }
   return p;
@@ -1511,6 +1511,7 @@ function buildLegendCard(): void {
   legendPanel.id = "legend-body";
   settingsPanel.replaceChildren(el("h2", t("settings.heading")));
   settingsPanel.id = "settings-body";
+  buildContinentalControl(settingsPanel);
   buildThresholdControl(settingsPanel);
   settingsPanel.append(hatchLegendBox);
   buildBasemapControl(settingsPanel);
@@ -1606,6 +1607,38 @@ function buildBasemapControl(parent: HTMLElement): void {
   const help = el("p", t("basemap.help"), "help");
   help.id = "basemap-help";
   parent.append(help);
+}
+
+// Continental view (user decision 2026-12-07, Q144; regroup.ts), remembered per viewer when the browser allows it.
+const CONTINENTAL_KEY = "orbis.continental";
+try {
+  setContinental(localStorage.getItem(CONTINENTAL_KEY) === "on");
+} catch {
+  /* storage blocked: off */
+}
+
+function buildContinentalControl(parent: HTMLElement): void {
+  parent.append(el("h3", t("continental.heading")));
+  const label = el("label", undefined, "check");
+  const box = el("input");
+  box.type = "checkbox";
+  box.checked = isContinental();
+  box.setAttribute("aria-describedby", "continental-help");
+  box.addEventListener("change", () => {
+    setContinental(box.checked);
+    try {
+      localStorage.setItem(CONTINENTAL_KEY, box.checked ? "on" : "off");
+    } catch {
+      /* private window: the choice lasts for this visit */
+    }
+    renderLegend(legendBox);
+    scheduleRepaint();
+    refreshDetailSoon();
+  });
+  label.append(box, el("span", t("continental.toggle")));
+  const help = el("p", t("continental.help"), "help");
+  help.id = "continental-help";
+  parent.append(label, help);
 }
 
 function buildThresholdControl(parent: HTMLElement): void {
@@ -2205,7 +2238,7 @@ map.on("load", async () => {
       return;
     }
     const key = hit
-      ? `${hit.layer.id}|${hit.id}|${hit.layer.keys[hit.id]}|${threshold}|${timelineOpen}|${asOf}`
+      ? `${hit.layer.id}|${hit.id}|${hit.layer.keys[hit.id]}|${threshold}|${timelineOpen}|${asOf}|${isContinental()}`
       : `world|${String(props.adm0)}`;
     if (key === hoverKey && hover.isOpen()) {
       hover.setLngLat(e.lngLat);
