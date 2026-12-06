@@ -22,7 +22,7 @@ def df():
 def test_partitions_and_national_total(df):
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     assert set(d["year"]) == {2000} and set(d["variable"]) == {"religious_adherents"}
-    assert set(d["level"]) == {"state", "county"}                       # no national record in the ARDA files
+    assert set(d["level"]) == {"nation", "state", "county"}
     sums = d.groupby(["level", "region_id"])["share"].sum()
     assert ((sums - 1).abs() < 1e-9).all()
     states = d[d["level"] == "state"]
@@ -45,3 +45,11 @@ def test_group_names_as_published(df):
     assert {"Presbyterian Church (USA)", "Jewish Estimate", "Muslim Estimate", "Baha'i",
             "General Six Principle Baptists", "Association of Free Lutheran Congregations"} <= cats
     assert not any(c.endswith(("-", "--")) for c in cats)
+
+
+def test_nation_is_the_sum_of_the_states(df):
+    d = df[df["category"] != schema.NO_DATA_CATEGORY]
+    nation = d[d["level"] == "nation"].set_index("category")["value"]
+    states = d[d["level"] == "state"].groupby("category")["value"].sum()
+    assert set(d.loc[d["level"] == "nation", "region_id"]) == {"US"}
+    assert nation.sort_index().equals(states.sort_index()) and nation.sum() == t.NATIONAL_TOTAL

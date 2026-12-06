@@ -23,8 +23,9 @@ Levels (CB2024 boundaries, as the other United States sources):
           checked against the Census Bureau's lists of county changes): renamed codes are renamed, counties whose
           territory changed are left out, never split or re-aggregated. Counties with no adherents at all
           (TOTAD = 0: Skagway-Yakutat-Angoon, Yellowstone National Park) and codes not in CB2024 get 'no data'.
-  nation  not written: the ARDA files publish no national record (the study's national figures are in the 2002
-          book only), and a sum of the states is not written without the user's decision.
+  nation  (region_id US) the exact sum of the 50 states and DC, group by group: the ARDA files publish no national
+          record (the study's national figures are in the 2002 book only); user decision 2026-12-06. Checked: the
+          states add up to the national total of the ARDA summary (141,371,963 adherents).
 Every other region of the CB2024 state and county catalogues gets 'no data'.
 
 The Excel files carry a worksheet property (synchVertical) that openpyxl does not accept: it is stripped from a copy
@@ -56,6 +57,8 @@ NOT_GROUPS = {"TOTAD", "ADJAD", "MAINAD", "EVANAD", "ORTHAD", "OTHERAD"}   # tot
 # level -> (file stem, id column, id width)
 LEVELS = {"state": ("RCMSST", "FIP", 2), "county": ("RCMSCY", "FIP", 5)}
 N_GROUPS = 149
+NATION_ID = "US"
+NATIONAL_TOTAL = 141_371_963   # ARDA summary: adherents of the 149 groups, 50.2 % of the 2000 population
 
 
 def have_raw() -> bool:
@@ -124,6 +127,15 @@ def level_rows(level: str) -> tuple[pd.DataFrame, set[str]]:
 def transform() -> pd.DataFrame:
     sf1.check_changes()
     frames = []
+    states, _ = level_rows("state")
+    if states["value"].sum() != NATIONAL_TOTAL:
+        raise ValueError(f"states add up to {states['value'].sum()}, not {NATIONAL_TOTAL}")
+    nation = states.groupby("category", as_index=False)["value"].sum()
+    nation.insert(0, "region_id", NATION_ID)
+    nation["share"] = nation["value"] / NATIONAL_TOTAL
+    nation["level"], nation["boundary_version"], nation["year"] = "nation", VERSION, YEAR
+    nation["layer"], nation["variable"], nation["source_id"] = LAYER, VARIABLE, SOURCE_ID
+    frames.append(nation)
     for level in LEVELS:
         valid = set(pd.read_csv(schema.BOUNDARIES_DIR / f"{VERSION}_{level}.regions.csv", dtype=str)["region_id"])
         long, ids = level_rows(level)
