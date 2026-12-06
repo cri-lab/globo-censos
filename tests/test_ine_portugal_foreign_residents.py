@@ -31,10 +31,14 @@ def test_national_total(result):
 def test_levels(result):
     df, _ = result
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
-    assert d.groupby("level")["region_id"].nunique().to_dict() == {"NUTS0": 1, "NUTS2": 9, "NUTS3": 26}
+    assert d.groupby("level")["region_id"].nunique().to_dict() == {"NUTS0": 1, "NUTS2": 9, "NUTS3": 26, "municipality": 308}
     assert d["region_id"].str.startswith("PT").all()
     sums = d.groupby(["level", "region_id"])["share"].sum()
     assert ((sums - 1).abs() < 1e-9).all()
     # NUTS 3 regions add up to Portugal
     n3 = d[d["level"] == "NUTS3"]["value"].sum()
     assert n3 == 1044238
+    # the 308 concelhos (PTCON2024, Q105.1) add up to Portugal too
+    muni = d[d["level"] == "municipality"]
+    assert set(muni["boundary_version"]) == {"PTCON2024"} and muni["value"].sum() == n3
+    assert muni["region_id"].str.fullmatch(r"PT_\d{4}").all()

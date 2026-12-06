@@ -8,6 +8,8 @@
 - Countries (December 2023) Boundaries UK BGC: the 4 nations England, Wales, Scotland, Northern Ireland
   (CTRY23CD = E92000001, W92000004, S92000003, N92000002), level "nation" (default "Countries" view, QUESTIONS.md Q122).
 - Local Authority District (April 2023) to LAU1 to ITL3 to ITL2 to ITL1 (January 2021) Lookup in the UK.
+- Counties and Unitary Authorities (December 2023) Boundaries UK BGC and the Local Authority District to County
+  (December 2023) Lookup in England: the 21 two-tier counties of the DfE school census (QUESTIONS.md Q85 = A).
 
 All via the ArcGIS REST query endpoint (GeoJSON, EPSG:4326; BGC = generalised 20 m, clipped to the coastline).
 Saves to data/raw/uk/ons_geography/ with a SOURCE.md (SHA-256 of each file). Licence: Open Government
@@ -44,6 +46,14 @@ LAYERS = {
     "CTRY_DEC_2023_UK_BGC.geojson": ("Countries_December_2023_Boundaries_UK_BGC",
                                      "Countries (December 2023) Boundaries UK BGC",
                                      4, "CTRY23CD", True),
+    # Upper-tier local authorities (QUESTIONS.md Q85 = A): the 21 two-tier counties (E10) of the DfE school census
+    # are drawn from this layer (transform_boundaries_uk_counties.py); its unitary authorities are the LADs.
+    "CTYUA_DEC_2023_UK_BGC.geojson": ("Counties_and_Unitary_Authorities_December_2023_Boundaries_UK_BGC",
+                                      "Counties and Unitary Authorities (December 2023) Boundaries UK BGC",
+                                      218, "CTYUA23CD", True),
+    "LAD23_CTY23_EN_LU.json": ("LAD23_CTY23_EN_LU",
+                               "Local Authority District to County (December 2023) Lookup in England",
+                               None, "LAD23CD", False),
     "LAD23_LAU121_ITL321_ITL221_ITL121_UK_LU.json": (
         "LAD23_LAU121_ITL321_ITL221_ITL121_UK_LU",
         "Local Authority District (April 2023) to LAU1 to ITL3 to ITL2 to ITL1 (January 2021) Lookup in the UK",
@@ -69,7 +79,8 @@ SOURCE_MD = """# UK boundaries — ONS Open Geography Portal
 - **Files** (not versioned, ~32 MB; regenerate with `pipeline/download_boundaries_uk.py`):
 {files}
 - **Transform**: `pipeline/transform_boundaries_uk.py` -> `data/boundaries/UKLAD2023.*`, `data/boundaries/UKITL2021.*`,
-  `data/boundaries/UKCTRY2023.*`.
+  `data/boundaries/UKCTRY2023.*`; `pipeline/transform_boundaries_uk_counties.py` -> `data/boundaries/UKCTY2023.*`
+  (the 21 two-tier counties, QUESTIONS.md Q85).
 """
 
 

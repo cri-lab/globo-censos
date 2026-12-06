@@ -138,6 +138,14 @@ export function resolveKeys(input: ResolveInput): (string | null)[] {
     const byId = indexById(props);
     for (const c of p.components) for (const j of byId.get(String(c)) ?? []) if (out[j] === key && !hasData(key, j)) out[j] = null;
   });
+  // The other way round: a derived unit without figures for the key (Portugal's concelhos, dissolved from the civil
+  // parishes, in the modes only the parishes publish) is not drawn over components that have them.
+  props.forEach((p, i) => {
+    const key = out[i];
+    if (key === null || !Array.isArray(p.components) || hasData(key, i)) return;
+    const byId = indexById(props);
+    if (p.components.some((c) => (byId.get(String(c)) ?? []).some((j) => out[j] === key && hasData(key, j)))) out[i] = null;
+  });
   return out;
 }
 

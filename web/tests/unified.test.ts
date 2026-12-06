@@ -76,6 +76,23 @@ test("a derived unit with figures hides the regions it is made of where they hav
   assert.deepEqual(resolveKeys({ ...base, keys: ["zensus"] }), ["zensus", "zensus", "zensus", null]);
 });
 
+test("a derived unit with a boundary version and no figures is not drawn over components that have them", () => {
+  const pt = [
+    { country: "PT", boundary_version: "LAU2024", region_id: "PT_110601" }, // 0: parish, data in "religion" only
+    { country: "PT", boundary_version: "LAU2024", region_id: "PT_110602" }, // 1: same
+    { country: "PT", boundary_version: "PTCON2024", region_id: "PT_1106", components: ["PT_110601", "PT_110602"] }, // 2
+  ];
+  const data: Record<string, number[]> = { religion: [0, 1], permits: [2] };
+  const base = {
+    props: pt,
+    hasData: (k: string, i: number) => data[k].includes(i),
+    hasPayload: (k: string, i: number) => data[k].includes(i),
+    versionOf: () => null,
+  };
+  assert.deepEqual(resolveKeys({ ...base, keys: ["religion"] }), ["religion", "religion", null]);
+  assert.deepEqual(resolveKeys({ ...base, keys: ["permits"] }), [null, null, "permits"]);
+});
+
 test("UK nations choose their main variable apart: Northern Ireland keeps its census where the survey covers GB only", () => {
   const props = [
     { country: "UK", region_id: "E06000001" },

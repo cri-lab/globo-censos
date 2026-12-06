@@ -24,6 +24,9 @@ def test_transform():
     lad = d[d["boundary_version"] == "UKLAD2023"]
     assert lad["region_id"].str.startswith("E").all() and lad["region_id"].nunique() == 132
     assert not lad["region_id"].str.startswith("E10").any()             # two-tier counties are never spread
+    cty = d[d["boundary_version"] == "UKCTY2023"]
+    assert cty["region_id"].str.startswith("E10").all() and cty["region_id"].nunique() == 21
+    assert set(cty["level"]) == {"local_authority"}
     itl = d[d["boundary_version"] == "UKITL2021"]
     assert set(itl["region_id"]) == set(t.REGION_ITL1.values())
     newham = lad[(lad["region_id"] == "E09000025") & (lad["variable"] == "ethnicity_pupils")]

@@ -18,9 +18,11 @@ goes into NOT_PUBLISHED, never estimated). Categories with 0 residents are dropp
 Geography: INE's place codes are hierarchical — NUTS 2 = 2 digits ("11" -> PT11), NUTS 3 = 3 digits ("111" ->
 PT111), municipality = NUTS 3 code + 4-digit municipality code ("1111601"). The NUTS 0, NUTS 2 and NUTS 3 figures are
 INE's own published figures (not sums), matched to the NUTS 2024 catalogue (all 9 NUTS 2 and 26 NUTS 3 checked present);
-the municipalities are checked to add up to their NUTS 3 region and the regions to Portugal. There is no geometry for
-Portugal's 308 municipalities in data/boundaries (Portugal's LAU 2024 units are civil parishes), so the municipal
-figures are not written; every other region of the NUTS 2024 catalogue at those levels gets an explicit 'no data'.
+the municipalities are checked to add up to their NUTS 3 region and the regions to Portugal. The 308 municipalities
+are written on the concelho geometry PTCON2024 (dissolved from the LAU 2024 civil parishes,
+transform_boundaries_portugal_concelhos.py; QUESTIONS.md Q105.1): region_id `PT_<DICO>`, DICO = the last four digits
+of INE's 7-digit code, level `municipality` (every PTCON2024 unit checked present). Every other region of the NUTS
+2024 catalogue at those levels gets an explicit 'no data'.
 """
 from __future__ import annotations
 
@@ -38,6 +40,7 @@ SOURCE_ID = "portugal/ine_foreign_residents"
 RAW = schema.RAW_DIR / "portugal" / "ine_foreign_residents"
 NAME = "portugal_ine_foreign_residents"
 VARCD = "0013219"
+MUNI_VERSION = "PTCON2024"   # concelhos dissolved from the LAU 2024 civil parishes (Q105.1)
 LAYER, VARIABLE = "culture", "residence_permit_citizenship_country"
 SHORT_EN = {"United Kingdom of Great Britain and Northern Ireland (the)": "United Kingdom",
             "Moldova (the Republic of)": "Moldova", "Sao Tome and Principe": "São Tomé and Príncipe"}
@@ -107,7 +110,16 @@ def transform() -> tuple[pd.DataFrame, dict]:
     series = {"NUTS0": {"PT": wide.loc["PT"]}}
     for code in n2 + n3:
         series.setdefault(LEVEL_BY_CODE_LENGTH[len(code)], {})["PT" + code] = wide.loc[code]
+    concelhos = set(pd.read_csv(schema.BOUNDARIES_DIR / f"{MUNI_VERSION}.regions.csv", dtype=str)["region_id"])
+    muni_rows = {f"PT_{c[3:]}": wide.loc[c] for c in munis}
+    if set(muni_rows) != concelhos:
+        raise ValueError(f"municipalities differ from {MUNI_VERSION}: {sorted(set(muni_rows) ^ concelhos)[:5]}")
     rows = []
+    for rid, s in sorted(muni_rows.items()):
+        total = float(s[TOTAL])
+        rows += [dict(region_id=rid, level="municipality", boundary_version=MUNI_VERSION, year=year, layer=LAYER,
+                      variable=VARIABLE, category=label[c], value=float(s[c]), share=float(s[c]) / total,
+                      source_id=SOURCE_ID) for c in leaves if pd.notna(s[c]) and s[c] > 0]
     for level, regions in series.items():
         valid = set(nuts.loc[nuts["level"] == level, "region_id"])
         expected = {r for r in valid if r.startswith("PT")}

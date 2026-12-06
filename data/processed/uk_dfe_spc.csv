@@ -2736,6 +2736,405 @@ W06000021,local_authority,UKLAD2023,2026,culture,ethnicity_pupils,no data,,,uk/d
 W06000022,local_authority,UKLAD2023,2026,culture,ethnicity_pupils,no data,,,uk/dfe_spc
 W06000023,local_authority,UKLAD2023,2026,culture,ethnicity_pupils,no data,,,uk/dfe_spc
 W06000024,local_authority,UKLAD2023,2026,culture,ethnicity_pupils,no data,,,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,481.0,0.004506445810223355,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,675.0,0.00632401439064608,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,36.0,0.00033728076750112426,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,457.0,0.004281591965222605,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,1253.0,0.011739244491080797,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,345.0,0.0032322740218857743,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,236.0,0.002211062809174037,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,1282.0,0.01201094288712337,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,114.0,0.0010680557637535602,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,1114.0,0.010436965972118123,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,1218.0,0.011411332633788037,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,612.0,0.005733773047519113,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,1265.0,0.011851671413581172,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,1089.0,0.010202743216909008,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,3002.0,0.028125468445510417,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,107.0,0.0010024733922950081,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,162.0,0.0015177634537550592,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,44.0,0.0004122320491680408,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,93244.0,0.8735946634687454,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,801.0,0.0079024476869802,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,1658.0,0.016357376111127555,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,781.0,0.00770513313799193,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,513.0,0.005061118181549117,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,7035.0,0.06940539260662384,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,1093.0,0.010783240102208937,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,325.0,0.003206361421059382,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,2103.0,0.020747624826116553,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,180.0,0.0017758309408944268,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,1786.0,0.01762018922465248,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,2240.0,0.0220992294866862,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,701.0,0.006915874942038851,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,1656.0,0.016337644656228726,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,1422.0,0.014029064433065973,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,4401.0,0.043419066504868736,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,142.0,0.0014009332978167145,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,126.0,0.0012430816586260988,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,116.0,0.0011444243841319639,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,74282.0,0.7328459663973323,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,1309.0,0.010382708705135833,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,1332.0,0.010565139797739442,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,190.0,0.0015070394606385088,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,2480.0,0.01967083085465001,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,2416.0,0.019163196510013882,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,1450.0,0.011501090620662305,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,658.0,0.005219115605790204,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,3444.0,0.027317073170731707,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,372.0,0.0029506246281975016,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,2644.0,0.020971643862780092,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,1713.0,0.013587150505651398,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,904.0,0.007170335117985326,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,2373.0,0.018822129684711482,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,2495.0,0.019789807654174103,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,6961.0,0.055213166765814,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,320.0,0.0025381717231806465,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,183.0,0.0014515169541939321,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,64.0,0.0005076343446361293,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,94767.0,0.7516716240333136,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,1062.0,0.009969397142481648,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,1130.0,0.010607738955747893,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,166.0,0.001558305014738186,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,424.0,0.003980248953307174,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,1901.0,0.017845408632634285,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,507.0,0.004759401460676267,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,244.0,0.0022905206240729963,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,2117.0,0.0198730826277153,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,72.0,0.000675891331693671,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,2127.0,0.019966956423783867,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,1031.0,0.009678388374669096,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,580.0,0.005444680171976794,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,665.0,0.006242607438559601,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,2439.0,0.022895818861123105,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,8771.0,0.08233670653173873,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,206.0,0.0019338001990124476,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,143.0,0.0013423952837804856,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,49.0,0.00045998160073597056,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,82892.0,0.7781386703715525,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,1421.0,0.01557089634012711,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,1995.0,0.021860618014464168,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,712.0,0.007801884724961648,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,1265.0,0.0138614946307254,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,2111.0,0.023131711593250056,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,739.0,0.008097742713127328,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,457.0,0.005007670392285777,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,2127.0,0.023307034845496385,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,152.0,0.001665570896340127,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,2852.0,0.03125136971290817,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,2044.0,0.022397545474468553,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,987.0,0.01081525312294543,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,1024.0,0.011220688143765067,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,1867.0,0.020458031996493535,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,9989.0,0.10945649791803638,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,476.0,0.005215866754328293,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,240.0,0.0026298487836949377,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,104.0,0.0011396011396011395,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,60698.0,0.6651106728029805,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,2676.0,0.011993868605286983,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,2785.0,0.01248240809630951,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,1472.0,0.006597524135643662,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,1149.0,0.005149833717292505,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,6330.0,0.02837114658873939,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,1705.0,0.007641833322875302,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,2115.0,0.009479458931308658,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,9043.0,0.04053084970015328,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,992.0,0.004446157569672903,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,5479.0,0.024556952947820395,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,3147.0,0.014104897048145791,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,2168.0,0.009717005656301262,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,3343.0,0.014983371729250518,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,3346.0,0.014996817770287834,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,14160.0,0.06346531369613741,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,430.0,0.001927265882015472,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,464.0,0.0020796543471050676,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,286.0,0.0012818559122242442,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,162024.0,0.7261937843434298,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,3341.0,0.01663066094557329,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,5842.0,0.029080012344818662,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,1660.0,0.008263064103457545,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,2522.0,0.012553884137903572,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,8706.0,0.04333628679801288,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,4534.0,0.02256911605125091,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,1427.0,0.00710324847929754,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,8489.0,0.04225611516521151,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,1298.0,0.00646111879896861,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,7286.0,0.03626788256493474,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,5180.0,0.025784742202355472,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,2374.0,0.011817177217836271,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,4058.0,0.020199707308331757,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,2463.0,0.012260196919768634,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,20513.0,0.10210857467121964,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,373.0,0.0018567005485479904,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,1307.0,0.006505918544107838,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,287.0,0.0014286140949953707,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,119234.0,0.5935169791034077,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,1383.0,0.011843389795673695,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,823.0,0.007047801736687962,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,416.0,0.0035624368438179734,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,534.0,0.004572935756247109,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,1961.0,0.0167931217565554,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,283.0,0.0024234846798088616,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,349.0,0.0029886789867607515,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,2821.0,0.024157774847140632,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,96.0,0.00082210081011184,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,1928.0,0.016510524603079453,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,1478.0,0.012656927055680204,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,1009.0,0.008640622056279652,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,754.0,0.006456916779420076,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,1924.0,0.016476270402658127,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,8630.0,0.07390343740901228,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,337.0,0.0028859163854967717,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,173.0,0.0014814941682223782,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,53.0,0.0004538681555825783,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,91822.0,0.7863222977717642,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,1506.0,0.014745190189455132,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,689.0,0.006745973466490429,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,602.0,0.005894159690605571,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,112.0,0.00109658784941499,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,1558.0,0.015254320262397807,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,328.0,0.003211435844715328,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,431.0,0.0042199050276594706,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,2012.0,0.019699417437704998,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,240.0,0.002349831105889264,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,3159.0,0.03092965193126744,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,1122.0,0.01098546042003231,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,904.0,0.008851030498849562,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,1635.0,0.016008224408870612,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,1824.0,0.017858716404758408,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,6992.0,0.06845841288490723,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,785.0,0.007685905908846135,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,118.0,0.0011553336270622215,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,39.0,0.0003818475547070054,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,78079.0,0.764468595486366,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,2056.0,0.01166816112958696,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,3680.0,0.020884646379805454,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,1355.0,0.007689863001259889,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,624.0,0.0035413096035322293,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,4654.0,0.026412267459677875,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,14560.0,0.08263055741575202,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,537.0,0.0030475693222705245,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,2774.0,0.015742937243907698,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,102.0,0.000578867915961999,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,2907.0,0.016497735604916974,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,2495.0,0.01415956323848223,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,861.0,0.004886326231796874,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,1186.0,0.00673075831696991,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,1471.0,0.008348183376275495,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,6441.0,0.036553806340306236,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,356.0,0.0020203625302203103,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,226.0,0.001282589696151096,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,166.0,0.00094207915734992,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,129755.0,0.7363824160357763,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,597.0,0.00899137009202223,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,904.0,0.013615072970164314,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,294.0,0.004427910899588837,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,180.0,0.0027109658568911245,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,889.0,0.013389159148756722,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,128.0,0.001927797942678133,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,134.0,0.0020181634712411706,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,1166.0,0.01756103438408362,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,85.0,0.0012801783213096977,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,1504.0,0.022651625826468062,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,1098.0,0.01653689172703586,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,674.0,0.010151061041914544,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,769.0,0.011581848577495972,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,947.0,0.01426269259153275,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,3144.0,0.04735153696703164,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,243.0,0.003659803906803018,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,119.0,0.0017922496498335768,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,51.0,0.0007681069927858187,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,53471.0,0.805322529632363,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,1419.0,0.007823483683157181,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,4007.0,0.022092106496413546,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,440.0,0.0024258864133820716,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,1177.0,0.006489246155797042,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,3521.0,0.019412604685268803,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,880.0,0.004851772826764143,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,728.0,0.004013739338504882,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,3744.0,0.020642088026596537,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,367.0,0.002023409803889137,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,3669.0,0.020228584660679137,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,2700.0,0.014886121173026349,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,1440.0,0.007939264625614053,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,1569.0,0.008650490414991979,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,1269.0,0.0069964769513223835,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,8744.0,0.04820897908775644,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,812.0,0.0044768631083323684,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,258.0,0.0014224515787558511,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,88.0,0.00048517728267641433,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,144545.0,0.7969312536870716,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,3656.0,0.014564402465112758,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,4914.0,0.019575895435876393,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,1626.0,0.0064774940941666696,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,1648.0,0.0065651354656744605,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,8035.0,0.03200901909386789,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,1417.0,0.005644901064842664,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,1330.0,0.005298319277516403,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,12717.0,0.05066069643020759,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,867.0,0.0034538667771479106,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,8546.0,0.034044689132071565,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,3999.0,0.015930811120893305,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,2420.0,0.009640550865856913,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,2740.0,0.01091533445142477,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,3347.0,0.013333439565298798,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,16666.0,0.06639232261585591,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,2094.0,0.00834186508805966,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,549.0,0.0021870505889898537,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,252.0,0.0010038920736346868,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,174200.0,0.6939603143935018,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,2184.0,0.02158956109134045,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,2790.0,0.027580071174377226,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,534.0,0.00527876631079478,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,958.0,0.009470146302886517,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,2316.0,0.022894424673784105,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,2324.0,0.022973507315144324,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,642.0,0.0063463819691577696,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,3237.0,0.031998813760379594,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,329.0,0.0032522736259391065,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,3025.0,0.02990312376433373,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,2539.0,0.025098853301700277,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,1153.0,0.011397785686041913,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,1556.0,0.015381573744563068,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,3174.0,0.031376037959667855,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,8547.0,0.08448991696322657,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,147.0,0.0014531435349940689,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,237.0,0.00234282325029656,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,111.0,0.0010972716488730724,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,65357.0,0.646075523922499,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,2641.0,0.016257810335805964,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,4980.0,0.030656529902428516,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,1021.0,0.0062852042229677735,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,1798.0,0.011068361599310536,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,5156.0,0.031739973529502294,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,3911.0,0.024075841053895163,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,657.0,0.004044445812428822,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,3946.0,0.024291298593370064,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,538.0,0.003311890178214165,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,5495.0,0.03382683369755917,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,4526.0,0.027861737818954107,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,1768.0,0.010883683708332051,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,2032.0,0.012508849148942718,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,2575.0,0.0158515189756533,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,14280.0,0.08790667610575888,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,885.0,0.005447997783865308,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,679.0,0.004179876265813044,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,307.0,0.00188987041767983,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,105250.0,0.6479116008495183,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,1296.0,0.011025470879485478,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,2603.0,0.022144522144522144,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,766.0,0.00651659775747367,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,354.0,0.0030115869531927926,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,3036.0,0.02582818641212802,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,1751.0,0.014896295918193728,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,610.0,0.00518945774420227,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,2560.0,0.02177870791009477,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,258.0,0.0021948854065642386,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,3027.0,0.02575162064213159,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,2273.0,0.01933711057798649,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,1315.0,0.011187109727255713,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,1182.0,0.01005563779286407,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,1859.0,0.015815085158150853,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,7724.0,0.06571044527248907,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,466.0,0.003964405424259439,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,252.0,0.002143841559899954,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,87.0,0.000740135776632127,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,86127.0,0.7327088969424735,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,1172.0,0.011973233896919854,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,373.0,0.003810594064463401,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,207.0,0.0021147264647290187,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,321.0,0.0032793584308116667,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,1113.0,0.011370485774122694,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,141.0,0.001440465852786433,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,65.0,0.0006640445420646677,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,996.0,0.010175205598406293,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,34.0,0.0003473463758492108,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,972.0,0.009930019921336262,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,1052.0,0.010747305511569698,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,433.0,0.004423558257138479,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,472.0,0.00482198498237728,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,1521.0,0.015538642284313224,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,3671.0,0.03750319252183685,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,116.0,0.001185064105838484,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,170.0,0.001736731879246054,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,19.0,0.00019410532768044135,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,85037.0,0.86874393420851,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,611.0,0.006514414875469123,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,1716.0,0.01829580348004094,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,451.0,0.004808512453087684,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,530.0,0.005650801774138519,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,3195.0,0.034064738996929377,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,622.0,0.006631695667007847,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,364.0,0.0038809280109177754,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,2444.0,0.026057659501876492,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,253.0,0.0026974582053906518,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,1881.0,0.0200550153531218,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,1333.0,0.01421229955646537,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,695.0,0.007410013647219379,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,1469.0,0.015662316615489592,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,1874.0,0.019980382122142613,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,5546.0,0.059130842715796654,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,299.0,0.0031879051518253158,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,181.0,0.0019298021153190037,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,68.0,0.0007250085295121119,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,70260.0,0.7491044012282497,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,959.0,0.007582766009599039,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,1564.0,0.012366471364976952,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,184.0,0.0014548789841149355,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,529.0,0.004182777079330439,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,1931.0,0.015268322382206198,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,3294.0,0.026045496596057593,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,388.0,0.003067896988242364,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,1804.0,0.014264139605126867,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,246.0,0.0019451099461536637,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,1856.0,0.014675301057159348,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,1659.0,0.013117631710036293,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,588.0,0.004649287188367293,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,2238.0,0.017695756339397965,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,1027.0,0.008120438677641515,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,4966.0,0.03926591866910201,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,206.0,0.0016288319061286778,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,156.0,0.0012334843560974453,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,68.0,0.0005376726680424762,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,102808.0,0.812897818472219,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,545.0,0.006687937170204933,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,752.0,0.009228126150447907,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,303.0,0.003718247637746963,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,210.0,0.0025770033132899743,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,1310.0,0.01607559209718984,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,1839.0,0.022567186157810774,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,165.0,0.0020247883175849796,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,1226.0,0.01504479077187385,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,120.0,0.0014725733218799854,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,1421.0,0.017437722419928827,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,1077.0,0.013216345563872868,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,366.0,0.004491348631733955,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,1268.0,0.015560191434531844,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,1694.0,0.02078782672720579,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,4434.0,0.054411584243465455,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,425.0,0.005215363848324948,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,109.0,0.0013375874340409866,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,59.0,0.0007240152165909928,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,64167.0,0.7874217695422752,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Any other ethnic group,1139.0,0.01250768690151981,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Any other Asian background,2299.0,0.025245980848633928,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Bangladeshi,153.0,0.0016801370464728104,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Chinese,838.0,0.009202319248001406,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Indian,6106.0,0.06705174382851621,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Asian - Pakistani,852.0,0.00935605727839761,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Any other Black background,534.0,0.005864007730826671,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black African,2146.0,0.02356584380216112,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Black - Black Caribbean,195.0,0.002141351137661425,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - Any other Mixed background,2291.0,0.025158130545550383,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Asian,1528.0,0.016779407888957217,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black African,582.0,0.006391109549327945,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Mixed - White and Black Caribbean,1272.0,0.013968198190283757,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,Unclassified,1732.0,0.01901959061758763,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Any other White background,6577.0,0.07222393042255995,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Gypsy/Roma,175.0,0.0019217253799525607,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Irish,201.0,0.0022072388649740844,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - Traveller of Irish heritage,108.0,0.001185979091627866,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,culture,ethnicity_pupils,White - White British,62336.0,0.6845295616269876,uk/dfe_spc
 TLF,ITL1,UKITL2021,2026,culture,ethnicity_pupils,Any other ethnic group,10416.0,0.014377327550747162,uk/dfe_spc
 TLF,ITL1,UKITL2021,2026,culture,ethnicity_pupils,Asian - Any other Asian background,13991.0,0.019311942181499956,uk/dfe_spc
 TLF,ITL1,UKITL2021,2026,culture,ethnicity_pupils,Asian - Bangladeshi,4819.0,0.006651722491076284,uk/dfe_spc
@@ -3557,6 +3956,69 @@ W06000021,local_authority,UKLAD2023,2026,language,first_language_pupils,no data,
 W06000022,local_authority,UKLAD2023,2026,language,first_language_pupils,no data,,,uk/dfe_spc
 W06000023,local_authority,UKLAD2023,2026,language,first_language_pupils,no data,,,uk/dfe_spc
 W06000024,local_authority,UKLAD2023,2026,language,first_language_pupils,no data,,,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,101244.0,0.9485459451356618,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,5225.0,0.04895255583870484,uk/dfe_spc
+E10000007,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,267.0,0.0025014990256333382,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,89680.0,0.8847584376634011,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,10382.0,0.10242598237981078,uk/dfe_spc
+E10000018,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,1299.0,0.012815579956788115,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,109362.0,0.8674360499702558,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,15711.0,0.1246162998215348,uk/dfe_spc
+E10000024,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,1002.0,0.0079476502082094,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,92556.0,0.8688583068922141,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,13430.0,0.12607250812008336,uk/dfe_spc
+E10000019,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,540.0,0.005069184987702533,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,74948.0,0.8212579443348674,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,15657.0,0.17156476002629847,uk/dfe_spc
+E10000003,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,655.0,0.0071772956388341,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,197119.0,0.8834900544116461,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,25352.0,0.11362801079268894,uk/dfe_spc
+E10000012,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,643.0,0.002881934795664996,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,162324.0,0.8080082033311099,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,37879.0,0.18855217179208936,uk/dfe_spc
+E10000015,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,691.0,0.0034396248768007007,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,99854.0,0.8551047322177882,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,16262.0,0.13926045181290356,uk/dfe_spc
+E10000020,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,658.0,0.005634815969308237,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,89602.0,0.8772898614578744,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,12226.0,0.1197043129191756,uk/dfe_spc
+E10000029,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,307.0,0.0030058256229500173,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,149759.0,0.8499086296720884,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,26250.0,0.14897336072551445,uk/dfe_spc
+E10000017,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,197.0,0.0011180096023971943,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,60714.0,0.9144087835293764,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,5593.0,0.08423573354217812,uk/dfe_spc
+E10000011,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,90.0,0.0013554829284455623,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,161802.0,0.892075621495559,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,19436.0,0.10715801893294077,uk/dfe_spc
+E10000014,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,139.0,0.0007663595715002453,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,214125.0,0.8530094851866163,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,36079.0,0.1437278655740709,uk/dfe_spc
+E10000016,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,819.0,0.0032626492393127322,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,82304.0,0.8136022143139581,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,18272.0,0.18062475286674576,uk/dfe_spc
+E10000025,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,584.0,0.005773032819296165,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,136685.0,0.8414232509464742,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,25253.0,0.1554556926959894,uk/dfe_spc
+E10000030,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,507.0,0.003121056357536397,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,100721.0,0.8568645466455685,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,16178.0,0.1376312252224661,uk/dfe_spc
+E10000032,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,647.0,0.005504228131965358,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,91796.0,0.9377943505133575,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,5887.0,0.06014200337130306,uk/dfe_spc
+E10000008,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,202.0,0.002063646115339429,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,82795.0,0.8827511941316957,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,10566.0,0.11265353121801433,uk/dfe_spc
+E10000013,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,431.0,0.004595274650290003,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,114798.0,0.9077021609697085,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,11460.0,0.09061365846715848,uk/dfe_spc
+E10000028,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,213.0,0.0016841805631330504,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,72576.0,0.8906123450730151,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,8687.0,0.10660203705976193,uk/dfe_spc
+E10000034,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,227.0,0.002785617867222972,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be English,76347.0,0.8383883861899324,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,language,first_language_pupils,Known or believed to be other than English,14244.0,0.156417464640253,uk/dfe_spc
+E10000031,local_authority,UKCTY2023,2026,language,first_language_pupils,Language unclassified,473.0,0.005194149169814636,uk/dfe_spc
 TLF,ITL1,UKITL2021,2026,language,first_language_pupils,Known or believed to be English,582558.0,0.8041116727446396,uk/dfe_spc
 TLF,ITL1,UKITL2021,2026,language,first_language_pupils,Known or believed to be other than English,138061.0,0.19056722532485637,uk/dfe_spc
 TLF,ITL1,UKITL2021,2026,language,first_language_pupils,Language unclassified,3855.0,0.005321101930504063,uk/dfe_spc

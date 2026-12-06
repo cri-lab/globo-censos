@@ -15,8 +15,9 @@ which the categories add up to exactly (checked). Base = pupils, never the popul
 Geography, each figure where DfE publishes it, nothing spread or summed:
   - local authorities whose `new_la_code` is a UKLAD2023 area (unitary authorities, metropolitan districts, London
     boroughs, City of London, Isles of Scilly) -> UKLAD2023 / local_authority;
-  - the 21 two-tier counties (E10...) are not UKLAD2023 areas (their districts are): their districts stay
-    'no data' (QUESTIONS.md Q85 asks whether to add an upper-tier geometry);
+  - the 21 two-tier counties (E10...) -> UKCTY2023 / local_authority (official ONS county geometry,
+    transform_boundaries_uk_counties.py, QUESTIONS.md Q85 = A); their districts stay 'no data' in UKLAD2023 and the
+    web draws the county in their place (derived unit over its districts);
   - the 9 English regions (E12000001-9) -> UKITL2021 / ITL1 TLC..TLK, checked by name and by the sum of their
     local authorities (exact).
   - England (the "National" rows, country_code E92000001, as published) -> UKCTRY2023 / nation (QUESTIONS.md Q122).
@@ -40,6 +41,7 @@ YEAR = 2026
 RAW = schema.RAW_DIR / "uk" / "dfe_spc" / f"spc_pupils_ethnicity_and_language_{YEAR}.csv"
 OUT = schema.PROCESSED_DIR / "uk_dfe_spc.csv"
 LAD = ("UKLAD2023", "local_authority")
+CTY = ("UKCTY2023", "local_authority")
 ITL = ("UKITL2021", "ITL1")
 NATION = (uk_nation.VERSION, uk_nation.LEVEL)
 REGION_ITL1 = {f"E1200000{i}": f"TL{c}" for i, c in zip(range(1, 10), "CDEFGHIJK")}
@@ -100,17 +102,19 @@ def transform() -> pd.DataFrame:
     check_regions(d)
     lad_known = set(pd.read_csv(schema.BOUNDARIES_DIR / f"{LAD[0]}.regions.csv", dtype=str)["region_id"])
     itl_known = set(pd.read_csv(schema.BOUNDARIES_DIR / f"{ITL[0]}.regions.csv", dtype=str)["region_id"])
+    cty_known = set(pd.read_csv(schema.BOUNDARIES_DIR / f"{CTY[0]}.regions.csv", dtype=str)["region_id"])
     rows = []
     for variable, (layer, _, _) in VARIABLES.items():
         for (boundary, level), geo_level, code_col, known, recode in (
                 (LAD, "Local authority", "new_la_code", lad_known, lambda c: c),
+                (CTY, "Local authority", "new_la_code", cty_known, lambda c: c),
                 (ITL, "Regional", "region_code", itl_known, REGION_ITL1.get),
                 (NATION, "National", "country_code", set(uk_nation.NATIONS), lambda c: c)):
             t = table(d, variable, geo_level, code_col)
             t["region_id"] = t["code"].map(recode)
             counties = t[~t["region_id"].isin(known)]["code"].unique()
-            if geo_level == "Local authority" and not all(c.startswith("E10") for c in counties):
-                raise ValueError(f"unexpected local authorities outside {boundary}: {sorted(counties)}")
+            if boundary == LAD[0] and set(counties) != cty_known:
+                raise ValueError(f"local authorities outside {boundary} are not the {CTY[0]} counties: {sorted(counties)}")
             t = t[t["region_id"].isin(known)]
             rows.append(pd.DataFrame(dict(region_id=t["region_id"], level=level, boundary_version=boundary,
                                           year=YEAR, layer=layer, variable=variable, category=t["category"],

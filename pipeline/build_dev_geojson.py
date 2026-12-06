@@ -95,7 +95,9 @@ AREAS: dict[str, dict] = {
     "uk": {
         "files": lambda p: p.name.startswith("uk_"),
         "levels": {
-            "local_authority": [("UKLAD2023.geojson", None)],
+            # + the 21 English two-tier counties (derived units over their districts, drawn only where they have
+            # figures: DfE school census, QUESTIONS.md Q85)
+            "local_authority": [("UKLAD2023.geojson", None), ("UKCTY2023.geojson", None)],
             "ITL1": [("UKITL2021.geojson", None)],
             # England, Wales, Scotland, Northern Ireland, each with its own source (QUESTIONS.md Q122, uk_nation.py)
             "nation": [("UKCTRY2023.geojson", None)],
@@ -130,6 +132,10 @@ AREAS: dict[str, dict] = {
                 # Georgia self-governed cities and municipalities of the 2024 census (OCHA COD-AB admin 2, 2017 mergers
                 # dissolved), drawn over the Georgia regions of the ADM1 level.
                 ("GEMUN2019.geojson", "GEMUN2019"),
+                # Portugal's concelhos (308 municipalities), dissolved from the LAU 2024 civil parishes (Q105.1): drawn
+                # instead of their parishes only in the modes INE publishes by municipality (web/src/unified.ts,
+                # `components`).
+                ("PTCON2024.geojson", "PTCON2024"),
             ],
             # First-level regions of European countries outside NUTS (Belarus and Ukraine oblasts, Moldova raioane:
             # geoBoundaries; Georgia regions and Armenia marzes: official geometry via OCHA COD-AB; Greenland municipalities:
@@ -481,7 +487,8 @@ def load_population(folder: Path = POPULATION_DIR) -> dict[tuple[str, str], list
 # the register of foreigners groups, Q65 = B): boundary version -> (geometry file, version of its `components`).
 # Their population is the sum of the official populations of exactly those components (user correction
 # 2026-11-30: Kassel and the Saarland showed shares among foreigners because they had no population).
-DERIVED_POPULATION = {"DEAZR2025": ("DEAZR2025.geojson", "NUTS2024")}
+DERIVED_POPULATION = {"DEAZR2025": ("DEAZR2025.geojson", "NUTS2024"),
+                      "UKCTY2023": ("UKCTY2023.geojson", "UKLAD2023")}   # English two-tier counties (Q85)
 SUMMED = "sum"  # 4th element: the web says the total is the sum of the component regions
 
 
