@@ -1,478 +1,889 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
 TLC,ITL1,UKITL2021,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+TLC,ITL1,UKITL2021,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 TLD,ITL1,UKITL2021,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+TLD,ITL1,UKITL2021,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 TLE,ITL1,UKITL2021,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+TLE,ITL1,UKITL2021,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 TLF,ITL1,UKITL2021,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+TLF,ITL1,UKITL2021,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 TLG,ITL1,UKITL2021,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+TLG,ITL1,UKITL2021,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 TLH,ITL1,UKITL2021,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+TLH,ITL1,UKITL2021,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 TLI,ITL1,UKITL2021,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+TLI,ITL1,UKITL2021,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 TLJ,ITL1,UKITL2021,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+TLJ,ITL1,UKITL2021,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 TLK,ITL1,UKITL2021,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+TLK,ITL1,UKITL2021,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 TLL,ITL1,UKITL2021,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+TLL,ITL1,UKITL2021,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 TLM,ITL1,UKITL2021,2025,culture,ethnicity_pupils,Minority ethnic,92496.0,0.1329112559866537,uk/sg_pupil_census
 TLM,ITL1,UKITL2021,2025,culture,ethnicity_pupils,Not known/not disclosed,18250.0,0.026224165604528088,uk/sg_pupil_census
+TLM,ITL1,UKITL2021,2025,language,first_language_pupils,Other pupils (total minus the above),618463.0,0.8886945825903153,uk/sg_pupil_census
+TLM,ITL1,UKITL2021,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",77460.0,0.11130541740968469,uk/sg_pupil_census
 TLM,ITL1,UKITL2021,2025,culture,ethnicity_pupils,White - British,539032.0,0.7745569552953416,uk/sg_pupil_census
 TLM,ITL1,UKITL2021,2025,culture,ethnicity_pupils,White - Other,46145.0,0.06630762311347664,uk/sg_pupil_census
 TLN,ITL1,UKITL2021,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+TLN,ITL1,UKITL2021,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000001,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000001,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000002,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000002,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000003,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000003,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000004,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000004,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000005,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000005,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000006,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000006,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000007,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000007,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000008,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000008,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000009,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000009,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000010,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000010,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000011,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000011,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000012,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000012,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000013,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000013,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000014,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000014,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000015,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000015,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000016,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000016,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000017,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000017,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000018,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000018,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000019,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000019,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000020,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000020,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000021,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000021,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000022,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000022,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000023,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000023,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000024,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000024,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000025,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000025,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000026,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000026,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000027,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000027,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000030,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000030,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000031,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000031,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000032,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000032,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000033,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000033,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000034,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000034,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000035,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000035,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000036,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000036,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000037,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000037,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000038,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000038,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000039,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000039,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000040,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000040,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000041,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000041,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000042,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000042,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000043,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000043,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000044,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000044,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000045,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000045,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000046,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000046,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000047,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000047,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000049,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000049,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000050,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000050,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000051,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000051,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000052,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000052,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000053,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000053,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000054,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000054,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000055,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000055,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000056,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000056,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000057,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000057,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000058,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000058,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000059,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000059,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000060,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000060,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000061,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000061,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000062,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000062,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000063,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000063,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000064,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000064,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000065,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000065,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E06000066,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E06000066,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000008,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000008,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000009,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000009,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000010,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000010,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000011,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000011,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000012,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000012,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000032,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000032,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000033,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000033,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000034,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000034,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000035,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000035,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000036,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000036,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000037,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000037,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000038,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000038,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000039,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000039,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000040,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000040,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000041,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000041,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000042,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000042,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000043,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000043,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000044,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000044,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000045,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000045,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000046,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000046,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000047,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000047,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000061,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000061,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000062,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000062,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000063,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000063,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000064,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000064,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000065,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000065,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000066,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000066,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000067,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000067,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000068,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000068,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000069,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000069,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000070,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000070,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000071,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000071,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000072,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000072,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000073,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000073,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000074,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000074,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000075,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000075,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000076,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000076,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000077,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000077,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000078,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000078,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000079,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000079,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000080,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000080,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000081,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000081,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000082,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000082,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000083,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000083,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000084,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000084,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000085,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000085,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000086,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000086,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000087,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000087,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000088,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000088,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000089,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000089,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000090,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000090,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000091,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000091,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000092,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000092,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000093,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000093,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000094,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000094,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000095,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000095,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000096,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000096,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000098,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000098,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000099,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000099,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000102,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000102,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000103,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000103,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000105,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000105,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000106,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000106,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000107,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000107,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000108,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000108,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000109,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000109,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000110,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000110,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000111,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000111,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000112,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000112,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000113,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000113,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000114,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000114,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000115,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000115,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000116,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000116,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000117,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000117,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000118,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000118,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000119,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000119,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000120,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000120,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000121,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000121,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000122,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000122,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000123,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000123,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000124,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000124,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000125,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000125,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000126,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000126,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000127,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000127,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000128,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000128,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000129,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000129,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000130,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000130,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000131,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000131,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000132,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000132,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000133,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000133,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000134,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000134,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000135,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000135,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000136,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000136,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000137,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000137,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000138,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000138,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000139,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000139,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000140,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000140,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000141,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000141,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000142,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000142,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000143,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000143,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000144,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000144,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000145,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000145,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000146,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000146,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000147,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000147,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000148,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000148,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000149,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000149,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000170,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000170,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000171,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000171,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000172,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000172,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000173,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000173,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000174,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000174,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000175,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000175,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000176,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000176,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000177,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000177,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000178,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000178,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000179,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000179,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000180,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000180,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000181,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000181,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000192,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000192,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000193,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000193,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000194,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000194,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000195,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000195,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000196,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000196,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000197,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000197,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000198,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000198,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000199,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000199,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000200,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000200,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000202,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000202,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000203,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000203,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000207,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000207,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000208,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000208,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000209,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000209,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000210,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000210,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000211,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000211,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000212,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000212,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000213,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000213,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000214,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000214,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000215,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000215,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000216,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000216,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000217,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000217,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000218,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000218,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000219,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000219,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000220,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000220,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000221,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000221,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000222,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000222,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000223,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000223,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000224,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000224,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000225,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000225,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000226,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000226,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000227,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000227,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000228,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000228,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000229,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000229,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000234,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000234,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000235,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000235,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000236,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000236,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000237,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000237,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000238,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000238,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000239,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000239,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000240,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000240,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000241,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000241,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000242,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000242,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000243,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000243,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000244,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000244,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E07000245,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E07000245,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000001,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000001,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000002,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000002,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000003,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000003,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000004,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000004,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000005,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000005,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000006,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000006,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000007,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000007,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000008,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000008,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000009,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000009,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000010,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000010,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000011,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000011,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000012,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000012,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000013,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000013,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000014,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000014,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000015,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000015,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000016,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000016,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000017,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000017,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000018,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000018,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000019,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000019,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000021,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000021,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000022,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000022,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000023,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000023,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000024,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000024,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000025,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000025,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000026,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000026,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000027,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000027,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000028,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000028,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000029,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000029,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000030,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000030,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000031,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000031,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000032,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000032,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000033,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000033,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000034,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000034,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000035,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000035,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000036,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000036,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E08000037,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E08000037,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000001,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000001,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000002,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000002,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000003,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000003,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000004,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000004,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000005,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000005,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000006,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000006,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000007,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000007,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000008,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000008,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000009,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000009,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000010,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000010,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000011,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000011,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000012,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000012,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000013,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000013,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000014,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000014,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000015,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000015,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000016,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000016,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000017,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000017,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000018,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000018,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000019,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000019,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000020,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000020,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000021,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000021,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000022,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000022,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000023,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000023,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000024,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000024,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000025,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000025,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000026,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000026,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000027,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000027,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000028,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000028,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000029,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000029,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000030,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000030,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000031,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000031,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000032,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000032,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E09000033,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E09000033,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 N09000001,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+N09000001,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 N09000002,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+N09000002,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 N09000003,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+N09000003,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 N09000004,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+N09000004,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 N09000005,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+N09000005,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 N09000006,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+N09000006,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 N09000007,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+N09000007,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 N09000008,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+N09000008,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 N09000009,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+N09000009,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 N09000010,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+N09000010,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 N09000011,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+N09000011,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 S12000005,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,186.0,0.029421069281872825,uk/sg_pupil_census
 S12000005,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not published (suppressed),639.0,0.10107560898449858,uk/sg_pupil_census
+S12000005,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),6020.0,0.9522303068649162,uk/sg_pupil_census
+S12000005,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",302.0,0.047769693135083835,uk/sg_pupil_census
 S12000005,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,5497.0,0.8695033217336287,uk/sg_pupil_census
 S12000006,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,806.0,0.045886706518645036,uk/sg_pupil_census
 S12000006,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,459.0,0.02613151152860803,uk/sg_pupil_census
 S12000006,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not published (suppressed),885.0,0.05038428693424424,uk/sg_pupil_census
+S12000006,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),16804.0,0.9566752063763165,uk/sg_pupil_census
+S12000006,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",761.0,0.04332479362368346,uk/sg_pupil_census
 S12000006,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,15415.0,0.8775974950185027,uk/sg_pupil_census
 S12000008,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,817.0,0.051800659396398684,uk/sg_pupil_census
 S12000008,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,119.0,0.007545016484909967,uk/sg_pupil_census
+S12000008,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),15332.0,0.972102460055795,uk/sg_pupil_census
+S12000008,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",440.0,0.02789753994420492,uk/sg_pupil_census
 S12000008,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,14429.0,0.9148490996703018,uk/sg_pupil_census
 S12000008,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,407.0,0.025805224448389553,uk/sg_pupil_census
 S12000010,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,956.0,0.06273377518209856,uk/sg_pupil_census
 S12000010,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,161.0,0.010564997703261369,uk/sg_pupil_census
+S12000010,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),14415.0,0.9459282105125009,uk/sg_pupil_census
+S12000010,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",824.0,0.05407178948749918,uk/sg_pupil_census
 S12000010,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,13152.0,0.863048756480084,uk/sg_pupil_census
 S12000010,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,970.0,0.06365247063455608,uk/sg_pupil_census
 S12000011,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,4914.0,0.2757421020144773,uk/sg_pupil_census
 S12000011,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,324.0,0.01818079793502048,uk/sg_pupil_census
+S12000011,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),15943.0,0.8946187082655295,uk/sg_pupil_census
+S12000011,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",1878.0,0.10538129173447057,uk/sg_pupil_census
 S12000011,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,12005.0,0.6736434543516077,uk/sg_pupil_census
 S12000011,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,578.0,0.032433645698894564,uk/sg_pupil_census
 S12000013,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,124.0,0.040246673158065564,uk/sg_pupil_census
 S12000013,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,57.0,0.018500486854917234,uk/sg_pupil_census
+S12000013,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),2983.0,0.9681921454073353,uk/sg_pupil_census
+S12000013,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",98.0,0.03180785459266472,uk/sg_pupil_census
 S12000013,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,2836.0,0.9204803635183382,uk/sg_pupil_census
 S12000013,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,64.0,0.020772476468679,uk/sg_pupil_census
 S12000014,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,1987.0,0.09415722883002417,uk/sg_pupil_census
 S12000014,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,131.0,0.006207648201677487,uk/sg_pupil_census
+S12000014,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),19505.0,0.9242761692650334,uk/sg_pupil_census
+S12000014,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",1598.0,0.0757238307349666,uk/sg_pupil_census
 S12000014,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,17526.0,0.830498033454959,uk/sg_pupil_census
 S12000014,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,1459.0,0.06913708951333934,uk/sg_pupil_census
 S12000017,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,1830.0,0.062376440111800394,uk/sg_pupil_census
 S12000017,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,498.0,0.01697457222714568,uk/sg_pupil_census
+S12000017,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),27102.0,0.9237848524098439,uk/sg_pupil_census
+S12000017,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",2236.0,0.07621514759015612,uk/sg_pupil_census
 S12000017,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,24755.0,0.8437862158292999,uk/sg_pupil_census
 S12000017,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,2255.0,0.07686277183175404,uk/sg_pupil_census
 S12000018,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,749.0,0.07892518440463646,uk/sg_pupil_census
 S12000018,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,271.0,0.028556375131717597,uk/sg_pupil_census
 S12000018,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not published (suppressed),202.0,0.021285563751317176,uk/sg_pupil_census
+S12000018,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),9122.0,0.961222339304531,uk/sg_pupil_census
+S12000018,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",368.0,0.03877766069546892,uk/sg_pupil_census
 S12000018,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,8268.0,0.8712328767123287,uk/sg_pupil_census
 S12000019,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,1370.0,0.0949213607704566,uk/sg_pupil_census
 S12000019,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,312.0,0.021617127416337558,uk/sg_pupil_census
 S12000019,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not published (suppressed),991.0,0.06866209381279013,uk/sg_pupil_census
+S12000019,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),13311.0,0.9222614840989399,uk/sg_pupil_census
+S12000019,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",1122.0,0.07773851590106007,uk/sg_pupil_census
 S12000019,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,11760.0,0.8147994180004157,uk/sg_pupil_census
 S12000020,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,604.0,0.05064989517819706,uk/sg_pupil_census
 S12000020,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,93.0,0.00779874213836478,uk/sg_pupil_census
+S12000020,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),11134.0,0.9336687631027254,uk/sg_pupil_census
+S12000020,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",791.0,0.06633123689727463,uk/sg_pupil_census
 S12000020,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,10598.0,0.8887211740041929,uk/sg_pupil_census
 S12000020,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,630.0,0.052830188679245285,uk/sg_pupil_census
 S12000021,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,772.0,0.045949645854413426,uk/sg_pupil_census
 S12000021,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,450.0,0.02678411999285757,uk/sg_pupil_census
+S12000021,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),16348.0,0.97303731920719,uk/sg_pupil_census
+S12000021,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",453.0,0.026962680792809952,uk/sg_pupil_census
 S12000021,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,15060.0,0.8963752157609666,uk/sg_pupil_census
 S12000021,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,519.0,0.030891018391762396,uk/sg_pupil_census
 S12000023,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,98.0,0.036458333333333336,uk/sg_pupil_census
 S12000023,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,39.0,0.014508928571428572,uk/sg_pupil_census
+S12000023,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),2668.0,0.9925595238095238,uk/sg_pupil_census
+S12000023,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",20.0,0.00744047619047619,uk/sg_pupil_census
 S12000023,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,2456.0,0.9136904761904762,uk/sg_pupil_census
 S12000023,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,95.0,0.035342261904761904,uk/sg_pupil_census
 S12000026,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,653.0,0.04790199530516432,uk/sg_pupil_census
 S12000026,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,64.0,0.004694835680751174,uk/sg_pupil_census
+S12000026,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),12889.0,0.9454958920187794,uk/sg_pupil_census
+S12000026,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",743.0,0.054504107981220656,uk/sg_pupil_census
 S12000026,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,12022.0,0.8818955399061033,uk/sg_pupil_census
 S12000026,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,893.0,0.06550762910798122,uk/sg_pupil_census
 S12000027,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,101.0,0.03254914598775379,uk/sg_pupil_census
 S12000027,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,27.0,0.008701256848211408,uk/sg_pupil_census
+S12000027,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),3023.0,0.9742184982275217,uk/sg_pupil_census
+S12000027,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",80.0,0.025781501772478246,uk/sg_pupil_census
 S12000027,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,2856.0,0.9203996132774734,uk/sg_pupil_census
 S12000027,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,119.0,0.03834998388656139,uk/sg_pupil_census
 S12000028,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,699.0,0.05085115670013095,uk/sg_pupil_census
 S12000028,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,376.0,0.027353411901644115,uk/sg_pupil_census
 S12000028,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not published (suppressed),424.0,0.03084533682525826,uk/sg_pupil_census
+S12000028,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),13308.0,0.9681361850720209,uk/sg_pupil_census
+S12000028,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",438.0,0.031863814927979045,uk/sg_pupil_census
 S12000028,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,12247.0,0.8909500945729667,uk/sg_pupil_census
 S12000029,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,4367.0,0.09530356597267688,uk/sg_pupil_census
 S12000029,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,1279.0,0.027912356509973375,uk/sg_pupil_census
+S12000029,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),43736.0,0.9544760158875649,uk/sg_pupil_census
+S12000029,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",2086.0,0.04552398411243507,uk/sg_pupil_census
 S12000029,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,38512.0,0.8404696434027323,uk/sg_pupil_census
 S12000029,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,1664.0,0.03631443411461743,uk/sg_pupil_census
 S12000030,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,148.0,0.011907635368895325,uk/sg_pupil_census
 S12000030,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not published (suppressed),1767.0,0.14216751146512188,uk/sg_pupil_census
+S12000030,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),11635.0,0.9361171453857913,uk/sg_pupil_census
+S12000030,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",794.0,0.0638828546142087,uk/sg_pupil_census
 S12000030,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,10514.0,0.8459248531659828,uk/sg_pupil_census
 S12000033,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,6831.0,0.26095427283493144,uk/sg_pupil_census
 S12000033,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,403.0,0.015395194254498224,uk/sg_pupil_census
+S12000033,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),20215.0,0.7722428085724109,uk/sg_pupil_census
+S12000033,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",5962.0,0.2277571914275891,uk/sg_pupil_census
 S12000033,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,15275.0,0.5835275241624327,uk/sg_pupil_census
 S12000033,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,3668.0,0.14012300874813768,uk/sg_pupil_census
 S12000034,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,1912.0,0.05350197274533397,uk/sg_pupil_census
 S12000034,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,306.0,0.00856255421551893,uk/sg_pupil_census
+S12000034,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),33606.0,0.9403699247278731,uk/sg_pupil_census
+S12000034,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",2131.0,0.05963007527212693,uk/sg_pupil_census
 S12000034,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,31010.0,0.8677281249125556,uk/sg_pupil_census
 S12000034,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,2509.0,0.07020734812659149,uk/sg_pupil_census
 S12000035,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,496.0,0.051404290600062186,uk/sg_pupil_census
 S12000035,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,140.0,0.014509275572598197,uk/sg_pupil_census
 S12000035,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not published (suppressed),591.0,0.061249870452896676,uk/sg_pupil_census
+S12000035,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),9208.0,0.9542957819463157,uk/sg_pupil_census
+S12000035,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",441.0,0.04570421805368432,uk/sg_pupil_census
 S12000035,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,8422.0,0.8728365633744429,uk/sg_pupil_census
 S12000036,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,14548.0,0.2698171297154939,uk/sg_pupil_census
 S12000036,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,734.0,0.013613264586965391,uk/sg_pupil_census
+S12000036,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),40801.0,0.756723172224489,uk/sg_pupil_census
+S12000036,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",13117.0,0.24327682777551096,uk/sg_pupil_census
 S12000036,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,31531.0,0.5847954300975555,uk/sg_pupil_census
 S12000036,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,7105.0,0.13177417559998517,uk/sg_pupil_census
 S12000038,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,2915.0,0.12055916290996319,uk/sg_pupil_census
 S12000038,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,747.0,0.030894577939534307,uk/sg_pupil_census
+S12000038,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),22416.0,0.927085487406427,uk/sg_pupil_census
+S12000038,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",1763.0,0.07291451259357294,uk/sg_pupil_census
 S12000038,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,19340.0,0.7998676537491212,uk/sg_pupil_census
 S12000038,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,1177.0,0.048678605401381365,uk/sg_pupil_census
 S12000039,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,845.0,0.07241408861084926,uk/sg_pupil_census
 S12000039,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,374.0,0.032050732710600736,uk/sg_pupil_census
+S12000039,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),11041.0,0.9461821921330019,uk/sg_pupil_census
+S12000039,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",628.0,0.05381780786699803,uk/sg_pupil_census
 S12000039,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,10066.0,0.862627474505099,uk/sg_pupil_census
 S12000039,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,384.0,0.03290770417345103,uk/sg_pupil_census
 S12000040,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,3451.0,0.12514505366985784,uk/sg_pupil_census
 S12000040,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,1234.0,0.044749057151145924,uk/sg_pupil_census
+S12000040,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),24293.0,0.8809472004641717,uk/sg_pupil_census
+S12000040,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",3283.0,0.11905279953582826,uk/sg_pupil_census
 S12000040,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,20472.0,0.742384682332463,uk/sg_pupil_census
 S12000040,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,2419.0,0.08772120684653321,uk/sg_pupil_census
 S12000041,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,686.0,0.048062775870524765,uk/sg_pupil_census
 S12000041,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,284.0,0.019897708960975268,uk/sg_pupil_census
+S12000041,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),13393.0,0.9383451271631752,uk/sg_pupil_census
+S12000041,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",880.0,0.061654872836824776,uk/sg_pupil_census
 S12000041,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,12361.0,0.8660407762908989,uk/sg_pupil_census
 S12000041,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,942.0,0.06599873887760106,uk/sg_pupil_census
 S12000042,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,3487.0,0.18988237856676105,uk/sg_pupil_census
 S12000042,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,698.0,0.03800914833369636,uk/sg_pupil_census
+S12000042,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),15891.0,0.8653343498148551,uk/sg_pupil_census
+S12000042,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",2473.0,0.13466565018514484,uk/sg_pupil_census
 S12000042,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,12993.0,0.7075255935526029,uk/sg_pupil_census
 S12000042,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,1186.0,0.06458287954693967,uk/sg_pupil_census
 S12000045,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,2683.0,0.15355119326961597,uk/sg_pupil_census
 S12000045,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,396.0,0.022663538030103587,uk/sg_pupil_census
 S12000045,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not published (suppressed),570.0,0.03262175928575516,uk/sg_pupil_census
+S12000045,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),16178.0,0.92588565214903,uk/sg_pupil_census
+S12000045,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",1295.0,0.07411434785097007,uk/sg_pupil_census
 S12000045,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,13824.0,0.7911635094145253,uk/sg_pupil_census
 S12000047,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,3884.0,0.08092172427443382,uk/sg_pupil_census
 S12000047,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,1478.0,0.030793591266120798,uk/sg_pupil_census
+S12000047,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),44539.0,0.9279538304477363,uk/sg_pupil_census
+S12000047,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",3458.0,0.07204616955226369,uk/sg_pupil_census
 S12000047,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,39757.0,0.8283226034960518,uk/sg_pupil_census
 S12000047,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,2878.0,0.059962080963393546,uk/sg_pupil_census
 S12000048,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,1414.0,0.07985542440842605,uk/sg_pupil_census
 S12000048,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,203.0,0.011464392613090868,uk/sg_pupil_census
 S12000048,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not published (suppressed),1720.0,0.09713672558875021,uk/sg_pupil_census
+S12000048,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),15812.0,0.892980177330999,uk/sg_pupil_census
+S12000048,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",1895.0,0.10701982266900097,uk/sg_pupil_census
 S12000048,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,14370.0,0.8115434573897329,uk/sg_pupil_census
 S12000049,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,22452.0,0.31365865243570223,uk/sg_pupil_census
 S12000049,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,5195.0,0.0725751246839245,uk/sg_pupil_census
+S12000049,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),49248.0,0.6880037998910326,uk/sg_pupil_census
+S12000049,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",22333.0,0.31199620010896745,uk/sg_pupil_census
 S12000049,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,38907.0,0.5435380897165449,uk/sg_pupil_census
 S12000049,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,5027.0,0.0702281331638284,uk/sg_pupil_census
 S12000050,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Minority ethnic,4425.0,0.0918755060938895,uk/sg_pupil_census
 S12000050,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,Not known/not disclosed,936.0,0.01943400535680917,uk/sg_pupil_census
+S12000050,local_authority,UKLAD2023,2025,language,first_language_pupils,Other pupils (total minus the above),45494.0,0.9445840167763636,uk/sg_pupil_census
+S12000050,local_authority,UKLAD2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",2669.0,0.0554159832236364,uk/sg_pupil_census
 S12000050,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - British,40026.0,0.8310528829184228,uk/sg_pupil_census
 S12000050,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,White - Other,2776.0,0.057637605630878476,uk/sg_pupil_census
 W06000001,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000001,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000002,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000002,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000003,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000003,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000004,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000004,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000005,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000005,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000006,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000006,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000008,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000008,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000009,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000009,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000010,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000010,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000011,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000011,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000012,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000012,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000013,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000013,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000014,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000014,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000015,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000015,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000016,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000016,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000018,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000018,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000019,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000019,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000020,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000020,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000021,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000021,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000022,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000022,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000023,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000023,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W06000024,local_authority,UKLAD2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W06000024,local_authority,UKLAD2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 W92000004,nation,UKCTRY2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+W92000004,nation,UKCTRY2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 S92000003,nation,UKCTRY2023,2025,culture,ethnicity_pupils,Minority ethnic,92496.0,0.1329112559866537,uk/sg_pupil_census
 S92000003,nation,UKCTRY2023,2025,culture,ethnicity_pupils,Not known/not disclosed,18250.0,0.026224165604528088,uk/sg_pupil_census
+S92000003,nation,UKCTRY2023,2025,language,first_language_pupils,Other pupils (total minus the above),618463.0,0.8886945825903153,uk/sg_pupil_census
+S92000003,nation,UKCTRY2023,2025,language,first_language_pupils,"Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language",77460.0,0.11130541740968469,uk/sg_pupil_census
 S92000003,nation,UKCTRY2023,2025,culture,ethnicity_pupils,White - British,539032.0,0.7745569552953416,uk/sg_pupil_census
 S92000003,nation,UKCTRY2023,2025,culture,ethnicity_pupils,White - Other,46145.0,0.06630762311347664,uk/sg_pupil_census
 N92000002,nation,UKCTRY2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+N92000002,nation,UKCTRY2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census
 E92000001,nation,UKCTRY2023,2025,culture,ethnicity_pupils,no data,,,uk/sg_pupil_census
+E92000001,nation,UKCTRY2023,2025,language,first_language_pupils,no data,,,uk/sg_pupil_census

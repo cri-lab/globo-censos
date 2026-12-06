@@ -956,11 +956,14 @@ modes:
   # DfE school census first language (pupils only): English in the UK red, other than English in a strong contrast
   # (DESIGN DECISION); "Language unclassified" residual.
   language__first_language_pupils:
-    sources: [uk/dfe_spc]
+    sources: [uk/dfe_spc, uk/sg_pupil_census]
     residual: ["Language unclassified"]
     rules:
       - ["Known or believed to be English", "#c8292c"]
       - ["Known or believed to be other than English", "#e0a526"]
+      # Scottish pupil census Table 5.8a (Q87 = A): same two colours as England
+      - ["Other pupils .total minus the above.", "#c8292c"]
+      - ["Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language", "#e0a526"]
   culture__citizenship_aps:
     sources: [uk/nomis_aps_nm17]
     residual: ["Not published .*"]

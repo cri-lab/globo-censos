@@ -18550,10 +18550,13 @@
   "language__first_language_pupils": {
    "colors": {
     "Known or believed to be English": "#c8292c",
-    "Known or believed to be other than English": "#e0a526"
+    "Known or believed to be other than English": "#e0a526",
+    "Other pupils (total minus the above)": "#c8292c",
+    "Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language": "#c8292c"
    },
    "family": {
-    "Known or believed to be English": "nation"
+    "Known or believed to be English": "nation",
+    "Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language": "nation"
    },
    "residual": [
     "Language unclassified"
