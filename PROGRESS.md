@@ -2111,3 +2111,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
 - Commit: solo esta entrada (añadida al índice sobre la versión de HEAD, sin incluir los cambios de la sesión interactiva en PROGRESS.md).
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; EE. UU. religión 2000 espera un sí explícito; Feroe espera ficheros del usuario; Bielorrusia espera al Archive; condados ingleses y concelhos aplazados a sesión atendida).
+
+### 2026-12-06 04:05 → 04:10 — turno nocturno (tarea programada) · 0 tareas
+- **Cambios sin commit de la sesión interactiva** (últimas modificaciones a las 03:15): Países Bajos Q108.1, Alemania Q93 (anotada en PROGRESS.md) y Malta/Feroe, con cambios en `config/`, `web/src/`, `pipeline/`, `data/processed/`, `docs/` y `tests/`. **No toqué ninguno de esos ficheros**; quedan para que esa sesión los revise y haga commit.
+- Sin respuestas nuevas en QUESTIONS.md (sin cambios desde las 01:51).
+- Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
+- Commit: solo esta entrada (añadida al índice sobre la versión de HEAD, sin los cambios de la sesión interactiva en PROGRESS.md).
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; EE. UU. religión 2000 espera un sí explícito; Feroe espera ficheros del usuario; Bielorrusia espera al Archive; condados ingleses y concelhos aplazados a sesión atendida).
