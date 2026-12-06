@@ -2076,3 +2076,14 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos (uno por portal, cliente normal): `statbank.hagstova.fo` **403** (Q133), `nso.gov.mt` **403** (Malta), WFS de `www.ideandorra.ad` **503** (Andorra, geometría ATASCADA).
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Gales escolar Q86, Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA).
+
+### 2026-12-06 — sesión interactiva, respuestas del usuario a las preguntas abiertas
+- **Respuesta del usuario (en la sesión)**: acepta las recomendaciones de las 57 preguntas abiertas (Q52–Q140); Q133 = B (descarga manual de Hagstova por el usuario, mes de «2000» = enero de 2000). Marcadas RESPONDIDAS en QUESTIONS.md. En la mayoría la opción recomendada ya estaba aplicada.
+- **Pendiente de aplicar** (extremos de la línea temporal primero, prioridad del 2026-12-04):
+  - [ ] Q128.1 = B: Groenlandia 2000, lugar de nacimiento con la persona que falta anotada.
+  - [ ] Q127.2 = A: religión de EE. UU. en 2000 (RCMS 2000, fichero del archivo ARDA citando ASARB/Glenmary, crudo sin versionar).
+  - [ ] Q82: Bosnia y Herzegovina, extranjeros por ciudadanía del censo 2013 (variante «foreign residents only», país y entidades); Bielorrusia, boletín de ciudadanía 2019 vía Internet Archive (cuando deje de dar 429).
+  - [ ] Q133 = B: Feroe, espera los ficheros JSON-stat2 que baje el usuario.
+  - [ ] Q132.2 = A: etiquetas inglesas de Bulgaria 1992 («Jewish», «Armenian Apostolic», «Other and not stated»).
+  - [ ] Dato actual: Q86 = A (Gales, censo escolar, ya no bloqueada), Q85 = A (geometría de los condados ingleses de dos niveles), Q87 = A (Escocia, lengua escolar), Q79 = A (Países Bajos, religión de la encuesta CBS), Q105.1 = sí (capa de concelhos de Portugal por disolución de freguesias). Comprobar antes cuáles ya están hechas.
+  - [ ] Años intermedios (después): Q134 = B (Chequia 2011, nacionalidad del país desde el censo), Q90 = A si cuadra (Macedonia del Norte 2002), Q93 (Alemania 2011, países como variable principal), Q108.4 / Q112.2 (Países Bajos, comprobar si ya están).

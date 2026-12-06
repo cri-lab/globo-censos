@@ -483,13 +483,14 @@ B) Dejar la religión de las Feroe fuera (gris «no data» en el modo religión)
 Recomendación: B por ahora (no se publica nada que no cuadre); A si prefieres verlo con el aviso.
 Respuesta (usuario, 2026-11-29, en la sesión): A — usar la religión con share sobre la suma de las categorías publicadas, con aviso (15+ y cifras que no cuadran exactamente).
 
-## Q52 — Mónaco: base de las proporciones de la nacionalidad (no bloquea) · ABIERTA · 2026-11-25
+## Q52 — Mónaco: base de las proporciones de la nacionalidad (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-11-25
 Contexto: en Q42 elegiste B con «share sobre la población residente y aviso de que no suma 100 %». Al implementarlo hay dos problemas: (1) el **validador obligatorio** (CLAUDE.md) exige que las proporciones de cada región sumen 1, y con el doble recuento de IMSEE (los plurinacionales cuentan en cada nacionalidad) sumarían más; (2) el Excel **no trae la población residente total** (habría que sacarla del informe PDF del censo 2025). Mientras tanto lo he dejado como las demás variables de respuesta múltiple (Hungría, Q24): **share sobre la suma de nacionalidades declaradas** (41 564), con una nota en el panel que explica el doble recuento, las nacionalidades «<10» omitidas y las cifras estimadas.
 Opciones:
 A) Dejarlo así (share sobre la suma de nacionalidades declaradas; suma 100 %; coherente con el resto del mapa).
 B) Share sobre la población residente del informe PDF (no suma 100 %): exige una excepción en el validador para variables de respuesta múltiple marcadas como tales, y que el panel lo explique.
 Recomendación: A (no cambia el color del mapa —Monégasque es la mayor en ambos casos— y no abre excepciones en el validador).
 Respuesta:
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
 ## Q53 — Eslovenia: ciudadanía por región estadística del registro (2026) solo como «extranjeros por grupos» (no bloquea) · RESPONDIDA por Q58 (aplicada 2026-11-26, turno nocturno): ni A ni B tal cual — los extranjeros por grupos se publican tal cual como variante «foreign residents only» (base = extranjeros), sin la categoría derivada «población menos extranjeros»
 Contexto: para U2 (Q48) he añadido la ciudadanía por país del registro de SURS a 1 ene 2025, pero solo existe para **todo el país** (tabla 05E1008S). Por **región estadística** (= NUTS 3) SURS publica cada año (último: 2026) la tabla 05E1018S «Foreigners by groups of citizenship»: solo los **extranjeros**, en 3 grupos (Former Yugoslavia, European Union, Other countries) y su total; **no publica** cuántos tienen ciudadanía eslovena en esa tabla. La población total por región a 1 de enero sí está en otra tabla (05C2002S). Hoy las regiones muestran la ciudadanía por país del hub de Eurostat (censo 2021).
@@ -635,7 +636,7 @@ Respuesta (usuario, 2026-11-26, en la sesión): 1 — variante de nacionalidad c
 **Recomendación**: 1 — visible y con su año, sin perder el detalle por país del censo. Se aplicaría igual a Grecia.
 Respuesta (usuario, 2026-11-26, en la sesión): 1 — variante nacional 2025 en Croacia y Grecia; el censo 2021 sigue siendo la principal.
 
-## Q69 — Islas Feroe: registro mensual 2026 (país de nacimiento y ciudadanía) solo para el conjunto del archipiélago (no bloquea) · ABIERTA · 2026-11-26
+## Q69 — Islas Feroe: registro mensual 2026 (país de nacimiento y ciudadanía) solo para el conjunto del archipiélago (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-11-26
 **Contexto**: Feroe se ve hoy con el **censo 2011** por sýsla (6 regiones, nivel ADM1). Hagstova publica en su banco de datos (PxWeb, API pública) el registro de población **mensual hasta octubre de 2026**: IB01041 «Population by birth country» e IB01051 «Population by citizenship» (todos los países), pero **solo para Feroe entero**, sin sýslur ni municipios. Para mostrarlo hace falta un polígono de Feroe entero (unión de las 6 sýslur de OSM, geometría derivada documentada) en otro nivel distinto del ADM1, porque en ADM1 se solaparía con las sýslur; hoy los países «solo ADM1» (Feroe, Andorra, Groenlandia…) se dibujan con ese nivel en todas las opciones de detalle.
 **Opciones**:
 1. Añadir un nivel «país» para Feroe (polígono unido) con el registro 2026 como dato principal del nivel país; con «Newest data» Feroe se vería entero con el dato de 2026 y en «Regions»/«Municipalities» seguiría el censo 2011 por sýsla.
@@ -643,6 +644,7 @@ Respuesta (usuario, 2026-11-26, en la sesión): 1 — variante nacional 2025 en 
 3. No añadirlo: Feroe se queda con el censo 2011.
 **Recomendación**: 1 — es el dato oficial más nuevo (Q58) y no se reparte nada: cada nivel muestra lo suyo.
 Respuesta (usuario, 2026-11-26, en la sesión): **1** — nivel país para Feroe con el registro 2026. **Aplicada** (2026-11-26 noche): polígono FOADM2026 (unión de las sýslur) en el nivel país con nacimiento y ciudadanía de octubre de 2026; las sýslur conservan el censo 2011.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
 ## Q70 — Armenia: ¿país de nacimiento 2024 de la encuesta ILCS (solo nacional, grupos amplios) como variante? (no bloquea) · RESPONDIDA · 2026-11-27
 **Contexto** (Fase 0c, Q58): para etnia, ciudadanía, lengua y religión no hay nada oficial más nuevo que el censo 2022 de Armstat (las estimaciones trimestrales de 2026 son solo totales, edad y sexo; el Servicio de Migración solo publica permisos concedidos, flujos, no un stock). Lo único más nuevo es el **«Migration Snapshot of the Republic of Armenia, 2024»** de Armstat (https://armstat.am/file/article/migration_profile__2024_en.pdf), Tabla 5: población residente permanente por **país de nacimiento**, de la **Encuesta Integrada de Condiciones de Vida (ILCS) 2024** (5184 hogares, cifras ponderadas): **solo nivel país** y **10 grupos** (Armenia —con subfilas Ereván / marzes—, «Karabakh», Rusia, Ucrania, otros CEI, Georgia, otros europeos, Siria, otros países). Hoy Armenia **no tiene modo de país de nacimiento** en el mapa (el del censo 2022 es la tarea U3 · Armenia, pendiente).
@@ -720,20 +722,22 @@ Respuesta (usuario, 2026-11-29, en la sesión): 2 — «Nagorno-Karabakh» con g
 **Recomendación**: B — es lo que pediste para Ucrania y trata igual a Eslovenia 2002 (su modo de país de nacimiento 2026 no se ve afectado). La regla «censos desde 2001» de CLAUDE.md pasaría a «desde 2011».
 **Respuesta del usuario (2026-11-30)**: **A** — solo Ucrania. Aplicado: `config/hidden_sources.yaml` oculta `ukraine/ukrstat_census2001` al generar el mapa (los 27 óblasts quedan en gris «no data» en todos los modos; los datos procesados se conservan). Eslovenia 2002, BiH 2013, Letonia 2011 y Feroe 2011 se quedan con su año visible.
 
-## Q78 — Religión por registros de pertenencia a iglesias en Dinamarca y Noruega (no bloquea) · ABIERTA · 2026-11-30
+## Q78 — Religión por registros de pertenencia a iglesias en Dinamarca y Noruega (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-11-30
 **Contexto**: ya hay precedentes de religión por registro de pertenencia (Finlandia, nacional; Islandia, añadido hoy, nacional). Encontrado:
 - **Dinamarca**: DST, tabla **KM6** — población a 1 ene 2026 por municipio y pertenencia a la Iglesia nacional (Folkekirken): solo «miembro / no miembro». «No miembro» mezcla católicos, musulmanes, ateos…
 - **Noruega**: SSB **12026** — miembros de la Iglesia de Noruega por municipio (2025); los demás credos (tabla **06326**, 1 ene 2026) solo para todo el país. Por municipio no hay partición sin restar de la población total (prohibido).
 - **Suecia**: solo las estadísticas propias de la Iglesia de Suecia (no son estadística oficial de SCB).
 **Opciones**: **A)** Dinamarca KM6 como variante «Church membership» del modo religión (las dos categorías tal cual, «no miembro» en un gris neutro propio, nunca como «sin religión»); Noruega solo a nivel país si 06326 + miembros de la Iglesia de Noruega forman una partición publicada. **B)** Nada de registros de pertenencia binarios: Dinamarca y Noruega siguen sin modo religión.
 **Recomendación**: A para Dinamarca (dato oficial, municipal, 2026, con nota clara); Noruega solo si sale una partición nacional publicada.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q79 — Países Bajos: religión por provincia y COROP de la encuesta CBS «Sociale samenhang en welzijn», 2021/2025 (no bloquea) · ABIERTA · 2026-11-30
+## Q79 — Países Bajos: religión por provincia y COROP de la encuesta CBS «Sociale samenhang en welzijn», 2021/2025 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-11-30
 **Contexto**: CBS publicó (marzo 2026) la tabla a medida «Religie naar regio, 2021/2025» (https://www.cbs.nl/nl-nl/maatwerk/2026/11/religie-naar-regio-2021-2025, xlsx `religie_2025_tabellen.xlsx`, abierto en prueba): % de la población de 15+ que se considera **Rooms-katholiek, Protestants, Islam, Ander geloof** y **Totaal gelovig**, para las 12 provincias (NUTS 2) y la mayoría de COROP (NUTS 3), media de 5 años, **solo porcentajes** (estimaciones de encuesta, sin recuentos). «Niet gelovig» no viene en la tabla regional: sería 100 − «Totaal gelovig» (complemento dentro de la misma tabla, como la residual de Q16).
 **Opciones**: **A)** Implementarla (año mostrado «survey 2021–2025», recuento vacío, «Not religious (100 − believers)» como categoría con nota). **B)** Sin la categoría derivada (las proporciones no sumarían 1: habría que tratarla como residual «not stated»). **C)** No usarla.
 **Recomendación**: A — es la única religión regional oficial de Países Bajos y la más reciente posible.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q80 — Huecos de etnia/origen en Europa occidental: qué hay y qué no (no bloquea) · ABIERTA · 2026-11-30
+## Q80 — Huecos de etnia/origen en Europa occidental: qué hay y qué no (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-11-30
 **Hecho hoy** (mismo criterio que el «herkomstland» de Q64): **Dinamarca** (DST FOLK1C, país de origen de toda la población, por municipio, 1 oct 2026), **Finlandia** (Statistics Finland 11rv, origen y país de procedencia, por municipio, 2025) y **Suecia** (SCB, fondo extranjero/sueco en 4 grupos, por municipio, 2025; SCB no publica los países de origen por región).
 **Pendiente / propuestas por país**:
 - **Noruega**: SSB 09817 — inmigrantes y nacidos en Noruega de padres inmigrantes por país de origen y municipio, 1 ene 2026, **solo esa población** (sin «resto»). Propuesta: variante «immigrant background only», como Q71 (porcentajes sobre la población total al lado).
@@ -743,8 +747,9 @@ Respuesta (usuario, 2026-11-29, en la sesión): 2 — «Nagorno-Karabakh» con g
 - **Austria**: «Migrationshintergrund» del Mikrozensus (Statistik Austria, Bundesland). Igual.
 - **Bélgica**: el origen («herkomst») de Statbel no es descargable por script (Q63); sigue pendiente de descarga a mano.
 - **Francia, España, Italia, Portugal, Grecia, Luxemburgo, Malta, Chipre, Andorra, Mónaco, San Marino, Liechtenstein**: su estadística oficial **no recoge etnia** (en Francia está prohibido); sus registros solo dan nacimiento y nacionalidad, que ya tienen modo. Se quedan en gris rayado en el modo etnicidad (correcto: no hay dato).
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q81 — Lengua en Europa occidental y del norte (no bloquea) · ABIERTA · 2026-11-30
+## Q81 — Lengua en Europa occidental y del norte (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-11-30
 **Contexto**: la mayoría de países de la zona **no pregunta la lengua** en censo ni registro (Noruega, Suecia, Dinamarca, Islandia, Países Bajos, Bélgica —sin censo lingüístico desde 1947—, Francia, Portugal, Grecia, Austria desde 2001). Lo que existe:
 - **Luxemburgo**: censo 2021, lengua principal (STATEC); por comuna solo encontré la capa «% luxemburgués» y la de alófonos; la tabla completa por cantón está en los informes por cantón (PDF). Propuesta: buscar la tabla completa e implementarla si es partición.
 - **Liechtenstein**: censo 2020, lengua principal y religión por municipio (Amt für Statistik, xlsx). Propuesta: implementar ambas.
@@ -752,10 +757,12 @@ Respuesta (usuario, 2026-11-29, en la sesión): 2 — «Nagorno-Karabakh» con g
 - **España**: no hay dato nacional; solo encuestas sociolingüísticas autonómicas (Idescat EULP 2023, Eustat, IGE…), cada una con su variable. Propuesta: España sin modo lengua por ahora (sería un mosaico de variables distintas).
 - **Italia**: ISTAT «Uso della lingua italiana, dei dialetti…» 2015, por región (encuesta). Propuesta: no (2015, categorías mixtas).
 - **Malta**: censo 2021 — pendiente de la descarga a mano de Q74.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q82 — Nacionalidad en Bosnia y Herzegovina y Bielorrusia (no bloquea) · ABIERTA · 2026-11-30
+## Q82 — Nacionalidad en Bosnia y Herzegovina y Bielorrusia (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-11-30
 - **BiH**: el censo 2013 no publica la ciudadanía de toda la población; solo **extranjeros por ciudadanía** (Libro 8, tablas 10 y 10.1, por municipio). Propuesta: variante «foreign residents only» (como Chequia/Eslovenia, Q53/Q55) a nivel país y por entidad (suma exacta de sus municipios), con la población total aparte.
 - **Bielorrusia**: el censo 2019 publicó la ciudadanía en otro boletín de Belstat (servidor inaccesible desde aquí; los otros boletines se bajaron por la copia del Internet Archive con verificación de huella). Propuesta: buscar ese boletín por la misma vía e implementarlo por óblast.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
 ## Q83 — Reino Unido: etnia de la APS jul 2025–jun 2026 por autoridad local, ¿principal o variante? (no bloquea) · RESPONDIDA · 2026-11-30
 Contexto: el usuario pregunta si de verdad no hay nada más nuevo que el censo 2021 para el Reino Unido. Búsqueda (2026-11-30):
@@ -769,7 +776,7 @@ Además: ¿pasar también a principal la APS de nacimiento/nacionalidad de Q62 (
 Recomendación: A para la etnia (6 grupos bastan para ver el cambio y es lo más nuevo); nacimiento/nacionalidad se quedan como en Q62 (4 grupos que mezclan etnia y nacimiento taparían el detalle por país); censo escolar más adelante, como variante.
 Respuesta (usuario, 2026-11-30, en la sesión): A — APS 2025–26 como etnia principal del Reino Unido, censo como variante; nacimiento/nacionalidad se quedan como en Q62 (APS de variante); **sí** al censo escolar como variante «pupils only».
 
-## Q84 — Línea temporal (1980 → último dato) con «dato vigente en el año elegido» (no bloquea) · ABIERTA · 2026-11-30
+## Q84 — Línea temporal (1980 → último dato) con «dato vigente en el año elegido» (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-11-30
 Propuesta del usuario: una barra de años abajo; al arrastrarla, cada país y modo muestra su dato más reciente **hasta ese año** (Francia 1986 si es lo último antes de 1990, España 1988…), y los datos muy antiguos para el año elegido se marcan (asterisco / nombre en rojo).
 Propuesta del agente (diseño, se decide sin preguntar): semántica «vigente en el año Y» tal cual; los datos con más de 10 años respecto al año elegido se ven **desaturados** en el mapa y con el año **en rojo** en el recuadro y el panel; una franja en la barra indica cuántos países tienen dato en cada año; en el panel, una pequeña serie temporal de los grupos principales de la región (la mejor forma de ver la evolución); cada año se dibuja con sus propias fronteras o, si no las hay, a un nivel más grueso (nunca se reparte una cifra). La vista actual («Newest data») no cambia.
 Por fases: 1) el motor de la línea temporal con los años que ya hay en el proyecto (2001–2026: censos 2011/2021, registros anuales, ACS); 2) la ronda censal 2011 completa (Eurostat Census Hub 2011, misma tabla que 2021 para toda la UE; EE. UU. 2000/ACS 2010; Canadá 2001–2016); 3) hacia atrás, 2001 → 1991 → 1981, país por país.
@@ -779,32 +786,36 @@ Lo que necesita decisión:
 Recomendación: 1 = sí; 2 = sí; empezar por las fases 1 y 2, que dan comparaciones 2011 → 2021 → último dato en casi todo el mapa.
 **Respuesta del usuario (2026-11-30): «Yes, start» → fases 1 y 2 en marcha.** Los puntos 1 y 2 (antes de 2001, NHGIS) siguen abiertos: solo afectan a la fase 3.
 **Actualización 2026-12-03**: el punto 1 queda respondido por Q125 (sí: el último censo o registro hasta 2000, dentro de la línea temporal). El punto 2 (NHGIS) sigue abierto y de momento no hace falta: el censo decenal 2000 de EE. UU. está en la API del Census Bureau.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q85 — Inglaterra, censo escolar: los 21 condados de dos niveles no existen en la geometría de autoridades locales (no bloquea) · ABIERTA · 2026-11-30
+## Q85 — Inglaterra, censo escolar: los 21 condados de dos niveles no existen en la geometría de autoridades locales (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-11-30
 **Contexto** (Q83, variante «pupils only» ya en el mapa, turno nocturno): el DfE publica el censo escolar de enero 2026 (etnia de los alumnos en 19 grupos y primera lengua) por **autoridad local de nivel superior**: 132 unitarias / metropolitanas / distritos de Londres (= áreas de `UKLAD2023`, ya pintadas) y **21 condados de dos niveles** (Kent, Essex, Hampshire, Lancashire, Surrey…; códigos E10). La geometría del Reino Unido del proyecto es LAD 2023 (nivel inferior): los condados no existen como polígono, solo sus distritos (unos 160). Ahora esos distritos salen «no data» en las dos variantes (nunca se reparte la cifra del condado). Las 9 regiones (ITL1) sí están completas.
 **Opciones**:
 - **A)** Añadir un nivel nuevo «upper-tier local authority» con la geometría oficial de la ONS (*Counties and Unitary Authorities, December 2023*, Open Geography Portal, OGL) y dibujar ahí el censo escolar (los demás modos seguirían en LAD; el selector Detail lo ofrecería como nivel aparte).
 - **B)** Igual que A pero construyendo el polígono de cada condado como unión exacta de sus distritos LAD 2023 (sin bajar geometría nueva; la tabla LAD→condado de la ONS dice qué distritos forman cada condado).
 - **C)** Dejarlo así: los condados en gris en el nivel de autoridad local; quien quiera verlos usa el nivel ITL1.
 **Recomendación**: A (geometría oficial, mismo criterio que el resto del proyecto); B si prefieres no añadir otra fuente de fronteras.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q86 — Gales, censo escolar (PLASC 2026): recuentos redondeados a 5 y celdas confidenciales, sin total publicado (BLOQUEA solo Gales en la variante «pupils only») · ABIERTA · 2026-11-30
+## Q86 — Gales, censo escolar (PLASC 2026): recuentos redondeados a 5 y celdas confidenciales, sin total publicado (BLOQUEA solo Gales en la variante «pupils only») · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-11-30
 **Contexto** (Q83, turno nocturno): el nuevo StatsWales (API pública sin clave, `https://api.stats.gov.wales/v1/<id>/download/csv`, Welsh Government, estadística oficial) publica del PLASC de enero 2026, por las 22 autoridades locales (= áreas de `UKLAD2023`) y Gales: **etnia** de los alumnos de 5+ años en escuelas públicas (tabla `fa791fd7…`, 18 grupos + «Information refused» + «Information not obtained»), **primera lengua distinta del inglés y del galés** (`81fd2658…`) y **habla galés en casa** según los padres (`5f03275f…`). Problema: los recuentos están **redondeados a 5** (el total de Gales difiere de la suma de autoridades en hasta 30 por grupo) y **42 celdas son «Confidential»** (grupos pequeños: Traveller, Roma, Caribbean… en 17 autoridades), y la tabla **no trae fila de total** por autoridad, así que la parte suprimida no se puede calcular.
 **Opciones**:
 - **A)** Proporción = recuento publicado / suma de los recuentos publicados de la autoridad (incluidos «refused» y «not obtained»); las celdas confidenciales salen en el panel como «Not published (confidential)» sin cifra, y una nota dice que la base excluye esos grupos pequeños (error de pocas décimas).
 - **B)** Igual, pero con la base del total de alumnos de 5+ de otra tabla del PLASC (si se encuentra una con ese universo exacto), y la diferencia como «Not published (confidential)» (puede salir negativa por el redondeo; entonces se pondría 0).
 - **C)** No mostrar Gales en la variante escolar.
 **Recomendación**: A (los grupos suprimidos son de menos de 5 alumnos cada uno en autoridades de miles; se dice en la nota).
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q87 — Escocia, censo escolar: la lengua por council area es un solo recuento (no bloquea nada más) · ABIERTA · 2026-11-30
+## Q87 — Escocia, censo escolar: la lengua por council area es un solo recuento (no bloquea nada más) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-11-30
 **Contexto** (Q83, turno nocturno; la etnia escocesa ya está en la variante «pupils only»): el «Pupil census supplementary statistics 2025» (censo del 10 sep 2025, OGL) trae por council area (tabla 5.8) **solo** el número de alumnos cuya lengua principal en casa **no es inglés, gaélico, scots, doric ni lengua de signos** (Glasgow 22 333 de 71 581; Escocia 77 460 de 695 923), el número de lenguas distintas y los nombres de las 5 más habladas **sin cifras**. La lista completa de lenguas (tabla 1.14: inglés 612 155, polaco 16 540, urdu 8197, árabe 7968, scots 4565…) es **solo nacional**. Inglaterra, en la misma variante, tiene 3 categorías publicadas (inglés / otra que el inglés / sin clasificar).
 **Opciones**:
 - **A)** Variante «First language, pupils only» también para Escocia con 2 categorías: la publicada («Main home language other than English, Gaelic, Scots, Doric or Sign Language») y su complemento sobre el total de alumnos de la tabla 5.2 de la misma publicación («English, Gaelic, Scots, Doric, Sign Language or not recorded»), con nota. Las 5 lenguas principales, como texto en el panel.
 - **B)** Solo a nivel de Escocia entera (ITL1), con la lista completa de la tabla 1.14 tal cual; los council areas en gris.
 - **C)** No mostrar la lengua escolar de Escocia.
 **Recomendación**: A (el complemento sale de la misma publicación y el mismo universo; es el único dato por council area más nuevo que el censo 2022) — o B si prefieres no derivar ninguna categoría.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q88 — Rusia, censo 2020 (Rosstat): 12 traducciones dudosas y Crimea/Sebastopol (no bloquea) · ABIERTA · 2026-12-02
+## Q88 — Rusia, censo 2020 (Rosstat): 12 traducciones dudosas y Crimea/Sebastopol (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 **Contexto** (turno nocturno): por fin el Internet Archive respondió y la etnia (Tabla 1 del Tomo 5) y la lengua materna (Tabla 6) del censo ruso de 2021 están en el mapa para los 60 sujetos federales de la Rusia europea hasta los Urales (criterio de CLAUDE.md, comprobado con el polígono de Natural Earth). Rosstat no publica nombres en inglés: 308 de las 320 categorías tienen un exónimo inglés estándar (Russians, Tatars, Chechens, Avar…) y se muestran en inglés. Las **12 siguientes** quedan `needs_review` en `config/categories.yaml`: la web las muestra **en ruso** (la propuesta solo se usa para el color):
 - Etnia: Памирцы → *Pamiris*; Тазы → *Taz*; Хемшилы → *Hemshin*; Цыгане → *Roma* (literal: «Gypsies»); Цыгане среднеазиатские → *Central Asian Roma* (los «liuli»); Эскимосы → *Eskimos (Yupik)* (en Rusia son los yupik siberianos; «Eskimo» se considera peyorativo en Norteamérica).
 - Lengua materna: Адыгский → *Adyg* (Rosstat lo separa de Адыгейский = Adyghe); Булгарский → *Bulgar*; Дагестанский → *Dagestani*; Еврейский → *Jewish*; Тюркский → *Turkic*; Эскимосский → *Eskimo (Yupik)*.
@@ -812,13 +823,15 @@ Recomendación: 1 = sí; 2 = sí; empezar por las fases 1 y 2, que dan comparaci
 **Opciones**: A) aceptar las propuestas tal cual (pasan a `ok` y se ven en inglés); B) aceptar con cambios que indiques; C) dejarlas en ruso.
 **Recomendación**: A, con *Roma* y *Yupik* (sin «Eskimo») si prefieres los términos que usan hoy los propios grupos.
 **Punto 2 (informativo)**: Rosstat incluye la República de Crimea y Sebastopol; no se leen ni se dibujan (la geometría de geoBoundaries tampoco los trae, y el censo ucraniano de 2001 está oculto por Q77). Si algún día quieres mostrarlos, habría que decidir cómo (es territorio disputado).
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q89 — Línea temporal: Chipre 2011 por distrito, siete aldeas fuera de los distritos dibujados (no bloquea) · ABIERTA · 2026-12-02
+## Q89 — Línea temporal: Chipre 2011 por distrito, siete aldeas fuera de los distritos dibujados (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 **Contexto** (sesión interactiva, línea temporal): el censo 2011 de CYSTAT (país de nacimiento, ciudadanía, lengua hablada mejor) va por distrito sobre la geometría `CYDIST2021`. Siete comunidades tenían 34 habitantes en 2011 y ninguno en 2021 (Louroukina 11, Pano Zodeia 15, Kato Kivides 5, Vretsia 1, Sarama 2, Evretou 3, Melandra 2). La geometría de 2021 las dibuja dentro de la zona «no data» CY_DX, pero CYSTAT las cuenta en su distrito de 2011 (como mucho un 0,008 % del distrito). No se reparte ni se mueve nada; el script comprueba esa lista exacta.
 **Opciones**: A) mostrar la cifra del distrito tal como se publica, con una nota que lo explica (es lo que hay ahora); B) dejar «no data» los distritos afectados (Lefkosia, Lemesos, Pafos); C) construir una geometría de distritos de 2011.
 **Recomendación**: A. También: las lenguas «Yugoslavian» y «Sri Lankan» se muestran tal como las publica CYSTAT.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q90 — Línea temporal: Macedonia del Norte 2002, lengua, religión y ciudadanía solo a nivel de país; etiquetas inglesas antiguas (no bloquea) · ABIERTA · 2026-12-02
+## Q90 — Línea temporal: Macedonia del Norte 2002, lengua, religión y ciudadanía solo a nivel de país; etiquetas inglesas antiguas (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 **Contexto**: la etnia de 2002 está por municipio, porque la MAKSTAT la recalculó a los municipios de 2004. Lengua materna, religión y ciudadanía solo se publican por los municipios de 1996, que no coinciden con los actuales, así que se muestran para el país entero.
 **Punto 1**:
 - A) sumar los municipios de 1996 a las 8 regiones NUTS 3, y aceptarlo solo si la etnia de 1996 sumada coincide exactamente, categoría por categoría, con las regiones de la MAKSTAT;
@@ -827,36 +840,42 @@ Recomendación: 1 = sí; 2 = sí; empezar por las fases 1 y 2, que dan comparaci
 
 Es una agregación de datos, así que la decides tú. **Recomendación**: A si cuadra exactamente, y si no, C.
 **Punto 2**: las etiquetas inglesas oficiales de 2002 dicen «Rhomas», «Moslems (Islamic)», «Bosniac» y «Republic of Macedonia». **Propuesta**: mostrar Roma / Romani, Muslims (Islam), Bosniak y «Citizen of the Republic of Macedonia (now North Macedonia)».
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q91 — Línea temporal: Escocia e Irlanda del Norte 2011 (no bloquea) · ABIERTA · 2026-12-02
+## Q91 — Línea temporal: Escocia e Irlanda del Norte 2011 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 1. **Escocia**: Fife, Perth and Kinross, North Lanarkshire y Glasgow cambiaron de límites en 2018–19 y tienen códigos nuevos, así que en 2011 quedan «no data», como en el criterio de Inglaterra y Gales. ¿Se mantiene así? **Recomendación**: sí.
 2. **Irlanda del Norte 2011, pasaportes irlandeses en la vista «no nativos»**: en 2021 una tabla cruzada (DT-0021) permite contarlos como parcialmente nacionales; en 2011 no hay tabla equivalente. Opciones: a) neutros (es lo que hay ahora); b) no nativos; c) buscar una tabla de NISRA de 2011 de país de nacimiento por pasaporte. **Recomendación**: a.
 3. **Escocia 2011, lengua**: el censo preguntó por la «lengua distinta del inglés usada en casa», no por la lengua principal, así que va en el modo «language at home» y no se mezcla con la lengua principal de 2022. ¿Te parece bien? ¿Se añade también la identidad nacional (KS202SC)?
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q92 — Línea temporal: Grecia 2011 (ELSTAT) (no bloquea) · ABIERTA · 2026-12-02
+## Q92 — Línea temporal: Grecia 2011 (ELSTAT) (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 1. **Monte Athos**: las cifras de ELSTAT de Macedonia Central y de la unidad de Calcídica incluyen el Athos, pero los polígonos NUTS no. EL52 y EL527 quedan «no data» y Grecia entera se muestra tal como se publica. **Recomendación**: mantenerlo así. La alternativa es mostrarlos con una nota.
 2. **Traducciones**: «Former Yugoslav Republic of Macedonia» y «Taiwan, Province of China» son traducciones literales de los nombres griegos de 2011. ¿Se cambian? Además, la fila «Λοιπά κράτη» («otros países») se guarda como «<continente>: Λοιπά κράτη» y «Ελλάδα(1)» conserva la marca de nota.
 3. **Municipios**: ELSTAT publica grupos de ciudadanía y lugar de nacimiento por los 325 municipios de 2011, pero no hay geometría de esos municipios. ¿Merece la pena construirla más adelante?
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q93 — Línea temporal: Alemania, Zensus 2011 (no bloquea) · ABIERTA · 2026-12-02
+## Q93 — Línea temporal: Alemania, Zensus 2011 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 1. **Etiquetas sensibles**: en vez de la edición inglesa de la base de datos se muestra «Taiwan» (no «Taiwan, Province of China»), «Serbia (including Kosovo)» para «Serbien (einschließlich Kosovo)», «North Macedonia (until 2019: Macedonia)» y «Eswatini». ¿Las confirmas?
 2. **Variable principal**: a nivel de distrito hay dos versiones de la ciudadanía y del país de nacimiento: grupos sobre las fronteras actuales (completo) y países concretos sobre las de 2011 (383 de 400 distritos). **Recomendación**: los países como variable principal donde existan y los grupos como variante; en municipios, solo los grupos.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q94 — Línea temporal: Croacia y Bulgaria 2001 (no bloquea) · ABIERTA · 2026-12-02
+## Q94 — Línea temporal: Croacia y Bulgaria 2001 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 1. **Bulgaria 2001, etiqueta inglesa de los romaníes (traducción sensible)**: la edición inglesa oficial del NSI traduce «Ромска (циганска)» y «Ромски (цигански)» como «Gypsies». Mientras no contestes, se muestra la traducción literal del original, «Roma (Gypsy)» y «Romani (Gypsy)», en `config/categories.yaml`. Opciones: A) mantener «Roma (Gypsy)» / «Romani (Gypsy)»; B) «Roma» / «Romani», como en 2011 y 2021 y como Moldavia (Q33); C) la etiqueta oficial «Gypsies». **Recomendación**: A o B.
 2. **Croacia 2001**: se usa la tabla de etnia estándar, como en 2011. El DZS publica también una «clasificación detallada» (tabla 3.10) que desglosa «Ostali». ¿Se cambia a la detallada?
 3. **Croacia 2001**: «Pravoslavna crkva, svega» y «Nisu se izjasnili…, svega» se muestran como totales publicados, sin sus subconjuntos (las iglesias ortodoxas por separado no suman el total, y la afiliación regional es parte de los no declarados). No se calcula ningún resto.
 4. **Croacia 2001, límites de los condados**: igual que en el transform de 2011, se da por hecho que no han cambiado desde 1997. No se ha podido comprobar con una fuente oficial descargada.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q95 — Línea temporal: Rusia 2010, Chequia 2001, Polonia 2002, Rumanía y Serbia 2002, EE. UU. 2000 y 2010 (no bloquea) · ABIERTA · 2026-12-02
+## Q95 — Línea temporal: Rusia 2010, Chequia 2001, Polonia 2002, Rumanía y Serbia 2002, EE. UU. 2000 y 2010 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 1. **Rusia 2010 (Rosstat, tomo 4)**: el óblast de Arjánguelsk solo se publica junto con el distrito de los Nenets, así que el óblast sin él queda «no data» (no se resta). Los nombres de países de la ciudadanía vienen en genitivo («граждане Украины»): se muestran con el nombre inglés del país, sin más. Los etnónimos dudosos (Цыгане, Эскимосы, Тофалары…) siguen como en Q88 (traducción propuesta, pendiente de revisión). Los ficheros se descargaron de la copia de gks.ru en Internet Archive (comprobada con su resumen); no se versionan.
 2. **Chequia 2001**: solo los kraje cuya frontera no ha cambiado desde 2001 (cambios de 2005 y de 2016); NUTS 2 = suma de sus kraje.
 3. **Chequia 2011 (corrección)**: además de Brdy, la ley 15/2015 redujo en 2016 las áreas militares de Hradiště, Březina y Libavá y pasó terreno a municipios del kraj vecino. Ahora quedan «no data» también Karlovarský, Ústecký, Jihomoravský, Olomoucký y Moravskoslezský (y CZ06, CZ07, CZ08); Severozápad (CZ04) se mantiene porque el cambio es entre sus dos kraje. Si se prefiere tolerar cambios de pocos habitantes, habría que decidir un umbral.
 4. **Polonia 2002**: Mazowieckie queda «no data» porque NUTS 2024 la divide (¿mostrarla en NUTS 1 PL9?). Las lenguas y países no listados por el GUS van a un residual «Not published (...)», total menos lo publicado.
 5. **Rumanía 2002**: solo etnia (las tablas de lengua materna y religión de 2002 solo existen escaneadas). ¿Se piden al INS o se dejan sin datos?
 6. **EE. UU. 2000 y 2010**: tabla P5/P8 (origen hispano por raza) por condado; los condados cuyo territorio cambió después (Broomfield, las regiones de planificación de Connecticut de 2022…) quedan «no data».
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q96 — Línea temporal: censos bálticos 2000/2001/2011 (no bloquea) · ABIERTA · 2026-12-02
+## Q96 — Línea temporal: censos bálticos 2000/2001/2011 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 1. **Ciudades estatales de Letonia**: se da por hecho que las siete ciudades estatales (Riga, Daugavpils, Jelgava, Jūrmala, Liepāja, Rēzekne, Ventspils) tienen el mismo territorio en 2000, 2011 y LAU 2024; el resto de unidades de esos censos son anteriores a las reformas de 2009 y 2021 y quedan «no data». Si no se acepta, solo queda el nivel país.
 2. **Municipios de Lituania**: Statistics Lithuania republica 2001 y 2011 en los territorios «desde 2000»; se toman como los de LAU 2024 (nombres y códigos comprobados, fronteras no).
 3. **Lituania, mismo año con dos fuentes**: en 2001 y 2011 la ciudadanía y el país de nacimiento del país entero vienen del registro (1 de enero) y los de condados y municipios, del censo. Cada nivel muestra su dato.
@@ -864,66 +883,76 @@ Es una agregación de datos, así que la decides tú. **Recomendación**: A si c
 5. **Un solo identificador por país para los dos censos** (`lietuva/lsd_census_timeline`, etc.), como en los registros. ¿Separarlo por censo?
 6. **Estonia 2000, «EV endine ala»** (antiguo territorio de Estonia, hoy en Rusia): en `config/natives.yaml` se cuenta como neutral (ni nativo ni extranjero), decisión de diseño.
 7. Licencias: Estonia CC BY-SA 4.0 (crudos versionados); Lituania sin verificar y Letonia sin licencia de reutilización (Q17): crudos no versionados.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q97 — Línea temporal: Eslovaquia 2001/2011 y Bielorrusia 1999/2009 (no bloquea) · ABIERTA · 2026-12-02
+## Q97 — Línea temporal: Eslovaquia 2001/2011 y Bielorrusia 1999/2009 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 1. **Eslovaquia, listas cortas**: la serie de censos de STATdata (ŠÚ SR) agrupa en «Iná / Iný jazyk / ostatné» categorías que el censo publicó por separado (morava, croata, judía…). La agrupación es oficial, no nuestra. ¿Se acepta, o se busca además el desglose completo nacional/por kraj (tablas antiguas solo en Internet Archive)?
 2. **Eslovaquia, municipios de 2001**: «no data» (ocho municipios se crearon después a partir de otros); 2011 sí por municipio (2926, todos coinciden con LAU 2024).
 3. **Eslovaquia, ciudadanía**: `citizenship_country` por kraj y municipio; el dato nacional de 2011 lo da ya Eurostat y no se duplica.
 4. **Bielorrusia 1999**: solo nacionalidad (de la tabla 1.2 del volumen III de 2009). Se mantiene.
 5. **Bielorrusia, fronteras de Minsk ciudad y óblast** entre 1999, 2009 y la geometría actual: emparejadas por nombre, sin marcar «no data». ¿Comprobar con una fuente oficial?
 6. **Bielorrusia 2009, etiquetas en mayúscula** tal como se imprimieron («Белорусы»), distintas de las de 2019 («белорусы»): entradas propias en `categories.yaml`. Ficheros descargados del Internet Archive (belstat.gov.by ya no los tiene), comprobados con su resumen; no se versionan.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q98 — Línea temporal: Noruega y Eslovenia; Bélgica pendiente (no bloquea) · ABIERTA · 2026-12-02
+## Q98 — Línea temporal: Noruega y Eslovenia; Bélgica pendiente (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 1. **Noruega 2021, NUTS 3 en dos geometrías**: el censo de Eurostat 2021 da Viken, Vestfold og Telemark y Troms og Finnmark (NUTS 2021) y la tabla 11366 de SSB da los condados de 2024 para la misma fecha. Los códigos son distintos y no se repiten cifras. Se mantienen los dos; ¿quitar las filas SSB 2021 de NUTS 3?
 2. **Noruega, nivel país 2011–2021**: lo da la serie nacional de Eurostat; no se duplican las cifras de SSB. ¿Debería ganar SSB?
 3. **Noruega 2016**: 48 municipios fusionados o divididos entre 2017 y 2020 quedan «no data» (solo se pinta un municipio de 2024 si le corresponde exactamente uno antiguo).
 4. **Eslovenia**: grupos de ciudadanía de SURS con composición cambiante (Croacia pasa a la UE en 2014; Reino Unido sale en 2021), explicado en la nota. 2011 solo en las 8 regiones estadísticas que no cambiaron en 2015.
 5. **Bélgica**: sin serie descargable por país (solo belga / no belga en datos abiertos de Statbel); espera la descarga manual de be.STAT (Q63 = A). Cuando esté, se pueden bajar también 2011, 2016 y 2021.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q99 — Línea temporal: censos de Canadá 2001–2016 (no bloquea) · ABIERTA · 2026-12-02
+## Q99 — Línea temporal: censos de Canadá 2001–2016 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 1. **Procedencia**: www12.statcan.gc.ca sigue detrás del desafío de Cloudflare (Q6), así que los cinco ficheros oficiales se bajaron de capturas del Internet Archive de las URL exactas de Statistics Canada, comprobados con el resumen (SHA-1) que el Archive anotó al rastrear; el de 2016 es idéntico en todas las capturas 2019–2026. ¿Se acepta, o descargas tú los cinco a mano para comparar los SHA-256 de SOURCE.md?
 2. **Tolerancia geográfica**: una división censal solo se usa si cada censo posterior republicó su población anterior con la misma cifra exacta. Quedan fuera divisiones que solo movieron unas pocas personas (Peel, 5; varias de Quebec y Ontario, 5–20). ¿Aceptar una tolerancia (p. ej. 0,1 %)? Recuperaría unos 30–40 casos división-año. Recomendación: estricto por ahora.
 3. **Residual de la NHS 2011**: las estimaciones pequeñas salen como 0 y la diferencia con el total se muestra como «Not published (total minus the published items)» (como Q16 = B); en lugar de nacimiento de inmigrantes es un 16 % de media.
 4. **2001**: religión con el residual «Other religions (total minus the selected religions published)»; origen étnico solo los 60 más declarados, etiqueta inglesa sin el sufijo « - Total responses».
 5. **Lengua hablada en casa**: existe en 2001–2021 pero la fuente de 2021 no tiene ese modo. ¿Añadir el modo para Canadá (implica cambiar también el transform de 2021)?
 6. **Tipo de fuente 2011**: mezcla censo y NHS; se muestra «census 2011» y la nota lo explica. ¿Cambiarlo?
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q100 — Línea temporal: Francia RP 2008, 2013 y 2018 (no bloquea) · ABIERTA · 2026-12-02
+## Q100 — Línea temporal: Francia RP 2008, 2013 y 2018 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 1. **«UE à 27» en 2008 y 2013**: la reedición de 2026 usa la misma lista de códigos para todos los años; se deja tal cual, con la misma etiqueta inglesa.
 2. **Mismos nombres ingleses que 2023**: los grupos antiguos se publican como nacionalidades («Algériens») y los de 2023 como países («Algérie»); se les da el mismo nombre inglés (mismo código INSEE) para que leyenda y colores coincidan.
 3. **Departamentos de ultramar**: sin cifras antiguas por departamento en estas tablas → «no data» (están en el total de Francia). ¿Buscar los ficheros DOM o los ficheros de detalle?
 4. **Municipios**: 2008 y 2013 pierden unos 900 municipios fusionados en la ola de «communes nouvelles» de 2015–2019 → «no data» (nunca se reparten cifras).
 5. **Más años**: existen también 2006–2017, 2019 y 2021. ¿Añadir 2021 por departamento y municipio, o 2011 y 2016?
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q101 — Línea temporal: España y Portugal 2001 (no bloquea) · ABIERTA · 2026-12-02
+## Q101 — Línea temporal: España y Portugal 2001 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-02
 1. **España 2001, municipios**: el generador de tablas del INE solo da continente de nacionalidad o nacimiento por municipio («Europa» incluye España). Sin nivel municipal para 2001. Baleares y Canarias, como comunidades enteras (sus NUTS 3 son islas).
 2. **España, descarga**: www.ine.es no envía su certificado intermedio; el script lo baja de la dirección del propio certificado (FNMT «AC Componentes Informáticos», emitido por AC RAIZ FNMT-RCM) con su SHA-256 fijado, y verifica la cadena hasta la raíz. Etiquetas inglesas: 22 errores de la edición inglesa del INE corregidos («Green Cape» → Cape Verde…); nombres históricos tal cual (Yugoslavia, Zaire, Macedonia, Swaziland).
 3. **Portugal 2001**: las tablas acaban en las NUTS de 2002; solo se muestran las regiones con los mismos municipios que hoy (Norte, Algarve, Azores, Madeira; en religión también Gran Lisboa, Península de Setúbal y varias NUTS 3). No se usa la tabla municipal 6.06.1 (grupos que no suman el total).
 4. **Traducciones**: «Holanda» → Netherlands, «Macau» → Macao, «Timor Leste» → Timor-Leste. En `config/categories.yaml` hay erratas heredadas de la edición inglesa del INE de Portugal («United Kindom», «Bulgarie», «Católica» sin traducir en `portugal/ine_estimativas`): ¿corregirlas?
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q102 — Línea temporal: Irlanda 2002/2006, Austria 2001, Suiza 2000, Italia 2001, Luxemburgo 2001/2011, Malta (no bloquea) · ABIERTA · 2026-12-03
+## Q102 — Línea temporal: Irlanda 2002/2006, Austria 2001, Suiza 2000, Italia 2001, Luxemburgo 2001/2011, Malta (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 1. **Irlanda, capacidad de hablar irlandés** (2002 y 2006, mayores de 3 años): no es un reparto de la población por lenguas y necesitaría un modo nuevo. **No se muestra** por ahora (las tablas están descargadas). ¿Modo propio o descartarlo? Las etiquetas del CSO conservan sus notas («UK (1)», «Other Europe (19)»): ¿quitarlas al mostrar?
 2. **Austria 2001, Umgangssprache** (lengua coloquial: solo alemán u otra lengua declarada): se muestra en el modo existente «language usually spoken» (Montenegro, Moldavia), solo para Austria entera. Ciudadanía y lengua también solo nacionales; religión por Bundesland. Municipios: solo en ~2400 PDF de «Ein Blick auf die Gemeinde» sobre los municipios de 2001 (2359 frente a 2093 hoy); no hecho por falta de una lista oficial de cambios municipales.
 3. **Suiza 2000**: residencia económica (el concepto de los resultados de 2000; la legal se parece más a STATPOP). 1853 municipios sin cambios; los fusionados o con cambios de territorio (~280) y los cantones de Berna y Friburgo (Clavaleyres, 2022) quedan «no data». ¿Sumar municipios enteros de 2000 para recuperar los fusionados?
 4. **Italia 2001**: el ISTAT ya no publica la ciudadanía por país de 2001 (DaWinci caído); solo extranjeros por continente (+ apátridas), por sección censal → municipio. Se muestra como «foreign residents only». 201 municipios sin extranjeros quedan «no data».
 5. **Luxemburgo 2001/2011**: solo nivel nacional (no hay tablas por comuna). «Not stated» de ciudadanía queda dentro de extranjeros como en STATEC. De paso: **el censo 2021 por comuna** (LUSTAT DF_B1625/B1626, ciudadanía y país de nacimiento) sería el dato municipal más reciente: pendiente como tarea aparte.
 6. **Malta 2005/2011: no se integra**. La web de la NSO devuelve 403 a los clientes automáticos y el agente lo esquivó con otro cliente (curl); eso es saltarse un bloqueo de bots, así que no se usa. Si quieres Malta, descarga tú `Census2005_vol1.pdf` y `Census2011_FinalReport.pdf` de nso.gov.mt a `data/raw/malta/nso_census_timeline/` (el transform ya existe) y se integra. Además la NSO no da licencia de reutilización.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q103 — Luxemburgo por municipio: censo 2021 en grupos amplios (no bloquea) · ABIERTA · 2026-12-03
+## Q103 — Luxemburgo por municipio: censo 2021 en grupos amplios (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 1. **Lo más reciente por municipio es el censo 2021** (LUSTAT DF_B1625 ciudadanía y DF_B1626 país de nacimiento), solo en grupos amplios (luxemburgueses, UE-27, fuera de la UE-27, apátridas/otro, no consta). La ciudadanía por país sigue siendo solo nacional (1-1-2026).
 2. **Municipios fusionados en 2023** (Groussbus-Wal = Grosbous + Wahl; Bous-Waldbriedemes = Bous + Waldbredimus): se muestran con la **suma exacta** de sus antiguos municipios (el propio STATEC los pone como hijos en su jerarquía; nada se reparte). Si prefieres «no data», es `SUM_MERGED = False` en `pipeline/transform_statec_communes.py`.
 3. **RNPP del CTIE** (data.public.lu, CC0, trimestral, 1-10-2026): todas las nacionalidades por municipio, pero cuenta a los binacionales una vez por nacionalidad (suma 821.501 frente a 696.267 personas). No es una partición: **no se usa**. ¿Descartarlo o mostrarlo aparte como «nacionalidades registradas, no exclusivas»? Recomendación: descartar.
 4. Lengua y religión 2021 por municipio: solo en publicaciones PDF, no en la base de datos.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q104 — Gran Bretaña: ¿APS 2025-26 como variable principal de nacimiento y nacionalidad? (no bloquea) · ABIERTA · 2026-12-03
+## Q104 — Gran Bretaña: ¿APS 2025-26 como variable principal de nacimiento y nacionalidad? (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Revisado de nuevo: la ONS dejó de publicar país de nacimiento y nacionalidad por autoridad local después de junio de 2021; lo más nuevo por autoridad local es la APS (Nomis NM_17_5, jul 2025–jun 2026), que ya está en el mapa como **variante** (`country_of_birth_aps`, `citizenship_aps`: 4 grupos, blanco/minoría étnica × nacido o no en el Reino Unido / nacional o no). Por la prioridad del dato más reciente (Q58), ¿debe pasar a ser la variable **principal** en Gran Bretaña (como la etnicidad en Q83), con los censos 2021/2022 como variante? Contra: solo 4 grupos y error de muestreo frente al desglose por países del censo. Irlanda del Norte seguiría con el censo 2021. **Recomendación**: dejarlo como está (el censo por países es mucho más informativo); se aplica eso mientras tanto.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q105 — Portugal: extranjeros con título de residencia por región, 2023 (no bloquea) · ABIERTA · 2026-12-03
+## Q105 — Portugal: extranjeros con título de residencia por región, 2023 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadido INE 0013219 (registros de AIMA/SEF, 31-12-2023; lo más nuevo por región, nada de 2024 en INE): extranjeros con título de residencia por nacionalidad (11 países + «Outros países», 37 %), en NUTS 2 y NUTS 3, en el modo «Citizenship (residence permit holders only)» como Polonia. País entero: la estimación anual 0006029 (2025, todas las nacionalidades) sigue siendo la principal.
 1. **Municipios**: los datos de los 308 concelhos ya están descargados, pero no hay geometría de concelhos (las LAU 2024 de Portugal son freguesias). ¿Crear la capa de concelhos disolviendo las freguesias por los 4 primeros dígitos (disolución exacta, nada se reparte)? Recomendación: sí; pendiente de tu respuesta porque toca la geometría.
 2. Nombres ingleses acortados respecto a la edición inglesa del INE (Reino Unido, Moldavia, Santo Tomé y Príncipe); el original portugués se guarda tal cual.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q106 — Religión en Dinamarca y Noruega: afiliación a la Iglesia nacional (no bloquea) · ABIERTA · 2026-12-03
+## Q106 — Religión en Dinamarca y Noruega: afiliación a la Iglesia nacional (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Dinamarca y Noruega no tenían ningún dato en el modo Religión. Añadida la **afiliación registral a la Iglesia luterana nacional** como variante nueva del modo («Membership of the national church»), que en estos dos países es la única variable y por tanto la que se pinta:
 - **Dinamarca** (DST KM6, 1-1-2026, por municipio; regiones = sumas; país: KM1, 1-10-2026): miembro / no miembro de la Folkekirken, tal como lo publica DST.
 - **Noruega** (SSB 12026, año estadístico 2025, por municipio; regiones = sumas): miembros de la Iglesia de Noruega y «población menos miembros» (las dos cifras oficiales de la misma tabla y región; SSB hace la misma división para su 60,9 %).
@@ -931,8 +960,9 @@ Dinamarca y Noruega no tenían ningún dato en el modo Religión. Añadida la **
 2. **Noruega, reparto nacional por comunidades** (SSB 06326, 1-1-2026: solo comunidades subvencionadas, 9 grupos): preparado pero **no se muestra** (`WITH_COMMUNITIES = False`): el resto mezclaría el registro de la Iglesia (año 2025), 06326 (1-1-2026) y la población del 1-1-2026. ¿Mostrarlo?
 3. **Dinamarca, nivel por defecto**: el dato del país (1-10-2026) es más nuevo que el municipal (1-1-2026); por la regla del dato más reciente, el nivel por defecto de Dinamarca en este modo es el país. ¿Preferir los municipios?
 4. La etiqueta noruega publicada «Medlemmer og tilhørige i Dnk» es antigua (desde 2021 solo cuenta miembros); se guarda tal cual, en inglés «Members of the Church of Norway».
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q107 — Rusia: país de nacimiento (censo 2020, tomo 6) y Montenegro (no bloquea) · ABIERTA · 2026-12-03
+## Q107 — Rusia: país de nacimiento (censo 2020, tomo 6) y Montenegro (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadido Rosstat VPN-2020, tomo 6, tabla 1 (1-10-2021, por sujeto federal; descargado del Internet Archive con el SHA-1 del Archive, como los demás ficheros de Rosstat; crudo sin versionar, sin licencia).
 1. «Территория не указана» (lugar de nacimiento no consta, 14 % de media, hasta un tercio en Moscú) se trata como **residual** (no colorea ni raya).
 2. **Abjasia y Osetia del Sur** aparecen en la tabla de Rosstat como países: se muestran con su nombre ruso publicado, **sin traducir** (territorios disputados, la ONU los considera parte de Georgia). ¿Traducir como «Abkhazia» / «South Ossetia» con una nota?
@@ -940,80 +970,92 @@ Añadido Rosstat VPN-2020, tomo 6, tabla 1 (1-10-2021, por sujeto federal; desca
 4. No se añade el desglose por sujeto o distrito federal de nacimiento. ¿Añadirlo como variante?
 5. **Montenegro**: el censo 2023 no publica la población por país o lugar de nacimiento (solo inmigrantes, por país de origen); el modo queda vacío. ¿Mostrar «inmigrantes por país de origen» por municipio como variante? Recomendación: no.
 6. **Bielorrusia**: el censo 2019 no publica ciudadanía ni país de nacimiento por óblast (solo «migrantes externos por país de residencia anterior», 764.043 personas, 8,1 %, boletín index_28006 y tomo 2 tabla 9.7). ¿Mostrarlo como variante con esa etiqueta explícita, o dejar Bielorrusia sin esos modos? Recomendación: dejarla sin ellos (no es la misma variable). La base interactiva census.belstat.gov.by quizá tenga ciudadanía, pero no se puede consultar por script (Fase 7).
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q108 — Línea temporal: Países Bajos 2001, 2006 y 2011 (no bloquea) · ABIERTA · 2026-12-03
+## Q108 — Línea temporal: Países Bajos 2001, 2006 y 2011 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadidos los registros de CBS de 1 de enero de 2001, 2006 y 2011 (series regionales antiguas 84727NED nacionalidad, 70648ned país de nacimiento, 37713 «migratieachtergrond») por municipio, COROP y provincia, solo donde el territorio no ha cambiado desde ese año o es unión exacta de municipios enteros de entonces (registro de cambios de CBS 70739ned): 219/252/269 municipios de 342.
 1. **Cambios de límites sin habitantes**: con la regla estricta, cualquier cambio posterior descarta los municipios afectados aunque no moviera a nadie (Den Haag, Eindhoven…). Ignorar los cambios que CBS anota con «0 inwoners» daría 268/298/304 municipios y 7 provincias (`IGNORE_EMPTY_CHANGES` en el transform). ¿Activarlo? Recomendación: sí, pero no está garantizado que nadie viviera allí en el año de referencia; se deja estricto mientras tanto.
 2. **«Migratieachtergrond» (2001–2011) dentro de `country_of_origin`** (el herkomstland actual): mismo concepto salvo los nacidos en el extranjero con ambos padres nacidos en Países Bajos. ¿Aceptado, o variable aparte `migration_background`?
 3. **Corregido**: la línea temporal ya existente (nacionalidad 2016) usaba las filas de provincia de 2016 para Utrecht y Holanda Meridional, que cambiaron el 1-1-2019 (Vijfheerenlanden); ahora esas dos provincias son «no data» en 2016.
 4. Las mismas tablas tienen también 2016 (y 70648ned, 2021) por municipio: ¿añadir país de nacimiento y origen 2016/2021 a la línea temporal? Recomendación: sí, siguiente tarea.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q109 — Línea temporal: censo 2001 del Reino Unido (no bloquea) · ABIERTA · 2026-12-03
+## Q109 — Línea temporal: censo 2001 del Reino Unido (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadido el censo 2001 (29-4-2001): Inglaterra y Gales (Nomis KS006 etnia, KS007 religión, UV008 país de nacimiento) en 312 autoridades locales (sin cambios o unión exacta de distritos enteros de 2001), Escocia (UV08, UV10, UV16) en 18 de 32 concejos, Irlanda del Norte (KS05, KS06, KS07A) en los 11 distritos de 2015 tal como los publicó NISRA en 2017.
 1. **Gateshead, Northumberland, East Herts, Stevenage** (cambios de frontera de 2013/2018), además de St Albans y Welwyn Hatfield: «no data» en 2001, aunque el timeline 2011 sí les da datos (Nomis publicó 2011 con los códigos nuevos). ¿Mantener el criterio estricto? Recomendación: sí.
 2. **Escocia**: se consideran sin cambios los 18 concejos que conservan su código original S12000001–032; la serie de códigos es de hacia 2010, así que un cambio entre 2001 y entonces no se puede descartar con una fuente descargada. ¿Aceptado?
 3. **Nomis UV008**: tres categorías mal colgadas en su árbol («EU countries», «Non EU countries in Western Europe», «Other Central and Western Africa»); corregido en el código (PARENT_FIX) y comprobado que cada nodo suma exacto.
 4. Irlanda del Norte: solo 7 categorías de país de nacimiento (KS05); NISRA tiene tablas más detalladas sin revisar.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q110 — Línea temporal: Alemania, registro de extranjeros (AZR) 2005/2010/2015/2020 (no bloquea) · ABIERTA · 2026-12-03
+## Q110 — Línea temporal: Alemania, registro de extranjeros (AZR) 2005/2010/2015/2020 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadida la Fachserie 1 Reihe 2 de Destatis (ediciones Excel archivadas en la Statistische Bibliothek; GENESIS y regionalstatistik.de niegan datos a la cuenta de invitado): extranjeros por ciudadanía a 31-12 (guardado como año Y, como la fuente de 2025), país y los 9 Länder de una sola NUTS 2 (tabla 10, ~85 ciudadanías + resto); Regierungsbezirke y Kreise 2015 y 2020 (tabla 18, las 5 más frecuentes + resto). 2010 solo nacional (la edición 2010 es un PDF no legible por máquina).
 1. En NUTS 2 se mezcla detalle: ~85 categorías en los Länder de una sola unidad y top 5 en los Regierungsbezirke. ¿Aceptado, o top 5 para todos?
 2. Resto derivado «Übrige Staatsangehörigkeiten (nicht einzeln ausgewiesen)» = total publicado − ciudadanías listadas (en 2020 incluye las celdas secretas «.»). ¿Aceptado?
 3. «Mazedonien» (2015) se muestra como «North Macedonia» (etiqueta de Eurostat, anacrónica para 2015). ¿O «Macedonia»?
 4. Kreise cambiados después de la fecha: «no data» (Göttingen 2015, Wartburgkreis 2015 y 2020); las listas top 5 no se pueden sumar.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q111 — Línea temporal: Suecia 2001 (no bloquea) · ABIERTA · 2026-12-03
+## Q111 — Línea temporal: Suecia 2001 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadido el país de nacimiento de 2001 (SCB FolkmRegFlandK) por municipio y län; el total nacional cuadra con SCB (8 909 128).
 1. Se usó el año 2001 de SCB (población a 31-12-2001), como el resto de la serie sueca (año = 31 de diciembre). ¿Mantener, o usar 31-12-2000? SCB publica ambos. Recomendación: mantener.
 2. Heby pasó de Västmanland a Uppsala län el 1-1-2007: en 2001 los län SE121 Uppsala y SE125 Västmanland quedan «no data» (Heby como municipio y SE12 sí tienen dato). Knivsta (2003) y Uppsala municipio, «no data». Recomendación: dejarlo así.
 3. «Foreign/Swedish background» no tiene 2001 (la tabla de SCB empieza en 2002). Recomendación: dejar el hueco, no sustituir por 2002.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q112 — Línea temporal: Países Bajos 2016 y 2021, país de nacimiento y origen (no bloquea) · ABIERTA · 2026-12-03
+## Q112 — Línea temporal: Países Bajos 2016 y 2021, país de nacimiento y origen (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadido (Q108.4) el país de nacimiento 2016 y 2021 (CBS 70648ned) y la migratieachtergrond 2016 (37713) por municipio, COROP y provincia con la misma regla de territorio sin cambios: 307 municipios con dato en 2016 y 334 en 2021 (de 342).
 1. Origen 2021: 37713 acaba en 2020 y el herkomstland (85458NED) empieza en 2022 con otra definición. Se deja 2021 sin dato de origen. ¿O usar 2020 (37713) o 2022 (85458NED)? Recomendación: dejar el hueco, no mezclar definiciones.
 2. La nacionalidad 2016/2021 de la línea temporal (nederland/cbs_statline_timeline, 85644NED) solo llega a NUTS0/NUTS2; 84727NED publica municipios hasta 2022. ¿Sustituirla por la municipal de 84727NED? Recomendación: sí (siguiente tarea), quitando la otra para no duplicar.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q113 — Línea temporal: Grecia, censo 2001 (no bloquea) · ABIERTA · 2026-12-03
+## Q113 — Línea temporal: Grecia, censo 2001 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadida la ciudadanía del censo 2001 (ELSTAT SAM03, tablas Μ17 griegos/sin ciudadanía y Μ28 extranjeros por país; total 10 934 097, cuadra en Μ02, Μ17 y Μ28) en NUTS0, las 13 NUTS2 y 48 de 52 NUTS3 (EL301–EL304 «no data»: Atenas era una sola nomarquía). No hay país de nacimiento, etnia, idioma ni religión en 2001.
 1. La tabla nomos → NUTS3 está escrita en el script (comprobada contra las NUTS2 de Μ02 y los nombres); supone que Kallikratis (2011) conservó los límites de los antiguos nomoi. ¿Aceptado o NUTS3 «no data»? Recomendación: aceptar.
 2. Nombres ingleses traducidos por el agente (ELSTAT no tiene edición inglesa de estas tablas): revisar. Sensibles: «Π.Γ.Δ.Μ.» → «Former Yugoslav Republic of Macedonia», «Κατεχόμενα Παλαιστινιακά Εδάφη» → «Occupied Palestinian Territories», «Γιουγκοσλαβία» → «Yugoslavia».
 3. «Λαϊκή Δημοκρατία του Κογκό» (111 personas): por su posición parece el antiguo Zaire, pero dice «República Popular del Congo»; traducido literal con «(as published)». «Δομήνικος» (Dominica, 258) quizá sea la República Dominicana; se deja tal cual.
 4. Macedonia Central (EL52) sin el Monte Athos (como el polígono); el total nacional sí lo incluye.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q114 — Línea temporal: Chipre, censo 2001 (no bloquea) · ABIERTA · 2026-12-03
+## Q114 — Línea temporal: Chipre, censo 2001 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadidos ciudadanía por país (T26), religión (T29) y lengua que mejor habla (T30) del censo 2001 de CYSTAT (Volumen I, PDF bilingüe con capa de texto) por distrito; total 689 565, cuadra en todas las tablas y con el libro de comunidades. Ficheros crudos no versionados («quotations permitted», como Q36).
 1. **Grupo étnico 2001 (T28)** solo para ciudadanos chipriotas (624 755; CYSTAT avisa de que armenios, maronitas y latinos están infrarrepresentados). Leído y comprobado, pero **no publicado**: no hay modo para una base de solo ciudadanos. ¿Añadir variante «Cypriot citizens only»? Recomendación: no por ahora.
 2. **Lugar de nacimiento 2001 (T27)**: por distrito solo Chipre / extranjero / no declarado. No publicado (2011 y 2021 tienen país de nacimiento completo). ¿Mostrarlo? Recomendación: no.
 3. Etiquetas: «Moslems» → «Muslims», «Yungoslavian» → «Yugoslavian», «FYROM» → «Former Yugoslav Republic of Macedonia»; «Hindu» (lengua, seguramente hindi) se deja tal cual. ¿Aceptado?
 4. La religión por distrito de 2001 es la única de Chipre en la línea temporal (2011 no la publicó por distrito).
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q115 — Línea temporal: Rusia, censo 2002 (no bloquea) · ABIERTA · 2026-12-03
+## Q115 — Línea temporal: Rusia, censo 2002 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadidas nacionalidad (tomo 4, tabla 3) y ciudadanía (tabla 15) del censo 2002 por sujeto federal (57 de los 60 europeos); total 145 166 731, cuadra con la tabla 1. perepis2002.ru ha caducado: copia del Internet Archive de la URL oficial, aceptada solo si el SHA-1 coincide con el de la CDX (igual en todas las capturas 2006–2026). Ficheros crudos no versionados.
 1. **Sin idioma en 2002**: el censo preguntó qué lenguas se hablan (varias respuestas), no la materna. Se deja el hueco.
 2. **«no data»**: Arcángel (solo publicado junto con Nenets, como en 2010) y Moscú y provincia de Moscú (ampliación de 2012, sin recálculo de 2002). ¿Restar Nenets de Arcángel (dos cifras publicadas)? Recomendación: no.
 3. Ciudadanía: «других стран мира (не перечисленных отдельно)» = total publicado del grupo − países listados (exacto). ¿Aceptado?
 4. Etiquetas inglesas nuevas (20, puestas por el agente): revisar sobre todo «Цыгане» → «Roma», «Цыгане среднеазиатские» → «Central Asian Roma», «Эскимосы» → «Eskimos (Yupik)». Se guardan las grafías de 2002 tal cual («Евреи горские», «Татары крымские», «Якуты»), sin fusionarlas con las de 2010.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q116 — Línea temporal: Moldavia, censo 2004 (no bloquea) · ABIERTA · 2026-12-03
+## Q116 — Línea temporal: Moldavia, censo 2004 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadidas etnicidad (vol. 1, tabla 7) y religión (tabla 10) del censo 2004 por raion (35 unidades de la reforma de 2003; Transnistria y Bender «no data» como en 2014); total 3 383 332, cuadra. CC BY 4.0.
 1. Etnicidad: tabla 7 (10 grupos, con judíos, polacos y gitanos, pero «otros» y «no declarada» juntos) en vez de la 6 (8 grupos, «no declarada» aparte); difieren en ±1 en algunas celdas. ¿Aceptada la 7? Recomendación: sí.
 2. **Regla 3**: el agente normalizó los nombres (mayúscula inicial, ş/ţ con cedilla → ș/ț con coma) para que coincidan con 2014. Es tipografía, no agrupación, pero no es «tal como se publica». ¿Aceptado o volver a la grafía original («moldoveni», «ruşi»)? Recomendación: aceptar.
 3. Lengua materna, lengua hablada y ciudadanía de 2004 solo a nivel nacional: omitidas. ¿Mostrar a nivel país? Recomendación: no.
 4. Cinco pueblos de Căușeni y uno de Dubăsari (bajo control de Transnistria) no se censaron; las cifras del raion se publican sin ellos y se muestran con la nota.
 5. «Țigani» → «Roma», como el precedente «Romi/Țigani».
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q117 — Línea temporal: Georgia, censo 2002 (no bloquea) · ABIERTA · 2026-12-03
+## Q117 — Línea temporal: Georgia, censo 2002 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadidas etnicidad (vol. I, tabla 22, por región y distrito) y religión (tabla 29, por región) del censo 2002 de Geostat (PDF georgianos con capa de texto en codificación AcadNusx, decodificada); total 4 371 535, cuadra en todas las tablas. Regiones con dato: 7; municipios: 56 (solo etnicidad). Sin lengua materna (la tabla 23 solo separa «lengua de su etnia» / otras) ni ciudadanía por unidad.
 1. «no data» por cambios de límites: Tbilisi, Kvemo Kartli, Mtskheta-Mtianeti (ampliación de Tbilisi 2006), Batumi/Kobuleti/Khelvachauri (2011), Shida Kartli, Gori y Kareli (pueblos de la antigua óblast de Osetia del Sur). Para el resto de distritos no se ha podido comprobar en matsne que coincidan con los municipios de 2019. ¿Mantener los 56 municipios? Recomendación: sí.
 2. Oni (y Racha): no se censaron 28 pueblos de la antigua zona de Java; se deja con dato porque toda la población censada está fuera de esa zona. ¿Correcto?
 3. Religión: «სხვა სარწმუნოება» incluye «ninguna» (nacional 62 111 = 33 468 + 28 631): etiqueta «Other religion or none».
 4. Etnicidad: 10 grupos publicados; el resto como residual explícito «Other ethnicities (not listed separately)» (incluye los no declarados, si los hubo).
 5. Traducciones nuevas: მაჰმადიანური → «Muslim», სომხურ-გრიგორიანული → «Armenian Gregorian» (en 2014, «Armenian Apostolic»). ¿Aceptadas?
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q118 — Línea temporal: Países Bajos, nacionalidad municipal 2016 y 2021 (no bloquea) · ABIERTA · 2026-12-03
+## Q118 — Línea temporal: Países Bajos, nacionalidad municipal 2016 y 2021 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Hecho lo recomendado en Q112.2: la nacionalidad 2016/2021 sale ahora de 84727NED por municipio, COROP y provincia (307/334 municipios con dato), con la misma regla de territorio sin cambios; se retiran de 85644NED (nederland/cbs_statline_timeline) las regiones y años que cubre la fuente municipal (el transform lo calcula, no está fijado a mano). Totales nacionales y provinciales idénticos a 85644NED.
 1. En 2016, Groningen (NL11) y Friesland (NL12) siguen saliendo de 85644NED (55 categorías frente a 34), porque una corrección de límite sin habitantes de 2021 (Het Hogeland/Schiermonnikoog) los excluye de la regla estricta. ¿Dejarlos así, pasarlos a «no data», o activar `IGNORE_EMPTY_CHANGES` (Q108.1)? Recomendación: activar IGNORE_EMPTY_CHANGES si se acepta Q108.1; mientras tanto, así.
 2. Utrecht y Holanda Meridional 2016 se reconstruyen sumando municipios en las fronteras de NUTS 2024 (Leerdam y Zederik en Utrecht), así que no coinciden con la fila provincial publicada de 2016. Es lo correcto para la geometría actual.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
 ## Q119 — Línea temporal: Montenegro, censo 2003; licencia de MONSTAT; Eslovenia por municipio (no bloquea) · RESPONDIDA (1 y 4) · 2026-12-03
 Añadidos etnia (libro 1), religión y lengua materna (libro 3) del censo 2003 de MONSTAT, solo para Montenegro entero (como 2011: no hay geometría municipal); total 620 145, cuadra en las tres tablas. PDF con capa de texto.
@@ -1024,17 +1066,19 @@ Añadidos etnia (libro 1), religión y lengua materna (libro 3) del censo 2003 d
 Respuesta (usuario, 2026-12-03): **sí a Q119.1** (Q14 pasa de B a A: se versionan los crudos de MONSTAT, CC BY 4.0) y **sí a Q119.4** (nivel municipio de Eslovenia 2002 en `eslovenia/surs_census2002`). 2, 3: se aplica lo recomendado.
 Hecho (Q119.4): nivel municipio de Eslovenia 2002, 168 municipios con dato y 44 «no data» (regla automática con 0558601S; Ribnica na Pohorju y Šentjur pri Celju salen sin cambios aunque figuraban en la lista de 2006: misma población en 2002 y en el recálculo). Las tablas municipales tienen menos categorías: «druge veroizpovedi» municipal es más amplia que la regional (etiqueta «Other religions (all others, municipal table)») y la etnia solo distingue eslovenos / otros declarados / no declarados.
 
-## Q120 — Línea temporal: Hungría, ciudadanía 2001 y 2011 (no bloquea) · ABIERTA · 2026-12-03
+## Q120 — Línea temporal: Hungría, ciudadanía 2001 y 2011 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Etnicidad, lengua y religión de 2001/2011 ya estaban (`ksh_census2022_timeline`, hasta municipios). Añadida la **ciudadanía** (KSH, censo 2011, datos territoriales, tabla 1.1.2.3, que trae 2001 y 2011): 10 países + resto por continente + apátridas, por país, condado y NUTS 2 (no hay tabla por municipio). Totales 10 198 315 y 9 937 628, cuadran. CC BY 4.0.
 1. **Errata de KSH**: Croacia 2001 en el fichero nacional (1246) contradice su subtotal y su total (369, que es la suma de los condados). NUTS0 se construye con la suma de los condados. ¿De acuerdo? Recomendación: sí.
 2. **Balatonvilágos** pasó de Veszprém a Somogy después de 2011: Veszprém, Somogy, HU21 y HU23 quedan «no data» (nunca se reparte). ¿O mostrarlos con nota «límites del año del censo» (0,3 % de su población)? Recomendación: «no data».
 3. País de nacimiento por país no se publica (solo mismo municipio / otro / extranjero). No se añade.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q121 — Línea temporal: Irlanda 2011 y 2016, nacionalidad y país de nacimiento por condado (no bloquea) · ABIERTA · 2026-12-03
+## Q121 — Línea temporal: Irlanda 2011 y 2016, nacionalidad y país de nacimiento por condado (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadidas a `eire/cso_census_timeline` la nacionalidad (CSO E7002, 148 partidas) y el país de nacimiento (E7050, 123) de 2011 y 2016 por condado → NUTS3 y Estado; totales 4 525 281 y 4 689 921, cuadran. Etnicidad y religión de esos años ya estaban (SAPS).
 1. E7050 no publica la fila «Ireland»: se escribe la suma exacta de «nacidos en el condado de residencia» + «en otro condado» como «Ireland» (la categoría de 2002). No es agrupar categorías distintas, pero ¿aceptado (regla 3)? Recomendación: sí.
 2. «Irish-Other» cambia de alcance (17 726 en 2011, 2 245 en 2016, porque CSO amplió el desglose de dobles nacionalidades): se deja tal cual y se avisa en la nota.
 3. «Congo» mezcla las dos repúblicas (nota de CSO).
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
 ## Q122 — Reino Unido en la vista «Countries»: ¿cuatro naciones o una cifra del Reino Unido? (no bloquea) · RESPONDIDA (A) · 2026-12-03
 Contexto: la vista por defecto «Countries» debe mostrar cada país entero. El Reino Unido no tiene un censo único (Inglaterra y Gales: ONS 2021; Escocia: NRS 2022; Irlanda del Norte: NISRA 2021), así que una cifra del Reino Unido entero exigiría sumar censos distintos (años, preguntas y categorías distintos): es una agregación de datos (regla 3).
@@ -1066,7 +1110,7 @@ Pendiente de tu decisión (no bloquea):
 2. **Censos soviético de 1989 y yugoslavo de 1991** (Bielorrusia, Moldavia, Georgia, Armenia, Rusia, Bálticos; Serbia, Montenegro, Bosnia, Kosovo, Macedonia del Norte): las tablas oficiales solo suelen estar republicadas por los institutos actuales o en volúmenes escaneados. Opciones: A) usar solo republicaciones de los institutos oficiales actuales (y los volúmenes oficiales escaneados cuando estén en una web oficial o en Internet Archive); B) aceptar también recopilaciones académicas (p. ej. Demoscope). Recomendación: A; lo que no exista así queda «no data» en 2000.
 3. **Ucrania**: su censo 2001 está oculto (Q77) y el anterior es el soviético de 1989. ¿Se muestra 1989 en la línea temporal o Ucrania sigue sin dato? Recomendación: sigue sin dato (coherente con Q77).
 
-## Q126 — Dato en 2000 (Q125), lote oeste: España, Alemania, Francia, Bélgica, Luxemburgo, Suiza, Austria (no bloquea) · ABIERTA · 2026-12-03
+## Q126 — Dato en 2000 (Q125), lote oeste: España, Alemania, Francia, Bélgica, Luxemburgo, Suiza, Austria (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadido como dato de 2000 o anterior: España Padrón 1-1-2000 (nacionalidad y país de nacimiento, provincias y CC. AA.), Alemania AZR 31-12-2000 (solo extranjeros, solo país), Francia censo 1999 (regiones de entonces, solo metrópoli), Bélgica Statbel 1-1-2000 (grupos de origen), Luxemburgo censo 1991, Suiza censo 2000 (lugar de nacimiento), Austria censo 1991 (religión por Bundesland, nacionalidad solo país). En todos se ha aplicado la opción recomendada; di si prefieres otra:
 1. **Bélgica, nacionalidad por país en 2000**: Statbel solo la tiene en un PDF escaneado; Eurostat `migr_pop1ctz` 2000 existe pero sus países suman 56 199 personas menos que el total. Opciones: A (aplicada) solo los grupos de origen de Statbel (belga de origen belga / belga de origen extranjero / no belga; nacido en Bélgica o fuera), con nota; B) Eurostat con el resto como «other / not listed»; C) OCR del PDF. Recomendación: A.
 2. **Bélgica, licencia de Statbel** del fichero «Origine par commune»: no confirmada → crudo sin versionar (.gitignore) hasta comprobarla.
@@ -1074,9 +1118,9 @@ Añadido como dato de 2000 o anterior: España Padrón 1-1-2000 (nacionalidad y 
 4. **Suiza 2000, lugar de nacimiento**: el censo publica misma comuna / otra comuna del cantón / otro cantón / en Suiza sin precisar / extranjero / sin indicación, sin país. Opciones: A (aplicada) mostrar las 6 tal cual (las cuatro «en Suiza» cuentan como nacidos en el país); B) no mostrar el modo en 2000. Recomendación: A.
 5. **Alemania 2000**: solo nivel país, y la antigua Yugoslavia va dentro de «Übrige Staatsangehörigkeiten» (la tabla no la lista antes de 2004). Los Länder de 2000 solo están en ediciones escaneadas. Opciones: A (aplicada) aceptar con nota; B) OCR de las ediciones 2000/2001. Recomendación: A.
 6. **Huecos que quedan en este lote**: Austria 1991 sin lengua ni país de nacimiento (no hay tabla para toda la población); Luxemburgo usa el censo de 1991 porque STATEC no desglosa el 1-1-2000; Suiza sin país de nacimiento ni de nacionalidad en 2000.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-
-## Q127 — Dato en 2000 (Q125), lote EE. UU., Canadá, Reino Unido, Irlanda (no bloquea) · ABIERTA · 2026-12-03
+## Q127 — Dato en 2000 (Q125), lote EE. UU., Canadá, Reino Unido, Irlanda (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadido: EE. UU. censo 2000 Summary File 3 (ascendencia, lugar de nacimiento, ciudadanía y lengua en casa; país, estados y condados), Canadá censo 1996 (origen étnico, minoría visible, lengua materna, ciudadanía, inmigración; país, provincias y divisiones censales con frontera sin cambios), Gran Bretaña censo 1991 vía Nomis (grupo étnico y país de nacimiento; naciones y regiones), Irlanda 1996 (lugar de nacimiento) y 1991 (religión). En todos se ha aplicado la opción indicada; di si prefieres otra:
 1. **Lengua EE. UU. 2000**: la tabla PCT10 solo publica cada lengua partida en dos grupos de edad (5–17 y 18+). Opciones: A (aplicada) sumar las dos celdas publicadas de cada lengua, con nota; B) dejar la lengua de EE. UU. sin dato en 2000. Recomendación: A.
 2. **Religión EE. UU. 2000 (RCMS 2000)**: ASARB no aloja el fichero de 2000; su página remite al archivo ARDA (thearda.com), un tercero con condiciones propias. Opciones: A) usar el fichero de ARDA citando ASARB/Glenmary, crudo sin versionar como en 2020; B (aplicada por ahora) religión de EE. UU. sin dato antes de 2010/2020. Recomendación: A si aceptas ARDA como depósito designado por ASARB.
@@ -1084,14 +1128,16 @@ Añadido: EE. UU. censo 2000 Summary File 3 (ascendencia, lugar de nacimiento, c
 4. **Religión Canadá 1991**: no hay fichero oficial de 1991 en el depósito abierto de StatCan (solo 1996 en adelante, y 1996 no preguntó religión). Opciones: A) buscar tablas de 1991 en otros depósitos; B (aplicada) religión de Canadá sin dato en 2000 (primer dato 2001). Recomendación: B.
 5. **Autoridades locales británicas 1991**: Nomis publica 1991 reagrupado por barrios de 1991 en autoridades posteriores, sin lista oficial de equivalencias exactas. Opciones: A) aceptar esas cifras de Nomis tal cual; B (aplicada) solo naciones y regiones. Recomendación: B.
 6. **Huecos**: Irlanda del Norte sin dato en 1991 (no está en las tablas de Nomis); Territorios del Noroeste y Nunavut sin dato en 1996 (aún eran un solo territorio); Irlanda 1996 no preguntó nacionalidad ni religión.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q128 — Dato en 2000 (Q125), lote registros del norte (no bloquea) · ABIERTA · 2026-12-03
+## Q128 — Dato en 2000 (Q125), lote registros del norte (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadido el año 2000 a los registros de Suecia (país de nacimiento, hasta municipio), Dinamarca (nacionalidad y país de origen), Noruega (nacionalidad y nacidos en el extranjero), Finlandia (las cinco variables), Islandia (nacionalidad y país de nacimiento) y Países Bajos (nacionalidad, país de nacimiento y origen; 204 de 342 municipios sin cambios desde 2000).
 1. **Groenlandia en 2000**: la tabla BEXST8G (lugar de nacimiento) no cuadra por 1 persona con el total publicado en todos los años 1990-2004 (1-1-2000: 56 123 frente a 56 124), y la regla actual descarta el año entero. Opciones: A (aplicada por ahora) sin dato antes de 2005; B) aceptar 2000 con las categorías publicadas, porcentajes sobre la suma de categorías y nota de que falta 1 persona. Recomendación: B (la diferencia es de 1 entre 56 000 y nada se estima); se aplicará si dices sí.
 2. **Dinamarca 2000 solo a nivel país**: las tablas descatalogadas BEF2A/BEF3 traen los 271 municipios anteriores a 2007 y no hay clave oficial descargable de municipios antiguos a nuevos. Opciones: A (aplicada) solo país; B) buscar la clave oficial 1970→2007 de DST. Recomendación: A.
 3. **Huecos**: Suecia «origen sueco/extranjero» empieza en 2002; Islas Feroe pendiente (script sin terminar); Dinamarca sin pertenencia a la iglesia antes de 2007; Islandia religión y Noruega iglesia anteriores a 2001 sin comprobar.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q129 — Dato en 2000 (Q125), lote sur y microestados (no bloquea) · ABIERTA · 2026-12-03
+## Q129 — Dato en 2000 (Q125), lote sur y microestados (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadido: Liechtenstein censo 5-12-2000 (religión, lengua, nacido en el país o fuera; nacionalidad por grupos del registro 31-12-2000), Grecia censo 1991 (nacionalidad; por país solo a nivel nacional, grupos hasta NUTS 3), Chipre censo 1992 (chipriotas / no chipriotas, solo país), Mónaco censo 2000 (nacionalidad) e Italia, Portugal y Malta desde Eurostat a 1-1-2000 (nacionalidad, solo país). Opción aplicada indicada en cada punto:
 1. **Eurostat como fuente de Italia, Portugal y Malta en 2000**: sus censos de 1991/1995 solo existen como PDF escaneado; Eurostat da el 1-1-2000 nacional (Malta solo nacionales/extranjeros). Opciones: A (aplicada) aceptar, en fuente aparte; B) dejarlos sin dato en 2000; C) Malta fuera por tener solo dos grupos. Recomendación: A.
 2. **Portugal 1-1-2000**: las nacionalidades publicadas suman 1 995 personas menos que el total publicado (0,02 %). Opciones: A (aplicada) residual explícito «Not published», como en Q16 = B; B) Portugal sin dato en 2000. Recomendación: A.
@@ -1100,8 +1146,9 @@ Añadido: Liechtenstein censo 5-12-2000 (religión, lengua, nacido en el país o
 5. **Liechtenstein 2000**: «país de residencia al nacer» se usa como lugar de nacimiento (dentro/fuera, 2 394 sin indicación); la nacionalidad es del registro (32 863), no del censo (33 307), y solo por grupos. Opciones: A (aplicada) aceptar; B) quitar el modo nacimiento. Recomendación: A.
 6. **Mónaco 2000**: el informe del Gobierno solo está en una captura fijada de Internet Archive y no indica licencia → crudo sin versionar. Opciones: A (aplicada) aceptar; B) pedir el fichero al IMSEE antes de mostrarlo. Recomendación: A.
 7. **Sin dato en 2000**: San Marino (publicaciones desde 2008), Andorra (series desde 2009), Malta 1995 y censos 1991 de Italia y Portugal (solo escaneados). Opciones: A (aplicada) gris en 2000; B) pedir los datos por escrito a las oficinas (Fase 7). Recomendación: A ahora, B más adelante.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q130 — Dato en 2000 (Q125), lote centro-este (no bloquea) · ABIERTA · 2026-12-03
+## Q130 — Dato en 2000 (Q125), lote centro-este (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadido: Rumanía censo 1992 (etnia, país y județe), Eslovaquia 1991 (etnia, lengua materna, religión, nacionalidad), Hungría 1990 (etnia y lengua materna por condado), Chequia 1991 (las cinco variables a nivel país), Eslovenia 1991 (etnia, lengua, religión; etnia en 168 municipios), Croacia 1991 (etnia y lengua, país), Serbia 1991 (etnia, lengua, religión, país) y Bosnia y Herzegovina 1991 (etnia, lengua, religión, país). Todo de republicaciones de las oficinas actuales (Q125.2 = A). Opción aplicada indicada:
 1. **Traducciones propias de Chequia 1991 y Bosnia 1991 (sensibles)**: no hay edición inglesa. Términos a revisar: «Muslimani» → «Muslims» (como etnia), «Bosanci» → «Bosnians» frente a «Bošnjaci» → «Bosniaks», «moravská»/«slezská» → «Moravian»/«Silesian». Opciones: A (aplicada provisionalmente) usar los diccionarios de los dos scripts; B) mostrar solo el nombre original hasta que los revises. Recomendación: A, con tu revisión.
 2. **Bosnia 1991, fuente y etiquetas**: boletín 233 del instituto republicano (1993), republicado por la oficina de la Federación (FZS), sin licencia → crudo sin versionar. Las etiquetas con Č/Ć/Đ se decodifican de una fuente del PDF con el texto desplazado; comprobado en la tabla de lengua, no en las de etnia y religión (las cifras no se ven afectadas). Se listan las 74 respuestas de etnia tal cual. Opciones: A (aplicada) aceptar; B) revisar a ojo las páginas 9–13 del PDF antes de mostrarlo; C) no mostrar. Recomendación: A con esa revisión visual pendiente.
@@ -1111,8 +1158,9 @@ Añadido: Rumanía censo 1992 (etnia, país y județe), Eslovaquia 1991 (etnia, 
 6. **Eslovenia 1991**: el dato nacional es el recalculado por SURS (1 913 355) y el municipal usa la definición original (1 965 986). Opciones: A (aplicada) cada nivel con su tabla y nota; B) solo país. Recomendación: A.
 7. **Macedonia del Norte 1994**: MakStat solo publica etnia por asentamiento, sin total nacional. Opciones: A (aplicada) hueco en 2000; B) autorizar la suma de los 1 795 asentamientos con nota; C) buscar un PDF oficial con el total. Recomendación: C y, si no existe, B.
 8. **Huecos**: Bulgaria 1992, Polonia 1988, Montenegro 1991, Albania 1989, Kosovo 1991 (boicot) y lengua/religión de Rumanía 1992: sin fuente oficial legible encontrada todavía; se hará otra pasada de búsqueda.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q131 — Dato en 2000 (Q125), lote antigua URSS (no bloquea) · ABIERTA · 2026-12-03
+## Q131 — Dato en 2000 (Q125), lote antigua URSS (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadido: Letonia censo 31-3-2000 (nacionalidad y país de nacimiento a nivel país; lengua materna en país y 7 ciudades; etnia por regiones y municipios) y Lituania 1989 (etnia, solo país). Estonia ya tenía 2000 y Bielorrusia 1999 (etnia). Opción aplicada indicada:
 1. **Moldavia 1989 y Georgia 1989 (etnia)**: las únicas republicaciones oficiales (Anuario 2017 de la BNS; Anuario 2018 de Geostat) dan la república entera de 1989, con Transnistria y Bender, o Abjasia y Tsjinvali; el mapa separa esas piezas y la cifra no corresponde a ninguna sola. Los scripts leen y comprueban las tablas pero no escriben nada. Opciones: A (aplicada) sin dato en 2000; B) pintar las tres piezas de cada país con la misma cifra de la república entera, con nota; C) solo la pieza principal con esa cifra y nota. Recomendación: B si aceptas mostrar una cifra de conjunto sobre varias piezas; se aplica en cuanto digas sí (Georgia además viene en miles con un decimal: se guardaría miles × 1000, dicho en la nota).
    - **Respuesta del usuario (2026-12-03): sí, opción B.** Aplicada: las tres piezas de cada país muestran en 2000 la cifra publicada de la república entera de 1989, con nota en el panel; Georgia guardada como miles × 1000.
@@ -1120,8 +1168,9 @@ Añadido: Letonia censo 31-3-2000 (nacionalidad y país de nacimiento a nivel pa
 3. **Lituania 1989**: el indicador oficial no dice que sea el censo; se rotula «official population statistics 1989». Opciones: A (aplicada); B) rotular «census 1989». Recomendación: A.
 4. **Bielorrusia 1999, lengua**: Belstat solo la publica en porcentajes, sin recuentos. Opciones: A (aplicada) no mostrar; B) admitir cuotas publicadas sin recuento. Recomendación: A.
 5. **Sin dato**: Estonia 2000 por condado y municipio (división de 2000, sin correspondencia oficial), Rusia 1989 (Rosstat no lo republica por sujeto) y Armenia 1989 (solo totales de población).
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q132 — Dato en 2000 (Q125), segunda pasada de huecos (no bloquea) · ABIERTA · 2026-12-03
+## Q132 — Dato en 2000 (Q125), segunda pasada de huecos (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (etnia, solo país), Macedonia del Norte censo 1994 (etnia, solo país), Dinamarca país de nacimiento a 1-1-2000 (tabla BEF5), Islandia religión a 1-1-2000 (tabla MAN10001) y Eurostat a 1-1-2000 para Hungría, Irlanda, Suecia y Eslovenia (nacionales/extranjeros) y Eslovenia (país de nacimiento). Opción aplicada indicada:
 1. **Anuarios estadísticos como fuente de censos antiguos** (Montenegro 1991: Anuario MONSTAT 2010, tabla 4-7; Macedonia del Norte 1994: Anuario 2014, tabla T-03.01.3, con total nacional publicado: no se suma ningún asentamiento, lo que resuelve Q130.7 por la opción C). Opciones: A (aplicada) aceptar; B) no mostrar. Recomendación: A (Q125.2 = A). El PDF macedonio no tiene licencia → crudo sin versionar.
 2. **Bulgaria 1992, traducciones**: «Юдейско», «Армено-грегорианско» y «Друго и непоказано» no tienen nombre inglés oficial y se muestran en búlgaro. Opciones: A) «Jewish», «Armenian Apostolic», «Other and not stated»; B) «Judaism», «Armenian-Gregorian», «Other and unknown»; C (aplicada) dejar el original. Recomendación: A.
@@ -1131,21 +1180,24 @@ Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (et
 6. **Polonia en 2000**: no hay censo entre 1988 y 2002 y Eurostat solo da el total. Opciones: A (aplicada) gris en 2000; B) mostrar los miembros de «algunas confesiones» de los anuarios de GUS con un resto. Recomendación: A.
 7. **Dinamarca e Islandia, años intermedios**: además de 2000 se han añadido 2001 y 2006 al país de nacimiento danés (2011, 2016 y 2021 ya venían de Eurostat) y 2001, 2006, 2011, 2016 y 2021 a la religión islandesa. Opciones: A (aplicada) mantenerlos; B) solo 2000. Recomendación: A.
 8. **Huecos que quedan**: Albania 1989; Bulgaria 1992 etnia y lengua; Montenegro 1991 y Macedonia del Norte 1994 lengua y religión; Rumanía 1992 lengua y religión; Kosovo 1991. Opciones: A (aplicada) gris en 2000; B) pedir las tablas por escrito a las oficinas (Fase 7). Recomendación: A ahora, B más adelante.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q133 — Islas Feroe: la API de Hagstova responde 403 al pipeline (línea temporal y dato de 2000) · ABIERTA · 2026-12-03
+## Q133 — Islas Feroe: la API de Hagstova responde 403 al pipeline (línea temporal y dato de 2000) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-03
 **Contexto** (turno nocturno, 23:07): para la línea temporal de Feroe (Q84) y su dato de 2000 (Q125, hueco anotado en Q128.3) solo falta ejecutar `pipeline/download_hagstova_register_timeline.py` (registro mensual IB01041/IB01051, publicado desde 1985M01, Feroe entero). Pero `statbank.hagstova.fo` responde ahora **403 Forbidden** (nginx) a los clientes automáticos, tanto en la API (`/api/v1/en/H2/...`) como en la página PxWeb, con el mismo cliente que funcionó el 26-11-2026 (`hagstova.fo` sí responde 200). Tres intentos, con curl y con `requests`. No se ha probado con otro cliente ni con cabeceras de navegador: sería saltarse un bloqueo de bots (mismo criterio que Malta, Q102.6). Efecto añadido: tampoco se puede refrescar el dato actual (octubre de 2026) ni la población mensual de Feroe mientras dure el 403.
 **Opciones**:
 - **A)** Esperar: los turnos nocturnos reintentan la API una vez por noche con el cliente normal y, si vuelve a responder, se termina la línea temporal (enero de 2000, 2001, 2006, 2011, 2016 y 2021). Mientras, Feroe queda en gris antes de 2011 en la línea temporal.
 - **B)** Descargas tú a mano desde el navegador (statbank.hagstova.fo → Population → IB01041 e IB01051, sexo y edad «Total», todos los países, meses 2000M01, 2001M01, 2006M01, 2011M01, 2016M01, 2021M01, formato JSON-stat2) a `data/raw/faroe/hagstova_register_timeline/<año>/<tabla>.json`; el pipeline solo lee esos ficheros (sin versionar) y escribo el transform.
 - **C)** Escribir a Hagstova preguntando por el bloqueo y la licencia (borrador en `docs/permission-requests/`, lo envías tú; Fase 7).
 **Recomendación**: A ahora (puede ser un bloqueo temporal), y B si en unos días sigue igual. Marca además cuál es el mes preferido para «2000»: enero de 2000 (como Islandia, recomendado) o diciembre de 2000.
+Respuesta (usuario, 2026-12-06, en la sesión): B (descarga manual del usuario desde el navegador), mes de «2000» = enero de 2000.
 
-## Q134 — Chequia 2011, nacionalidad a nivel país: ¿censo (Tab. 614) o Eurostat? (no bloquea) · ABIERTA · 2026-12-04
+## Q134 — Chequia 2011, nacionalidad a nivel país: ¿censo (Tab. 614) o Eurostat? (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-04
 **Contexto**: la Tab. 614 del censo checo de 2011 da la ciudadanía por país (unos 140 países, doble ciudadanía, apátridas, no consta) para cada kraj; ya está añadida a la línea temporal en kraje y regiones NUTS 2. A nivel país, el modo de nacionalidad ya tiene en 2011 la cifra de Eurostat (`migr_pop1ctz`, 1-1-2011, grupos amplios) y un modo solo admite una fuente por región y año.
 **Opciones**:
 - **A (aplicada)**: el país mantiene Eurostat 1-1-2011; el censo solo se muestra en kraje y NUTS 2 (la suma nacional del censo, 10 436 560, se comprueba pero no se escribe).
 - **B)** En el país, sustituir la cifra de Eurostat de 2011 por la suma de los 14 kraje del censo (26-3-2011), con el detalle por país; Eurostat se oculta solo para Chequia 2011.
 **Recomendación**: B (mismo origen y mismas categorías que las regiones, más detalle), pero implica ocultar una fuente para un país y año, así que lo dejo a tu decisión.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
 ## Q135 — Rumanía 2011, país de nacimiento: el INS corta la conexión y no hay copia archivada (no bloquea) · RESUELTA · 2026-12-04
 **Resuelta el 2026-12-04** sin intervención: las mismas tablas están archivadas en la ruta de la republicación de 2021 (`wp-content/uploads/2021/11/vol1_t8.xls` y `vol1_t9.xls`); ya están en el mapa (lugar de nacimiento por condado, país de nacimiento a nivel país). No hace falta la descarga manual.
@@ -1155,35 +1207,38 @@ Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (et
 - **B)** Descargas tú a mano los dos ficheros desde el navegador y los dejas en `data/raw/romania/ins_census2011_timeline/`; el siguiente turno los transforma (licencia no clara: no se versionan, como el resto de esa fuente).
 **Recomendación**: B si te abre la página; si no, A.
 
-## Q136 — Georgia 2002 a nivel país: la cifra impresa incluye las partes censadas de Abjasia y Osetia del Sur (no bloquea) · ABIERTA · 2026-12-04
+## Q136 — Georgia 2002 a nivel país: la cifra impresa incluye las partes censadas de Abjasia y Osetia del Sur (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-04
 **Contexto**: el censo de 2002 imprime la fila «Georgia» (4 371 535 personas) en las tablas de etnia y religión; hasta ahora solo se mostraban regiones y municipios y el país quedaba sin dato en 2002. Esa fila cubre todo el territorio censado en 2002, que incluye, además de las once regiones que hoy se dibujan como «Georgia», el desfiladero de Kodori (Abjasia), el distrito de Akhalgori y las aldeas del Liakhvi (antigua Osetia del Sur). No hay cifra oficial sin esas partes para todas las categorías.
 **Opciones**:
 - **A (aplicada)**: mostrar en el país la cifra impresa tal cual, con la aclaración en el panel (mismo criterio que tu respuesta a Q131.1 para 1989); Abjasia y la región de Tsjinvali siguen en «no data».
 - **B)** Dejar el país sin dato en 2002.
 **Recomendación**: A.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
 ## Q137 — Italia 2001, país de nacimiento: la biblioteca digital del ISTAT responde 403 (no bloquea) · RESUELTA (2026-12-05: Italia 2001 sale de Eurostat cens_01nscbirth, ver Q140) · 2026-12-04
 **Contexto**: Italia no tiene país de nacimiento antes de 2006. El almacén DaWinci del censo de 2001 sigue fuera de servicio (Q102.4) y el fascículo nacional del censo («Struttura demografica e familiare della popolazione residente», https://ebiblio.istat.it/digibib/Censimenti%20popolazione/censpop2001/) responde **403** a la descarga automática. No se ha esquivado el bloqueo ni se ha comprobado si el fascículo trae la tabla por país de nacimiento.
 **Opciones**: A (aplicada) dejar Italia sin país de nacimiento en 2000–2005; B) que el usuario descargue a mano el PDF del fascículo nacional en `data/raw/italia/istat_census2001_birthplace_timeline/` y se mira si trae la tabla; C) pedir la tabla al ISTAT (Fase 7).
 **Recomendación**: B si apetece (5 minutos); si no, A.
 
-## Q138 — Austria, religión: encuesta del Microcenso 2021 como dato actual (no bloquea) · ABIERTA · 2026-12-05
+## Q138 — Austria, religión: encuesta del Microcenso 2021 como dato actual (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-05
 **Contexto**: Austria no pregunta la religión en un censo desde 2001. Statistik Austria publicó en 2022 la «Religionszugehörigkeit 2021»: preguntas voluntarias añadidas al Microcenso (27 656 respuestas), ponderadas a la población, por Bundesland. Es lo único oficial más nuevo que 2001. Lo he añadido como dato actual de religión de Austria (país y Bundesländer), marcado como encuesta por muestreo, siguiendo el precedente del Microcenso alemán y la encuesta estructural suiza.
 **Puntos a confirmar**:
 1. ¿Vale una encuesta por muestreo como dato actual cuando el último censo es de 2001? Opciones: A (aplicada) sí, marcada como encuesta; B) dejar el censo de 2001 como último dato.
 2. Los recuentos son estimaciones publicadas en miles con decimales; se muestran como personas (4 933 333). Opciones: A (aplicada) tal cual, con la advertencia de Statistik Austria en la nota; B) mostrar solo porcentajes para esta fuente.
 3. «Otras iglesias cristianas» (4,3 %) no se publica aparte: se muestra como «Not published (other Christian churches)» = subtotal «Christentum» menos católicos, evangélicos y ortodoxos. Opciones: A (aplicada); B) mostrar solo «Christentum» entero (perdería el detalle católico/evangélico/ortodoxo).
 **Recomendación**: A en los tres.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q139 — Noruega, religión en 2000: miembros de la Iglesia de Noruega a 1-7-1999 (no bloquea) · ABIERTA · 2026-12-05
+## Q139 — Noruega, religión en 2000: miembros de la Iglesia de Noruega a 1-7-1999 (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-05
 **Contexto**: para el extremo de 2000 de Noruega solo hay la afiliación a la Iglesia de Noruega: SSB, publicación del 4-10-2000, tabla 2: 3 832 666 miembros a 1 de julio de 1999, «86,2 % de la población», solo país y obispados (no hay municipios ni condados). Añadido a nivel de país en la variante «Membership of the national church», igual que el dato actual (Q106).
 **Puntos a confirmar**:
 1. El resto («no miembro») es la **población del 1-1-1999 (StatBank 07459) menos los miembros**: dos tablas distintas de SSB, pero es exactamente la población con la que SSB calcula su 86,2 % (el script lo comprueba y falla si no cuadra). Opciones: A (aplicada) mostrarlo así; B) no mostrar nada de Noruega en 2000 en el modo Religión.
 2. La misma publicación da los miembros de las comunidades **fuera** de la Iglesia de Noruega a 1-1-2000 por comunidad (islam 49 633, católicos 42 598, Human-Etisk Forbund 67 950…). No se han usado: mezclarían fechas (1-7-1999 y 1-1-2000) y poblaciones, como en Q106.2. ¿Mostrarlos junto a la Iglesia de Noruega cuando respondas a Q106.2?
 3. **Dinamarca, mismo caso (añadido después)**: DST, «Nyt» nº 225 de 2000: 4 536 422 miembros de la Folkekirken a 1-1-2000, «85,1 %» del país. El resto es la población del 1-1-2000 (StatBank BEFOLK1) menos los miembros; reproduce el 85,1 % publicado. Opciones: A (aplicada) mostrarlo; B) no mostrar Dinamarca en 2000 en el modo Religión.
 **Recomendación**: A en el 1 y el 3; el 2, lo que decidas en Q106.2.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
 
-## Q140 — País de nacimiento en 2001: ronda censal de 2001 de Eurostat para seis países (no bloquea) · ABIERTA · 2026-12-05
+## Q140 — País de nacimiento en 2001: ronda censal de 2001 de Eurostat para seis países (no bloquea) · RESPONDIDA (recomendaciones, 2026-12-06) · 2026-12-05
 **Contexto**: Austria, Bulgaria, Grecia, Italia, Rumanía y Eslovaquia no tenían dato de país de nacimiento cerca de 2000 (el primero era de 2006–2011) y sus oficinas no publican una tabla descargable del censo de 2001/2002. Eurostat sí tiene lo que cada oficina le transmitió para la ronda censal de 2001 (tabla `cens_01nscbirth`, solo país, todos los países de nacimiento). Añadido como dato de 2001 (Rumanía: 2002, su censo fue en marzo de 2002).
 **Puntos a confirmar**:
 1. ¿Vale Eurostat como fuente del censo de 2001 para estos seis países? Opciones: A (aplicada) sí, citando Eurostat; B) solo fuentes de las oficinas nacionales (quedarían sin dato hasta 2006–2011).
@@ -1192,3 +1247,4 @@ Añadido: Bulgaria censo 1992 (religión, solo país), Montenegro censo 1991 (et
 4. La misma tabla cubre otros países que ya tienen su propia fuente de 2001 (Hungría, Portugal, Lituania, Chipre…); no se ha tocado. Polonia (2002) tiene ya fuente propia.
 5. **Nacionalidad (añadido después)**: con la tabla hermana `cens_01nsctz` se ha añadido la nacionalidad de Bulgaria (2001) y Rumanía (2002), que no tenían dato antes de 2011; mismas reglas (resto de 7 y 216 personas como «Not published»). Vale la respuesta del punto 1.
 **Recomendación**: A en el 1 y el 2.
+Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
