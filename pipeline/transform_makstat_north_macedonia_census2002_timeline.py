@@ -65,6 +65,15 @@ DECODE = str.maketrans(
     "abvgdezijklmnoprstufhcABVGDEZIJKLMNOPRSTUFHC`~{}|qwxy@^[]\\QWXY",
     "абвгдезијклмнопрстуфхцАБВГДЕЗИЈКЛМНОПРСТУФХЦжчшќѓљњџѕЖЧШЌЃЉЊЏЅ")
 NUM = re.compile(r"\d+|-")
+# Dated official English labels of 2002 replaced by today's usual names (QUESTIONS.md Q90.2, approved 2026-12-06):
+# variable -> {Macedonian category: (English label published in 2002, English label shown)}
+APPROVED_ENGLISH = {
+    "ethnicity": {"Роми": ("Rhomas", "Roma")},
+    "mother_tongue": {"ромски": ("Rhoma", "Romani"), "бошњачки": ("Bosniac", "Bosniak")},
+    "religion": {"муслимани (ислам)": ("Moslems (Islamic)", "Muslims (Islam)")},
+    "citizenship": {"Државјанин на Република Македонија": ("Citizen of the Republic of Macedonia",
+                                                            "Citizen of the Republic of Macedonia (now North Macedonia)")},
+}
 REPUBLIC_MK, REPUBLIC_EN = "Republika Makedonija", "Republic of Macedonia"
 
 
@@ -365,6 +374,11 @@ def transform() -> tuple[pd.DataFrame, dict]:
             if (level in GAP_LEVELS or (level == "LAU" and variable == "ethnicity"))
             and (variable, level, rid) not in covered]
     print("totals", totals)
+    for variable, names in APPROVED_ENGLISH.items():
+        for mk, (published, shown) in names.items():
+            if labels[variable].get(mk) != published:
+                raise ValueError(f"{variable} {mk}: published English label is {labels[variable].get(mk)!r}")
+            labels[variable][mk] = shown
     return schema.coerce(pd.DataFrame(rows + gaps, columns=schema.COLUMNS)), labels
 
 

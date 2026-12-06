@@ -32,7 +32,8 @@ published total minus the published items (a difference of official figures, QUE
                      total minus its listed countries (CITIZENSHIP_GROUPS), "dvojí občanství" (dual citizenship,
                      ONE category; its "z toho: ČR a SR" is not one), "bez státního občanství" and "nezjištěno".
                      Each kraj must add up to its population; NUTS 2 as for the mother tongue; the country is
-                     checked but not written (NOT_WRITTEN: it keeps its Eurostat figure of 1 January 2011).
+                     the sum of the 14 kraje (Q134 = B: it replaces the Eurostat figure of 1 January 2011,
+                     which transform_eurostat_migr_pop_timeline.py then skips as "other source").
                      English country names: ČSÚ's own codelist of countries (the labels of cesko/czso_cizinci)
                      where the Czech name is the same, otherwise CITIZENSHIP_EN.
 `category` = the indicator's meaning in ČSÚ's description (sldb2011_vou.xls) without the leading "Obyvatelstvo";
@@ -104,9 +105,9 @@ CITIZENSHIP_EN = {
     "Korea, lidově demokratická republika": "Korea, Democratic People's Republic", "Korea": "Korea",
     "Sýrie": "Syria",
 }
-# The country already has a 2011 figure in the same map mode (Eurostat migr_pop1ctz, 1 January 2011) and a mode takes
-# one source per region and year, so the national sum of the citizenship is only checked, not written (Q134).
-NOT_WRITTEN = {("citizenship_country", "NUTS0")}
+# Combinations checked but not written. Empty since Q134 = B (2026-12-06): the national citizenship is the sum of the
+# kraje and the Eurostat 2011 figure for Czechia is left out by the Eurostat timeline transform.
+NOT_WRITTEN: set[tuple[str, str]] = set()
 COUNTRY_LABELS = schema.PROCESSED_DIR / "cesko_czso_cizinci.labels_en.json"   # ČSÚ codelist of countries, cs -> en
 # layer, variable, total column, item columns, residual, {item: English}
 VARIABLES = [

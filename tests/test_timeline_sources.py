@@ -321,7 +321,7 @@ def test_czechia_census2011():
     d = _check(df, [2011], "cesko/")
     regions = set(d["region_id"])
     counts = d.groupby("variable")["region_id"].nunique()                 # country + 7 kraje + 3 cohesion regions
-    assert counts.drop("citizenship_country").eq(11).all() and counts["citizenship_country"] == 10   # no country
+    assert counts.eq(11).all()
     assert not regions & {"CZ020", "CZ032", "CZ041", "CZ042", "CZ064", "CZ071", "CZ080",
                           "CZ02", "CZ03", "CZ06", "CZ07", "CZ08"}         # boundary changed in 2016 (military areas)
     assert "CZ04" in regions                                              # change only between its own kraje
@@ -333,8 +333,8 @@ def test_czechia_census2011():
     assert mt["osoby se dvěma mateřskými jazyky"] == 259877 and mt[cz.RESIDUAL_LANGUAGE] == 18514
     prague = d[(d["variable"] == "mother_tongue") & (d["region_id"] == "CZ010")]["value"].sum()
     assert prague == 1268796
-    ct = d[(d["variable"] == "citizenship_country") & (d["region_id"] == "CZ")]
-    assert ct.empty                                     # the country keeps its Eurostat figure of 2011 (Q134)
+    ct = d[(d["variable"] == "citizenship_country") & (d["region_id"] == "CZ")].set_index("category")["value"]
+    assert ct.sum() == mt.sum()                          # the 14 kraje of Tab. 614 (Q134 = B)
     ct = d[(d["variable"] == "citizenship_country") & (d["region_id"] == "CZ04")].set_index("category")["value"]
     assert cz.EU_CITIZENSHIP not in ct.index and not set(cz.CITIZENSHIP_GROUPS) & set(ct.index)   # subtotals
     assert ct[cz.DUAL] > 0 and labels["citizenship_country"]["Slovensko"] == "Slovakia"

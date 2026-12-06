@@ -12444,7 +12444,7 @@
  "severna_makedonija/makstat_census2002_timeline": {
   "citizenship": {
    "Без државјанство": "Without citizenship",
-   "Државјанин на Република Македонија": "Citizen of the Republic of Macedonia",
+   "Државјанин на Република Македонија": "Citizen of the Republic of Macedonia (now North Macedonia)",
    "Државјанин на Република Македонија и на друга држава": "Citizen of the Republic of Macedonia and other country",
    "Државјанин на друга држава": "Citizen of other country"
   },
@@ -12454,23 +12454,23 @@
    "Власи": "Vlachs",
    "Македонци": "Macedonians",
    "Останати": "Others",
-   "Роми": "Rhomas",
+   "Роми": "Roma",
    "Срби": "Serbs",
    "Турци": "Turks"
   },
   "mother_tongue": {
    "албански": "Albanian",
-   "бошњачки": "Bosniac",
+   "бошњачки": "Bosniak",
    "влашки": "Vlach",
    "македонски": "Macedonian",
    "останати": "Other",
-   "ромски": "Rhoma",
+   "ромски": "Romani",
    "српски": "Serbian",
    "турски": "Turkish"
   },
   "religion": {
    "католици": "Catholics",
-   "муслимани (ислам)": "Moslems (Islamic)",
+   "муслимани (ислам)": "Muslims (Islam)",
    "останати": "Other",
    "православни": "Orthodox",
    "протестанти": "Protestants"
