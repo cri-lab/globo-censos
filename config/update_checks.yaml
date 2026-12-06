@@ -669,6 +669,8 @@ sources:
     - {kind: text, url: "https://data.stat.gov.rs/Home/Result/18010403?languageCode=en-US", pattern: 'Last updated on:\s*[0-9/]+', note: new SORS population estimates (table 18010403)}
   portugal/ine_foreign_residents:   # INE indicator 0013219 (foreign residents with a residence permit)
     - {kind: json, url: "https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0013219&lang=EN", fields: ["0.UltimoPeriodo", "0.DataUltimaAtualizacao"], note: new INE year of foreign residents by nationality (0013219)}
+  portugal/ine_population_municipal:   # INE indicator 0008273 (municipal annual population estimates, population field of PTCON2024)
+    - {kind: json, url: "https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0008273&lang=EN", fields: ["0.UltimoPeriodo", "0.DataUltimaAtualizacao"], note: new INE year of municipal population estimates (0008273)}
   portugal/ine_census2021_religion:
     - kind: hash   # indicator metadata: its last-update date changes if INE revises the 2021 census religion table
       url: https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0012311&lang=EN

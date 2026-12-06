@@ -93,6 +93,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "france/insee_rp1999_timeline", note: "note.insee_rp1999" },
   { source: "belgique/statbel_origin2000_timeline", note: "note.statbel_origin2000" },
   { source: "portugal/ine_census2001", note: "note.ine_census2001_pt" },
+  { source: "portugal/ine_census_historical", note: "note.ine_census_historical_pt" },
   { source: "france/insee_rp_timeline", note: "note.insee_rp_timeline" },
   { source: "canada/census", note: "note.statcan_census_timeline" },
   { source: "norge/ssb_timeline", note: "note.ssb_timeline" },

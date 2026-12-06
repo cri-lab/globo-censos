@@ -1,0 +1,2036 @@
+[
+{
+"IndicadorCod": "0014361",
+"IndicadorDsg": "Population (No.) by Geographic location at the Census moment (Series 1900; 1940 - 2021), Sex and Religion; Decennial - Statistics Portugal, Population and housing census - historical series",
+"MetaInfUrl": "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0014361&lingua=EN",
+"DataExtracao": "2026-12-06T17:19:22.648Z",
+"DataUltimoAtualizacao": "2025-02-28",
+"UltimoPref": "2021",
+"Dados": {
+"1991": [
+{
+"geocod": "245",
+"geodsg": "Ilha de São Jorge",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "2",
+"valor": "2"
+},
+{
+"geocod": "248",
+"geodsg": "Ilha das Flores",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "3",
+"valor": "3"
+},
+{
+"geocod": "249",
+"geodsg": "Ilha do Corvo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "3",
+"valor": "3"
+},
+{
+"geocod": "332",
+"geodsg": "Ilha de Porto Santo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "3",
+"valor": "3"
+},
+{
+"geocod": "241",
+"geodsg": "Ilha de Santa Maria",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "4",
+"valor": "4"
+},
+{
+"geocod": "247",
+"geodsg": "Ilha do Faial",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "7",
+"valor": "7"
+},
+{
+"geocod": "246",
+"geodsg": "Ilha do Pico",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "9",
+"valor": "9"
+},
+{
+"geocod": "244",
+"geodsg": "Ilha da Graciosa",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "25",
+"valor": "25"
+},
+{
+"geocod": "241",
+"geodsg": "Ilha de Santa Maria",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "26",
+"valor": "26"
+},
+{
+"geocod": "248",
+"geodsg": "Ilha das Flores",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "33",
+"valor": "33"
+},
+{
+"geocod": "245",
+"geodsg": "Ilha de São Jorge",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "41",
+"valor": "41"
+},
+{
+"geocod": "332",
+"geodsg": "Ilha de Porto Santo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "41",
+"valor": "41"
+},
+{
+"geocod": "243",
+"geodsg": "Ilha Terceira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "46",
+"valor": "46"
+},
+{
+"geocod": "249",
+"geodsg": "Ilha do Corvo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "64",
+"valor": "64"
+},
+{
+"geocod": "104",
+"geodsg": "Bragança",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "74",
+"valor": "74"
+},
+{
+"geocod": "242",
+"geodsg": "Ilha de São Miguel",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "85",
+"valor": "85"
+},
+{
+"geocod": "247",
+"geodsg": "Ilha do Faial",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "90",
+"valor": "90"
+},
+{
+"geocod": "109",
+"geodsg": "Guarda",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "94",
+"valor": "94"
+},
+{
+"geocod": "117",
+"geodsg": "Vila Real",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "104",
+"valor": "104"
+},
+{
+"geocod": "105",
+"geodsg": "Castelo Branco",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "115",
+"valor": "115"
+},
+{
+"geocod": "112",
+"geodsg": "Portalegre",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "116",
+"valor": "116"
+},
+{
+"geocod": "246",
+"geodsg": "Ilha do Pico",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "116",
+"valor": "116"
+},
+{
+"geocod": "2",
+"geodsg": "Região Autónoma dos Açores",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "156",
+"valor": "156"
+},
+{
+"geocod": "107",
+"geodsg": "Évora",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "161",
+"valor": "161"
+},
+{
+"geocod": "331",
+"geodsg": "Ilha da Madeira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "161",
+"valor": "161"
+},
+{
+"geocod": "3",
+"geodsg": "Região Autónoma da Madeira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "164",
+"valor": "164"
+},
+{
+"geocod": "102",
+"geodsg": "Beja",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "197",
+"valor": "197"
+},
+{
+"geocod": "116",
+"geodsg": "Viana do Castelo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "218",
+"valor": "218"
+},
+{
+"geocod": "118",
+"geodsg": "Viseu",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "227",
+"valor": "227"
+},
+{
+"geocod": "249",
+"geodsg": "Ilha do Corvo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "326",
+"valor": "326"
+},
+{
+"geocod": "110",
+"geodsg": "Leiria",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "385",
+"valor": "385"
+},
+{
+"geocod": "249",
+"geodsg": "Ilha do Corvo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "393",
+"valor": "393"
+},
+{
+"geocod": "114",
+"geodsg": "Santarém",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "420",
+"valor": "420"
+},
+{
+"geocod": "106",
+"geodsg": "Coimbra",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "441",
+"valor": "441"
+},
+{
+"geocod": "243",
+"geodsg": "Ilha Terceira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "448",
+"valor": "448"
+},
+{
+"geocod": "108",
+"geodsg": "Faro",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "517",
+"valor": "517"
+},
+{
+"geocod": "104",
+"geodsg": "Bragança",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "618",
+"valor": "618"
+},
+{
+"geocod": "101",
+"geodsg": "Aveiro",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "692",
+"valor": "692"
+},
+{
+"geocod": "242",
+"geodsg": "Ilha de São Miguel",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "725",
+"valor": "725"
+},
+{
+"geocod": "109",
+"geodsg": "Guarda",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "747",
+"valor": "747"
+},
+{
+"geocod": "103",
+"geodsg": "Braga",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "875",
+"valor": "875"
+},
+{
+"geocod": "117",
+"geodsg": "Vila Real",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "909",
+"valor": "909"
+},
+{
+"geocod": "248",
+"geodsg": "Ilha das Flores",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "946",
+"valor": "946"
+},
+{
+"geocod": "244",
+"geodsg": "Ilha da Graciosa",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "1 111",
+"valor": "1111"
+},
+{
+"geocod": "116",
+"geodsg": "Viana do Castelo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "1 168",
+"valor": "1168"
+},
+{
+"geocod": "332",
+"geodsg": "Ilha de Porto Santo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "1 219",
+"valor": "1219"
+},
+{
+"geocod": "112",
+"geodsg": "Portalegre",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "1 376",
+"valor": "1376"
+},
+{
+"geocod": "241",
+"geodsg": "Ilha de Santa Maria",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "1 425",
+"valor": "1425"
+},
+{
+"geocod": "331",
+"geodsg": "Ilha da Madeira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "1 433",
+"valor": "1433"
+},
+{
+"geocod": "105",
+"geodsg": "Castelo Branco",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "1 449",
+"valor": "1449"
+},
+{
+"geocod": "107",
+"geodsg": "Évora",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "1 470",
+"valor": "1470"
+},
+{
+"geocod": "3",
+"geodsg": "Região Autónoma da Madeira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "1 474",
+"valor": "1474"
+},
+{
+"geocod": "2",
+"geodsg": "Região Autónoma dos Açores",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "1 507",
+"valor": "1507"
+},
+{
+"geocod": "102",
+"geodsg": "Beja",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "1 576",
+"valor": "1576"
+},
+{
+"geocod": "115",
+"geodsg": "Setúbal",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "2 213",
+"valor": "2213"
+},
+{
+"geocod": "118",
+"geodsg": "Viseu",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "2 321",
+"valor": "2321"
+},
+{
+"geocod": "113",
+"geodsg": "Porto",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "2 680",
+"valor": "2680"
+},
+{
+"geocod": "245",
+"geodsg": "Ilha de São Jorge",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "3 013",
+"valor": "3013"
+},
+{
+"geocod": "248",
+"geodsg": "Ilha das Flores",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "3 347",
+"valor": "3347"
+},
+{
+"geocod": "332",
+"geodsg": "Ilha de Porto Santo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "3 443",
+"valor": "3443"
+},
+{
+"geocod": "246",
+"geodsg": "Ilha do Pico",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "3 679",
+"valor": "3679"
+},
+{
+"geocod": "247",
+"geodsg": "Ilha do Faial",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "3 926",
+"valor": "3926"
+},
+{
+"geocod": "244",
+"geodsg": "Ilha da Graciosa",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "4 053",
+"valor": "4053"
+},
+{
+"geocod": "248",
+"geodsg": "Ilha das Flores",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "4 329",
+"valor": "4329"
+},
+{
+"geocod": "241",
+"geodsg": "Ilha de Santa Maria",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "4 467",
+"valor": "4467"
+},
+{
+"geocod": "110",
+"geodsg": "Leiria",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "4 503",
+"valor": "4503"
+},
+{
+"geocod": "103",
+"geodsg": "Braga",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "4 704",
+"valor": "4704"
+},
+{
+"geocod": "332",
+"geodsg": "Ilha de Porto Santo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "4 706",
+"valor": "4706"
+},
+{
+"geocod": "244",
+"geodsg": "Ilha da Graciosa",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "5 189",
+"valor": "5189"
+},
+{
+"geocod": "106",
+"geodsg": "Coimbra",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "5 381",
+"valor": "5381"
+},
+{
+"geocod": "114",
+"geodsg": "Santarém",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "5 437",
+"valor": "5437"
+},
+{
+"geocod": "241",
+"geodsg": "Ilha de Santa Maria",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "5 922",
+"valor": "5922"
+},
+{
+"geocod": "108",
+"geodsg": "Faro",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "6 457",
+"valor": "6457"
+},
+{
+"geocod": "101",
+"geodsg": "Aveiro",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "7 110",
+"valor": "7110"
+},
+{
+"geocod": "245",
+"geodsg": "Ilha de São Jorge",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "7 163",
+"valor": "7163"
+},
+{
+"geocod": "111",
+"geodsg": "Lisboa",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "8 786",
+"valor": "8786"
+},
+{
+"geocod": "245",
+"geodsg": "Ilha de São Jorge",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "10 219",
+"valor": "10219"
+},
+{
+"geocod": "247",
+"geodsg": "Ilha do Faial",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "10 897",
+"valor": "10897"
+},
+{
+"geocod": "246",
+"geodsg": "Ilha do Pico",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "11 398",
+"valor": "11398"
+},
+{
+"geocod": "243",
+"geodsg": "Ilha Terceira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "13 747",
+"valor": "13747"
+},
+{
+"geocod": "247",
+"geodsg": "Ilha do Faial",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "14 920",
+"valor": "14920"
+},
+{
+"geocod": "246",
+"geodsg": "Ilha do Pico",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "15 202",
+"valor": "15202"
+},
+{
+"geocod": "115",
+"geodsg": "Setúbal",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "15 852",
+"valor": "15852"
+},
+{
+"geocod": "1",
+"geodsg": "Continente",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "18 315",
+"valor": "18315"
+},
+{
+"geocod": "PT",
+"geodsg": "Portugal",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"ind_string": "18 635",
+"valor": "18635"
+},
+{
+"geocod": "113",
+"geodsg": "Porto",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "22 621",
+"valor": "22621"
+},
+{
+"geocod": "242",
+"geodsg": "Ilha de São Miguel",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "34 640",
+"valor": "34640"
+},
+{
+"geocod": "243",
+"geodsg": "Ilha Terceira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "41 465",
+"valor": "41465"
+},
+{
+"geocod": "112",
+"geodsg": "Portalegre",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "42 057",
+"valor": "42057"
+},
+{
+"geocod": "111",
+"geodsg": "Lisboa",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "44 693",
+"valor": "44693"
+},
+{
+"geocod": "104",
+"geodsg": "Bragança",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "45 113",
+"valor": "45113"
+},
+{
+"geocod": "109",
+"geodsg": "Guarda",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "48 020",
+"valor": "48020"
+},
+{
+"geocod": "105",
+"geodsg": "Castelo Branco",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "54 386",
+"valor": "54386"
+},
+{
+"geocod": "243",
+"geodsg": "Ilha Terceira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "55 706",
+"valor": "55706"
+},
+{
+"geocod": "2",
+"geodsg": "Região Autónoma dos Açores",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "62 551",
+"valor": "62551"
+},
+{
+"geocod": "116",
+"geodsg": "Viana do Castelo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "65 438",
+"valor": "65438"
+},
+{
+"geocod": "117",
+"geodsg": "Vila Real",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "69 965",
+"valor": "69965"
+},
+{
+"geocod": "107",
+"geodsg": "Évora",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "71 237",
+"valor": "71237"
+},
+{
+"geocod": "331",
+"geodsg": "Ilha da Madeira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "74 451",
+"valor": "74451"
+},
+{
+"geocod": "3",
+"geodsg": "Região Autónoma da Madeira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "75 670",
+"valor": "75670"
+},
+{
+"geocod": "102",
+"geodsg": "Beja",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "82 896",
+"valor": "82896"
+},
+{
+"geocod": "102",
+"geodsg": "Beja",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "84 769",
+"valor": "84769"
+},
+{
+"geocod": "242",
+"geodsg": "Ilha de São Miguel",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "90 465",
+"valor": "90465"
+},
+{
+"geocod": "112",
+"geodsg": "Portalegre",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "90 620",
+"valor": "90620"
+},
+{
+"geocod": "107",
+"geodsg": "Évora",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "100 786",
+"valor": "100786"
+},
+{
+"geocod": "104",
+"geodsg": "Bragança",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "112 004",
+"valor": "112004"
+},
+{
+"geocod": "118",
+"geodsg": "Viseu",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "112 676",
+"valor": "112676"
+},
+{
+"geocod": "106",
+"geodsg": "Coimbra",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "125 472",
+"valor": "125472"
+},
+{
+"geocod": "242",
+"geodsg": "Ilha de São Miguel",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "125 915",
+"valor": "125915"
+},
+{
+"geocod": "110",
+"geodsg": "Leiria",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "127 353",
+"valor": "127353"
+},
+{
+"geocod": "1",
+"geodsg": "Continente",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "128 392",
+"valor": "128392"
+},
+{
+"geocod": "PT",
+"geodsg": "Portugal",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "2",
+"dim_4_t": "Other christian religions",
+"ind_string": "131 373",
+"valor": "131373"
+},
+{
+"geocod": "108",
+"geodsg": "Faro",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "131 576",
+"valor": "131576"
+},
+{
+"geocod": "112",
+"geodsg": "Portalegre",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "134 169",
+"valor": "134169"
+},
+{
+"geocod": "109",
+"geodsg": "Guarda",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "139 304",
+"valor": "139304"
+},
+{
+"geocod": "114",
+"geodsg": "Santarém",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "139 721",
+"valor": "139721"
+},
+{
+"geocod": "104",
+"geodsg": "Bragança",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "157 809",
+"valor": "157809"
+},
+{
+"geocod": "105",
+"geodsg": "Castelo Branco",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "158 903",
+"valor": "158903"
+},
+{
+"geocod": "117",
+"geodsg": "Vila Real",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "165 316",
+"valor": "165316"
+},
+{
+"geocod": "102",
+"geodsg": "Beja",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "169 438",
+"valor": "169438"
+},
+{
+"geocod": "331",
+"geodsg": "Ilha da Madeira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "172 675",
+"valor": "172675"
+},
+{
+"geocod": "2",
+"geodsg": "Região Autónoma dos Açores",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "173 581",
+"valor": "173581"
+},
+{
+"geocod": "107",
+"geodsg": "Évora",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "173 654",
+"valor": "173654"
+},
+{
+"geocod": "3",
+"geodsg": "Região Autónoma da Madeira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "176 118",
+"valor": "176118"
+},
+{
+"geocod": "101",
+"geodsg": "Aveiro",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "180 395",
+"valor": "180395"
+},
+{
+"geocod": "116",
+"geodsg": "Viana do Castelo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "183 235",
+"valor": "183235"
+},
+{
+"geocod": "109",
+"geodsg": "Guarda",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "188 165",
+"valor": "188165"
+},
+{
+"geocod": "103",
+"geodsg": "Braga",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "202 364",
+"valor": "202364"
+},
+{
+"geocod": "108",
+"geodsg": "Faro",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "202 854",
+"valor": "202854"
+},
+{
+"geocod": "105",
+"geodsg": "Castelo Branco",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "214 853",
+"valor": "214853"
+},
+{
+"geocod": "117",
+"geodsg": "Vila Real",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "236 294",
+"valor": "236294"
+},
+{
+"geocod": "2",
+"geodsg": "Região Autónoma dos Açores",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "237 795",
+"valor": "237795"
+},
+{
+"geocod": "331",
+"geodsg": "Ilha da Madeira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "248 720",
+"valor": "248720"
+},
+{
+"geocod": "116",
+"geodsg": "Viana do Castelo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "250 059",
+"valor": "250059"
+},
+{
+"geocod": "3",
+"geodsg": "Região Autónoma da Madeira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "253 426",
+"valor": "253426"
+},
+{
+"geocod": "118",
+"geodsg": "Viseu",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "286 647",
+"valor": "286647"
+},
+{
+"geocod": "110",
+"geodsg": "Leiria",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "293 911",
+"valor": "293911"
+},
+{
+"geocod": "106",
+"geodsg": "Coimbra",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "296 545",
+"valor": "296545"
+},
+{
+"geocod": "114",
+"geodsg": "Santarém",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "299 302",
+"valor": "299302"
+},
+{
+"geocod": "115",
+"geodsg": "Setúbal",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "324 023",
+"valor": "324023"
+},
+{
+"geocod": "108",
+"geodsg": "Faro",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "341 404",
+"valor": "341404"
+},
+{
+"geocod": "115",
+"geodsg": "Setúbal",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "370 506",
+"valor": "370506"
+},
+{
+"geocod": "118",
+"geodsg": "Viseu",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "401 871",
+"valor": "401871"
+},
+{
+"geocod": "110",
+"geodsg": "Leiria",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "426 152",
+"valor": "426152"
+},
+{
+"geocod": "106",
+"geodsg": "Coimbra",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "427 839",
+"valor": "427839"
+},
+{
+"geocod": "114",
+"geodsg": "Santarém",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "444 880",
+"valor": "444880"
+},
+{
+"geocod": "101",
+"geodsg": "Aveiro",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "466 068",
+"valor": "466068"
+},
+{
+"geocod": "113",
+"geodsg": "Porto",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "466 732",
+"valor": "466732"
+},
+{
+"geocod": "103",
+"geodsg": "Braga",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "540 249",
+"valor": "540249"
+},
+{
+"geocod": "101",
+"geodsg": "Aveiro",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "654 265",
+"valor": "654265"
+},
+{
+"geocod": "115",
+"geodsg": "Setúbal",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "712 594",
+"valor": "712594"
+},
+{
+"geocod": "103",
+"geodsg": "Braga",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "748 192",
+"valor": "748192"
+},
+{
+"geocod": "111",
+"geodsg": "Lisboa",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "761 895",
+"valor": "761895"
+},
+{
+"geocod": "113",
+"geodsg": "Porto",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "1 149 468",
+"valor": "1149468"
+},
+{
+"geocod": "111",
+"geodsg": "Lisboa",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "1 237 413",
+"valor": "1237413"
+},
+{
+"geocod": "113",
+"geodsg": "Porto",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "1 641 501",
+"valor": "1641501"
+},
+{
+"geocod": "111",
+"geodsg": "Lisboa",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "2 052 787",
+"valor": "2052787"
+},
+{
+"geocod": "1",
+"geodsg": "Continente",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "3 051 319",
+"valor": "3051319"
+},
+{
+"geocod": "PT",
+"geodsg": "Portugal",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "4",
+"dim_4_t": "No religion",
+"ind_string": "3 189 540",
+"valor": "3189540"
+},
+{
+"geocod": "1",
+"geodsg": "Continente",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "6 177 900",
+"valor": "6177900"
+},
+{
+"geocod": "PT",
+"geodsg": "Portugal",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "1",
+"dim_4_t": "Catholic",
+"ind_string": "6 527 599",
+"valor": "6527599"
+},
+{
+"geocod": "1",
+"geodsg": "Continente",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "9 375 926",
+"valor": "9375926"
+},
+{
+"geocod": "PT",
+"geodsg": "Portugal",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "T",
+"dim_4_t": "Total",
+"ind_string": "9 867 147",
+"valor": "9867147"
+},
+{
+"geocod": "1",
+"geodsg": "Continente",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "101",
+"geodsg": "Aveiro",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "102",
+"geodsg": "Beja",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "103",
+"geodsg": "Braga",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "104",
+"geodsg": "Bragança",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "105",
+"geodsg": "Castelo Branco",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "106",
+"geodsg": "Coimbra",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "107",
+"geodsg": "Évora",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "108",
+"geodsg": "Faro",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "109",
+"geodsg": "Guarda",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "110",
+"geodsg": "Leiria",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "111",
+"geodsg": "Lisboa",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "112",
+"geodsg": "Portalegre",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "113",
+"geodsg": "Porto",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "114",
+"geodsg": "Santarém",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "115",
+"geodsg": "Setúbal",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "116",
+"geodsg": "Viana do Castelo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "117",
+"geodsg": "Vila Real",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "118",
+"geodsg": "Viseu",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "2",
+"geodsg": "Região Autónoma dos Açores",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "241",
+"geodsg": "Ilha de Santa Maria",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "242",
+"geodsg": "Ilha de São Miguel",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "243",
+"geodsg": "Ilha Terceira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "244",
+"geodsg": "Ilha da Graciosa",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "244",
+"geodsg": "Ilha da Graciosa",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "245",
+"geodsg": "Ilha de São Jorge",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "246",
+"geodsg": "Ilha do Pico",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "247",
+"geodsg": "Ilha do Faial",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "248",
+"geodsg": "Ilha das Flores",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "249",
+"geodsg": "Ilha do Corvo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "3",
+"dim_4_t": "Other religions",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "249",
+"geodsg": "Ilha do Corvo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "3",
+"geodsg": "Região Autónoma da Madeira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "331",
+"geodsg": "Ilha da Madeira",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "332",
+"geodsg": "Ilha de Porto Santo",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+},
+{
+"geocod": "PT",
+"geodsg": "Portugal",
+"dim_3": "T",
+"dim_3_t": "MF",
+"dim_4": "9",
+"dim_4_t": "Non-response",
+"sinal_conv": "x",
+"sinal_conv_desc": "Not available",
+"ind_string": "x"
+}
+]
+},
+"Sucesso": {
+"Verdadeiro": [
+{
+"Msg": "OK"
+}
+]
+}
+}
+]

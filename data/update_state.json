@@ -350,6 +350,13 @@
       "since": "2026-12-03T11:53:26Z"
     }
   },
+  "portugal/ine_population_municipal": {
+    "json:https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0008273&lang=EN": {
+      "checked": "2026-12-06T17:40:56Z",
+      "fingerprint": "2023 | 2026-07-17",
+      "since": "2026-12-06T17:40:56Z"
+    }
+  },
   "severna_makedonija/makstat_census2021": {
     "pxweb:T1008P21": {
       "checked": "2026-11-20T01:41:51Z",

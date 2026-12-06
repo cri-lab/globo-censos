@@ -827,3 +827,18 @@ def test_armenia_census2001():
     assert v["place_of_birth", "RA"] == 2927306 and v["place_of_birth", "Azerbaijan"] == 115689  # table 6.3
     assert labels["place_of_birth"]["RA"] == "Armenia" and labels["ethnicity"]["Yezed"] == "Yezidi"
 
+
+
+def test_portugal_religion_1991():
+    import transform_ine_portugal_census_historical_timeline as pthist
+    df, labels = pthist.transform()
+    d = _check(df, [1991], "portugal/")
+    assert set(d["variable"]) == {"religion"}
+    assert d.groupby("level")["region_id"].nunique().to_dict() == {"NUTS0": 1, "NUTS2": 2, "NUTS3": 29}
+    assert set(d.loc[d["level"] == "NUTS2", "region_id"]) == {"PT20", "PT30"}
+    assert set(d.loc[d["level"] == "NUTS3", "boundary_version"]) == {"PTDIS2024"}
+    # the districts and islands add up to Portugal for every group (nothing dropped or double counted)
+    units = d[d["level"] == "NUTS3"].groupby("category")["value"].sum()
+    nation = d[d["level"] == "NUTS0"].set_index("category")["value"]
+    assert (units.sort_index() == nation.sort_index()).all()
+    assert labels["religion"]["Sem religião"].startswith("No religion, no answer or not asked")

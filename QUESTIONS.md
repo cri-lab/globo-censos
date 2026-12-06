@@ -1248,3 +1248,20 @@ Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones d
 5. **Nacionalidad (añadido después)**: con la tabla hermana `cens_01nsctz` se ha añadido la nacionalidad de Bulgaria (2001) y Rumanía (2002), que no tenían dato antes de 2011; mismas reglas (resto de 7 y 216 personas como «Not published»). Vale la respuesta del punto 1.
 **Recomendación**: A en el 1 y el 2.
 Respuesta (usuario, 2026-12-06, en la sesión): se aceptan las recomendaciones de todos los puntos.
+
+## Q141 — Alemania e Italia en el año 2000: lo que queda solo está tras una cuenta o un bloqueo de bots (BLOQUEA esas dos partes) · ABIERTA · 2026-12-06
+**Contexto** (petición del usuario del 2026-12-06: «faltan los datos de los 2000 de Italia, Alemania, Portugal»). Hoy, en el año 2000 de la línea temporal, Alemania solo tiene la nacionalidad de los extranjeros a nivel país (AZR 31-12-2000) e Italia la nacionalidad a nivel país (Eurostat 1-1-2000); desde 2001 Italia tiene además extranjeros por municipio (censo 2001) y país de nacimiento nacional. Buscado hoy, sin éxito por vía automática:
+- **Alemania**: las ediciones del AZR anteriores a 2003 y el Jahrbuch 2001 son **PDF escaneados** (probado: la edición 1998/99 sale con errores de OCR como «Baden-Württcmbcrg» u «O» por 0, inservible sin revisar a mano). Los datos por Land y por Kreis a 31-12-2000 (alemanes/extranjeros de la Bevölkerungsfortschreibung; extranjeros por grupos de nacionalidad del AZR) están en la **Regionaldatenbank** (regionalstatistik.de), cuya API exige cuenta (respuesta: «Sie sind nicht berechtigt…»). Religión: el último censo antes de 2000 es el de 1987 (solo Alemania Occidental), sin tabla legible por máquina.
+- **Italia**: la API de ISTAT (esploradati) no tiene extranjeros residentes antes de 2003. Los volúmenes con extranjeros por provincia de 1991–2000 («La presenza straniera in Italia negli anni '90», censo 1991) están en ebiblio.istat.it, que responde **403** al pipeline (como en Q137; no se esquiva). Italia no publica religión, lengua ni etnia.
+**Opciones**:
+- **A)** Alemania: te registras gratis en regionalstatistik.de y guardas el token de la API en la variable de entorno `REGIONALSTATISTIK_TOKEN` (nunca en el repositorio); escribo un descargador reproducible para alemanes/extranjeros por Kreis y extranjeros por nacionalidad por Land a 31-12-2000 (y lo que haya en 1995–2002). Italia: descargas a mano en el navegador los PDF de ebiblio que te indique a `data/raw/italia/istat_presenza_straniera_1990s/` y los leo solo si tienen capa de texto (si son escaneados, no).
+- **B)** Solo Alemania (A sin Italia).
+- **C)** Nada: Alemania e Italia se quedan en 2000 con la nacionalidad a nivel país.
+**Recomendación**: A para Alemania (la Regionaldatenbank es oficial y daría Kreise en 2000); para Italia, probar los PDF solo si te viene bien descargarlos.
+Respuesta:
+
+## Q142 — Portugal, religión en el censo de 1991: «Sem religião» de la serie histórica del INE incluye no respuesta y niños (no bloquea) · ABIERTA · 2026-12-06
+**Contexto**: añadida la religión del censo de 1991 (15-4-1991) para el año 2000 de la línea temporal, del indicador 0014361 del INE («séries históricas», por distrito e isla). El INE publica cinco grupos para toda la serie; su «Sem religião» no es solo «sin religión»: comprobado con 2001, es sin religión + no respondió + menores de 15 (no preguntados) (342 987 + 786 822 + 1 656 602 = 2 786 411, exacto). Hice: categoría tal cual («Sem religião»), etiqueta inglesa **«No religion, no answer or not asked (INE historical series)»** en lugar de la inglesa del INE («No religion»), color de grupo mixto (piedra oscura, no el gris de «sin religión») y una nota en el panel. Geometría: distritos e islas actuales disueltos de las freguesias (`PTDIS2024`), sin cambios desde 1991.
+**Opciones**: 1) dejarlo así; 2) usar la etiqueta inglesa del INE tal cual («No religion») con la nota; 3) no mostrar 1991.
+**Recomendación**: 1.
+Respuesta:

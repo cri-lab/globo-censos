@@ -62359,6 +62359,20 @@ portugal/ine_census2021_religion:
   - en: Jehovah's Witnesses
     original: Testemunhas do Jeová
     status: ok
+portugal/ine_census_historical_timeline:
+  religion:
+  - en: Catholic
+    original: Católica
+    status: ok
+  - en: Other Christian religions
+    original: Outras cristãs
+    status: ok
+  - en: Other religions
+    original: Outras religiões
+    status: ok
+  - en: No religion, no answer or not asked (INE historical series)
+    original: Sem religião
+    status: ok
 portugal/ine_estimativas:
   citizenship_country:
   - en: Afghanistan

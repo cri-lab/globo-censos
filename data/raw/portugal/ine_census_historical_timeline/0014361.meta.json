@@ -1,0 +1,570 @@
+[
+{
+"IndicadorCod": "0014361",
+"IndicadorNome": "Population (No.) by Geographic location at the Census moment (Series 1900; 1940 - 2021), Sex and Religion; Decennial - Statistics Portugal, Population and housing census - historical series",
+"Periodic": "Decennial",
+"PrimeiroPeriodo": "1900",
+"UltimoPeriodo": "2021",
+"UnidadeMedida": "Number (No.)",
+"Potencia10": "0",
+"PrecisaoDecimal": "0",
+"Lingua": "EN",
+"DataUltimaAtualizacao": "2025-02-28",
+"DataExtracao": "2026-12-06T17:19:20.269Z",
+"Dimensoes": {
+"Descricao_Dim": [
+{
+"dim_num": "1",
+"abrv": "Data reference period",
+"versao": "XXXXX"
+},
+{
+"dim_num": "2",
+"abrv": "Geographic location at the Census moment (Series 1900; 1940 - 2021)",
+"versao": "05552"
+},
+{
+"dim_num": "3",
+"abrv": "Sex",
+"versao": "00305"
+},
+{
+"dim_num": "4",
+"abrv": "Religion",
+"versao": "05543"
+}
+],
+"Categoria_Dim": [
+{
+"Dim_Num1_S7A1900": [
+{
+"dim_num": "1",
+"cat_id": "S7A1900",
+"categ_cod": "S7A1900",
+"categ_dsg": "1900",
+"categ_ord": "19000101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A1940": [
+{
+"dim_num": "1",
+"cat_id": "S7A1940",
+"categ_cod": "S7A1940",
+"categ_dsg": "1940",
+"categ_ord": "19400101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A1950": [
+{
+"dim_num": "1",
+"cat_id": "S7A1950",
+"categ_cod": "S7A1950",
+"categ_dsg": "1950",
+"categ_ord": "19500101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A1960": [
+{
+"dim_num": "1",
+"cat_id": "S7A1960",
+"categ_cod": "S7A1960",
+"categ_dsg": "1960",
+"categ_ord": "19600101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A1970": [
+{
+"dim_num": "1",
+"cat_id": "S7A1970",
+"categ_cod": "S7A1970",
+"categ_dsg": "1970",
+"categ_ord": "19700101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A1981": [
+{
+"dim_num": "1",
+"cat_id": "S7A1981",
+"categ_cod": "S7A1981",
+"categ_dsg": "1981",
+"categ_ord": "19810101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A1991": [
+{
+"dim_num": "1",
+"cat_id": "S7A1991",
+"categ_cod": "S7A1991",
+"categ_dsg": "1991",
+"categ_ord": "19910101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2001": [
+{
+"dim_num": "1",
+"cat_id": "S7A2001",
+"categ_cod": "S7A2001",
+"categ_dsg": "2001",
+"categ_ord": "20010101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2011": [
+{
+"dim_num": "1",
+"cat_id": "S7A2011",
+"categ_cod": "S7A2011",
+"categ_dsg": "2011",
+"categ_ord": "20110101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num1_S7A2021": [
+{
+"dim_num": "1",
+"cat_id": "S7A2021",
+"categ_cod": "S7A2021",
+"categ_dsg": "2021",
+"categ_ord": "20210101",
+"categ_nivel": "1"
+}
+],
+"Dim_Num2_PT": [
+{
+"dim_num": "2",
+"cat_id": "PT",
+"categ_cod": "PT",
+"categ_dsg": "Portugal",
+"categ_ord": "1",
+"categ_nivel": "1"
+}
+],
+"Dim_Num2_1": [
+{
+"dim_num": "2",
+"cat_id": "1",
+"categ_cod": "1",
+"categ_dsg": "Continente",
+"categ_ord": "2",
+"categ_nivel": "2"
+}
+],
+"Dim_Num2_101": [
+{
+"dim_num": "2",
+"cat_id": "101",
+"categ_cod": "101",
+"categ_dsg": "Aveiro",
+"categ_ord": "3",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_102": [
+{
+"dim_num": "2",
+"cat_id": "102",
+"categ_cod": "102",
+"categ_dsg": "Beja",
+"categ_ord": "23",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_103": [
+{
+"dim_num": "2",
+"cat_id": "103",
+"categ_cod": "103",
+"categ_dsg": "Braga",
+"categ_ord": "38",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_104": [
+{
+"dim_num": "2",
+"cat_id": "104",
+"categ_cod": "104",
+"categ_dsg": "Bragança",
+"categ_ord": "53",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_105": [
+{
+"dim_num": "2",
+"cat_id": "105",
+"categ_cod": "105",
+"categ_dsg": "Castelo Branco",
+"categ_ord": "66",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_106": [
+{
+"dim_num": "2",
+"cat_id": "106",
+"categ_cod": "106",
+"categ_dsg": "Coimbra",
+"categ_ord": "79",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_107": [
+{
+"dim_num": "2",
+"cat_id": "107",
+"categ_cod": "107",
+"categ_dsg": "Évora",
+"categ_ord": "97",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_108": [
+{
+"dim_num": "2",
+"cat_id": "108",
+"categ_cod": "108",
+"categ_dsg": "Faro",
+"categ_ord": "112",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_109": [
+{
+"dim_num": "2",
+"cat_id": "109",
+"categ_cod": "109",
+"categ_dsg": "Guarda",
+"categ_ord": "129",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_110": [
+{
+"dim_num": "2",
+"cat_id": "110",
+"categ_cod": "110",
+"categ_dsg": "Leiria",
+"categ_ord": "144",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_111": [
+{
+"dim_num": "2",
+"cat_id": "111",
+"categ_cod": "111",
+"categ_dsg": "Lisboa",
+"categ_ord": "161",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_112": [
+{
+"dim_num": "2",
+"cat_id": "112",
+"categ_cod": "112",
+"categ_dsg": "Portalegre",
+"categ_ord": "192",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_113": [
+{
+"dim_num": "2",
+"cat_id": "113",
+"categ_cod": "113",
+"categ_dsg": "Porto",
+"categ_ord": "208",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_114": [
+{
+"dim_num": "2",
+"cat_id": "114",
+"categ_cod": "114",
+"categ_dsg": "Santarém",
+"categ_ord": "228",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_115": [
+{
+"dim_num": "2",
+"cat_id": "115",
+"categ_cod": "115",
+"categ_dsg": "Setúbal",
+"categ_ord": "250",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_116": [
+{
+"dim_num": "2",
+"cat_id": "116",
+"categ_cod": "116",
+"categ_dsg": "Viana do Castelo",
+"categ_ord": "264",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_117": [
+{
+"dim_num": "2",
+"cat_id": "117",
+"categ_cod": "117",
+"categ_dsg": "Vila Real",
+"categ_ord": "275",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_118": [
+{
+"dim_num": "2",
+"cat_id": "118",
+"categ_cod": "118",
+"categ_dsg": "Viseu",
+"categ_ord": "290",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_2": [
+{
+"dim_num": "2",
+"cat_id": "2",
+"categ_cod": "2",
+"categ_dsg": "Região Autónoma dos Açores",
+"categ_ord": "318",
+"categ_nivel": "2"
+}
+],
+"Dim_Num2_241": [
+{
+"dim_num": "2",
+"cat_id": "241",
+"categ_cod": "241",
+"categ_dsg": "Ilha de Santa Maria",
+"categ_ord": "319",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_242": [
+{
+"dim_num": "2",
+"cat_id": "242",
+"categ_cod": "242",
+"categ_dsg": "Ilha de São Miguel",
+"categ_ord": "321",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_243": [
+{
+"dim_num": "2",
+"cat_id": "243",
+"categ_cod": "243",
+"categ_dsg": "Ilha Terceira",
+"categ_ord": "328",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_244": [
+{
+"dim_num": "2",
+"cat_id": "244",
+"categ_cod": "244",
+"categ_dsg": "Ilha da Graciosa",
+"categ_ord": "332",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_245": [
+{
+"dim_num": "2",
+"cat_id": "245",
+"categ_cod": "245",
+"categ_dsg": "Ilha de São Jorge",
+"categ_ord": "335",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_246": [
+{
+"dim_num": "2",
+"cat_id": "246",
+"categ_cod": "246",
+"categ_dsg": "Ilha do Pico",
+"categ_ord": "339",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_247": [
+{
+"dim_num": "2",
+"cat_id": "247",
+"categ_cod": "247",
+"categ_dsg": "Ilha do Faial",
+"categ_ord": "343",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_248": [
+{
+"dim_num": "2",
+"cat_id": "248",
+"categ_cod": "248",
+"categ_dsg": "Ilha das Flores",
+"categ_ord": "345",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_249": [
+{
+"dim_num": "2",
+"cat_id": "249",
+"categ_cod": "249",
+"categ_dsg": "Ilha do Corvo",
+"categ_ord": "348",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_3": [
+{
+"dim_num": "2",
+"cat_id": "3",
+"categ_cod": "3",
+"categ_dsg": "Região Autónoma da Madeira",
+"categ_ord": "350",
+"categ_nivel": "2"
+}
+],
+"Dim_Num2_331": [
+{
+"dim_num": "2",
+"cat_id": "331",
+"categ_cod": "331",
+"categ_dsg": "Ilha da Madeira",
+"categ_ord": "351",
+"categ_nivel": "3"
+}
+],
+"Dim_Num2_332": [
+{
+"dim_num": "2",
+"cat_id": "332",
+"categ_cod": "332",
+"categ_dsg": "Ilha de Porto Santo",
+"categ_ord": "362",
+"categ_nivel": "3"
+}
+],
+"Dim_Num3_T": [
+{
+"dim_num": "3",
+"cat_id": "T",
+"categ_cod": "T",
+"categ_dsg": "MF",
+"categ_ord": "1",
+"categ_nivel": "1"
+}
+],
+"Dim_Num3_1": [
+{
+"dim_num": "3",
+"cat_id": "1",
+"categ_cod": "1",
+"categ_dsg": "M",
+"categ_ord": "2",
+"categ_nivel": "2"
+}
+],
+"Dim_Num3_2": [
+{
+"dim_num": "3",
+"cat_id": "2",
+"categ_cod": "2",
+"categ_dsg": "F",
+"categ_ord": "3",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_T": [
+{
+"dim_num": "4",
+"cat_id": "T",
+"categ_cod": "T",
+"categ_dsg": "Total",
+"categ_ord": "1",
+"categ_nivel": "1"
+}
+],
+"Dim_Num4_1": [
+{
+"dim_num": "4",
+"cat_id": "1",
+"categ_cod": "1",
+"categ_dsg": "Catholic",
+"categ_ord": "2",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_2": [
+{
+"dim_num": "4",
+"cat_id": "2",
+"categ_cod": "2",
+"categ_dsg": "Other christian religions",
+"categ_ord": "3",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_3": [
+{
+"dim_num": "4",
+"cat_id": "3",
+"categ_cod": "3",
+"categ_dsg": "Other religions",
+"categ_ord": "4",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_4": [
+{
+"dim_num": "4",
+"cat_id": "4",
+"categ_cod": "4",
+"categ_dsg": "No religion",
+"categ_ord": "5",
+"categ_nivel": "2"
+}
+],
+"Dim_Num4_9": [
+{
+"dim_num": "4",
+"cat_id": "9",
+"categ_cod": "9",
+"categ_dsg": "Non-response",
+"categ_ord": "6",
+"categ_nivel": "2"
+}
+]
+}
+]
+},
+"Sucesso": {
+"Verdadeiro": [
+{
+"Msg": "OK"
+}
+]
+}
+}
+]

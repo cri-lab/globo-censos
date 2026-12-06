@@ -1242,6 +1242,7 @@
    ],
    "levels": [
     "county",
+    "nation",
     "state"
    ],
    "years": [
@@ -4016,6 +4017,28 @@
    ]
   },
   {
+   "source_id": "portugal/ine_census_historical_timeline",
+   "title": "Statistics Portugal (INE) — religion in the 1991 census (historical census series)",
+   "downloaded": "2026-12-06",
+   "licence": "INE's terms of use of its portal and database, which ask for the source to be cited (\"Fonte: INE\") (as ../ine_estimativas/SOURCE.md; exact terms to be confirmed in Phase 7). The figures are shown citing INE.",
+   "raw_versioned": false,
+   "variables": [
+    "religion/religion"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "1991"
+   ],
+   "boundary_versions": [
+    "NUTS2024",
+    "PTDIS2024"
+   ]
+  },
+  {
    "source_id": "portugal/ine_estimativas",
    "title": "Statistics Portugal (INE) — resident population by nationality and by birthplace, annual estimates 2025",
    "downloaded": "2026-11-28",
@@ -4049,13 +4072,15 @@
    "levels": [
     "NUTS0",
     "NUTS2",
-    "NUTS3"
+    "NUTS3",
+    "municipality"
    ],
    "years": [
     "2023"
    ],
    "boundary_versions": [
-    "NUTS2024"
+    "NUTS2024",
+    "PTCON2024"
    ]
   },
   {
@@ -4819,6 +4844,7 @@
    ],
    "boundary_versions": [
     "UKCTRY2023",
+    "UKCTY2023",
     "UKITL2021",
     "UKLAD2023"
    ]
@@ -5673,6 +5699,14 @@
    "raw_versioned": true
   },
   {
+   "source_id": "portugal/ine_population_municipal",
+   "title": "Statistics Portugal (INE) — resident population by municipality, annual estimates 2023",
+   "downloaded": "2026-12-06",
+   "reference": "31 December 2023 (annual estimates of resident population; from 2021 onwards based on administrative sources).",
+   "licence": "INE's terms of use of its portal and database, which ask for the source to be cited (\"Fonte: INE\") (as ../ine_estimativas/SOURCE.md; exact terms to be confirmed in Phase 7). The figures are shown citing INE.",
+   "raw_versioned": true
+  },
+  {
    "source_id": "romania/ins_pop105a",
    "title": "INS — TEMPO-Online POP105A: usually resident population on 1 January by county (Romania)",
    "downloaded": "2026-11-27",
@@ -5739,7 +5773,7 @@
   {
    "source_id": "uk/ons_geography",
    "title": "UK boundaries — ONS Open Geography Portal",
-   "downloaded": "2026-12-03",
+   "downloaded": "2026-12-06",
    "licence": "Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Attribution: \"Source: Office for National Statistics licensed under the Open Government Licence v.3.0. Contains OS data © Crown copyright and database right 2026.\" (Northern Ireland LGD geometry: also © Crown copyright, LPS/OSNI, reproduced by ONS under the same terms.)",
    "url": "https://geoportal.statistics.gov.uk/",
    "raw_versioned": true

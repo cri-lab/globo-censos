@@ -118,8 +118,10 @@ AREAS: dict[str, dict] = {
             "NUTS2": [("NUTS2024.geojson", "NUTS2024"), ("NUTS2021.geojson", "NUTS2021")],
             # Germany: the Kreise the foreigners' register publishes only together (Q65 = B), derived unions drawn over
             # the Kreise only in the modes they have figures for (COMPLEMENTARY_VERSIONS).
+            # Portugal: the 18 districts and 11 islands of INE's historical census series (1991 census, year 2000 of the
+            # timeline), derived from the parishes and drawn over the NUTS 3 regions only where they have figures.
             "NUTS3": [("NUTS2024.geojson", "NUTS2024"), ("NUTS2021.geojson", "NUTS2021"),
-                      ("DEAZR2025.geojson", "DEAZR2025")],
+                      ("DEAZR2025.geojson", "DEAZR2025"), ("PTDIS2024.geojson", "PTDIS2024")],
             "LAU": [
                 ("LAU2024.geojson", "LAU2024"),
                 ("LVMERGE2025.geojson", "LVMERGE2025"),
@@ -167,7 +169,7 @@ OVERLAPPING = {("europe", "NUTS0"), ("europe", "NUTS2"), ("europe", "NUTS3")}
 # features carry no `boundary_version` property, so the web draws them in every mode, and their rows do not count
 # for `mode_versions`.
 COMPLEMENTARY_VERSIONS = {"FOADM2026", "MDADM2024", "GEADM2024", "AMADM2024", "BYADM2019", "GLADM2026",
-                          "DEAZR2025"}
+                          "DEAZR2025", "PTDIS2024"}
 # Countries drawn by another area or level (GISCO NUTS 2021 still includes the United Kingdom; NUTS 2024 has
 # Ukraine only as a NUTS 0 polygon without data, which would cover its oblasts of the ADM1 level).
 EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}, ("europe", "NUTS2024"): {"UA"}}
