@@ -678,13 +678,13 @@ modes:
   religion__religious_adherents:   # ASARB 2020 U.S. Religion Census (217 groups)
     lightness_spread: 0   # one colour per religion everywhere (EU4 religion map)
     hue_spread: 0
-    sources: [eeuu/asarb_usrc2020]
+    sources: [eeuu/arda_rcms2000, eeuu/asarb_usrc2020]
     rules:
-      - [".*Judaism", rel_jewish]
+      - [".*Judaism|Jewish Estimate", rel_jewish]   # RCMS 2000 (timeline): "Jewish Estimate"
       - ["Muslim Estimate", rel_muslim]
       - [".*Buddhist", rel_buddhist]
       - ["Hindu .*", rel_hindu]
-      - ["Baha'i Faith USA|Unitarian Universalist .*|Swedenborgian Church|Amana Church Society", rel_other]
+      - ["Baha'i Faith USA|Baha'i|Unitarian Universalist .*|Swedenborgian Church|Amana Church Society", rel_other]
       - ["Church of Jesus Christ of Latter-day Saints", rel_lds]
       - [".*(Mennonite|Amish|Hutterite|Bruderhof|Anabaptist|Dunkard|Schwenkfelder).*|Church of the Brethren|.*German Baptist.*|Old Brethren.*|Old Order River Brethren|Independent Conservative Brethren|United Zion Church|Apostolic Christian Church.*|Christian Apostolic Church|German Apostolic / Christian Apostolic Churches|Apostolic Christian Faith|Believers in Christ|Nazarene Christian Congregation.*", rel_anabaptist]
       - [".*(Coptic|Armenian|Ethiopian|Eritrean|Syriac|Syrian|Malankara|Knanaya).*", rel_oriental]

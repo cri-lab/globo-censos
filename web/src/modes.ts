@@ -32,7 +32,7 @@ export const US_MODES: MapMode[] = [
   { key: "culture__ancestry", kind: "ethnicity", label: "mode.us.ancestry", variableLabel: "variable.B04006" },
   { key: "culture__citizenship", kind: "nationality", label: "mode.us.citizenship", variableLabel: "variable.B05001" },
   { key: "language__language_at_home", kind: "language", label: "mode.us.language", variableLabel: "variable.C16001" },
-  { key: "religion__religious_adherents", kind: "religion", label: "mode.us.religion", variableLabel: "variable.usrc2020", note: "note.usrc2020" },
+  { key: "religion__religious_adherents", kind: "religion", label: "mode.us.religion", variableLabel: "variable.usrc2020" },   // notes per source (source-notes.ts): 2020 and 2000 differ
 ];
 
 /**

@@ -690,6 +690,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | US | Language | **main** | `language_at_home` | 2024 | ACS 5-year estimates | county (2964), state (2) | `eeuu/acs5_2024` |
 | US | Language | **main** | `language_at_home` | 2011–2021 | ACS 5-year estimates, the five years to | county (3213), nation (1), state (52) | `eeuu/acs5_2024_timeline` |
 | US | Language | **main** | `language_at_home` | 2000 | decennial census, 1 April | county (3196), nation (1), state (52) | `eeuu/census_decennial_timeline` |
+| US | Religion | **main** | `religious_adherents` | 2000 | Religious Congregations and Membership Study | county (3117), state (51) | `eeuu/arda_rcms2000_timeline` |
 | US | Religion | **main** | `religious_adherents` | 2020 | U.S. Religion Census | county (3132), nation (1), state (51) | `eeuu/asarb_usrc2020` |
 | XK | Country of birth | **main** | `place_of_birth` | 2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (6), municipality (33) | `kosovo/kas_census2011_timeline` |
 | XK | Country of birth | **main** | `place_of_birth` | 2024 | census | NUTS0 (1), NUTS2 (1), NUTS3 (7), municipality (38) | `kosovo/kas_census2024` |

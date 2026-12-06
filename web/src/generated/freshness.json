@@ -3837,6 +3837,13 @@
    ],
    "religion": [
     {
+     "years": "2000",
+     "kind": "Religious Congregations and Membership Study",
+     "variable": "religious_adherents",
+     "source_id": "eeuu/arda_rcms2000_timeline",
+     "levels": "county (3117), state (51)"
+    },
+    {
      "years": "2020",
      "kind": "U.S. Religion Census",
      "variable": "religious_adherents",

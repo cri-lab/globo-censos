@@ -1231,6 +1231,27 @@
    ]
   },
   {
+   "source_id": "eeuu/arda_rcms2000_timeline",
+   "title": "ASARB — Religious Congregations and Membership Study, 2000 (via the ARDA)",
+   "downloaded": "2026-12-06",
+   "reference": "2000.",
+   "url": "https://www.thearda.com/data-archive?fid=RCMSCY&tab=3",
+   "raw_versioned": false,
+   "variables": [
+    "religion/religious_adherents"
+   ],
+   "levels": [
+    "county",
+    "state"
+   ],
+   "years": [
+    "2000"
+   ],
+   "boundary_versions": [
+    "CB2024"
+   ]
+  },
+  {
    "source_id": "eeuu/asarb_usrc2020",
    "title": "ASARB — 2020 U.S. Religion Census: Religious Congregations & Adherents Study",
    "downloaded": "2026-11-18",

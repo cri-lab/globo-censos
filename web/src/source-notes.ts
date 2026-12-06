@@ -130,6 +130,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "romania/ins_census2002", note: "note.ins2002" },
   { source: "srbija/rzs_census2002", note: "note.rzs2002" },
   { source: "eeuu/census_decennial", note: "note.us_decennial" },
+  { source: "eeuu/arda_rcms2000_timeline", note: "note.rcms2000" },
   { source: "armenia/armstat_ilcs2024", note: "note.armstat_ilcs2024" },
   { source: "cyprus/cystat_census2021", note: "note.cystat2021" },
   { source: "greenland/statgl_bexst8g", note: "note.statgl_bexst8g" },
