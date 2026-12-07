@@ -289,9 +289,13 @@ function loadCollection(file: string): Promise<LoadedCollection> {
   return p;
 }
 
+// Country of the single-country collections, whose features carry no `country` property (file name prefix).
+const COLLECTION_COUNTRY: Record<string, string> = { us: "US", canada: "CA", uk: "GB" };
+
 /** Country code of a feature (region-code prefix such as "EL"), for the merged born-in-the-country category. */
-function countryOfProps(props: Record<string, unknown> | undefined): string | null {
-  return props && typeof props.country === "string" ? props.country : null;
+function countryOfProps(props: Record<string, unknown> | undefined, file?: string): string | null {
+  if (props && typeof props.country === "string") return props.country;
+  return (file && COLLECTION_COUNTRY[file.split("_")[0]]) ?? null;
 }
 
 /** Fetch one mode's breakdowns of a collection (once) into its payloads, before painting that mode. */
@@ -303,7 +307,7 @@ function ensureMode(col: LoadedCollection, key: string): Promise<void> {
       .then((r) => r.json() as Promise<EncodedMode>)
       .then((enc) => {
         decodeMode(enc).forEach((payload, i) => {
-          if (payload) col.split.payloads[i][key] = regroup(payload, key, countryOfProps(col.split.payloads[i]));
+          if (payload) col.split.payloads[i][key] = regroup(payload, key, countryOfProps(col.split.payloads[i], col.file));
         });
       });
     col.loadedModes.set(key, p);
@@ -318,7 +322,7 @@ function ensureHistory(col: LoadedCollection, key: string): Promise<void> {
     p = fetch(devModeUrl(col.file, `${key}.history`, DATA))
       .then((r) => r.json() as Promise<EncodedHistory>)
       .then((enc) => void col.history.set(key, decodeHistory(enc).map((list, i) =>
-        list?.map((p) => regroup(p, key, countryOfProps(col.split.payloads[i])) as ModePayload))));
+        list?.map((p) => regroup(p, key, countryOfProps(col.split.payloads[i], col.file)) as ModePayload))));
     col.loadedHistory.set(key, p);
   }
   return p;

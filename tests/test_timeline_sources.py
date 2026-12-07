@@ -874,3 +874,17 @@ def test_italy_citizenship_1991():
     assert pie["Stranieri residenti"] == 24709 and pie.sum() == 4302565
     nd = set(df[df["category"] == schema.NO_DATA_CATEGORY]["region_id"])
     assert {"ITI3", "ITH5"} <= nd
+
+
+import transform_acs1_timeline as acs1  # noqa: E402
+
+
+@pytest.mark.skipif(not acs1.have_raw(), reason="run download_acs1_timeline.py")
+def test_acs1_yearly():
+    d = _check(acs1.transform(), [2022, 2023, 2024], "eeuu/")
+    assert set(d["level"]) == {"state", "nation"}                           # 1-year counties: only the large ones
+    assert d.loc[d["level"] == "nation", "region_id"].eq("US").all()        # the published U.S. record
+    race = d[d["variable"] == "race_hispanic_origin"]
+    assert race.groupby("year")["region_id"].nunique().eq(53).all()        # 50 states, DC, Puerto Rico + US
+    pr = d[(d["region_id"] == "72") & (d["variable"] == "citizenship")]
+    assert set(pr["year"]) == {2022, 2023, 2024}                           # Puerto Rico from B05001PR

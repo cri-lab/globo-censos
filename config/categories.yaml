@@ -19749,6 +19749,894 @@ eeuu/acs1_2025:
   - en: 'Not Hispanic or Latino: White alone'
     original: 'Not Hispanic or Latino: White alone'
     status: ok
+eeuu/acs1_timeline:
+  ancestry:
+  - en: ''
+    original: Afghan
+    status: needs_review
+  - en: ''
+    original: Albanian
+    status: needs_review
+  - en: ''
+    original: Alsatian
+    status: needs_review
+  - en: ''
+    original: American
+    status: needs_review
+  - en: ''
+    original: 'Arab: Arab'
+    status: needs_review
+  - en: ''
+    original: 'Arab: Egyptian'
+    status: needs_review
+  - en: ''
+    original: 'Arab: Iraqi'
+    status: needs_review
+  - en: ''
+    original: 'Arab: Jordanian'
+    status: needs_review
+  - en: ''
+    original: 'Arab: Lebanese'
+    status: needs_review
+  - en: ''
+    original: 'Arab: Moroccan'
+    status: needs_review
+  - en: ''
+    original: 'Arab: Other Arab'
+    status: needs_review
+  - en: ''
+    original: 'Arab: Palestinian'
+    status: needs_review
+  - en: ''
+    original: 'Arab: Syrian'
+    status: needs_review
+  - en: ''
+    original: Armenian
+    status: needs_review
+  - en: ''
+    original: Assyrian/Chaldean/Syriac
+    status: needs_review
+  - en: ''
+    original: Australian
+    status: needs_review
+  - en: ''
+    original: Austrian
+    status: needs_review
+  - en: ''
+    original: Basque
+    status: needs_review
+  - en: ''
+    original: Belgian
+    status: needs_review
+  - en: ''
+    original: Brazilian
+    status: needs_review
+  - en: ''
+    original: British
+    status: needs_review
+  - en: ''
+    original: Bulgarian
+    status: needs_review
+  - en: ''
+    original: Cajun
+    status: needs_review
+  - en: ''
+    original: Canadian
+    status: needs_review
+  - en: ''
+    original: Carpatho Rusyn
+    status: needs_review
+  - en: ''
+    original: Celtic
+    status: needs_review
+  - en: ''
+    original: Croatian
+    status: needs_review
+  - en: ''
+    original: Cypriot
+    status: needs_review
+  - en: ''
+    original: Czech
+    status: needs_review
+  - en: ''
+    original: Czechoslovakian
+    status: needs_review
+  - en: ''
+    original: Danish
+    status: needs_review
+  - en: ''
+    original: Dutch
+    status: needs_review
+  - en: ''
+    original: Eastern European
+    status: needs_review
+  - en: ''
+    original: English
+    status: needs_review
+  - en: ''
+    original: Estonian
+    status: needs_review
+  - en: ''
+    original: European
+    status: needs_review
+  - en: ''
+    original: Finnish
+    status: needs_review
+  - en: ''
+    original: French (except Basque)
+    status: needs_review
+  - en: ''
+    original: French Canadian
+    status: needs_review
+  - en: ''
+    original: German
+    status: needs_review
+  - en: ''
+    original: German Russian
+    status: needs_review
+  - en: ''
+    original: Greek
+    status: needs_review
+  - en: ''
+    original: Guyanese
+    status: needs_review
+  - en: ''
+    original: Hungarian
+    status: needs_review
+  - en: ''
+    original: Icelander
+    status: needs_review
+  - en: ''
+    original: Iranian
+    status: needs_review
+  - en: ''
+    original: Irish
+    status: needs_review
+  - en: ''
+    original: Israeli
+    status: needs_review
+  - en: ''
+    original: Italian
+    status: needs_review
+  - en: ''
+    original: Latvian
+    status: needs_review
+  - en: ''
+    original: Lithuanian
+    status: needs_review
+  - en: ''
+    original: Luxembourger
+    status: needs_review
+  - en: ''
+    original: Macedonian
+    status: needs_review
+  - en: ''
+    original: Maltese
+    status: needs_review
+  - en: ''
+    original: New Zealander
+    status: needs_review
+  - en: ''
+    original: Northern European
+    status: needs_review
+  - en: ''
+    original: Norwegian
+    status: needs_review
+  - en: ''
+    original: Other groups
+    status: needs_review
+  - en: ''
+    original: Pennsylvania German
+    status: needs_review
+  - en: ''
+    original: Polish
+    status: needs_review
+  - en: ''
+    original: Portuguese
+    status: needs_review
+  - en: ''
+    original: Romanian
+    status: needs_review
+  - en: ''
+    original: Russian
+    status: needs_review
+  - en: ''
+    original: Scandinavian
+    status: needs_review
+  - en: ''
+    original: Scotch-Irish
+    status: needs_review
+  - en: ''
+    original: Scottish
+    status: needs_review
+  - en: ''
+    original: Serbian
+    status: needs_review
+  - en: ''
+    original: Slavic
+    status: needs_review
+  - en: ''
+    original: Slovak
+    status: needs_review
+  - en: ''
+    original: Slovene
+    status: needs_review
+  - en: ''
+    original: Soviet Union
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: African'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: Cape Verdean'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: Ethiopian'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: Ghanaian'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: Kenyan'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: Liberian'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: Nigerian'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: Other Subsaharan African'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: Senegalese'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: Sierra Leonean'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: Somali'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: South African'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: Sudanese'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: Ugandan'
+    status: needs_review
+  - en: ''
+    original: 'Subsaharan African: Zimbabwean'
+    status: needs_review
+  - en: ''
+    original: Swedish
+    status: needs_review
+  - en: ''
+    original: Swiss
+    status: needs_review
+  - en: ''
+    original: Turkish
+    status: needs_review
+  - en: ''
+    original: Ukrainian
+    status: needs_review
+  - en: ''
+    original: Unclassified or not reported
+    status: needs_review
+  - en: ''
+    original: Welsh
+    status: needs_review
+  - en: ''
+    original: 'West Indian (except Hispanic groups): Bahamian'
+    status: needs_review
+  - en: ''
+    original: 'West Indian (except Hispanic groups): Barbadian'
+    status: needs_review
+  - en: ''
+    original: 'West Indian (except Hispanic groups): Belizean'
+    status: needs_review
+  - en: ''
+    original: 'West Indian (except Hispanic groups): Bermudan'
+    status: needs_review
+  - en: ''
+    original: 'West Indian (except Hispanic groups): British West Indian'
+    status: needs_review
+  - en: ''
+    original: 'West Indian (except Hispanic groups): Dutch West Indian'
+    status: needs_review
+  - en: ''
+    original: 'West Indian (except Hispanic groups): Haitian'
+    status: needs_review
+  - en: ''
+    original: 'West Indian (except Hispanic groups): Jamaican'
+    status: needs_review
+  - en: ''
+    original: 'West Indian (except Hispanic groups): Other West Indian'
+    status: needs_review
+  - en: ''
+    original: 'West Indian (except Hispanic groups): Trinidadian and Tobagonian'
+    status: needs_review
+  - en: ''
+    original: 'West Indian (except Hispanic groups): U.S. Virgin Islander'
+    status: needs_review
+  - en: ''
+    original: 'West Indian (except Hispanic groups): West Indian'
+    status: needs_review
+  - en: ''
+    original: Yugoslavian
+    status: needs_review
+  citizenship:
+  - en: ''
+    original: Not a U.S. citizen
+    status: needs_review
+  - en: ''
+    original: U.S. citizen by naturalization
+    status: needs_review
+  - en: ''
+    original: U.S. citizen, born abroad of American parent(s)
+    status: needs_review
+  - en: ''
+    original: U.S. citizen, born in Puerto Rico
+    status: needs_review
+  - en: ''
+    original: U.S. citizen, born in Puerto Rico or U.S. Island Areas
+    status: needs_review
+  - en: ''
+    original: U.S. citizen, born in U.S. or U.S. Island Areas
+    status: needs_review
+  - en: ''
+    original: U.S. citizen, born in the United States
+    status: needs_review
+  language_at_home:
+  - en: ''
+    original: Arabic
+    status: needs_review
+  - en: ''
+    original: Chinese (incl. Mandarin, Cantonese)
+    status: needs_review
+  - en: ''
+    original: French, Haitian, or Cajun
+    status: needs_review
+  - en: ''
+    original: German or other West Germanic languages
+    status: needs_review
+  - en: ''
+    original: Korean
+    status: needs_review
+  - en: ''
+    original: Other Asian and Pacific Island languages
+    status: needs_review
+  - en: ''
+    original: Other Indo-European languages
+    status: needs_review
+  - en: ''
+    original: Other and unspecified languages
+    status: needs_review
+  - en: ''
+    original: Russian, Polish, or other Slavic languages
+    status: needs_review
+  - en: ''
+    original: Spanish
+    status: needs_review
+  - en: ''
+    original: Speak only English
+    status: needs_review
+  - en: ''
+    original: Tagalog (incl. Filipino)
+    status: needs_review
+  - en: ''
+    original: Vietnamese
+    status: needs_review
+  nativity_place_of_birth:
+  - en: ''
+    original: Africa
+    status: needs_review
+  - en: ''
+    original: 'Africa: Africa, n.e.c.'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Eastern Africa: Eritrea'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Eastern Africa: Ethiopia'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Eastern Africa: Kenya'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Eastern Africa: Other Eastern Africa'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Eastern Africa: Somalia'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Eastern Africa: Tanzania'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Eastern Africa: Uganda'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Eastern Africa: Zimbabwe'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Middle Africa: Cameroon'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Middle Africa: Congo'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Middle Africa: Democratic Republic of Congo (Zaire)'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Middle Africa: Other Middle Africa'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Northern Africa: Algeria'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Northern Africa: Egypt'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Northern Africa: Morocco'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Northern Africa: Other Northern Africa'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Northern Africa: Sudan'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Southern Africa: Other Southern Africa'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Southern Africa: South Africa'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Western Africa: Cabo Verde'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Western Africa: Ghana'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Western Africa: Ivory Coast'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Western Africa: Liberia'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Western Africa: Nigeria'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Western Africa: Other Western Africa'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Western Africa: Senegal'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Western Africa: Sierra Leone'
+    status: needs_review
+  - en: ''
+    original: 'Africa: Western Africa: Togo'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Caribbean: Bahamas'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Caribbean: Barbados'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Caribbean: Cuba'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Caribbean: Dominica'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Caribbean: Dominican Republic'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Caribbean: Grenada'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Caribbean: Haiti'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Caribbean: Jamaica'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Caribbean: Other Caribbean'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Caribbean: St. Lucia'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Caribbean: St. Vincent and the Grenadines'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Caribbean: Trinidad and Tobago'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Caribbean: West Indies'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Central America: Belize'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Central America: Costa Rica'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Central America: El Salvador'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Central America: Guatemala'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Central America: Honduras'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Central America: Mexico'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Central America: Nicaragua'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Central America: Other Central America'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: Central America: Panama'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: South America: Argentina'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: South America: Bolivia'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: South America: Brazil'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: South America: Chile'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: South America: Colombia'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: South America: Ecuador'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: South America: Guyana'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: South America: Other South America'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: South America: Peru'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: South America: Uruguay'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Latin America: South America: Venezuela'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Northern America'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Northern America: Canada'
+    status: needs_review
+  - en: ''
+    original: 'Americas: Northern America: Other Northern America'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Asia, n.e.c.'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Eastern Asia: China: China, excluding Hong Kong and Taiwan'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Eastern Asia: China: China, excluding Taiwan'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Eastern Asia: China: Hong Kong'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Eastern Asia: China: Taiwan'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Eastern Asia: Japan'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Eastern Asia: Korea'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Eastern Asia: Other Eastern Asia'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Central Asia'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Central Asia: Afghanistan'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Central Asia: Bangladesh'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Central Asia: Bhutan'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Central Asia: India'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Central Asia: Iran'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Central Asia: Kazakhstan'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Central Asia: Nepal'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Central Asia: Other South Central Asia'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Central Asia: Pakistan'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Central Asia: Sri Lanka'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Central Asia: Uzbekistan'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Eastern Asia'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Eastern Asia: Burma (Myanmar)'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Eastern Asia: Cambodia'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Eastern Asia: Indonesia'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Eastern Asia: Laos'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Eastern Asia: Malaysia'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Eastern Asia: Other South Eastern Asia'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Eastern Asia: Philippines'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Eastern Asia: Singapore'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Eastern Asia: Thailand'
+    status: needs_review
+  - en: ''
+    original: 'Asia: South Eastern Asia: Vietnam'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: Armenia'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: Azerbaijan'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: Georgia'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: Iraq'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: Israel'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: Jordan'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: Kuwait'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: Lebanon'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: Other Western Asia'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: Saudi Arabia'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: Syria'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: Turkey'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: United Arab Emirates'
+    status: needs_review
+  - en: ''
+    original: 'Asia: Western Asia: Yemen'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Albania'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Belarus'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Bosnia and Herzegovina'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Bulgaria'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Croatia'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Czechoslovakia (includes Czech Republic and Slovakia)'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Hungary'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Latvia'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Lithuania'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Moldova'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: North Macedonia (Macedonia)'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Other Eastern Europe'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Poland'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Romania'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Russia'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Serbia'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Eastern Europe: Ukraine'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Europe, n.e.c.'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Northern Europe'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Northern Europe: Denmark'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Northern Europe: Ireland'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Northern Europe: Norway'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Northern Europe: Other Northern Europe'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Northern Europe: Sweden'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Northern Europe: United Kingdom (inc. Crown Dependencies): England'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Northern Europe: United Kingdom (inc. Crown Dependencies): Scotland'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Northern Europe: United Kingdom (inc. Crown Dependencies): United Kingdom, excluding England and Scotland'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Southern Europe: Greece'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Southern Europe: Italy'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Southern Europe: Other Southern Europe'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Southern Europe: Portugal: Azores Islands'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Southern Europe: Spain'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Western Europe'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Western Europe: Austria'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Western Europe: Belgium'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Western Europe: France'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Western Europe: Germany'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Western Europe: Netherlands'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Western Europe: Other Western Europe'
+    status: needs_review
+  - en: ''
+    original: 'Europe: Western Europe: Switzerland'
+    status: needs_review
+  - en: ''
+    original: Native
+    status: needs_review
+  - en: ''
+    original: Oceania
+    status: needs_review
+  - en: ''
+    original: 'Oceania: Australia and New Zealand Subregion: Australia'
+    status: needs_review
+  - en: ''
+    original: 'Oceania: Australia and New Zealand Subregion: Other Australian and New Zealand Subregion'
+    status: needs_review
+  - en: ''
+    original: 'Oceania: Fiji'
+    status: needs_review
+  - en: ''
+    original: 'Oceania: Marshall Islands'
+    status: needs_review
+  - en: ''
+    original: 'Oceania: Micronesia'
+    status: needs_review
+  - en: ''
+    original: 'Oceania: Oceania, n.e.c.'
+    status: needs_review
+  race_hispanic_origin:
+  - en: ''
+    original: Hispanic or Latino
+    status: needs_review
+  - en: ''
+    original: 'Not Hispanic or Latino: American Indian and Alaska Native alone'
+    status: needs_review
+  - en: ''
+    original: 'Not Hispanic or Latino: Asian alone'
+    status: needs_review
+  - en: ''
+    original: 'Not Hispanic or Latino: Black or African American alone'
+    status: needs_review
+  - en: ''
+    original: 'Not Hispanic or Latino: Native Hawaiian and Other Pacific Islander alone'
+    status: needs_review
+  - en: ''
+    original: 'Not Hispanic or Latino: Some other race alone'
+    status: needs_review
+  - en: ''
+    original: 'Not Hispanic or Latino: Two or more races'
+    status: needs_review
+  - en: ''
+    original: 'Not Hispanic or Latino: White alone'
+    status: needs_review
 eeuu/acs5_2024:
   ancestry:
   - en: Afghan

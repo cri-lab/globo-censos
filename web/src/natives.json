@@ -693,6 +693,33 @@
    "unranked": []
   }
  },
+ "eeuu/acs1_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "merge": true,
+   "native": [
+    "U.S. citizen, born in the United States",
+    "U.S. citizen, born in Puerto Rico or U.S. Island Areas",
+    "U.S. citizen, born abroad of American parent(s)",
+    "U.S. citizen by naturalization",
+    "U.S. citizen, born in Puerto Rico",
+    "U.S. citizen, born in U.S. or U.S. Island Areas"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "nativity_place_of_birth": {
+   "foreign_only": false,
+   "merge": true,
+   "native": [
+    "Native"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "eeuu/acs5_2024": {
   "citizenship": {
    "foreign_only": false,
