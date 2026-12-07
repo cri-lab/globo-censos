@@ -2366,3 +2366,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Groenlandia**: nacionalidad (Statistics Greenland BEEST6, 1 ene 2000–2026, 59 ciudadanías) y afiliación a la Iglesia de Dinamarca (BEEKIRK, 1 ene 2012–2026, variante «Membership of the national church» como DK/NO, Q106), Groenlandia entera; 2026 en el mapa, el resto en la línea temporal. Porcentajes sobre la suma de las categorías (BEEKIRK 2026 suma 25 más que su total publicado, criterio de Q128.1). Crudos sin versionar (licencia no clara, Q37).
 - Auditoría: Guernsey (lo último sigue siendo diciembre 2023), Jersey (el censo 2021 no preguntó religión, idioma ni nacionalidad) y Andorra (idioma solo en una encuesta de adultos en PDF: candidato, sin usar) anotados en `config/freshness_candidates.yaml`.
 - Pendiente: reconstruir `europe_LAU` del entorno de desarrollo (se quedó sin memoria al coincidir con otros procesos; no afecta a los datos). Bucle pausado a petición del usuario.
+
+### 2026-12-07 (tarde, 2) — interfaz más limpia (petición del usuario)
+- Lista de años de la región completa desde el primer clic: el panel descarga el historial del modo (antes solo llegaba al abrir la línea temporal).
+- Tooltip: «Modo · año», población (solo el año) justo debajo del título, top 5; sin variable ni fuente. Panel: variable y fuente al final, bajo el desglose y sus notas.
+- Ajustes y leyenda sin barra de desplazamiento interna: fuera los párrafos de ayuda (vista continental, umbral del rayado, capas; quedan como texto emergente), leyenda más compacta (8 países, «+N more», «No data» y «Not covered» en una fila).

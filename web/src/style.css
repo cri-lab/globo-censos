@@ -173,7 +173,7 @@ button { font: inherit; color: inherit; }
   display: flex; flex-direction: column; gap: 8px; pointer-events: none;
 }
 .corner-panels { display: flex; align-items: flex-end; gap: 8px; min-height: 0; flex: 1 1 auto; }
-.corner-panel { width: var(--legend-w); max-height: var(--panel-max, 50vh); overflow-y: auto; overscroll-behavior: contain; padding: 12px 14px; pointer-events: auto; }
+.corner-panel { width: var(--legend-w); padding: 12px 14px; pointer-events: auto; } /* no inner scrollbar: content kept short (user request 2026-12-07) */
 .corner-panel[hidden] { display: none; }
 .corner-buttons { display: flex; gap: 8px; pointer-events: auto; align-self: flex-start; }
 .corner-btn {
@@ -188,13 +188,14 @@ button { font: inherit; color: inherit; }
 .settings label.check { display: flex; align-items: center; gap: 8px; margin: 12px 0 2px; font-size: 12.5px; cursor: pointer; }
 .settings label.check input { accent-color: var(--accent, #4aa3ff); width: 15px; height: 15px; margin: 0; }
 .legend-row { display: flex; gap: 8px; align-items: center; margin: 4px 0; }
-.legend-text { color: var(--text-dim); font-size: 12px; margin-top: 8px; }
+.legend-text { color: var(--text-dim); font-size: 11.5px; margin-top: 6px; }
 .legend-families { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px; }
-.legend-families .legend-row { font-size: 12px; margin: 2px 0; min-width: 0; }
+.legend-families .legend-row { font-size: 11.5px; line-height: 1.25; margin: 1px 0; min-width: 0; }
 .legend-families .legend-row { align-items: flex-start; }
 .legend-families .legend-row .swatch { margin-top: 1px; }
 .legend-families .legend-row span:last-child { min-width: 0; overflow-wrap: break-word; } /* long labels wrap, never cut */
-.legend-nations .legend-text { margin-top: 10px; }
+.legend-nations .legend-text { margin-top: 6px; }
+.legend-grey { margin-top: 6px; }
 .legend-ramp { display: flex; gap: 6px; margin: 4px 0; }
 .legend-ramp figure { margin: 0; text-align: center; font-size: 10.5px; }
 .legend-ramp figcaption { color: var(--text-faint); }
@@ -386,7 +387,7 @@ button { font: inherit; color: inherit; }
 .legend-years { margin-bottom: 6px; }
 
 /* F2 (Q58.3): total population line of the tooltip. */
-.tt-pop { color: var(--text-faint); font-size: 11.5px; margin-top: 2px; }
+.tt-pop { color: var(--text-dim); font-size: 11.5px; margin: 2px 0 4px; }
 
 /* Group search and group view (groups.ts, 2026-11-30). */
 .search-group .search-name::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: var(--accent); vertical-align: middle; }

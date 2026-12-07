@@ -53,7 +53,9 @@ export function tooltipModel(props: Record<string, unknown>, mode: MapMode): Too
   const payload = parsePayload(props[mode.key]);
   const kind = t(`kind.${mode.kind}` as const);
   // No year for "no data": its source is often just another country's padding (see panelModel).
-  const when = payload && !payload.nodata ? ` (${sourceKind(payload.source_id, payload.year)})` : "";
+  // Mode and reference year only (user request 2026-12-07): the variable, the kind of source and the source itself go
+  // to the bottom of the detail panel.
+  const when = payload && !payload.nodata ? ` · ${payload.year}` : "";
   // Whole population (user decision 2026-11-29): foreign-only tables are ranked over the region's total population,
   // with the people they do not cover as one group (named, never given a figure: see nonnative.ts).
   const population = populationOf(props)?.value;
@@ -95,5 +97,5 @@ export function tooltipModel(props: Record<string, unknown>, mode: MapMode): Too
     topTitle = (rows.length > TOOLTIP_TOP ? t("tooltip.topn") : t("tooltip.groups")).replace("{n}", String(TOOLTIP_TOP))
       + (overPopulation ? ` (${t("tooltip.ofpopulation")})` : "");
   }
-  return { region, mode: `${kind}: ${t(mode.label)}${when}`, detail, ...(color ? { color } : {}), top, ...(topTitle ? { topTitle } : {}) };
+  return { region, mode: `${kind}${when}`, detail, ...(color ? { color } : {}), top, ...(topTitle ? { topTitle } : {}) };
 }

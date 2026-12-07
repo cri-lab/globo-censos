@@ -63,7 +63,7 @@ import { THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP, clampThreshold, formatPer
 import { icon, type IconName } from "./icons";
 import { groupByKind, sheetAfterDrag, type SheetState } from "./ui";
 import { formatYearSpan, yearSpan } from "./years";
-import { formatCount, populationLine, populationOf, populationWhen } from "./population";
+import { formatCount, populationOf, populationShort, populationWhen } from "./population";
 import type { ModeKind } from "./modes";
 
 document.title = t("app.title");
@@ -1625,7 +1625,6 @@ function buildBasemapControl(parent: HTMLElement): void {
     const box = el("input");
     box.type = "checkbox";
     box.checked = basemapOn[g];
-    box.setAttribute("aria-describedby", "basemap-help");
     box.addEventListener("change", () => {
       basemapOn[g] = box.checked;
       try {
@@ -1636,11 +1635,9 @@ function buildBasemapControl(parent: HTMLElement): void {
       setBasemapGroupVisible(map, g, box.checked);
     });
     label.append(box, el("span", t(`basemap.${g}` as const)));
+    label.title = t("basemap.help");
     parent.append(label);
   }
-  const help = el("p", t("basemap.help"), "help");
-  help.id = "basemap-help";
-  parent.append(help);
 }
 
 // Continental view (user decision 2026-12-07, Q144; regroup.ts), remembered per viewer when the browser allows it.
@@ -1657,7 +1654,7 @@ function buildContinentalControl(parent: HTMLElement): void {
   const box = el("input");
   box.type = "checkbox";
   box.checked = isContinental();
-  box.setAttribute("aria-describedby", "continental-help");
+  box.setAttribute("aria-description", t("continental.help"));
   box.addEventListener("change", () => {
     setContinental(box.checked);
     try {
@@ -1670,9 +1667,8 @@ function buildContinentalControl(parent: HTMLElement): void {
     refreshDetailSoon();
   });
   label.append(box, el("span", t("continental.toggle")));
-  const help = el("p", t("continental.help"), "help");
-  help.id = "continental-help";
-  parent.append(label, help);
+  label.title = t("continental.help");   // no help paragraph: trying the switch explains it (user request 2026-12-07)
+  parent.append(label);
 }
 
 function buildThresholdControl(parent: HTMLElement): void {
@@ -1681,7 +1677,7 @@ function buildThresholdControl(parent: HTMLElement): void {
   const label = el("label", undefined, "range");
   const slider = el("input");
   slider.setAttribute("aria-labelledby", heading.id);
-  slider.setAttribute("aria-describedby", "threshold-help");
+  slider.setAttribute("aria-description", t("threshold.help"));
   slider.type = "range";
   slider.min = String(THRESHOLD_MIN);
   slider.max = String(THRESHOLD_MAX);
@@ -1697,9 +1693,8 @@ function buildThresholdControl(parent: HTMLElement): void {
   });
   slider.setAttribute("aria-valuetext", out.textContent ?? "");
   label.append(slider, out);
-  const help = el("p", t("threshold.help"), "help");
-  help.id = "threshold-help";
-  parent.append(heading, label, help);
+  label.title = t("threshold.help");
+  parent.append(heading, label);
 }
 
 /** Colour families of every variable drawn now (one mode mixes several census variables, Q47). */
@@ -1718,7 +1713,7 @@ function legendFamilies(): [string, string][] {
  * use these colours, which the family list alone cannot name. Rebuilt when the map settles, while the legend is open.
  */
 const nationLegend = el("div", undefined, "legend-nations");
-const NATION_LEGEND_MAX = 12;
+const NATION_LEGEND_MAX = 8;
 let nationLegendKey = "";
 // Set by a pan, zoom, mode or level change: the next "idle" recounts the colours on screen. Hover highlights also
 // end in "idle", and recounting every rendered feature there made the map lag under the mouse.
@@ -1803,14 +1798,22 @@ function renderLegend(legend: HTMLElement): void {
   legend.append(families, nationLegend);
   nationLegendKey = "";
   updateNationLegend();
-  row(t("legend.nodata"), swatch(drawNoDataHatch(), NODATA_BASE_COLOR));
-  row(t("legend.notcovered"), swatch(drawNotCoveredHatch(), NOT_COVERED_BASE_COLOR));
+  // "No data" and "not covered" side by side (short legend, no inner scrollbar: user request 2026-12-07).
+  const grey = el("div", undefined, "legend-families legend-grey");
+  for (const [text, sw] of [[t("legend.nodata"), swatch(drawNoDataHatch(), NODATA_BASE_COLOR)],
+    [t("legend.notcovered"), swatch(drawNotCoveredHatch(), NOT_COVERED_BASE_COLOR)]] as const) {
+    const d = el("div", undefined, "legend-row");
+    d.append(sw, el("span", text));
+    grey.append(d);
+  }
+  legend.append(grey);
 }
 
 /** Hatch legend of the settings window: how the hatching grows with the threshold picked (updates live). */
 function renderHatchLegend(): void {
-  hatchLegendBox.replaceChildren(el("p", t("legend.hatch").replace("{share}", formatPercent(threshold)), "legend-text"));
+  hatchLegendBox.replaceChildren();
   const ramp = el("div", undefined, "legend-ramp");
+  ramp.title = t("legend.hatch").replace("{share}", formatPercent(threshold));
   for (const step of hatchSteps(threshold)) {
     const wrap = el("figure");
     wrap.style.opacity = String(step.opacity);
@@ -1941,6 +1944,11 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   if (facts.childElementCount) scroll.append(facts);
   const yearsRow = regionYearsRow(props, layer, model.year);
   if (yearsRow) scroll.append(yearsRow);
+  // The region's older years live in the mode's history file, otherwise fetched only once the timeline opens: fetch
+  // it now so the year list is complete from the first click (user report 2026-12-07), then redraw the panel.
+  const pendingHistory = kindKeys(currentKind, layer.spec.area)
+    .filter((k) => layer.data.historyModes.has(k) && !layer.data.loadedHistory.has(k));
+  if (pendingHistory.length) void Promise.all(pendingHistory.map((k) => ensureHistory(layer.data, k))).then(refreshDetailSoon);
   const dl = el("dl", undefined, "detail-meta");
   dl.append(el("dt", t("panel.variable")), el("dd", t(mode.variableLabel)));
   clampLong(dl.lastElementChild as HTMLElement);
@@ -1951,7 +1959,6 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
     (dl.lastElementChild as HTMLElement).title = title;
     (dl.lastElementChild as HTMLElement).append(sourceLink(model.sourceId, title));
   }
-  scroll.append(dl);
   const notes = notesFor(model.sourceId, variable, layer.spec.level.id, String(props.region_id ?? ""));
   if (mode.note && !notes.includes(mode.note)) notes.unshift(mode.note);
   if (model.ofPopulation && !model.noData) notes.unshift("panel.ofpopulation");
@@ -2021,6 +2028,8 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
     for (const note of notes) about.append(el("p", t(note), "note"));
     scroll.append(about);
   }
+  // Variable and source last, under the breakdown and its notes (user request 2026-12-07).
+  scroll.append(dl);
   box.append(scroll);
   if (sheetState === "closed") {
     const active = document.activeElement;
@@ -2198,16 +2207,16 @@ map.on("load", async () => {
   const tipHead = document.createElement("div");
   tipHead.className = "tt-head";
   tipBox.append(tipHead);
-  const tipLines = ["tt-region", "tt-mode", "tt-detail", "tt-toptitle", "tt-pop"].map((cls, i) => {
+  const tipLines = ["tt-region", "tt-mode", "tt-pop", "tt-detail", "tt-toptitle"].map((cls, i) => {
     const line = document.createElement("div");
     line.className = cls;
     (i < 2 ? tipHead : tipBox).append(line);
     return line;
   });
-  // Largest groups (top 5 + "Other"), rebuilt per region, between the heading and the population line.
+  // Largest groups (top 5 + "Other"), rebuilt per region, at the end.
   const tipTop = document.createElement("div");
   tipTop.className = "tt-top";
-  tipLines[3].after(tipTop);
+  tipLines[4].after(tipTop);
   hover.setDOMContent(tipBox);
   const showTop = (rows: TooltipRow[]): void => {
     tipTop.replaceChildren(...rows.map((r) => {
@@ -2231,7 +2240,7 @@ map.on("load", async () => {
       line.hidden = text === undefined;
     }
     // Colour of the largest group next to its name (same colour as on the map).
-    const detailLine = tipLines[2];
+    const detailLine = tipLines[3];
     detailLine.classList.toggle("chip", !!chip);
     if (chip) detailLine.style.setProperty("--chip", chip);
     tipHead.classList.toggle("aged", !!ageColor);
@@ -2301,9 +2310,10 @@ map.on("load", async () => {
       const pop = populationOf(props);
       // With the top groups listed, the "Largest group" line is left out (it is the first row); focus mode keeps it.
       const listed = !focus && !future && m.top.length > 0;
-      showTooltip([["tt-region", m.region], ["tt-mode", m.mode], ...(listed ? [] : [["tt-detail", m.detail] as [string, string]]),
-        ...(listed && m.topTitle ? [["tt-toptitle", m.topTitle] as [string, string]] : []),
-        ...(pop ? [["tt-pop", populationLine(pop)] as [string, string]] : [])], e.lngLat, listed ? undefined : m.color,
+      // Population right under the heading (user request 2026-12-07), then the largest groups.
+      showTooltip([["tt-region", m.region], ["tt-mode", m.mode], ...(pop ? [["tt-pop", populationShort(pop)] as [string, string]] : []),
+        ...(listed ? [] : [["tt-detail", m.detail] as [string, string]]),
+        ...(listed && m.topTitle ? [["tt-toptitle", m.topTitle] as [string, string]] : [])], e.lngLat, listed ? undefined : m.color,
         age?.color, listed ? m.top : []);
     } else {
       const status = props.coverage === "no_data" ? t("legend.nodata") : t("tooltip.notcovered");

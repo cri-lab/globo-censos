@@ -21,7 +21,7 @@ test("tooltip names region, mode with year in brackets and largest group", () =>
   };
   const m = tooltipModel(props, race);
   assert.equal(m.region, "Texas");
-  assert.equal(m.mode, "Ethnicity: Race and Hispanic origin (ACS 5-year estimates, 2020–2024)");
+  assert.equal(m.mode, "Ethnicity · 2024");
   assert.equal(m.detail, "Largest group: Hispanic or Latino 40.0 %");
 });
 
@@ -30,5 +30,5 @@ test("English exonym wins over the official name; no-data regions say so", () =>
   assert.equal(m.region, "Bavaria");
   assert.equal(m.detail, "No official data");
   // No year: a no-data payload often carries another country's source (each source pads the continent).
-  assert.equal(m.mode, "Ethnicity: Race and Hispanic origin");
+  assert.equal(m.mode, "Ethnicity");
 });

@@ -49,3 +49,8 @@ export function populationWhen(pop: Population): string {
 export function populationLine(pop: Population): string {
   return `${t("population.label")}: ${formatCount(pop.value)} (${populationWhen(pop)})`;
 }
+
+/** Tooltip: "Population: 7,113,886 (2025)", year only; the date and source are in the detail panel. */
+export function populationShort(pop: Population): string {
+  return `${t("population.label")}: ${formatCount(pop.value)} (${pop.year})`;
+}
