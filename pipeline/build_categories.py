@@ -30,6 +30,7 @@ CATEGORIES_FILE = schema.ROOT / "config" / "categories.yaml"
 ENGLISH_SOURCES = {
     "eeuu/acs5_2024",                       # US Census Bureau ACS: English labels
     "eeuu/acs1_2025",                       # US Census Bureau ACS 1-year: English labels
+    "eeuu/acs1_seq",                        # base of eeuu/acs1_seq_timeline (ACS 1-year sequence files): English labels
     "eeuu/asarb_usrc2020",                  # ASARB U.S. Religion Census: English group names
     "europa/eurostat_cens_21cob_r3",        # Eurostat API requested with lang=EN
     "europa/eurostat_cens_21ctz_r3",        # Eurostat API requested with lang=EN

@@ -276,6 +276,25 @@ def test_usa_acs_2006():
     assert d.loc[d["variable"] == "language_at_home", "category"].nunique() == 12
 
 
+import transform_acs1_seq_timeline as us1seq  # noqa: E402
+
+
+@pytest.mark.skipif(not us1seq.have_raw(), reason="run download_acs1_seq_timeline.py")
+def test_usa_acs1_seq():
+    df = us1seq.transform()
+    d = _check(df, us1seq.YEARS, "eeuu/")
+    assert set(df["level"]) == {"state", "nation"}                        # 1-year: only the larger counties
+    nation = d[d["region_id"] == "US"]
+    assert set(nation["year"]) == set(us1seq.YEARS)
+    # the decennial census gives race and Hispanic origin in 2010: never two sources for one year
+    assert not ((d["year"] == 2010) & (d["variable"] == "race_hispanic_origin")).any()
+    birth = nation[nation["variable"] == "nativity_place_of_birth"]
+    assert birth.groupby("year")["category"].apply(lambda c: (c == "Native").sum()).eq(1).all()
+    native = birth[birth["category"] == "Native"].set_index("year")["share"]
+    assert native.between(0.85, 0.89).all()                                # 87.1 % in 2010 ... 86.3 % in 2019
+    assert d.groupby(["year", "variable", "region_id"])["share"].sum().round(3).eq(1).all()
+
+
 @pytest.mark.skipif(not (pt.RAW / "0006351.PT.json").is_file(), reason="run download_ine_portugal_census2011_timeline.py")
 def test_portugal_census2011():
     df, labels = pt.transform()

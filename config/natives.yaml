@@ -92,6 +92,16 @@ sources:
         - "U.S. citizen by naturalization"
         - "U.S. citizen, born in Puerto Rico"
         - "U.S. citizen, born in U.S. or U.S. Island Areas"
+  eeuu/acs1_seq_timeline:   # ACS 1-year 2010, 2012-2015, 2017-2019 (timeline, Q84), nation and states
+    nativity_place_of_birth: {native: ["Native"]}
+    citizenship:
+      native:
+        - "U.S. citizen, born in the United States"
+        - "U.S. citizen, born in Puerto Rico or U.S. Island Areas"
+        - "U.S. citizen, born abroad of American parent(s)"
+        - "U.S. citizen by naturalization"
+        - "U.S. citizen, born in Puerto Rico"
+        - "U.S. citizen, born in U.S. or U.S. Island Areas"
   eeuu/acs1_timeline:   # ACS 1-year 2022-2024 (timeline, Q84), nation and states
     nativity_place_of_birth: {native: ["Native"]}
     citizenship:
