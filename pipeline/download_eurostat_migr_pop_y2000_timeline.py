@@ -22,7 +22,7 @@ dataset starts in 1998; Poland, Slovakia, Lithuania and Spain only have the tota
 have no figure up to 2000; the United Kingdom (1999) is not a NUTS 0 region of this project; Latvia (every
 citizenship, adds up exactly) and Estonia are left to their own national sources.
 
-Separate from download_eurostat_migr_pop_timeline.py, which downloads the years of config/timeline.yaml for every
+Separate from download_eurostat_migr_pop_timeline.py, which downloads every year from 2001 for every
 country: here one year and a few countries, so no other country gets Eurostat figures for 2000.
 
 Licence: Eurostat, free reuse with attribution (Commission Decision 2011/833/EU): raw files versioned.

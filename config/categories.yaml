@@ -36798,6 +36798,15 @@ europa/eurostat_migr_pop1ctz_timeline:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+  - en: Montserrat
+    original: Montserrat
+    status: ok
+  - en: New Caledonia
+    original: New Caledonia
+    status: ok
+  - en: Turks and Caicos Islands
+    original: Turks and Caicos Islands
+    status: ok
 europa/eurostat_migr_pop1ctz_y2000_timeline:
   citizenship_country:
   - en: Afghanistan
@@ -38766,6 +38775,12 @@ europa/eurostat_migr_pop3ctb_timeline:
     status: ok
   - en: Zimbabwe
     original: Zimbabwe
+    status: ok
+  - en: French Southern and Antarctic Lands
+    original: French Southern and Antarctic Lands
+    status: ok
+  - en: Saint Martin
+    original: Saint Martin
     status: ok
 europa/eurostat_migr_pop3ctb_y2000_timeline:
   country_of_birth:

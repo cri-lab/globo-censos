@@ -2,7 +2,7 @@
 timeline (QUESTIONS.md Q84).
 
 Reads   data/raw/europa/eurostat_<dataset>_timeline/<dataset>.json
-Writes  data/processed/europa_eurostat_migr_pop_timeline.csv
+Writes  data/processed/europa_eurostat_migr_pop_timeline.parquet
 
 Same partition and checks as transform_eurostat_migr_pop.py (NAT + every country + former countries + published
 residuals, adding up exactly to the published TOTAL; national level, NUTS 0), one block per year at 1 January, for
@@ -27,7 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 import transform_eurostat_migr_pop as base  # noqa: E402
 
-OUT = schema.PROCESSED_DIR / "europa_eurostat_migr_pop_timeline.csv"
+OUT = schema.PROCESSED_DIR / "europa_eurostat_migr_pop_timeline.parquet"   # Parquet: one block per year 2001-2025
 EXCLUDED = {"TR"}
 HUB_PREFIX = "europa_eurostat_cens_"   # Eurostat census hub (NUTS 2021): its own modes
 
@@ -98,7 +98,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
 
 def main() -> int:
     df, report = transform()
-    df.to_csv(OUT, index=False)
+    df.to_parquet(OUT, index=False)
     for (variable, year), (covered, skipped) in report.items():
         print(variable, year, len(covered), "countries:", " ".join(covered))
         print("   skipped:", "; ".join(skipped))

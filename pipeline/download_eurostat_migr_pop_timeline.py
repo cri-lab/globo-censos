@@ -2,9 +2,10 @@ r"""Download older years of Eurostat's annual population by citizenship / countr
 migr_pop3ctb), for the timeline (QUESTIONS.md Q84).
 
 Same datasets and filters as download_eurostat_migr_pop.py (population on 1 January, whole population, every country
-of citizenship / birth, national level only), for the years of config/timeline.yaml and every country Eurostat
-publishes: transform_eurostat_migr_pop_timeline.py keeps a country and year only where the published countries add
-up exactly to the published total and no other source already gives that variable for that country and year.
+of citizenship / birth, national level only), for EVERY year from 2001 to last year (the user asked for as many
+years between 2000 and today as published, 2026-12-07; these national series are annual, unlike the census rounds
+of config/timeline.yaml) and every country Eurostat publishes: transform_eurostat_migr_pop_timeline.py keeps a
+country and year only where the published countries add up exactly to the published total and no other source already gives that variable for that country and year.
 
 Usage:  .venv\Scripts\python.exe pipeline/download_eurostat_migr_pop_timeline.py
 Writes data/raw/europa/eurostat_<dataset>_timeline/<dataset>.json + SOURCE.md (one folder per dataset).
@@ -18,12 +19,13 @@ from datetime import date
 from pathlib import Path
 
 import requests
-import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 import download_eurostat_migr_pop as base  # noqa: E402
 
+
+FIRST_YEAR = 2001   # 2000 and earlier: download_eurostat_migr_pop_y2000_timeline.py
 
 SOURCE_MD = """# Eurostat — {dataset}: {title}, older years
 
@@ -40,7 +42,7 @@ SOURCE_MD = """# Eurostat — {dataset}: {title}, older years
 
 
 def main() -> int:
-    years = [str(y) for y in yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]]
+    years = [str(y) for y in range(FIRST_YEAR, date.today().year)]
     params = {"format": "JSON", "lang": "EN", "age": "TOTAL", "sex": "T", "unit": "NR", "time": years}
     for dataset, (_, title, _) in base.DATASETS.items():
         out = schema.RAW_DIR / "europa" / f"eurostat_{dataset}_timeline"
