@@ -1,7 +1,7 @@
 # Official Statistics Portal of Latvia (Central Statistical Bureau, CSP) — population register statistics
 
 - **API**: PxWeb, https://data.stat.gov.lv/api/v1/{en|lv}/OSP_PUB/POP/IR/<folder>/<table>; English (`en`) and Latvian (`lv`).
-- **Download date**: 2026-12-01
+- **Download date**: 2026-12-07
 - **Reference date**: 1 January 2016 (population at the beginning of the year; statistics based on the population
   register). Shown as "population register, 1 Jan 2016" (QUESTIONS.md Q11), never as a census.
 - **Licence**: no reuse licence found on the portal (the terms page is rendered client-side and no licence statement
@@ -21,7 +21,7 @@
   - `IRV071.meta.en.json` — https://data.stat.gov.lv/api/v1/en/OSP_PUB/POP/IR/IRV/IRV071 (66630 bytes, SHA-256 4f56a03fee9b2c0f328ca1faf6675028b50ec238a84aa04a87f949caeb3afe79)
   - `IRV071.en.json` — https://data.stat.gov.lv/api/v1/en/OSP_PUB/POP/IR/IRV/IRV071 (POST, json-stat2) (551364 bytes, SHA-256 565b3e6e70a7aac062f4c1b893026b50d40ad92d9cc07c7f4a0404f9ef439d72)
   - `IRV071.meta.lv.json` — https://data.stat.gov.lv/api/v1/lv/OSP_PUB/POP/IR/IRV/IRV071 (62656 bytes, SHA-256 f022b5f294a9712de7018f9de6bac160d542cda6ef78dffae646100958554b54)
-  - `IRV071.lv.json` — https://data.stat.gov.lv/api/v1/lv/OSP_PUB/POP/IR/IRV/IRV071 (POST, json-stat2) (547510 bytes, SHA-256 2409183c23c8c53df471d135d54ce96734dcad0fe9f1f237ae8fb7a25e927788)
+  - `IRV071.lv.json` — https://data.stat.gov.lv/api/v1/lv/OSP_PUB/POP/IR/IRV/IRV071 (POST, json-stat2) (547510 bytes, SHA-256 232f3776289fa23ab4a80ae25916a1e800635501bebab161b9ddb621236d20e5)
 - **Variables used** (transform: `pipeline/transform_csp_latvia.py`):
   - IRE031 ethnicity -> `ethnicity` (9 named ethnicities + "Other ethnicities, including not selected and not
     indicated ethnicity", as published)

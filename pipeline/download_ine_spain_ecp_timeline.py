@@ -1,7 +1,7 @@
 r"""Download older years of Spain's Continuous Population Statistics (INE ECP) by nationality and country of birth, for
 the timeline (QUESTIONS.md Q84).
 
-Same tables and filters as download_ine_spain_ecp.py (newest date), at 1 January of the years of config/timeline.yaml
+Same tables and filters as download_ine_spain_ecp.py (newest date), at 1 January of the years of config/timeline.yaml (`annual_years`)
 that INE publishes (the ECP series start on 1 January 2002, recalculated by INE from the municipal registers).
 
 Usage:  .venv\Scripts\python.exe pipeline/download_ine_spain_ecp_timeline.py
@@ -50,7 +50,7 @@ def fetch(table: int, year: int, api: str) -> list:
 
 
 def main() -> int:
-    years = yaml.safe_load((base.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]
+    years = yaml.safe_load((base.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["annual_years"]
     files, kept = [], []
     for year in years:
         if year < 2002:

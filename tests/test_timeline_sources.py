@@ -49,9 +49,9 @@ def test_sweden():
                     reason="run download_dst_denmark_timeline.py")
 def test_denmark():
     df, _ = dk.transform()
-    d = _check(df, [2000, 2001, 2006, 2011, 2016, 2021], "danmark/")
+    d = _check(df, [y for y in range(2000, 2026) if y != 2007], "danmark/")   # 2007: neither the old tables nor FOLK1B (from 2008)
     lau = d[d["level"] == "LAU"].groupby(["variable", "year"])["region_id"].nunique()
-    assert len(lau) == 6 and lau.eq(99).all()                # the 98 municipalities and Christiansø (LAU 2024)
+    assert lau.eq(99).all()                # the 98 municipalities and Christiansø (LAU 2024)
     # 1 January 2000 (Q125): discontinued tables BEF2A / BEF3, Denmark only (pre-2007 municipalities elsewhere)
     y2000 = d[d["year"] == 2000]
     assert set(y2000["region_id"]) == {"DK"} and set(y2000["variable"]) == {"citizenship_country", "country_of_origin"}
@@ -84,7 +84,7 @@ def test_switzerland():
 @pytest.mark.skipif(not (es.RAW / "2011").is_dir(), reason="run download_ine_spain_ecp_timeline.py")
 def test_spain():
     df, labels = es.transform()
-    d = _check(df, [2006, 2011, 2016, 2021], "espana/")
+    d = _check(df, list(range(2002, 2026)), "espana/")        # every year of config/timeline.yaml annual_years published
     es3 = d[(d["level"] == "NUTS3") & d["region_id"].str.startswith("ES")]
     assert es3.groupby(["variable", "year"])["region_id"].nunique().eq(49).all()   # as the base source: island provinces split in NUTS3 stay "no data"
     assert "UE28 sin España" in labels["country_of_birth"]           # older years publish EU-28 groups
@@ -105,7 +105,7 @@ def test_finland():
 @pytest.mark.skipif(not (ee.RAW / "2021").is_dir(), reason="run download_stat_estonia_register_timeline.py")
 def test_estonia():
     df, _ = ee.transform()
-    d = _check(df, [2016, 2021], "estonia/")
+    d = _check(df, list(range(2012, 2026)), "estonia/")                   # every year of annual_years published
     assert "citizenship_country" not in set(d["variable"])                 # RV066 starts in 2022
     old = d[d["year"] == 2016]                                             # closed table RV0222: whole country only
     assert set(old["variable"]) == {"ethnicity"} and set(old["region_id"]) == {"EE", "EE00"}
@@ -146,7 +146,7 @@ def test_eurostat_national_series():
 
 @pytest.mark.skipif(not (gl.RAW / "BEXST8G_2011.json").is_file(), reason="run download_statgl_greenland_timeline.py")
 def test_greenland():
-    d = _check(gl.transform(), [2006, 2011, 2016, 2021], "greenland/")     # 2001 does not add up: left out
+    d = _check(gl.transform(), list(range(2005, 2026)), "greenland/")     # 2001-2004 do not add up: left out
     assert d.groupby("year")["region_id"].nunique().eq(7).all()             # 6 units + Greenland (published Total)
     gl_rows, units = d[d["region_id"] == "GL"], d[d["level"] == "kommune"]
     assert (gl_rows["boundary_version"] == "GLADM2026").all()
@@ -156,7 +156,7 @@ def test_greenland():
 @pytest.mark.skipif(not (isl.RAW / "2001").is_dir(), reason="run download_hagstofa_iceland_timeline.py")
 def test_iceland():
     df, _ = isl.transform()
-    d = _check(df, [2000, 2001, 2006, 2011, 2016, 2021], "island/")       # 2000: first timeline position (Q125)
+    d = _check(df, list(range(2000, 2026)), "island/")                   # 2000 (Q125) and every year of annual_years
     assert set(d["region_id"]) == {"IS", "IS00", "IS001", "IS002"}
 
 
@@ -192,10 +192,11 @@ import transform_csp_latvia_timeline as lv  # noqa: E402
 @pytest.mark.skipif(not (lv.RAW / "2021" / "IRE031.lv.json").is_file(), reason="run download_csp_latvia_timeline.py")
 def test_latvia():
     df, _ = lv.transform()
-    d = _check(df, [2016, 2021], "latvija/")
+    years = list(range(2012, 2026))                          # every year of annual_years the tables publish
+    d = _check(df, years, "latvija/")
     assert "LVMERGE2025" not in set(d["boundary_version"])   # Madona and Varakļāni drawn separately
     eth = d[(d["variable"] == "ethnicity") & (d["level"] == "LAU")]
-    assert eth.groupby("year")["region_id"].nunique().to_dict() == {2016: 43, 2021: 43}
+    assert eth.groupby("year")["region_id"].nunique().to_dict() == {y: 43 for y in years}
 
 
 import transform_lsd_lithuania_register_timeline as lt  # noqa: E402
@@ -204,10 +205,10 @@ import transform_lsd_lithuania_register_timeline as lt  # noqa: E402
 @pytest.mark.skipif(not (lt.RAW / "2021").is_dir(), reason="run download_lsd_lithuania_register_timeline.py")
 def test_lithuania():
     df, _ = lt.transform()
-    d = _check(df, [2001, 2006, 2011, 2016, 2021], "lietuva/")
+    d = _check(df, list(range(2001, 2026)), "lietuva/")      # every year of annual_years
     assert set(d["region_id"]) == {"LT"}
-    # ethnicity of 2001/2011 is the census count, not the register of 1 January: left out
-    assert sorted(d.loc[d["variable"] == "ethnicity", "year"].unique()) == [2021]
+    # ethnicity of 2001/2011 is the census count, not the register of 1 January: left out; the register starts in 2021
+    assert sorted(d.loc[d["variable"] == "ethnicity", "year"].unique()) == list(range(2021, 2026))
 
 
 import transform_nomis_ew_timeline as ew  # noqa: E402
@@ -770,7 +771,7 @@ def test_norway_registers():
 
 @pytest.mark.skipif(not si_tl.have_raw(), reason="run download_surs_slovenia_timeline.py")
 def test_slovenia_foreigners():
-    d = _check(_df(si_tl), [2011, 2016, 2021], "eslovenia/")
+    d = _check(_df(si_tl), [y for y in range(2011, 2026) if y not in si_tl.SKIP_YEARS], "eslovenia/")
     si11 = d[(d["region_id"] == "SI") & (d["year"] == 2011)].set_index("category")["value"]
     assert si11["Nekdanja Jugoslavija"] == 72595
     n3 = set(d[(d["level"] == "NUTS3") & (d["year"] == 2011)]["region_id"])

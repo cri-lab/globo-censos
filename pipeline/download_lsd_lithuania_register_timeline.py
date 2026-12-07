@@ -1,7 +1,7 @@
 r"""Download older years of Lithuania's resident population at the beginning of the year by ethnicity, citizenship and
 country of birth (Statistics Lithuania SDMX, indicator S3R167), for the timeline (QUESTIONS.md Q84).
 
-Same dataflows and structures as download_lsd_lithuania_register.py, one folder per year of config/timeline.yaml
+Same dataflows and structures as download_lsd_lithuania_register.py, one folder per year of config/timeline.yaml (`annual_years`)
 (`?startPeriod=<year>&endPeriod=<year>`); a dataflow is saved for the years it publishes (ethnicity: census
 years 2001, 2011, 2021 only).
 Whole country only. Licence not verified (as for the newest year): raw files not versioned; regenerate with this
@@ -40,7 +40,7 @@ SOURCE_MD = """# Statistics Lithuania (State Data Agency) — resident populatio
 
 
 def main() -> int:
-    years = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]
+    years = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["annual_years"]
     done, notes = [], []
     for y in years:
         folder = RAW / str(y)

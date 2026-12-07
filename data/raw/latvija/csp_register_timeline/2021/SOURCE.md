@@ -1,7 +1,7 @@
 # Official Statistics Portal of Latvia (Central Statistical Bureau, CSP) — population register statistics
 
 - **API**: PxWeb, https://data.stat.gov.lv/api/v1/{en|lv}/OSP_PUB/POP/IR/<folder>/<table>; English (`en`) and Latvian (`lv`).
-- **Download date**: 2026-12-01
+- **Download date**: 2026-12-07
 - **Reference date**: 1 January 2021 (population at the beginning of the year; statistics based on the population
   register). Shown as "population register, 1 Jan 2021" (QUESTIONS.md Q11), never as a census.
 - **Licence**: no reuse licence found on the portal (the terms page is rendered client-side and no licence statement

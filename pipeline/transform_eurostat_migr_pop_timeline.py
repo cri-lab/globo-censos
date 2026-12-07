@@ -98,7 +98,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
 
 def main() -> int:
     df, report = transform()
-    df.to_parquet(OUT, index=False)
+    df.to_parquet(OUT, index=False, compression="zstd")   # annual years: mostly "no data" rows, compress well
     for (variable, year), (covered, skipped) in report.items():
         print(variable, year, len(covered), "countries:", " ".join(covered))
         print("   skipped:", "; ".join(skipped))

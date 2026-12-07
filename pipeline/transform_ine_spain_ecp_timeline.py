@@ -1,7 +1,7 @@
 """Spain, INE ECP older years (download_ine_spain_ecp_timeline.py) -> common format, for the timeline (QUESTIONS.md Q84).
 
 Reads   data/raw/espana/ine_ecp_timeline/<year>/*.json
-Writes  data/processed/espana_ine_ecp_timeline.csv and the .labels_en.json sidecar
+Writes  data/processed/espana_ine_ecp_timeline.parquet and the .labels_en.json sidecar
 
 Same tables, categories, checks and geography as transform_ine_spain_ecp.py (Spain by detailed country, communities =
 NUTS 2 and provinces = NUTS 3 by groups of countries; the island provinces are shown through their communities), one
@@ -21,7 +21,7 @@ import transform_ine_spain_ecp as base  # noqa: E402
 
 SOURCE_ID = "espana/ine_ecp_timeline"
 RAW = schema.RAW_DIR / "espana" / "ine_ecp_timeline"
-OUT = schema.PROCESSED_DIR / "espana_ine_ecp_timeline.csv"
+OUT = schema.PROCESSED_DIR / "espana_ine_ecp_timeline.parquet"
 LABELS_OUT = schema.PROCESSED_DIR / "espana_ine_ecp_timeline.labels_en.json"
 # INE's recalculated series round each table on its own: parts and totals may differ by a few people.
 TOLERANCE = 10
@@ -47,7 +47,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
 
 def main() -> int:
     df, labels = transform()
-    df.to_csv(OUT, index=False)
+    df.to_parquet(OUT, index=False, compression="zstd")   # annual years: mostly "no data" rows, compress well
     LABELS_OUT.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     print(OUT, len(df), "rows; regions per year", d.groupby(["variable", "year"])["region_id"].nunique().to_dict())

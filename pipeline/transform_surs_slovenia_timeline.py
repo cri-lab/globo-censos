@@ -52,8 +52,13 @@ def have_raw() -> bool:
     return (RAW / "SOURCE.md").is_file() and any(RAW.glob("05E1018S.*.sl.json"))
 
 
+# 05E1018S of 1 January 2012: the statistical regions do not add up to Slovenia in two groups (EU 6075 vs 6078,
+# other countries 5092 vs 5089, as published): the year is left out rather than mixing inconsistent figures.
+SKIP_YEARS = {2012}
+
+
 def years() -> list[int]:
-    return sorted({int(p.name.split(".")[1]) for p in RAW.glob("05E1018S.[0-9]*.sl.json")})
+    return sorted({int(p.name.split(".")[1]) for p in RAW.glob("05E1018S.[0-9]*.sl.json")} - SKIP_YEARS)
 
 
 def read(table: str, year: int, lang: str) -> dict:

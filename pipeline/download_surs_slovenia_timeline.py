@@ -2,7 +2,7 @@
 regions, and 05E1014S, cohesion regions; Central Population Register, 1 January) from the SURS PxWeb API, for the
 timeline (QUESTIONS.md Q84).
 
-Same tables and selection as download_surs_foreigners.py (newest year), for the years of config/timeline.yaml that
+Same tables and selection as download_surs_foreigners.py (newest year), for the years of config/timeline.yaml (`annual_years`) that
 the tables publish (they start in 2011): measure = number, sex = total, every region and group of citizenship with
 the totals; JSON-stat 2 in English and in Slovenian, one file per table, language and year. The table notes (PC-Axis
 answer of the same selection for the first year, in both languages) are kept too: they document the changes in the
@@ -102,7 +102,7 @@ def save(path: Path, content: bytes, lines: list[str], url: str) -> None:
 
 
 def main() -> int:
-    wanted = [str(y) for y in yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]]
+    wanted = [str(y) for y in yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["annual_years"]]
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     lines: list[str] = []
     got = set()

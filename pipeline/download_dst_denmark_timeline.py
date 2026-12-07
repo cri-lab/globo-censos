@@ -2,7 +2,7 @@ r"""Download older years of Denmark's population by citizenship (FOLK1B) and by 
 the timeline (QUESTIONS.md Q84, Q125).
 
 Same tables and selection as download_dst_denmark.py (newest quarter), for the first quarter (1 January) of the years
-of config/timeline.yaml that StatBank publishes (the tables start in 2008, after the 2007 municipal reform, so every
+of config/timeline.yaml (`annual_years`) that StatBank publishes (the tables start in 2008, after the 2007 municipal reform, so every
 year has the 98 municipalities of LAU 2024).
 
 First position of the timeline (Q125: the newest register figures with a reference date up to 31 December 2000):
@@ -63,7 +63,7 @@ SOURCE_MD = """# DST (Statistics Denmark) — {table}: {title}, older years
 
 
 def main() -> int:
-    years = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]
+    years = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["annual_years"]
     for table in TIMELINE_TABLES:
         sel, title, selection, _ = TABLES[table]
         out = schema.RAW_DIR / "danmark" / f"dst_{table.lower()}_timeline"

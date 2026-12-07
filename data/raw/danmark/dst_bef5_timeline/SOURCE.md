@@ -3,10 +3,10 @@
 - **Publisher**: Danmarks Statistik (DST), StatBank (www.statbank.dk).
 - **Table**: BEF5 — Population 1 January by sex, age and country of birth (https://www.statbank.dk/BEF5)
 - **API**: https://api.statbank.dk/v1/data (POST, CSV with codes and labels, lang=en).
-- **Selection**: periods 2000, 2001, 2006, 2011, 2016, 2021 (1 January of each year), whole country (the table is national), sex and age
+- **Selection**: periods 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 (1 January of each year), whole country (the table is national), sex and age
   eliminated (totals), every country of birth: `BEF5_<year>.csv`; the same with the country of birth eliminated too
   (published total): `BEF5_<year>_total.csv`.
-- **Download date**: 2026-12-03
+- **Download date**: 2026-12-07
 - **Reference date**: 1 January of each year (persons in the Central Person Register). 1 January 2000 is the first
   position of the timeline (QUESTIONS.md Q125).
 - **Licence**: DST open data, Creative Commons Attribution 4.0 (https://www.dst.dk/en/OmDS/omdatabanken/licens).
@@ -17,11 +17,51 @@
   - `BEF5_2000_total.csv` — bf439bc3c586a6c9f64099d7a61affcd0ec412a6fb5236bf294187b3634bed84
   - `BEF5_2001.csv` — d0136e57fb6e56417a78e6ce7084a816494e2369cf042a571604db8df7caf6d2
   - `BEF5_2001_total.csv` — 2648973e71cbee8f2394eab30c7529ac9d8cfaf13ea1c2f0f40bc41b29b6e310
+  - `BEF5_2002.csv` — 76fb02b386f495214159c3f65c21c54883df650c557ffd198d4a04e6423f9504
+  - `BEF5_2002_total.csv` — 851033bde5f4893ed12a6de2f091d46d7caf7f94e024037b47bc239e3b44fa98
+  - `BEF5_2003.csv` — caaff9e00cb295637e81d2b6962b08d1b11a4b4c73fea8911b525329e6d54b0b
+  - `BEF5_2003_total.csv` — a4731b48092ff383086ecc2d994da4218195ff2f169c08b2f74efb993d1383bc
+  - `BEF5_2004.csv` — d47e48db8edb026f0e7345fd239016c96e3e4ccbc8a02e0dddcafc63d88be2da
+  - `BEF5_2004_total.csv` — da1f09c2c5ed5b8fca895bdf168dd8a1f9d4c9e866ffbab6ed8be9d115dfb82f
+  - `BEF5_2005.csv` — d1bc1e37724a553fff4949fca5dd10d823467de86dadbc121c83d65b0f9c23f8
+  - `BEF5_2005_total.csv` — 7e204eacbf8dd18e70e8af94c55b82c2a716e73a2a449f4f80d32685e6d656a7
   - `BEF5_2006.csv` — 836cc67a8d1d2a9241172847844cb209b75e902d755b4a1a0c3cf55add1d4e4e
   - `BEF5_2006_total.csv` — 018b6b3d5d3215c5141056ace0a1f88dbb0d77512b3a3c848d21f8571fdeb233
+  - `BEF5_2007.csv` — 2a726df131379ff45d988dca4e3ea27c27d7641c9a9bf2c75193ab028c1de305
+  - `BEF5_2007_total.csv` — 057a9cfd486c5ab23602396ace9c03338fcb4a568065ef88138b03f8b7c3192e
+  - `BEF5_2008.csv` — 8a2937726cac964715f9fc0de22661444b451863ae149c364af8d9ae7a7b93f4
+  - `BEF5_2008_total.csv` — 11a56ea1e20c74b51f6653fc0e6554ad62e0a069eeef5c98e7c160bab0b003f3
+  - `BEF5_2009.csv` — 504322d536a92fb9153e15fe4d48b9860c7746a66f976ce2a044820515f7fc97
+  - `BEF5_2009_total.csv` — cfbcb858baca29f4242eaef41f1f7274a4ef29b7e370847d8970964544678a7e
+  - `BEF5_2010.csv` — b32f37c337795ee07ac747f501af519b6c5bf150e427a429ab525bae8a154761
+  - `BEF5_2010_total.csv` — 3bdade8949fe79883dea9416a74dddc35edd184ed997c1ab92245ac2f5bfffac
   - `BEF5_2011.csv` — dbe8928a2bc228261dd22cc1bdbdc901d90388096372300e0037fa9ffd1edb09
   - `BEF5_2011_total.csv` — 3f39d820229dfee384987020895409204b3099200b949b034dfd23209c6b64ab
+  - `BEF5_2012.csv` — 79484f8b2b1bd2afc30de4c8e722ffef47f9ba0b2be76e5d51e5b8dbd25b785a
+  - `BEF5_2012_total.csv` — d394a38ce83823de2ae97a7d434ba4a8a75f76e9a80cd9810743bb77a26f0195
+  - `BEF5_2013.csv` — 5cdfb2e26d3ee21683ed38e9249e5fb2619e0d7e169f86b11fe3898fc90c7bb4
+  - `BEF5_2013_total.csv` — a6e98c3615dc41b8dacb98a1d9a90713afbed9072df643e684a01430c2016ccc
+  - `BEF5_2014.csv` — c3c800bf9945201baa0b519e701a898af9cf78a83463c0d24118556f3cb175dd
+  - `BEF5_2014_total.csv` — a3765c53cbec762a73a3c314a3ee2954c37f69b0d79f6e7be98b3bb2d4a0d645
+  - `BEF5_2015.csv` — 9064872a1cf75c09ea47929e360762a67fec2118fdfaab64524f835c7b9494b6
+  - `BEF5_2015_total.csv` — 9a46d3e1f00a452e17a20f68e942cc35852e4cefe212a734b1cd7ed2a1c815fa
   - `BEF5_2016.csv` — d6e7ce5706ca00f2f15e48700c229577c1a2692504b25f3c73b8a551eec94c5d
   - `BEF5_2016_total.csv` — c52dd8249dbd5622aa3c8db6b064e92d331826c6f0bf9fd685817ec657b2aeed
+  - `BEF5_2017.csv` — 6a15d3ce8347a23dd35814a66fdc0cbd8b6260b808744707ce9924bc5cc6d9a0
+  - `BEF5_2017_total.csv` — 5164c9e6c3af6dd53cc194ec86c3defa30877664c7980562cbe68255fc72f053
+  - `BEF5_2018.csv` — 3a954da3d4359692a83b3154eb451e8404bef5a1dfc028c5bdafe79f9c7db258
+  - `BEF5_2018_total.csv` — 6054062c26c2738046920d4440153d47898104f70a27652a1c5791a854e8e1d6
+  - `BEF5_2019.csv` — 6696866f0425c068f3e6118d2c0fa04b7666f306fb2f286432787cc79a003f01
+  - `BEF5_2019_total.csv` — ca01775e7a66b67fa56b66eb2e816dced08703e496a95acb9b881460bfa6176d
+  - `BEF5_2020.csv` — a061ce1d2b20b63202894b9e04327e4f06a4aac6bfca4cc783fd1b405ab6e376
+  - `BEF5_2020_total.csv` — e13c62f0613571677b542179e14821983759e7feed0d762fe30eac81d9cecc9c
   - `BEF5_2021.csv` — c73670189131a7040a67ca5b2cb1599b7f08492159e5d8c65ca141fc9453b740
   - `BEF5_2021_total.csv` — 151a05c580eb231823acd23dce9c832afd344c924cd4bd40ddf46b234cdde973
+  - `BEF5_2022.csv` — 255bfdd2949725fd2a08231e5e686668e4f150c5509aaa66f85bf78c47b6ab08
+  - `BEF5_2022_total.csv` — 7e29eb46c445ddb902122824a72ac7fffffa8897083e1284fbba2e3f452693cc
+  - `BEF5_2023.csv` — 31f201b3924cf30d8d7cdb9938a0ee11678be8aac71db949a1c1831ba51efc8d
+  - `BEF5_2023_total.csv` — 8d1a8790fee297fe748a9e5e87773eac46fc21280a4117ba643140a156a66b89
+  - `BEF5_2024.csv` — 0844531d596beb95d47b9ff40d4eaa7e0aa104b8538da532f492b866ba40095b
+  - `BEF5_2024_total.csv` — 8911bdc6775e86cbd0532822d0498d47a67fc7daeb553ceb55cf98e941186df9
+  - `BEF5_2025.csv` — 51c3bf36abb4a5b63232530c5fa85bd3d5689636381f96df8f617e67449feeec
+  - `BEF5_2025_total.csv` — 483a051df1a028fcde4d8fbc511c14aa2b40ef8fca80f04d779f9fba1157d0ca

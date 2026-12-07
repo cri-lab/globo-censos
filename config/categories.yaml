@@ -12721,6 +12721,15 @@ danmark/dst_bef5_timeline:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+  - en: Cook Islands
+    original: Cook Islands
+    status: ok
+  - en: Marshall Islands
+    original: Marshall Islands
+    status: ok
+  - en: Vatican City State
+    original: Vatican City State
+    status: ok
 danmark/dst_church:
   national_church_membership:
   - en: Not member of National Church
@@ -13957,6 +13966,21 @@ danmark/dst_folk1b_timeline:
     status: ok
   - en: North America not stated
     original: North America not stated
+    status: ok
+  - en: Cook Islands
+    original: Cook Islands
+    status: ok
+  - en: East Timor
+    original: East Timor
+    status: ok
+  - en: Sao Tome and Principe
+    original: Sao Tome and Principe
+    status: ok
+  - en: Vatican City State
+    original: Vatican City State
+    status: ok
+  - en: West Indies
+    original: West Indies
     status: ok
 danmark/dst_folk1c:
   country_of_origin:
@@ -15221,6 +15245,27 @@ danmark/dst_folk1c_timeline:
     status: ok
   - en: North America not stated
     original: North America not stated
+    status: ok
+  - en: Cook Islands
+    original: Cook Islands
+    status: ok
+  - en: East Jerusalem
+    original: East Jerusalem
+    status: ok
+  - en: Gaza
+    original: Gaza
+    status: ok
+  - en: Marshall Islands
+    original: Marshall Islands
+    status: ok
+  - en: Palestine
+    original: Palestine
+    status: ok
+  - en: Vatican City State
+    original: Vatican City State
+    status: ok
+  - en: West Bank
+    original: West Bank
     status: ok
 deutschland/destatis_azr2025:
   foreign_citizenship_country:
@@ -44468,6 +44513,24 @@ island/hagstofa_religion_timeline:
   - en: Ánanda Márga
     original: Ánanda Márga
     status: ok
+  - en: Ahmadiyya Muslim Community
+    original: Ahmadiyya Muslim Community
+    status: ok
+  - en: ICCI (Islamic Cultural Centre of Iceland)
+    original: ICCI (Islamic Cultural Centre of Iceland)
+    status: ok
+  - en: Parish of St. Bartholomew the Apostle
+    original: Parish of St. Bartholomew the Apostle
+    status: ok
+  - en: The Jewish Community of Iceland
+    original: The Jewish Community of Iceland
+    status: ok
+  - en: The Theosophical Society of Iceland
+    original: The Theosophical Society of Iceland
+    status: ok
+  - en: Wat Phra Dhammakaya Iceland
+    original: Wat Phra Dhammakaya Iceland
+    status: ok
 island/hagstofa_timeline:
   citizenship_country:
   - en: Afghanistan
@@ -44991,6 +45054,48 @@ island/hagstofa_timeline:
     status: ok
   - en: Zimbabwe
     original: Zimbabwe
+    status: ok
+  - en: Andorra
+    original: Andorra
+    status: ok
+  - en: Gabon
+    original: Gabon
+    status: ok
+  - en: Grenada
+    original: Grenada
+    status: ok
+  - en: Korea, North-
+    original: Korea, North-
+    status: ok
+  - en: Laos
+    original: Laos
+    status: ok
+  - en: Nauru
+    original: Nauru
+    status: ok
+  - en: Papua New Guinea
+    original: Papua New Guinea
+    status: ok
+  - en: Saint Kitts and Nevis
+    original: Saint Kitts and Nevis
+    status: ok
+  - en: Seychelles
+    original: Seychelles
+    status: ok
+  - en: Solomon Islands
+    original: Solomon Islands
+    status: ok
+  - en: Suriname
+    original: Suriname
+    status: ok
+  - en: Timor-Leste
+    original: Timor-Leste
+    status: ok
+  - en: Turkmenistan
+    original: Turkmenistan
+    status: ok
+  - en: Vanuatu
+    original: Vanuatu
     status: ok
   country_of_birth:
   - en: Afghanistan
@@ -45595,6 +45700,42 @@ island/hagstofa_timeline:
     status: ok
   - en: Cayman Islands
     original: Cayman Islands
+    status: ok
+  - en: Central African Republic
+    original: Central African Republic
+    status: ok
+  - en: Gibraltar
+    original: Gibraltar
+    status: ok
+  - en: Grenada
+    original: Grenada
+    status: ok
+  - en: Guernsey
+    original: Guernsey
+    status: ok
+  - en: Martinique
+    original: Martinique
+    status: ok
+  - en: Nauru
+    original: Nauru
+    status: ok
+  - en: Saint Kitts and Nevis
+    original: Saint Kitts and Nevis
+    status: ok
+  - en: Saint Lucia
+    original: Saint Lucia
+    status: ok
+  - en: Saint Pierre and Miquelon
+    original: Saint Pierre and Miquelon
+    status: ok
+  - en: Sao Tome and Principe
+    original: Sao Tome and Principe
+    status: ok
+  - en: Seychelles
+    original: Seychelles
+    status: ok
+  - en: Timor-Leste
+    original: Timor-Leste
     status: ok
 isle_of_man/census2021:
   citizenship_country:
@@ -51150,6 +51291,9 @@ lietuva/lsd_register_timeline:
     status: ok
   - en: Switzerland
     original: Šveicarija
+    status: ok
+  - en: Not published (confidential)
+    original: Not published (confidential)
     status: ok
   ethnicity:
   - en: Belarusians

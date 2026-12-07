@@ -1,7 +1,7 @@
 r"""Download older years of Latvia's population-register statistics (CSP tables IRE031, IRV031, IRV071), for the
 timeline (QUESTIONS.md Q84).
 
-Same tables, query and files as download_csp_latvia.py, once per year of config/timeline.yaml that the tables publish
+Same tables, query and files as download_csp_latvia.py, once per year of config/timeline.yaml (`annual_years`) that the tables publish
 (they start in 2012). CSP publishes every year in today's territorial units (the 2021 reform's municipalities and
 State cities, the statistical regions valid from 2024), so no figure has to be split or reassigned.
 No reuse licence found (as for the newest year): raw files not versioned; regenerate with this script.
@@ -45,7 +45,7 @@ def published_years() -> set[str]:
 
 
 def main() -> int:
-    wanted = [str(y) for y in yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]]
+    wanted = [str(y) for y in yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["annual_years"]]
     have = published_years()
     saved, done = base.OUT_DIR, []
     try:

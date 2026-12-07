@@ -54,10 +54,14 @@ def _regions(d):
 
 
 def _processed(stem):
-    path = schema.PROCESSED_DIR / f"{stem}.csv"
-    if not path.is_file():
-        pytest.skip(f"{path.name} not built")
-    df = pd.read_csv(path, dtype={"region_id": str})
+    path = schema.PROCESSED_DIR / f"{stem}.parquet"
+    if path.is_file():
+        df = pd.read_parquet(path)
+    else:
+        path = path.with_suffix(".csv")
+        if not path.is_file():
+            pytest.skip(f"{path.name} not built")
+        df = pd.read_csv(path, dtype={"region_id": str})
     return df[df["category"] != schema.NO_DATA_CATEGORY]
 
 
@@ -147,7 +151,7 @@ def test_north_macedonia_cells():
 @pytest.mark.skipif(not dk.have_raw(), reason="run download_dst_denmark_bef5_timeline.py")
 def test_denmark_country_of_birth_2000():
     df, d, labels = _data(dk)
-    assert set(d["year"]) == {2000, 2001, 2006}   # 2011, 2016 and 2021 come from Eurostat migr_pop3ctb
+    assert set(d["year"]) == set(range(2000, 2026)) - {2011, 2016, 2021}   # those three come from Eurostat migr_pop3ctb
     assert _regions(d) == {("country_of_birth", "NUTS0"): 1}
     assert _total(d, "DK", "country_of_birth", 2000) == 5330020         # published total, 1 January 2000
     assert _value(d, "DK", "country_of_birth", "Denmark", 2000) == 4964157
@@ -164,7 +168,7 @@ def test_denmark_country_of_birth_2000():
 @pytest.mark.skipif(not isl.have_raw(), reason="run download_hagstofa_iceland_religion_timeline.py")
 def test_iceland_religion_2000():
     df, d, labels = _data(isl)
-    assert set(d["year"]) == {2000, 2001, 2006, 2011, 2016, 2021}
+    assert set(d["year"]) == set(range(2000, 2026))                       # 2000 (Q125) and every year of annual_years
     assert _regions(d) == {("religion", "NUTS0"): 1, ("religion", "NUTS2"): 1}
     assert _total(d, "IS", "religion", 2000) == _total(d, "IS00", "religion", 2000) == 279049
     assert _value(d, "IS", "religion", "The Evangelical Lutheran Church of Iceland", 2000) == 247420

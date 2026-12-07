@@ -1,7 +1,7 @@
 r"""Download older years of Estonia's population register statistics (Statistics Estonia), for the timeline
 (QUESTIONS.md Q84).
 
-Same tables and selection as download_stat_estonia_register.py (newest year), for the years of config/timeline.yaml
+Same tables and selection as download_stat_estonia_register.py (newest year), for the years of config/timeline.yaml (`annual_years`)
 that each table publishes. RV0222U, RV068 and RV069U start in 2018 (after the 2017 administrative reform, in today's
 counties and municipalities), so only 2021 qualifies; RV066 (citizenship by country) starts in 2022 and is left out.
 RV0222 is the closed series of RV0222U for 2012-2017, on the counties before the 2017 reform: it gives 2016, of which
@@ -49,7 +49,7 @@ TABLES = ["RV0222U", "RV068", "RV069U", "RV0222"]
 
 
 def main() -> int:
-    years = [str(y) for y in yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]]
+    years = [str(y) for y in yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["annual_years"]]
     lines: list[str] = []
     done = set()
     for table in TABLES:

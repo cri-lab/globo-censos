@@ -2,7 +2,7 @@ r"""Download older years of Statistics Iceland's population by citizenship and b
 (Hagstofa PxWeb, MAN04203 and MAN12104, 1 January), for the timeline (QUESTIONS.md Q84, Q125).
 
 Same tables and selection as download_hagstofa_iceland.py (newest year), one extract per year of
-config/timeline.yaml (the tables start in 1998), plus BASELINE_YEAR (2000, i.e. 1 January 2000: what Iceland shows at
+config/timeline.yaml (`annual_years`) (the tables start in 1998), plus BASELINE_YEAR (2000, i.e. 1 January 2000: what Iceland shows at
 the first position of the timeline, Q125). The tables give every year in today's municipalities, so the
 NUTS 3 sums of transform_hagstofa_iceland.py apply unchanged to the older years. Raw files versioned, as for the
 newest year.
@@ -45,7 +45,7 @@ SOURCE_MD = """# Hagstofa Íslands (Statistics Iceland) — population by citize
 
 def main() -> int:
     cfg = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))
-    years = [str(y) for y in sorted({BASELINE_YEAR, *cfg["years"]})]
+    years = [str(y) for y in sorted({BASELINE_YEAR, *cfg["annual_years"]})]
     files, done = [], set()
     for table, folder in base.TABLES.items():
         url = f"{base.API}/{folder}/{table}.px"

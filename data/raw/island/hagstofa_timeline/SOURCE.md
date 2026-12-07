@@ -3,21 +3,61 @@
 - **API**: PxWeb v1, https://px.hagstofa.is/pxen/api/v1/en/Ibuar/mannfjoldi/3_bakgrunnur/<folder>/<table>.px (POST query, json-stat2), English edition; tables MAN04203
   (citizenship) and MAN12104 (country of birth), same selection as `../hagstofa/` (sex = Total, every municipality
   and the total, every category), one extract per year.
-- **Years**: 2000, 2001, 2006, 2011, 2016, 2021 (1 January; population registered in Iceland, National Registry).
+- **Years**: 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 (1 January; population registered in Iceland, National Registry).
 - **Geography**: every year in today's municipalities (the tables recalculate past years on the current division).
-- **Download date**: 2026-12-03
+- **Download date**: 2026-12-07
 - **Licence**: as `../hagstofa/SOURCE.md`. Raw files versioned.
 - **Use**: older figures for the timeline (QUESTIONS.md Q84; 2000 = its first position, Q125).
 - **Files**:
   - `2000/MAN04203.json` (32326 bytes, SHA-256 ad1eeb902d9c483ab354329d8182cb953c92a94e4cfe42ce6202164db24b3acc)
   - `2001/MAN04203.json` (32362 bytes, SHA-256 206fad853801c21039b70964d370b70c9d3e3e5651780aec870bab7dec834e31)
+  - `2002/MAN04203.json` (32390 bytes, SHA-256 a8cdd53f5b6673147fe4f59b8b7c4b75e9cda8200d7ef7a1eb589acea359c1e0)
+  - `2003/MAN04203.json` (32394 bytes, SHA-256 9ec0a9e6bd396148976c40bb219a355b93d1ad5882c0049fa5a52df80931c10c)
+  - `2004/MAN04203.json` (32400 bytes, SHA-256 5fdb01f7b32c2a34581bb21d6a8e0793ae5a66a956965890a8fccc9172fe9ad0)
+  - `2005/MAN04203.json` (32400 bytes, SHA-256 5d8d7695008be0d3b41aaccf41cac423fff73660942eda0447a29eaf6267b5ce)
   - `2006/MAN04203.json` (32453 bytes, SHA-256 fc25f5903ac57611c3d3020fbc6e52e8dd2d843bbbe2ea04d8b33d37acf6eed4)
+  - `2007/MAN04203.json` (32493 bytes, SHA-256 2a1e75ab993828d50018348b7b084b4efdd3140dc26d3ac1e6b83890575bc8de)
+  - `2008/MAN04203.json` (32524 bytes, SHA-256 d8fdc727f317a113059d6cd0e8a7b350dbccc7464f53da681c0ea817a6e4f57f)
+  - `2009/MAN04203.json` (32513 bytes, SHA-256 144fdd7d45b04c7e6fd9f5b6bf7035a6af3fca1423eef511758f25ef513c6239)
+  - `2010/MAN04203.json` (32476 bytes, SHA-256 4237a7046ada59dc212a6638e1d3fd47a06997d431f7dd8af34498f5aa50a40a)
   - `2011/MAN04203.json` (32454 bytes, SHA-256 76a99bb18dc382173625681a5c7db7a46b597a18bef1043f40b715a5e287e297)
+  - `2012/MAN04203.json` (32451 bytes, SHA-256 afeec807d71413fac620cc686ac0d53675c47b886af9cd10efbb310ed19a537b)
+  - `2013/MAN04203.json` (32465 bytes, SHA-256 c7676c117fbca28c27462d5ea6c6b486de46cfedcb604a9aeeaf81f6654431cd)
+  - `2014/MAN04203.json` (32479 bytes, SHA-256 70e55c904f5aeb759b33e8c123bbd41514d791115d6d6a6cd5dd803f634f0596)
+  - `2015/MAN04203.json` (32489 bytes, SHA-256 694f60aae7988dc8b8100129152ecceee0bca4588860baf547a1a0ca4aaad209)
   - `2016/MAN04203.json` (32517 bytes, SHA-256 2c9ebaa540cd934b7eb0bebceef712e088be49e7eadfcfb15f82745372260691)
+  - `2017/MAN04203.json` (32580 bytes, SHA-256 9c4bb8e2f61e9ca3c3f029c7b44002f6a51ceeeb5e2ca162680c0b9f5112899a)
+  - `2018/MAN04203.json` (32669 bytes, SHA-256 51df21d741f1c015d046730dca6b51f7f409feb3470dc6d536515f17cf19021b)
+  - `2019/MAN04203.json` (32715 bytes, SHA-256 2b5cb782e781917d4f9aa9b7fab0a6d28f396eaddb623fe856069a02419e54d2)
+  - `2020/MAN04203.json` (32754 bytes, SHA-256 0014bb420ae6a17e46d3fc6643ba9305465dbaf16b9fe0be8e6323006305e878)
   - `2021/MAN04203.json` (32783 bytes, SHA-256 fe596b6057242639b7434e1f2019e0eb6d9ff9e7e6da0a0e3eb856a73be5e0f0)
+  - `2022/MAN04203.json` (32819 bytes, SHA-256 d6f433036f6086927abac46a6e42420deaed0de88f30117e3081550607273efb)
+  - `2023/MAN04203.json` (32920 bytes, SHA-256 152e9ef998eff91ecd1b57d0f5a37b28839256b3340c09aba8a76df6fbdbd116)
+  - `2024/MAN04203.json` (32965 bytes, SHA-256 222ceac5c8d8809f7c20ea83e611fd3b6523f05b01ec4970393e4b1bd3ebdc78)
+  - `2025/MAN04203.json` (32997 bytes, SHA-256 8b6f32af7752eccb6d6d2c829862853a607bcbbc835c9f91b5d424ef2bd3eb08)
   - `2000/MAN12104.json` (37344 bytes, SHA-256 9edb09047968377a2e22b6fef0765d176486c0146f6c88166fd18f8666f7495a)
   - `2001/MAN12104.json` (37373 bytes, SHA-256 1c501ed45c87d8aa817522a0bb16ff2b72a8248e2f99c409c32a428fa6ad2443)
+  - `2002/MAN12104.json` (37400 bytes, SHA-256 f95984d24802d0ca36a491d74291b5017a35d15e265e4d66a0079b23838e5d68)
+  - `2003/MAN12104.json` (37419 bytes, SHA-256 6f7846f1c9e465dad1991409ae4ad99bf505e132ecbaa458672a545321d90b41)
+  - `2004/MAN12104.json` (37424 bytes, SHA-256 7979ecf6715d0da29a3cfcdfb5e4c27a7f9a35e53eae80438ae1246247244817)
+  - `2005/MAN12104.json` (37449 bytes, SHA-256 125db5350da98df32d501ad01a68af7abf093910a33cb4a332aa754040b4f524)
   - `2006/MAN12104.json` (37512 bytes, SHA-256 afbf5380089bf02e429eb683dc000468a856c8c8b96142331dd444c6ed86e8af)
+  - `2007/MAN12104.json` (37568 bytes, SHA-256 eefcd53836d22be3b7dc7ddcfecfdb35cf6fdfa8a024549924d9656ed9cbca69)
+  - `2008/MAN12104.json` (37608 bytes, SHA-256 94f1d26a3d386c11914b0d6cfb4160c34601482cfd858276f98c06550174d196)
+  - `2009/MAN12104.json` (37625 bytes, SHA-256 8c480ae3ccb22f8f489c3c41b27ba035b9c28721df78ac0c0afa22c6d97a01c0)
+  - `2010/MAN12104.json` (37605 bytes, SHA-256 db1f62645853de7c82958ce685796abb3a00f77e26e727feed06af851564c96b)
   - `2011/MAN12104.json` (37580 bytes, SHA-256 7c87f8052eb7bbcd19b2ae0c299965f006693e32991f6d2b91b242ff4abcbf19)
+  - `2012/MAN12104.json` (37586 bytes, SHA-256 8f370c323c1edb21ab0d3f421f5b04aaabab9e72a4e9154ca9160db78d9af118)
+  - `2013/MAN12104.json` (37604 bytes, SHA-256 c5b97d7fa6f9c1f9f911d32ae839bb763f418a4d8938e5226f6e1d1c1fe3411e)
+  - `2014/MAN12104.json` (37621 bytes, SHA-256 da300315a9c6e8b0825e7eac903de51979286c7645d152f53251985daebd54da)
+  - `2015/MAN12104.json` (37642 bytes, SHA-256 e2e20a71bd00e14d339fdd59e9588b0dd535a485f3f6b3314ad0ab5567934235)
   - `2016/MAN12104.json` (37665 bytes, SHA-256 8fe3b2dbb73fcc19b80ff89099d34ddc4acc330d79868d45cf01285b6a5c93af)
+  - `2017/MAN12104.json` (37731 bytes, SHA-256 ad50ae7e0f5fc39b9975484ec087b823d8ccd222f9152665a1fe19372fe78f39)
+  - `2018/MAN12104.json` (37825 bytes, SHA-256 827a8e10a454d7d6e5073c755c4705be0113ff545e0ee7a8593c16ac5a2a1f50)
+  - `2019/MAN12104.json` (37879 bytes, SHA-256 86012e8bcb6bc9631c61070dd6131c1f09785e521812dca012f64b3c87c29848)
+  - `2020/MAN12104.json` (37926 bytes, SHA-256 07549423c2e9d0ec789b7b7b7aea1a63e5df00ac29daf3cd2e3e4269a613c9e0)
   - `2021/MAN12104.json` (37941 bytes, SHA-256 3484c5ac52a100534cf329e3cc5b1e89b5dc9c54481ababe70dea58e21fa8ef4)
+  - `2022/MAN12104.json` (38004 bytes, SHA-256 1ab351a25d8f89ab0c31a4809284b691a65374fad1f4084ac72740a6882445c1)
+  - `2023/MAN12104.json` (38085 bytes, SHA-256 d29cada6956c16e5613a96209a5f0843ed06e65876c2b539f0b9ce592c030600)
+  - `2024/MAN12104.json` (38168 bytes, SHA-256 0f623ab63696ce8ef5f18ced4f1379ab652dac8adc4a5bcd891cc9b850171524)
+  - `2025/MAN12104.json` (38185 bytes, SHA-256 6f0abee370d979b9242bb8936a04d2c43d548b8e6c230d65ee3433850fdec9f3)

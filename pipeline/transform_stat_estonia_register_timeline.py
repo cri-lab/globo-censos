@@ -108,7 +108,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
 
 def main() -> int:
     df, labels = transform()
-    df.to_parquet(OUT, index=False)
+    df.to_parquet(OUT, index=False, compression="zstd")   # annual years: mostly "no data" rows, compress well
     LABELS_OUT.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     print(OUT, len(df), "rows; regions per year", d.groupby(["variable", "level", "year"])["region_id"].nunique().to_dict())

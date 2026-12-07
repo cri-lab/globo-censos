@@ -3,7 +3,7 @@ MAN10001) for the timeline (QUESTIONS.md Q84, Q125).
 
 Same table and selection as download_hagstofa_iceland_religion.py (newest year): MAN10001 starts in 1998, figures at
 1 January of each year, whole country only. Here 1 January 2000 (first position of the timeline, Q125: the newest
-register figures with a reference date up to 31 December 2000) and the years of config/timeline.yaml, every
+register figures with a reference date up to 31 December 2000) and the years of config/timeline.yaml (`annual_years`), every
 organisation, item "Total" (whole population).
 
 Licence: CC BY 4.0 (Statistics Iceland): raw files versioned.
@@ -49,7 +49,7 @@ SOURCE_MD = """# Statistics Iceland — MAN10001: population by religious and li
 
 
 def main() -> int:
-    years = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]
+    years = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["annual_years"]
     OUT.mkdir(parents=True, exist_ok=True)
     meta = json.loads(requests.get(URL, timeout=120, headers=HEADERS).content.decode("utf-8"))
     year_var, org_var, item_var = meta["variables"]

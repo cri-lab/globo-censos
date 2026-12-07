@@ -1,7 +1,7 @@
 r"""Download older years of Statistics Greenland table BEXST8G (population by place of birth and municipality,
 1 January), for the timeline (QUESTIONS.md Q84).
 
-Same table and selection as download_statgl_greenland.py (newest year), one extract per year of config/timeline.yaml
+Same table and selection as download_statgl_greenland.py (newest year), one extract per year of config/timeline.yaml (`annual_years`)
 (the table starts in 1977). The table gives every year in today's municipalities (the five of 2018 and "Outside
 municipalities"), so the older years map onto the same GLMUN2018 units.
 
@@ -41,7 +41,7 @@ SOURCE_MD = """# Statistics Greenland — Population by place of birth in munici
 
 
 def main() -> int:
-    years = [str(y) for y in yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]]
+    years = [str(y) for y in yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["annual_years"]]
     OUT.mkdir(parents=True, exist_ok=True)
     meta = json.loads(base.call("GET", base.TABLE_URL).content.decode("utf-8-sig"))
     published = next(v["values"] for v in meta["variables"] if v["code"] == "time")

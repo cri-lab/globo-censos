@@ -4,7 +4,7 @@ r"""Download older years of Denmark's population by country of birth (DST StatBa
 BEF5 "Population 1 January by sex, age and country of birth" starts in 1990 and is national only. The newest year
 comes from download_dst_denmark.py (source danmark/dst_bef5); here 1 January 2000 (first position of the timeline,
 Q125: the newest register figures with a reference date up to 31 December 2000) and the years of
-config/timeline.yaml. Two extracts per year: every country of birth (sex and age eliminated = totals), and the same
+config/timeline.yaml (`annual_years`). Two extracts per year: every country of birth (sex and age eliminated = totals), and the same
 with the country of birth eliminated too (the published total, to check the categories against it).
 
 Licence: DST open data, Creative Commons Attribution 4.0: raw files versioned.
@@ -49,7 +49,7 @@ SOURCE_MD = """# DST (Statistics Denmark) — BEF5: Population 1 January by sex,
 
 
 def main() -> int:
-    years = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]
+    years = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["annual_years"]
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     info = json.loads(fetch(f"{API}/tableinfo/{TABLE}?lang=en&format=JSON").decode("utf-8"))
     time_var = next(v for v in info["variables"] if v["time"])

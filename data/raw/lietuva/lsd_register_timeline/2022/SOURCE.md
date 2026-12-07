@@ -1,0 +1,10 @@
+# Statistics Lithuania S3R167, 1 January 2022
+
+- **Download date**: 2026-12-07
+- **Files**:
+  - `M3010215_1.structure.xml` (22651 bytes, SHA-256 51294105a74f6397ce450c50a84a73a757ad02d1a1d532d28e8bcdddaac14308)
+  - `S3R167_M3010215_1.data.xml` (5492 bytes, SHA-256 05b8cf5b9b9d364037b218e2dd965caa48ba010f949f41ba3f909266947609db)
+  - `M3010216.structure.xml` (37336 bytes, SHA-256 b907f106fdee6bd14eecf4857e0cb95a14832ca7c2b45551ba1bd57ab5a1b518)
+  - `S3R167_M3010216.data.xml` (7140036 bytes, SHA-256 d8608d04f2133539854c4029d2f05e864a65e23bc4ec4e522e2f97213bda4ebb)
+  - `M3010222.structure.xml` (39128 bytes, SHA-256 e4af346fcee074f872a236e44c06e20213554b428a8b0275c8e64b52cc2eead0)
+  - `S3R167_M3010222.data.xml` (8878070 bytes, SHA-256 15cd71f999c115de39cde1162896284ddcee43d8fe218b1f8c7e5d971e971cc8)
