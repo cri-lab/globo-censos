@@ -3,6 +3,9 @@ download_istat_census2001_timeline.py) -> common format, for the timeline (QUEST
 
 Reads   data/raw/italia/istat_census2001_timeline/{dati-cpa_2001.zip, situas_variazioni_comuni.json}
 Writes  data/processed/italia_istat_census2001_timeline.parquet and the .labels_en.json sidecar
+        data/processed/population_matched/italia_istat_census2001.csv: P1 «Popolazione residente - totale» of the
+        same census, summed over exactly the same units (user decision 2026-12-07: the Italian citizens are shown
+        as this same-date population minus the foreign residents counted; nothing is derived in the data)
 
 FOREIGN RESIDENTS ONLY: variable `foreign_citizenship_country` (as Germany's AZR, Czechia's ČSÚ and Slovenia's SURS
 foreigners), base = the foreign and stateless residents (ST07). Categories = the census variables ST01-ST06, the
@@ -51,6 +54,9 @@ CENSUS_DAY, LAU_DATE = "2001-10-21", "2024-01-01"
 LAYER, VARIABLE = "culture", "foreign_citizenship_country"
 ITEMS = ["ST01", "ST02", "ST03", "ST04", "ST05", "ST06"]
 TOTAL = "ST07"
+POP = "P1"                   # resident population, total (same census, same sections): same-date population
+MATCH_OUT = schema.PROCESSED_DIR / "population_matched" / "italia_istat_census2001.csv"
+MATCH_FOR = "italia/istat_census2001"   # web: baseSource of italia/istat_census2001_timeline
 NAME_CHANGE = "CD-"
 TRENTINO = 4                 # workbook R04 = Trentino-Alto Adige/Südtirol: two NUTS 2 units (its two provinces)
 # English labels (sidecar; display only): the continent of citizenship / stateless
@@ -72,23 +78,25 @@ def read_sections() -> tuple[pd.DataFrame, dict[str, str]]:
             book = pd.ExcelFile(io.BytesIO(z.read(member)))
             meta = book.parse("Metadati", header=None)
             labels = {str(r[0]).strip(): str(r[1]).strip() for r in meta.itertuples(index=False)
-                      if str(r[0]).strip() in [*ITEMS, TOTAL]}
+                      if str(r[0]).strip() in [*ITEMS, TOTAL, POP]}
             if names is None:
                 names = labels
             elif labels != names:
                 raise ValueError(f"{member}: variable names differ from the other workbooks")
-            df = book.parse(book.sheet_names[0], usecols=["COD_PRO", "PRO_COM", *ITEMS, TOTAL])
+            df = book.parse(book.sheet_names[0], usecols=["COD_PRO", "PRO_COM", *ITEMS, TOTAL, POP])
             bad = df[df[ITEMS].sum(axis=1) != df[TOTAL]]
             if len(bad):
                 raise ValueError(f"{member}: {len(bad)} sections whose items differ from {TOTAL}")
             if (df["PRO_COM"] // 1000 != df["COD_PRO"]).any():
                 raise ValueError(f"{member}: PRO_COM does not start with COD_PRO")
-            g = df.groupby("PRO_COM")[[*ITEMS, TOTAL]].sum().reset_index()
+            if (df[TOTAL] > df[POP]).any():
+                raise ValueError(f"{member}: more foreign residents than residents in a section")
+            g = df.groupby("PRO_COM")[[*ITEMS, TOTAL, POP]].sum().reset_index()
             g["reg"] = int(m.group(1))
             parts.append(g)
             print(member, len(df), "sections,", len(g), "municipalities")
-    if len(parts) != 20 or set(names) != {*ITEMS, TOTAL}:
-        raise ValueError("expected 20 regional workbooks with ST01-ST07")
+    if len(parts) != 20 or set(names) != {*ITEMS, TOTAL, POP}:
+        raise ValueError("expected 20 regional workbooks with ST01-ST07 and P1")
     out = pd.concat(parts, ignore_index=True)
     out["muni"] = out["PRO_COM"].map("{:06d}".format)
     out["prov"] = out["muni"].str[:3]
@@ -142,7 +150,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
         raise ValueError(f"provinces without a region: {sorted(unknown)}")
     n2_changed = {prov_n2[x] for a, b in pairs if prov_n2[a] != prov_n2[b] for x in (a, b)}
 
-    values = munis.set_index("muni")[ITEMS]
+    values = munis.set_index("muni")[[*ITEMS, POP]]
     series = {
         ("NUTS0", "NUTS2024"): {"IT": values.sum()},
         ("NUTS2", "NUTS2024"): {n2: g.sum() for n2, g in values.groupby(munis.set_index("muni")["unit"].map(unit_n2))
@@ -157,15 +165,18 @@ def transform() -> tuple[pd.DataFrame, dict]:
         raise ValueError("two 2001 provinces on one NUTS 3 unit")
     cat = pd.concat([pd.read_csv(schema.BOUNDARIES_DIR / f, dtype=str, keep_default_na=False)
                      for f in ("NUTS2024.regions.csv", "LAU2024.regions.csv")])
-    rows = []
+    rows, pops = [], []
     for (level, bv), data in series.items():
         for rid, s in data.items():
+            pop, s = int(s[POP]), s[ITEMS]
             tot = s.sum()
             if tot == 0:          # a municipality without foreign residents: no breakdown to show
                 continue
             rows += [dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer=LAYER, variable=VARIABLE,
                           category=names[c], value=v, share=v / tot, source_id=SOURCE_ID)
                      for c, v in s.items() if v > 0]
+            pops.append(dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, population=pop,
+                             source_id=SOURCE_ID, for_source=MATCH_FOR))
         done = {r["region_id"] for r in rows if r["level"] == level}
         rows += [dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer=LAYER, variable=VARIABLE,
                       category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
@@ -173,6 +184,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
                  if rid not in done]
         print(level, len(data), "units kept")
     labels = {VARIABLE: {names[c]: EN[c] for c in ITEMS}}
+    transform.population = pd.DataFrame(pops)
     return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), labels
 
 
@@ -180,6 +192,10 @@ def main() -> int:
     df, labels = transform()
     df.to_parquet(OUT, index=False)
     LABELS_OUT.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    MATCH_OUT.parent.mkdir(parents=True, exist_ok=True)
+    transform.population.to_csv(MATCH_OUT, index=False)
+    print(MATCH_OUT, len(transform.population), "same-date populations; Italy",
+          transform.population.loc[transform.population["region_id"] == "IT", "population"].tolist())
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     print(OUT, len(df), "rows")
     print(d.groupby("level")["region_id"].nunique().to_string())

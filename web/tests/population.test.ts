@@ -31,4 +31,6 @@ test("populationFor takes the same-date population only for its own source and y
   assert.equal(populationFor(props, { source_id: "a/foreigners", year: 2023 })?.value, 100);
   assert.equal(populationFor(props, { source_id: "b/other", year: 2024 })?.value, 100);
   assert.equal(populationFor(props, null)?.value, 100);
+  const many = { population: [100, 2026, "a/pop"], population_match: [[90, 2024, "a/pop", "a/foreigners"], [80, 2010, "a/pop", "a/foreigners"]] };
+  assert.equal(populationFor(many, { source_id: "a/foreigners_timeline", year: 2010 })?.value, 80);
 });

@@ -1946,8 +1946,9 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
     link.setAttribute("rel", "noopener");
     return link;
   };
-  // F2 (Q58.3): total population from the official population statistic, its own year and source.
-  const pop = populationOf(props);
+  // F2 (Q58.3): total population from the official population statistic, its own year and source; for a
+  // foreign-only table, the population of the table's own date when there is one (population_match).
+  const pop = regionPop ?? populationOf(props);
   if (pop) fact(t("population.label"), formatCount(pop.value), sourceLink(pop.sourceId, populationWhen(pop)));
   if (model.year !== null) {
     fact(t("panel.year"), String(model.year), sourceKind(model.sourceId, model.year));

@@ -30,7 +30,9 @@ Levels and tables:
          table is on the Kreise of its reference date, in official order (AGS); rows are matched to the Kreise of
          LAU 2024 in that order and checked by name. Kreise changed after the reference date stay 'no data' (a
          figure is never split, and top-5 lists cannot be added up): 2015 -> Göttingen (Göttingen + Osterode am
-         Harz merged on 1 Nov 2016); 2015 and 2020 -> Wartburgkreis (Eisenach merged into it on 1 Jul 2021). Kassel city +
+         Harz merged on 1 Nov 2016); 2015 and 2020 -> Wartburgkreis (Eisenach merged into it on 1 Jul 2021); Kreise
+         whose territory changed later under the same key (BORDER_CHANGES: Bremen, Bremerhaven and seven
+         Thuringian Kreise in 2015, Eichsfeld and Unstrut-Hainich-Kreis in 2020). Kassel city +
          district, Cottbus + Spree-Neiße and the whole Saarland are published only together: as in
          destatis_azr2025 (QUESTIONS.md Q65 = B), they are the NUTS3-level units of the derived boundary version
          DEAZR2025 (the Saarland unit takes the Saarland row of table 18).
@@ -100,6 +102,14 @@ MERGED = {"06611": ["06611", "06633"], "12052": ["12052", "12071"]}
 EISENACH = {"16063": [("16056", "Eisenach"), ("16063", "Wartburgkreis")]}            # merged 1 Jul 2021
 OLD_KREISE = {2015: {"03159": [("03152", "Göttingen"), ("03156", "Osterode am Harz")], **EISENACH},  # 1 Nov 2016
               2020: EISENACH}
+# Kreise with the same key but another territory than in LAU 2024 (municipalities moved between Kreise later):
+# published area on 31 Dec of the year differs by more than 1 % from 31 Dec 2023 (Destatis Gemeindeverzeichnis,
+# data/raw/deutschland/destatis_gv_population_match/ against ../destatis_gv_population/31122023_Auszug_GV.xlsx,
+# checked by population_match_destatis_germany.py): 'no data' that year, their figure is on another territory.
+# Bremen <-> Bremerhaven and seven Thuringian Kreise changed after 31 Dec 2015; Eichsfeld and Unstrut-Hainich-Kreis
+# again after 31 Dec 2020.
+BORDER_CHANGES = {2015: {"04011", "04012", "16054", "16061", "16064", "16066", "16070", "16072", "16073"},
+                  2020: {"16061", "16064"}}
 SUCCESSOR = {"03152": "03159", "03156": "03159", "16056": "16063"}
 # Table 10/3 names whose ISO code is not found by name in the Destatis code list
 ISO_ALIAS = {"Tschechische Republik": "CZ", "Vereinigte Staaten/USA": "US", "Vereinigte Staaten (USA)": "US",
@@ -323,14 +333,14 @@ def kreise(year: int, blocks, kreis_nuts3: dict[str, str], names: dict[str, str]
             agg[1].update(SUCCESSOR.get(m, m) for m in members)
         if len(members) > 1:
             merged[derived_id(kreis_nuts3[m] for m in members)] = counts
-        elif ags in kreis_nuts3 and ags not in OLD_KREISE.get(year, {}):
+        elif ags in kreis_nuts3 and ags not in OLD_KREISE.get(year, {}) and ags not in BORDER_CHANGES.get(year, ()):
             n3[kreis_nuts3[ags]] = counts
     close_aggregate()
     if queue or li != len(lands) - 1:
         problems.append(f"table 18 {year} ended early: {queue}")
     if problems:
         raise ValueError("table 18 %d:\n  " % year + "\n  ".join(problems))
-    changed = {kreis_nuts3[k] for k in OLD_KREISE.get(year, {})}
+    changed = {kreis_nuts3[k] for k in [*OLD_KREISE.get(year, {}), *BORDER_CHANGES.get(year, ())]}
     return n3, merged, n2, changed
 
 

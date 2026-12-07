@@ -567,8 +567,9 @@ _MATCH: dict | None = None
 
 
 def load_population_match(folder: Path | None = None) -> dict[tuple[str, str], list]:
-    """(boundary_version, region_id) -> [population, year, source_id, for_source] from
-    data/processed/population_matched/*.csv; a region given twice is an error (one foreign-only table per region)."""
+    """(boundary_version, region_id) -> [[population, year, source_id, for_source], ...] from
+    data/processed/population_matched/*.csv (one entry per foreign-only table and year: the newest year and the
+    older years of the timeline); the same table and year twice for a region is an error."""
     global _MATCH
     if folder is None and _MATCH is not None:
         return _MATCH
@@ -578,16 +579,18 @@ def load_population_match(folder: Path | None = None) -> dict[tuple[str, str], l
         df = pd.read_csv(f, dtype={"region_id": str, "boundary_version": str, "source_id": str, "for_source": str})
         for r in df.itertuples():
             key = (r.boundary_version, r.region_id)
-            if key in out:
-                raise SystemExit(f"{f.name}: same-date population of {key} given twice")
-            out[key] = [int(r.population), int(r.year), r.source_id, r.for_source]
+            entries = out.setdefault(key, [])
+            if any(e[1] == int(r.year) and e[3] == r.for_source for e in entries):
+                raise SystemExit(f"{f.name}: same-date population of {key} {r.for_source} {r.year} given twice")
+            entries.append([int(r.population), int(r.year), r.source_id, r.for_source])
     if folder is None:
         _MATCH = out
     return out
 
 
 def attach_population_match(features: list[dict], match: dict[tuple[str, str], list] | None = None) -> int:
-    """Add `population_match` = [total, year, source_id, for_source] where the boundary version and code match."""
+    """Add `population_match` = [[total, year, source_id, for_source], ...] where the boundary version and code
+    match."""
     match = load_population_match() if match is None else match
     n = 0
     for f in features:

@@ -1,5 +1,5 @@
 """Same-date populations of the foreign-only tables (data/processed/population_matched/, user decision 2026-12-07):
-each row must have the year of its table in that region, and at least the people the table counts."""
+each population must be at least the people its table counts in that region and year."""
 from __future__ import annotations
 
 import glob
@@ -34,17 +34,32 @@ def _counted() -> pd.DataFrame:
 def test_matched_population_has_the_tables_year_and_covers_its_count():
     match = load_population_match(schema.PROCESSED_DIR / "population_matched")
     assert match, "no same-date population loaded"
-    sources = {m[3] for m in match.values()}
+    sources = {e[3] for m in match.values() for e in m}
+    sources |= {f"{s}_timeline" for s in sources}
     data = _counted()
     data = data[data["source_id"].isin(sources)]
-    sums = data.groupby(["boundary_version", "region_id", "source_id", "variable"]).agg(year=("year", "first"),
-                                                                                      value=("value", "sum"))
+    sums = data.groupby(["boundary_version", "region_id", "source_id", "variable", "year"])["value"].sum()
     checked = 0
-    for (bv, rid, sid, var), r in sums.iterrows():
-        m = match.get((bv, rid))
-        if m is None or m[3] != sid or var not in FOREIGN_ONLY:
+    for (bv, rid, sid, var, year), value in sums.items():
+        r = {"year": year, "value": value}
+        if var not in FOREIGN_ONLY:
             continue
-        assert m[1] == r["year"], f"{bv} {rid} {sid}: population {m[1]} for a table of {r['year']}"
-        assert m[0] >= r["value"], f"{bv} {rid} {sid}: population {m[0]} < counted {r['value']}"
+        base = sid.removesuffix("_timeline")
+        entries = [e for e in match.get((bv, rid), []) if e[3] == base]
+        if not entries:
+            continue
+        m = next((e for e in entries if e[1] == r["year"]), None)
+        if m is None:
+            continue
+        assert m[0] >= r["value"], f"{bv} {rid} {sid} {r['year']}: population {m[0]} < counted {r['value']}"
         checked += 1
     assert checked > 3000
+
+
+def test_matched_population_sources_have_a_source_md_and_a_label():
+    import json
+    match = load_population_match(schema.PROCESSED_DIR / "population_matched")
+    en = json.loads((ROOT / "web" / "src" / "i18n" / "en.json").read_text(encoding="utf-8"))
+    for sid in {e[2] for m in match.values() for e in m}:
+        assert (schema.RAW_DIR / sid / "SOURCE.md").is_file(), sid
+        assert f"popsource.{sid}" in en or f"popsource.{sid}_match" in en, sid

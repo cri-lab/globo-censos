@@ -45,9 +45,18 @@ def test_regions_add_up_and_changed_kreise_are_no_data(result):
     for year in (2015, 2020):
         y = d[d["year"] == year]
         # the Kreise (and the units published together) add up to Germany, but for the Kreise changed since
-        changed = {2015: ("Göttingen", "Osterode am Harz", "Eisenach", "Wartburgkreis"),
-                   2020: ("Eisenach", "Wartburgkreis")}[year]
-        left_out = sum(sum(c.values()) for n, c in azr.table18(year) if azr.base(n) in {azr.base(x) for x in changed})
+        # (and those whose territory changed later under the same key, azr.BORDER_CHANGES)
+        changed = {2015: ("Göttingen", "Osterode am Harz", "Eisenach", "Wartburgkreis", "Bremen, Kreisfreie Stadt",
+                          "Bremerhaven, Kreisfreie Stadt", "Suhl, Kreisfreie Stadt", "Eichsfeld",
+                          "Unstrut-Hainich-Kreis", "Schmalkalden-Meiningen", "Ilm-Kreis", "Sonneberg",
+                          "Saalfeld-Rudolstadt"),
+                   2020: ("Eisenach", "Wartburgkreis", "Eichsfeld", "Unstrut-Hainich-Kreis")}[year]
+        rows18 = list(azr.table18(year))
+        hits = [i for i, (n, _) in enumerate(rows18) if azr.base(n) in {azr.base(x) for x in changed}]
+        if year == 2015:   # the first "Bremen" row is the Land (= Bremen + Bremerhaven), not the Kreis
+            hits.remove(next(i for i in hits if azr.base(rows18[i][0]) == azr.base("Bremen")))
+        assert len(hits) == len(changed), [rows18[i][0] for i in hits]
+        left_out = sum(sum(rows18[i][1].values()) for i in hits)
         assert y.loc[y["level"] == "NUTS3", "value"].sum() + left_out == pytest.approx(
             y.loc[y["level"] == "NUTS0", "value"].sum(), abs=50)   # 2020: every figure rounded to a multiple of 5
         # every NUTS 2 unit of Germany has data (Länder from table 10, Regierungsbezirke from table 18)

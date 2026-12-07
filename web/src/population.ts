@@ -28,8 +28,8 @@ export interface Population {
 }
 
 /**
- * Population to measure a breakdown against: the region's `population_match` = [total, year, source_id, for_source]
- * when it was published for this payload's source and year (same reference date as a foreign-only table, user
+ * Population to measure a breakdown against: the entry of the region's `population_match` (a list of
+ * [total, year, source_id, for_source]) published for this payload's source and year (same reference date as a foreign-only table, user
  * decision 2026-12-07), else the region's own population (populationOf).
  */
 export function populationFor(props: Record<string, unknown>, payload?: { source_id?: unknown; year?: unknown } | null): Population | null {
@@ -41,9 +41,14 @@ export function populationFor(props: Record<string, unknown>, payload?: { source
       raw = null;
     }
   }
-  if (payload && Array.isArray(raw) && raw.length >= 4 && typeof raw[0] === "number" && typeof raw[2] === "string"
-    && typeof payload.source_id === "string" && raw[3] === baseSource(payload.source_id) && raw[1] === payload.year) {
-    return { value: raw[0], year: raw[1], sourceId: raw[2], matched: true };
+  if (payload && Array.isArray(raw) && typeof payload.source_id === "string") {
+    const base = baseSource(payload.source_id);
+    // one entry per foreign-only table and year: [[total, year, source_id, for_source], ...]
+    for (const e of (Array.isArray(raw[0]) ? raw : [raw]) as unknown[][]) {
+      if (Array.isArray(e) && typeof e[0] === "number" && typeof e[2] === "string" && e[3] === base && e[1] === payload.year) {
+        return { value: e[0], year: e[1] as number, sourceId: e[2], matched: true };
+      }
+    }
   }
   return populationOf(props);
 }
