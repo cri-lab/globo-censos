@@ -521,3 +521,14 @@ candidates:
     source: "TurkStat, address-based population registration system (ADNKS): no breakdown for Turkish Thrace in these modes (place of birth is on the map)"
     status: none-newer
     searched: "2026-12-03: TurkStat data portal (databrowser2 catalogue: DF_ADNKS_T12 foreign population by province and sex 2007-2025, one category only; DF_ADNKS_T13 foreign population by country of citizenship for Turkey as a whole only, 2023-2025) and MEDAS ('Yabanci uyruklu nufus', by sex only): no foreign population by country of citizenship by province or district, so Thrace has no nationality data. Ethnicity, mother tongue and religion are not asked in ADNKS or in the 2011 and 2021 censuses (the last census with mother tongue, 1965, is older than the 2001 limit)."
+  - country: IE
+    modes: [language]
+    source: "CSO Census of Population 2022: no whole-population language variable; F5029 (speakers of a language other than English or Irish at home, 67 languages, 31 local authorities and the State, 2011/2016/2022) is the only breakdown"
+    url: https://data.cso.ie/table/F5029
+    status: question
+    searched: "2026-12-07: CSO PxStat collection (ReadCollection), every table on language: whole-population ability to speak Irish (T3_1, B1105, C0905, F8002/F8003) was set aside in Q102.1; speakers of other languages only in F5029 (county), SAP2022T2T5 (LEA/NUTS3/SA: Polish, French, Spanish, Other only) and CD641/FY020 (State). No register or estimate after the census. Proposed as a 'speakers of other languages only' variable in QUESTIONS.md Q148"
+  - country: PT
+    modes: [ethnicity]
+    source: "INE, Inquérito às Condições de Vida, Origens e Trajetórias da População Residente (ICOT) 2023"
+    status: not-usable
+    searched: "2026-12-07: the only official ethnic-racial self-identification (released 22 Dec 2023): sample survey of people aged 18-74 only, more than one group allowed (87.2 % chose one, 12.6 % none or did not know), published nationally with only the regional distribution of each group. Not a partition of the population, so Portugal keeps no ethnicity mode. The 2021 census did not ask ethnicity; language and religion: census 2021 religion is on the map, language is not asked"

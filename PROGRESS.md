@@ -2359,3 +2359,7 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
   - **Suiza** (STATPOP): ciudadanía y lugar de nacimiento por municipio, de 2010 a 2024.
   - **Italia** (RCS): ciudadanía y país de nacimiento por municipio, provincia y región, de 2002 a 2024. Son unos 72 MB, así que van en dos ficheros (2002–2013 y desde 2014) para no pasar de los 50 MB de GitHub.
 - Tests puestos al día por cambios anteriores que no los actualizaron: grupos de Eurostat (PL/MT/IE/LI), «Юдейско» = Jewish, cifras nacionales de Suiza (`f47a0ab`).
+
+### 2026-12-07 (tarde) — sesión interactiva: Eurostat sin choques, auditoría de frescura
+- Eurostat `migr_pop` (línea temporal) regenerado: deja fuera los años que ya cubren las series nacionales nuevas de Suecia e Italia en NUTS 0 (antes `build_dev_geojson` fallaba por dos fuentes en la misma región, modo y año).
+- Auditoría (`config/freshness_candidates.yaml`): Liechtenstein ya estaba investigado (el documento de huecos estaba desfasado; país de nacimiento sigue en el censo 2021, religión solo por censo); Irlanda, idioma: solo hablantes de otras lenguas (CSO F5029) → **Q148**; Portugal, etnicidad: la encuesta ICOT 2023 (18–74 años, respuesta múltiple) no es un reparto, no se usa.

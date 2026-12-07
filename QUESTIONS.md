@@ -1308,3 +1308,10 @@ Opciones:
 - **B)** Como A pero con los subgrupos finos (EU14, EU8, EU2, Asia, África…) donde ninguno sea «Confidential» (si alguno lo es, la autoridad cae a los grupos gruesos o a «no data» ese año).
 - **C)** No usarla (los censos bastan).
 **Recomendación**: A — cubre 17 años por autoridad local con cifras oficiales publicadas tal cual; B da más color pero deja muchas autoridades pequeñas sin dato.
+
+## Q148 — Irlanda, modo Idioma: hablantes de lenguas distintas del inglés y del irlandés por condado (CSO F5029, 2011/2016/2022) (no bloquea) · ABIERTA · 2026-12-07
+**Contexto**: Irlanda no tiene nada en el modo Idioma (la capacidad de hablar irlandés se descartó en Q102.1). El censo no pregunta la lengua de toda la población; solo publica a quienes **hablan en casa una lengua distinta del inglés o del irlandés**. La tabla CSO F5029 (PxStat, CC BY 4.0) da esas personas por 67 lenguas (polaco, francés, lituano, rumano, ruso, portugués…) en los 31 condados/ciudades y el Estado, para 2011, 2016 y 2022 (el SAPS por LEA solo trae polaco, francés, español y «otras»). Los demás (que hablan inglés o irlandés en casa) no aparecen como cifra.
+**Opciones**:
+- **A)** Mostrarla como los registros de solo extranjeros: variable «Language spoken at home other than English or Irish (speakers of other languages only)», en NUTS 3 (condados enteros, como la línea temporal de Irlanda) y en el país; el color se calcula sobre la población total de la región y el resto se pinta con el color de Irlanda como «English or Irish speakers», sin cifra (nunca se resta). 2011 y 2016 entran en la línea temporal.
+- **B)** No usarla: Irlanda sigue en gris rayado en Idioma.
+**Recomendación**: A — es dato oficial del censo más reciente y el panel deja claro que solo cuenta a los hablantes de otras lenguas.
