@@ -2274,3 +2274,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
 - Commit: solo esta entrada (`git commit --only -- PROGRESS.md`). Primer intento: carrera en `HEAD` con los commits `c7f414e` y `99b02e7` de la sesión interactiva (sin daños); reintentado sin saltar el hook.
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
+
+### 2026-12-07 04:04 → 04:10 — turno nocturno (tarea programada) · 0 tareas
+- **Sesión interactiva activa**: en los últimos 40 min tocó `pipeline/transform_acs1_timeline.py`, `data/processed/eeuu_acs1_timeline.parquet`, `tests/test_timeline_sources.py` y `web/public/dev/europe_ADM1/culture__citizenship_country__national*.json`; no tocados ni incluidos en este commit.
+- QUESTIONS.md sin respuestas nuevas por aplicar (sin cambios desde las 03:32; Q141 Italia, Q142 Portugal, Q145 Canadá, Q146 Noruega, Q147 Reino Unido ABIERTAS).
+- Ficheros sin commit de sesiones anteriores, **dejados como están**: Malta (Q102.6) y Feroe (Q133).
+- Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
+- Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
