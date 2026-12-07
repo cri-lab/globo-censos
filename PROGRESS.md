@@ -2282,3 +2282,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
 - Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
+
+### 2026-12-07 04:34 → 04:40 — turno nocturno (tarea programada) · 0 tareas
+- Sin actividad de la sesión interactiva en los últimos 35 min (ningún fichero tocado salvo PROGRESS.md por el turno anterior); el índice y el árbol solo tienen los ficheros sin seguimiento de siempre.
+- QUESTIONS.md sin respuestas nuevas por aplicar (sin cambios desde las 03:32; Q141 Italia, Q142 Portugal, Q145 Canadá, Q146 Noruega, Q147 Reino Unido ABIERTAS).
+- Ficheros sin commit de sesiones anteriores, **dejados como están**: Malta (Q102.6) y Feroe (Q133).
+- Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
+- Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
