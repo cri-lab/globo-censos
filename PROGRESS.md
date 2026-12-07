@@ -2266,3 +2266,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
   - ACS a 1 año 2007–2019: el formato por secuencias cambia cada año.
   - Series municipales anuales (SE, NO, FI, NL, CH, IT): por tamaño y por lo lento que es el build europe_LAU (más de 80 min).
   - Bélgica sigue esperando la Q63.
+
+### 2026-12-07 03:34 → 03:40 — turno nocturno (tarea programada) · 0 tareas
+- **Sesión interactiva activa**: tras su commit `735a1ff` (03:17) trabaja en la línea temporal ACS 1 año de EE. UU. (`download_`/`transform_acs1_timeline.py`, `data/raw/eeuu/acs1_timeline/`, `eeuu_acs1_timeline.parquet`, ya en el índice) y tiene sin commit `config/*.yaml`, `tests/test_timeline_sources.py`, `web/src/*` y QUESTIONS.md (modificado a las 03:32): no tocados ni incluidos en este commit.
+- QUESTIONS.md sin respuestas nuevas por aplicar (Q141 Italia, Q142 Portugal, Q145 Canadá, Q146 Noruega, Q147 Reino Unido ABIERTAS).
+- Ficheros sin commit de sesiones anteriores, **dejados como están**: Malta (Q102.6) y Feroe (Q133).
+- Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
+- Commit: solo esta entrada (`git commit --only -- PROGRESS.md`). Primer intento: carrera en `HEAD` con los commits `c7f414e` y `99b02e7` de la sesión interactiva (sin daños); reintentado sin saltar el hook.
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
