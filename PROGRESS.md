@@ -2389,3 +2389,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Alemania: `ZENSUS_TOKEN` sigue sin definir (Q75). Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
 - Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
+
+### 2026-12-07 23:34 → 23:40 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md sin respuestas nuevas por aplicar (Q141, Q142, Q145–Q151 siguen ABIERTAS).
+- Cambios sin commit de la sesión interactiva, **no tocados**: ACS 1 año para la línea temporal (`download_/transform_acs1_seq_timeline.py` modificados a las 23:27–23:33, la sesión sigue activa), `data/raw/eeuu/acs1_seq_timeline/`, `.gitignore`, `config/natives.yaml`, `web/src/i18n/en.json`, `tests/test_timeline_sources.py`, `tests/test_us_nation.py`; también los de Malta (Q102.6) y Feroe (Q133).
+- Alemania: `ZENSUS_TOKEN` sigue sin definir (Q75). Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
+- Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
