@@ -26323,6 +26323,38 @@ ellada/elstat_census2011_timeline:
   - en: Abroad (foreign country)
     original: Χώρα εξωτερικού
     status: ok
+eslovenia/surs_birth_regions_timeline:
+  country_of_birth:
+  - en: Bosnia and Herzegovina
+    original: Bosna in Hercegovina
+    status: ok
+  - en: Other European countries
+    original: DRUGE EVROPSKE DRŽAVE
+    status: ok
+  - en: EU countries
+    original: DRŽAVE EU
+    status: ok
+  - en: Former Yugoslav countries
+    original: DRŽAVE NEKDANJE SFRJ
+    status: ok
+  - en: Kosovo
+    original: Kosovo
+    status: ok
+  - en: Other countries
+    original: OSTALE DRŽAVE
+    status: ok
+  - en: North Macedonia
+    original: Severna Makedonija
+    status: ok
+  - en: Slovenia
+    original: Slovenija
+    status: ok
+  - en: Serbia
+    original: Srbija
+    status: ok
+  - en: Montenegro
+    original: Črna gora
+    status: ok
 eslovenia/surs_census1991_timeline:
   ethnicity:
   - en: Albanians

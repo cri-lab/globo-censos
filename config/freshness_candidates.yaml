@@ -390,7 +390,7 @@ candidates:
     published: 2026-11-19
     level: country only (whole population, born in Slovenia included); NUTS 2/3 keep the 2021 census
     status: done
-    searched: "SURS SiStat (2026-11-26): population by country of birth only up to 2021 (05E4003S national, 05E4021S statistical regions, 05E4030S municipalities: 2011, 2015, 2018, 2021, groups by region). Eurostat migr_pop3ctb 1 Jan 2025 (updated 19 Nov 2026) is the newest full breakdown"
+    searched: "SURS SiStat (2026-11-26): population by country of birth only up to 2021 (05E4003S national, 05E4021S statistical regions, 05E4030S municipalities: 2011, 2015, 2018, 2021, groups by region). Eurostat migr_pop3ctb 1 Jan 2025 (updated 19 Nov 2026) is the newest full breakdown. 2026-12-07: rechecked, 05E4021S still ends in 2021; its 2011, 2015 and 2018 statistical regions added to the timeline (eslovenia/surs_birth_regions_timeline)"
   - country: LT
     modes: [ethnicity, nationality, birthplace]
     source: "Statistics Lithuania, S3R167 resident population at the beginning of the year (Population Register): M3010215_1 ethnicity, M3010216 citizenship, M3010222 country of birth"
@@ -460,7 +460,8 @@ candidates:
     url: https://rosstat.gov.ru/vpn/2020/Tom5_Nacionalnyj_sostav_i_vladenie_yazykami
     reference: 2021-10-01
     level: federal subject
-    status: unknown
+    status: none-newer
+    searched: "2026-12-07: web search (Rosstat population census section and press): no results of a 2025 micro-census or any newer breakdown by nationality, language, citizenship or country of birth; the 2020 census (1 Oct 2021) stays"
   - country: BY
     modes: [ethnicity, language, birthplace, nationality, religion]
     source: "Belstat, Population Census 2019 stays the newest breakdown (ethnicity and languages on the map; the census did not ask religion)"

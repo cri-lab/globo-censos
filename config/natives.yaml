@@ -444,6 +444,8 @@ sources:
     foreign_born_country_of_birth: {foreign_only: true}
   eslovenia/surs_foreigners_timeline:   # foreign residents only, timeline
     foreign_citizenship_country: {foreign_only: true}
+  eslovenia/surs_birth_regions_timeline:   # register-based censuses 2011/2015/2018 by statistical region (timeline)
+    country_of_birth: {native: ["Slovenija"]}
   canada/census_timeline:   # 2016, 2011 (census + NHS), 2006, 2001 censuses by census division (timeline, Q84)
     immigrant_place_of_birth: {foreign_only: true}
     immigrant_status_place_of_birth: {native: ["Non-immigrants", "Non-immigrant population"], unranked: ["Non-permanent residents"]}

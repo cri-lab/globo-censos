@@ -1503,6 +1503,28 @@
    ]
   },
   {
+   "source_id": "eslovenia/surs_birth_regions_timeline",
+   "title": "SURS — population by country of birth and statistical region, 2011-2021 (SiStat 05E4021S)",
+   "downloaded": "2026-12-07",
+   "licence": "listed as Creative Commons Attribution 4.0 International (CC BY 4.0) in the Slovenian interoperability portal catalogue (https://nio.gov.si/nio/asset/sistat+podatkovna+baza?lang=en); SURS notices state that use and publication of data is allowed provided the source is acknowledged. Source: Statistical Office of the Republic of Slovenia (SURS).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS3"
+   ],
+   "years": [
+    "2011",
+    "2015",
+    "2018"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "eslovenia/surs_census1991_timeline",
    "title": "SURS — Census 1991 figures republished on SiStat (ethnic affiliation, religion, mother tongue) (timeline)",
    "downloaded": "2026-12-03",
