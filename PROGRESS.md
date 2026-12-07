@@ -2412,3 +2412,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos (uno cada uno): Andorra, `www.ideandorra.ad/geoserver/ows` sigue en **503**; Bielorrusia (Q82), API CDX del Internet Archive sigue en **429**. Alemania: `ZENSUS_TOKEN` sigue sin definir (Q75).
 - Commit: **sin hacer** — el validador del hook pre-commit falló 2 veces por falta de memoria (`_ArrayMemoryError`; un proceso Python de la sesión interactiva ocupaba 7 GB y quedaba 1,1 GB libre). No es un fallo de datos. Esta entrada queda sin commit para que la incluya la próxima sesión.
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
+
+### 2026-12-07 noche → 2026-12-08 01:00 — sesión interactiva (bucle de datos) · 3 tareas
+- Población de la misma fecha en los años antiguos de las tablas de solo extranjeros (`ea89901`).
+- ACS 1 año de EE. UU. para la línea temporal: 2010 y 2012–2019 (`e1ad1a8`) y 2007–2009 (`66254ab`), nación y estados; EE. UU. tiene ya todos los años 2006–2019.
+- Isla de Man: el informe del censo 2026 sale en junio de 2027 (anotado en `config/freshness_candidates.yaml`).
+- Problemas: el hook del turno nocturno de las 00:34 se quedó sin memoria porque coincidió con un transform de esta sesión. Su entrada entró en el commit `66254ab`.
+- Estado: QUESTIONS.md sin respuestas nuevas (Q145–Q151 ABIERTAS); no queda tarea de datos libre → bucle parado.

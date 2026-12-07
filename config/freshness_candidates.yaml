@@ -266,7 +266,7 @@ candidates:
     url: https://www.gov.im/news/2026/may/22/households-must-complete-and-return-their-census-form/
     reference: 2026-04-26
     status: todo
-    searched: "2026-11-26: no results published yet (the 2021 report came eight months after census night); the 2021 census stays. 2026-12-06: still no results (web search; the Statistics Isle of Man census page lists 2021 as the latest census); gov.im rejects automated clients, so the report will need a manual download as in 2021"
+    searched: "2026-11-26: no results published yet (the 2021 report came eight months after census night); the 2021 census stays. 2026-12-06: still no results (web search; the Statistics Isle of Man census page lists 2021 as the latest census); gov.im rejects automated clients, so the report will need a manual download as in 2021. 2026-12-08: gov.im news of 7 Dec 2026 gives only an early population estimate from the census; the full 2026 Census Report is due before Tynwald in June 2027 (first outputs planned by end of Q2 2027)"
   - country: FO
     modes: [birthplace, nationality]
     source: "Hagstova, population register IB01041 (birth country) and IB01051 (citizenship), monthly to October 2026"
