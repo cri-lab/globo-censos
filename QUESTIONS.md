@@ -1280,3 +1280,31 @@ Contexto: el usuario pidió en la sesión interactiva (regla 3, aprobación de a
 1. Fundir todas las categorías de nacidos dentro del país que informa (Grecia 2011 por región, Kosovo, Suiza grandes regiones…) en una sola con el nombre del país («Greece 97 %»), nunca «reporting country».
 2. Vista continental (interruptor) en país de nacimiento y nacionalidad: European (incluido el propio país), American (sin Norte/Sur), African, Asian, Oceanian; Armenia y Georgia europeas; Turquía, Azerbaiyán, Kazajistán asiáticos enteros; Egipto africano entero.
 Respuesta: aprobadas las dos (sesión del 2026-12-07). Solo cambian la visualización; los datos procesados quedan como los publica cada censo.
+
+## Q145 — Canadá después de 2021: StatCan bloquea las descargas automáticas (no bloquea; para cuando vuelvas) · ABIERTA · 2026-12-07
+Contexto: pediste quitar el censo 2021 de Canadá (Quebec incluido) en país de nacimiento. La única cifra oficial más nueva por provincia es la **Encuesta de Población Activa (LFS)** de Statistics Canada, tabla **14-10-0083-01** «Labour force characteristics by immigrant status, annual» (2025: nacidos en Canadá / inmigrantes con residencia permanente / no residentes permanentes, población de 15 años o más, por provincia). El censo 2026 no publica sus primeros resultados hasta 2027.
+- www150.statcan.gc.ca responde a cualquier descarga automática con una verificación anti-bots («Security Check»), y no la esquivo.
+- La copia del Internet Archive (19-09-2026, ya contiene 2025) es lo que el proyecto usó otras veces para StatCan, pero el sistema de permisos de esta sesión rechazó la descarga, así que no la hice.
+- IRCC (open.canada.ca) solo cruza provincia × ciudadanía en flujos de permisos, no en población residente: no sirve como dato de composición.
+Opciones:
+- **A)** Descargas tú la tabla en el navegador (https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410008301 → Download options → «Download entire table (CSV)») y dejas el zip en `data/raw/canada/statcan_lfs_immigrant_status/`. Yo hago el resto: variante «immigrant status» 2025 por provincia en el modo país de nacimiento.
+- **B)** Me das permiso para usar la copia del Internet Archive (regla de permisos de Bash para web.archive.org).
+- **C)** Canadá sigue con 2021 hasta el censo 2026.
+**Recomendación**: A (un minuto, y la fuente queda limpia).
+
+## Q146 — Noruega: SSB 09817 «immigrants and Norwegian-born to immigrant parents» por municipio y país, 2010–2026 (no bloquea) · ABIERTA · 2026-12-07
+Contexto: en país de nacimiento, Noruega solo tiene por municipio el censo 2021 (y 07109: nacidos fuera en 8 regiones del mundo). SSB publica la tabla **09817** (API data.ssb.no, comprobada el 2026-12-07): por **municipio** (y condado y país), **cada año 2010–2026** (1 ene), **~250 países de «country background»**, en tres categorías: *immigrants* (nacidos fuera de padres nacidos fuera; para ellos el «country background» es su **propio país de nacimiento**), *Norwegian-born to immigrant parents* (país de nacimiento de los padres) y la suma de las dos. No incluye al resto de la población (ni a los nacidos fuera de padres noruegos): es una fuente «solo inmigrantes», como los registros de solo extranjeros (Q58.3), y el % iría sobre la población total del municipio, con la cuota publicada al lado.
+Opciones:
+- **A)** *Immigrants* × país como variante «immigrants only (own country of birth)» del modo **país de nacimiento**, por municipio y condado, 2010–2026.
+- **B)** *Immigrants + Norwegian-born to immigrant parents* como variable propia «country background (SSB)» del modo **Etnicidad**, como el herkomstland de Países Bajos (Q64).
+- **C)** A y B a la vez (dos variables separadas, nunca sumadas a otra fuente).
+- **D)** Nada; Noruega sigue con el censo 2021 por municipio.
+**Recomendación**: C — dato oficial anual hasta 2026 a nivel municipal, que llena 16 años de la línea temporal; cada variable se muestra tal cual con su nombre exacto.
+
+## Q147 — Reino Unido: serie anual de la ONS «Population of the UK by country of birth and nationality» 2004–2021 por autoridad local, para la línea temporal (no bloquea) · ABIERTA · 2026-12-07
+Contexto: entre los censos 2001/2011/2021, el Reino Unido no tiene nada en la línea temporal por autoridad local. La ONS publicó cada año (ediciones de mar 2000–feb 2001 a jul 2020–jun 2021, ya descontinuada; https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/populationoftheunitedkingdombycountryofbirthandnationality, OGL v3) un xls basado en la Annual Population Survey con, por **autoridad local** (códigos de 2011–2021), región y nación: **tabla 1.1 país de nacimiento** y **2.1 nacionalidad** en grupos: All, United Kingdom, Non-UK → EU (EU14, EU8, EU2, EU Other) y Non-EU (Other Europe, Asia [4 subgrupos], Rest of the World [Sub-Saharan Africa, North Africa, North America, Central and South America, Oceania]); tabla 1.4/2.4 las **5 nacionalidades/países más frecuentes** de cada autoridad. Pegas: son **estimaciones de encuesta redondeadas al millar** («Totals may not sum due to rounding»), con celdas «Confidential», «No contacts» o «Rounds to 0» en las autoridades pequeñas; los códigos de 2011–2021 no coinciden con las autoridades de 2023 en las reorganizadas (Dorset, Buckinghamshire, Northamptonshire, Suffolk, Somerset, Cumbria, North Yorkshire), que quedarían «no data» esos años.
+Opciones:
+- **A)** Grupos gruesos que siempre se publican (United Kingdom / EU / Non-EU), % sobre la suma de los tres (por el redondeo), por autoridad local, región y nación, 1 año por edición de enero–diciembre (2004–2020) más jul 2020–jun 2021; modos país de nacimiento y nacionalidad, solo en la línea temporal.
+- **B)** Como A pero con los subgrupos finos (EU14, EU8, EU2, Asia, África…) donde ninguno sea «Confidential» (si alguno lo es, la autoridad cae a los grupos gruesos o a «no data» ese año).
+- **C)** No usarla (los censos bastan).
+**Recomendación**: A — cubre 17 años por autoridad local con cifras oficiales publicadas tal cual; B da más color pero deja muchas autoridades pequeñas sin dato.

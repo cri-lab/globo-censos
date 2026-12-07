@@ -2248,3 +2248,21 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
 - Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
+
+### 2026-12-07 (madrugada) — sesión interactiva continuada: más años y más niveles en la línea temporal
+- **Web (Q144)**: interfaz y vista continental (`0f2df57`, incluye el arreglo del clic). Ahora la fusión «nacidos en el país» también funciona en EE. UU., Canadá y Reino Unido: sus regiones no tenían la propiedad `country`, así que se toma el país de la colección («Native» → «United States»), `c7f414e`.
+- **Dato actual**: Polonia, Malta, Irlanda y Liechtenstein con los grupos amplios de Eurostat 2025 (`a81f36c`). Puerto Rico con la ACS 2020–2024/2025 en lugar del censo 2000 (`473bc5d`).
+- **Línea temporal, nuevas fuentes y años**:
+  - Eslovenia: país de nacimiento por región estadística en 2011, 2015 y 2018 (SURS 05E4021S, `e7e1b57`).
+  - Eurostat: país de nacimiento y ciudadanía nacionales **cada año de 2001 a 2025** (`8ddfb01`).
+  - Registros anuales **cada año de 2001 a 2025** (nueva clave `annual_years` en `config/timeline.yaml`, `735a1ff`): España (padrón ECP), Letonia, Lituania, Estonia, Islandia (también religión), Groenlandia, Dinamarca (BEF3/BEF5, FOLK1B desde 2008) y Eslovenia (salvo los extranjeros de 2012, que no suman). Las salidas pasan a Parquet zstd. Los crudos grandes de España y Dinamarca no se versionan.
+  - EE. UU.: ACS a 1 año 2022–2024 para el país y los estados (`c7f414e`). Si el estado y el año ya los da la ACS a 5 años 2020–2024, se deja esa.
+- **Comprobado, sin nada más nuevo**: Eslovenia por región (termina en 2021); Rusia (el microcenso de 2025 aún no tiene resultados). Los municipios de España ya eran de 2026: la nota de frescura estaba desfasada.
+- **Preguntas nuevas, ninguna bloquea**:
+  - **Q145**: Canadá después de 2021; StatCan bloquea las descargas automáticas con una verificación antibot.
+  - **Q146**: Noruega, SSB 09817, inmigrantes por municipio 2010–2026.
+  - **Q147**: Reino Unido, serie anual de la ONS por país de nacimiento y nacionalidad 2004–2021 por autoridad local (APS).
+- **Aplazado**:
+  - ACS a 1 año 2007–2019: el formato por secuencias cambia cada año.
+  - Series municipales anuales (SE, NO, FI, NL, CH, IT): por tamaño y por lo lento que es el build europe_LAU (más de 80 min).
+  - Bélgica sigue esperando la Q63.
