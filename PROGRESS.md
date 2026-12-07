@@ -2216,3 +2216,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Bielorrusia (Q82, Internet Archive) no reintentada esta vez.
 - Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
+
+### 2026-12-07 01:33 → 01:40 — turno nocturno (tarea programada) · 0 tareas
+- **Sesión interactiva activa**: tras `473bc5d` sigue trabajando (Eslovenia, línea temporal de país de nacimiento por región: `download_`/`transform_surs_*birth_regions_timeline.py` y `data/processed/slovenija_surs_birth_regions_timeline.*` escritos a las 01:31–01:33; `config/*.yaml` y varios `data/processed/` tocados en los últimos 40 min). Sus cambios y su pregunta nueva **Q145** (Canadá después de 2021, StatCan con verificación antibot) siguen sin commit en QUESTIONS.md: no tocados ni incluidos en este commit.
+- QUESTIONS.md sin respuestas nuevas por aplicar (Q141 Italia, Q142 Portugal y Q145 Canadá ABIERTAS).
+- Ficheros sin commit de sesiones anteriores, **dejados como están**: Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133).
+- Bielorrusia (Q82, Internet Archive) no reintentada esta vez.
+- Commit: solo esta entrada (`git commit --only -- PROGRESS.md`). Primer intento: el validador falló al leer el CSV de Eslovenia a medias de la sesión interactiva; segundo: carrera en `HEAD` con su commit `e7e1b57` (sin daños); reintentado sin saltar el hook.
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
