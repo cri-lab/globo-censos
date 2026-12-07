@@ -532,3 +532,27 @@ candidates:
     source: "INE, Inquérito às Condições de Vida, Origens e Trajetórias da População Residente (ICOT) 2023"
     status: not-usable
     searched: "2026-12-07: the only official ethnic-racial self-identification (released 22 Dec 2023): sample survey of people aged 18-74 only, more than one group allowed (87.2 % chose one, 12.6 % none or did not know), published nationally with only the regional distribution of each group. Not a partition of the population, so Portugal keeps no ethnicity mode. The 2021 census did not ask ethnicity; language and religion: census 2021 religion is on the map, language is not asked"
+  - country: GL
+    modes: [nationality, religion]
+    source: "Statistics Greenland Statbank: BEEST6 population by citizenship (1 Jan 1977-2026) and BEEKIRK Church of Denmark members (1 Jan 2012-2026), population register"
+    url: https://bank.stat.gl/pxweb/en/Greenland/Greenland__BE__BE01__BE0125/BEXST6.px/
+    published: 2026-02-06
+    reference: 2026-01-01
+    level: country only (no municipality breakdown in either table)
+    status: done
+    searched: "2026-12-07: Statbank folder Population (BE01): citizenship only for Greenland as a whole (BEEST6) and Nuuk (BEEST6NUK); church membership only in BEEKIRK (national, by place of birth). On the map since 2026-12-07 (pipeline/download_statgl_greenland_citizenship_church.py + transform_statgl_greenland_citizenship_church.py), 2000/2012-2025 in the timeline. Ethnicity and language: not registered or published"
+  - country: GG
+    modes: [birthplace, ethnicity, nationality, language, religion]
+    source: "States of Guernsey, Electronic Census: quarterly supplementary data, population up to 31 December 2023 stays the newest"
+    status: none-newer
+    searched: "2026-12-07: gov.gg/population still links the bulletin and supplementary data with population at December 2023 (64,781) and the Annual Electronic Census Report 2023; no 2024 or 2025 population edition. The Electronic Census publishes country of birth only (on the map); no ethnicity, nationality, language or religion"
+  - country: JE
+    modes: [nationality, language, religion]
+    source: "Statistics Jersey, Census 2021 (place of birth and ethnicity are on the map)"
+    status: none-newer
+    searched: "2026-12-07: the 2021 census did not ask religion, language or nationality (census report, checked in transform_statsjersey_census2021.py); the yearly population estimates give totals and net migration only"
+  - country: AD
+    modes: [language]
+    source: "Govern d'Andorra, Enquesta de coneixements i usos lingüístics de la població d'Andorra 2022 (presentation PDF, ari.ad/images/pdf/llengua.pdf)"
+    status: candidate
+    searched: "2026-12-07: the only language data: a sample survey of adults (identification with several languages allowed; first language in percentages), national level, published as a presentation, not by the Department of Statistics. Not a partition of the whole population as published; not used unless the user wants survey shares (would need a question)"

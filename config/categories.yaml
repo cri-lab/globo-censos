@@ -42766,6 +42766,365 @@ gibraltar/census2022:
   - en: Roman Catholic
     original: Roman Catholic
     status: ok
+greenland/statgl_bexkirk:
+  national_church_membership:
+  - en: Free from church tax or outmigrated
+    original: Free from church tax or outmigrated
+    status: ok
+  - en: Member of Church of Denmark
+    original: Member of Church of Denmark
+    status: ok
+  - en: 'Member of a Congregation (and Church of Denmark)'
+    original: Member of a Congregation (and Church of Denmark)
+    status: ok
+  - en: Outside Church of Denmark
+    original: Outside Church of Denmark
+    status: ok
+  - en: Waiting to be set
+    original: Waiting to be set
+    status: ok
+greenland/statgl_bexkirk_timeline:
+  national_church_membership:
+  - en: Free from church tax or outmigrated
+    original: Free from church tax or outmigrated
+    status: ok
+  - en: Member of Church of Denmark
+    original: Member of Church of Denmark
+    status: ok
+  - en: 'Member of a Congregation (and Church of Denmark)'
+    original: Member of a Congregation (and Church of Denmark)
+    status: ok
+  - en: Outside Church of Denmark
+    original: Outside Church of Denmark
+    status: ok
+  - en: Waiting to be set
+    original: Waiting to be set
+    status: ok
+greenland/statgl_bexst6:
+  citizenship_country:
+  - en: '??? (label as published)'
+    original: ???
+    status: ok
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Austria
+    original: Austria
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Belgium
+    original: Belgium
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: China
+    original: Chinese People£s Republic
+    status: ok
+  - en: Czechia
+    original: Czechia
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: Finland
+    original: Finland
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Great Britain
+    original: Great Britain
+    status: ok
+  - en: Hungary
+    original: Hungary
+    status: ok
+  - en: Iceland
+    original: Iceland
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Ireland
+    original: Ireland
+    status: ok
+  - en: Italy
+    original: Italy
+    status: ok
+  - en: Japan
+    original: Japan
+    status: ok
+  - en: Latvia
+    original: Latvia
+    status: ok
+  - en: Lithuania
+    original: Lithuania
+    status: ok
+  - en: Luxembourg
+    original: Luxembourg
+    status: ok
+  - en: Morocco
+    original: Morocco
+    status: ok
+  - en: Netherlands
+    original: Netherlands
+    status: ok
+  - en: Norway
+    original: Norway
+    status: ok
+  - en: Oceania
+    original: Oceania
+    status: ok
+  - en: Other Africa
+    original: Other Africa
+    status: ok
+  - en: Other America
+    original: Other America
+    status: ok
+  - en: Other Asia
+    original: Other Asia
+    status: ok
+  - en: Other Europe
+    original: Other Europe
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Philippines
+    original: Philippines
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Romania
+    status: ok
+  - en: Russia
+    original: Russia
+    status: ok
+  - en: Slovakia
+    original: Slovakia
+    status: ok
+  - en: Somalia
+    original: Somalia
+    status: ok
+  - en: Spain
+    original: Spain
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Sweden
+    original: Sweden
+    status: ok
+  - en: Switzerland
+    original: Switzerland
+    status: ok
+  - en: Thailand
+    original: Thailand
+    status: ok
+  - en: Turkey
+    original: Turkey
+    status: ok
+  - en: USA
+    original: USA
+    status: ok
+  - en: Unknown
+    original: Unknown
+    status: ok
+  - en: Vietnam
+    original: Vietnam
+    status: ok
+greenland/statgl_bexst6_timeline:
+  citizenship_country:
+  - en: '??? (label as published)'
+    original: ???
+    status: ok
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Austria
+    original: Austria
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Belarus
+    original: Belarus
+    status: ok
+  - en: Belgium
+    original: Belgium
+    status: ok
+  - en: Bulgaria
+    original: Bulgaria
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: China
+    original: Chinese People£s Republic
+    status: ok
+  - en: Croatia
+    original: Croatia
+    status: ok
+  - en: Cyprus
+    original: Cyprus
+    status: ok
+  - en: Czechia
+    original: Czechia
+    status: ok
+  - en: Denmark
+    original: Denmark
+    status: ok
+  - en: Estonia
+    original: Estonia
+    status: ok
+  - en: Finland
+    original: Finland
+    status: ok
+  - en: France
+    original: France
+    status: ok
+  - en: Germany
+    original: Germany
+    status: ok
+  - en: Great Britain
+    original: Great Britain
+    status: ok
+  - en: Greece
+    original: Greece
+    status: ok
+  - en: Hungary
+    original: Hungary
+    status: ok
+  - en: Iceland
+    original: Iceland
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Iraq
+    original: Iraq
+    status: ok
+  - en: Ireland
+    original: Ireland
+    status: ok
+  - en: Italy
+    original: Italy
+    status: ok
+  - en: Japan
+    original: Japan
+    status: ok
+  - en: Latvia
+    original: Latvia
+    status: ok
+  - en: Lebanon
+    original: Lebanon
+    status: ok
+  - en: Lithuania
+    original: Lithuania
+    status: ok
+  - en: Morocco
+    original: Morocco
+    status: ok
+  - en: Netherlands
+    original: Netherlands
+    status: ok
+  - en: Norway
+    original: Norway
+    status: ok
+  - en: Oceania
+    original: Oceania
+    status: ok
+  - en: Other Africa
+    original: Other Africa
+    status: ok
+  - en: Other America
+    original: Other America
+    status: ok
+  - en: Other Asia
+    original: Other Asia
+    status: ok
+  - en: Other Europe
+    original: Other Europe
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Philippines
+    original: Philippines
+    status: ok
+  - en: Poland
+    original: Poland
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Romania
+    status: ok
+  - en: Russia
+    original: Russia
+    status: ok
+  - en: Slovakia
+    original: Slovakia
+    status: ok
+  - en: Somalia
+    original: Somalia
+    status: ok
+  - en: Soviet Union
+    original: Soviet Union
+    status: ok
+  - en: Spain
+    original: Spain
+    status: ok
+  - en: Sri Lanka
+    original: Sri Lanka
+    status: ok
+  - en: Sweden
+    original: Sweden
+    status: ok
+  - en: Switzerland
+    original: Switzerland
+    status: ok
+  - en: Syria
+    original: Syria
+    status: ok
+  - en: Thailand
+    original: Thailand
+    status: ok
+  - en: Turkey
+    original: Turkey
+    status: ok
+  - en: USA
+    original: USA
+    status: ok
+  - en: Ukraine
+    original: Ukraine
+    status: ok
+  - en: Unknown
+    original: Unknown
+    status: ok
+  - en: Vietnam
+    original: Vietnam
+    status: ok
 greenland/statgl_bexst8g:
   country_of_birth:
   - en: Africa

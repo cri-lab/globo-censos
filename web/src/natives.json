@@ -1733,6 +1733,36 @@
    "unranked": []
   }
  },
+ "greenland/statgl_bexst6": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "merge": true,
+   "native": [
+    "Denmark"
+   ],
+   "neutral": [
+    "Unknown",
+    "???"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "greenland/statgl_bexst6_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "merge": true,
+   "native": [
+    "Denmark"
+   ],
+   "neutral": [
+    "Unknown",
+    "???"
+   ],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "greenland/statgl_bexst8g": {
   "country_of_birth": {
    "foreign_only": false,

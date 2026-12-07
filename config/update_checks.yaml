@@ -494,6 +494,10 @@ sources:
       note: new geoBoundaries release of the Andorra parishes
   greenland/statgl_bexst8g:
     - {kind: pxweb, url: "https://bank.stat.gl/api/v1/en/Greenland/BE/BE01/BE0125/", table: BEXST8G, note: yearly register update (1 January)}
+  greenland/statgl_bexst6:
+    - {kind: pxweb, url: "https://bank.stat.gl/api/v1/en/Greenland/BE/BE01/BE0125/", table: BEXST6, note: yearly register update of the population by citizenship (1 January)}
+  greenland/statgl_bexkirk:
+    - {kind: pxweb, url: "https://bank.stat.gl/api/v1/en/Greenland/BE/BE01/BE0120/", table: BEXKIRK, note: yearly update of Church of Denmark membership (1 January)}
   greenland/statgl_bexstb:
     - {kind: pxweb, url: "https://bank.stat.gl/api/v1/en/Greenland/BE/BE01/BE0120/", table: BEXSTB, note: yearly register update of the municipality populations (1 January)}
   greenland/geoboundaries_adm1:

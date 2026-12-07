@@ -29,11 +29,11 @@ def _check(df, years, source_prefix):
 @pytest.mark.skipif(not (se.RAW / "FolkmRegFlandK_2011.json").is_file(), reason="run download_scb_sweden_timeline.py")
 def test_sweden():
     df, _ = se.transform()
-    d = _check(df, [2000, 2001, 2006, 2011, 2016, 2021], "sverige/")     # 2000: first timeline position (Q125)
-    assert sorted(d.loc[d["variable"] == "foreign_swedish_background", "year"].unique()) == [2006, 2011, 2016, 2021]
+    d = _check(df, list(range(2000, 2025)), "sverige/")     # every year; 2000: first timeline position (Q125)
+    assert sorted(d.loc[d["variable"] == "foreign_swedish_background", "year"].unique()) == list(range(2002, 2025))
     cob = d[d["variable"] == "country_of_birth"]
     lau = cob[cob["level"] == "LAU"].groupby("year")["region_id"].unique()
-    assert all(len(lau[y]) == 290 for y in (2006, 2011, 2016, 2021))
+    assert all(len(lau[y]) == 290 for y in range(2002, 2025))
     for y in (2000, 2001):
         assert len(lau[y]) == 288 and not {"SE_0330", "SE_0380"} & set(lau[y])       # Knivsta split from Uppsala 2003
         n3 = set(cob.loc[(cob["level"] == "NUTS3") & (cob["year"] == y), "region_id"])

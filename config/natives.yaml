@@ -382,6 +382,10 @@ sources:
     country_of_birth: {native: ["Greenland"]}
   greenland/statgl_bexst8g2000_timeline:   # 1 Jan 2000 (Q125, Q128.1), same names
     country_of_birth: {native: ["Greenland"]}
+  greenland/statgl_bexst6:   # citizenship, whole Greenland (BEEST6); Greenlanders hold Danish citizenship
+    citizenship_country: {native: ["Denmark"], neutral: ["Unknown", "???"]}
+  greenland/statgl_bexst6_timeline:   # older years for the timeline (Q84), same names
+    citizenship_country: {native: ["Denmark"], neutral: ["Unknown", "???"]}
   cyprus/cystat_census2021:
     country_of_birth: {native: ["CYPRUS"]}
     citizenship_country: {native: ["CYPRIOTS *"]}   # includes those with Cypriot as second citizenship
