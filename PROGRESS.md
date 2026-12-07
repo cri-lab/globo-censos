@@ -2396,3 +2396,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Alemania: `ZENSUS_TOKEN` sigue sin definir (Q75). Bielorrusia, ciudadanía 2019 (Q82): la API CDX del Internet Archive sigue respondiendo **429** (un intento).
 - Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
+
+### 2026-12-08 00:07 → 00:12 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md sin respuestas nuevas por aplicar (sin cambios desde el 2026-12-07 17:47; Q141, Q142, Q145–Q151 siguen ABIERTAS).
+- Cambios sin commit de la sesión interactiva, **no tocados** (la sesión sigue activa: `config/categories.yaml` modificado a las 23:58, `pipeline/build_categories.py` a las 23:48): ACS 1 año para la línea temporal (`download_/transform_acs1_seq_timeline.py`, `data/raw/eeuu/acs1_seq_timeline/`, `data/processed/eeuu_acs1_seq_timeline.parquet`), `.gitignore`, `config/categories.yaml`, `config/natives.yaml`, `pipeline/build_categories.py`, `web/src/generated/category_labels.json`, `web/src/i18n/en.json`, `tests/test_timeline_sources.py`, `tests/test_us_nation.py`; también los de Malta (Q102.6) y Feroe (Q133).
+- Reintentos (uno cada uno): Andorra, `www.ideandorra.ad/geoserver/ows` sigue en **503**; Bielorrusia (Q82), API CDX del Internet Archive sigue en **429**. Alemania: `ZENSUS_TOKEN` sigue sin definir (Q75).
+- Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
