@@ -2208,3 +2208,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Bielorrusia (Q82, Internet Archive) no reintentada esta vez.
 - Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
+
+### 2026-12-07 01:04 → 01:10 — turno nocturno (tarea programada) · 0 tareas
+- **Sesión interactiva activa**: tras sus commits `c307578`, `8c66e4e` y `0f2df57` (Q144) hizo `a81f36c` (grupos amplios de Eurostat 2025) mientras corría el validador de este commit: el primer intento falló por la carrera en `HEAD` (sin daños); el segundo, porque el validador leía su trabajo a medias de ACS/Puerto Rico. Se esperó a su commit `473bc5d` y se reintentó (sin saltar el hook). Sus cambios en QUESTIONS.md siguen sin commit: no tocados ni incluidos en este commit.
+- QUESTIONS.md sin respuestas nuevas por aplicar (Q144 ya aplicada por la sesión interactiva; Q141 Italia y Q142 Portugal siguen ABIERTAS).
+- Ficheros sin commit de sesiones anteriores, **dejados como están**: Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133).
+- Bielorrusia (Q82, Internet Archive) no reintentada esta vez.
+- Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
