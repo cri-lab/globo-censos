@@ -597,6 +597,8 @@ modes:
       - ["Africa: .*", africa]
       - ["Americas: .*", americas]
       - ["Oceania: .*", oceania]
+      - ["Africa", africa]      # B05006PR (Puerto Rico) publishes Africa and Oceania as single rows
+      - ["Oceania", oceania]
 
   culture__citizenship:   # ACS B05001 + national censuses (Europe) + Canada (status, rarely country)
     sources: [latvija/csp_y2000, deutschland/regionalstatistik_citizenship, italia/istat_seriestoriche, cesko/czso_census1991, eeuu/census_decennial, belgique/statbel_origin2000, switzerland/bfs_vz2000, france/insee_rp, canada/census, latvija/csp_census, cesko/czso_census2001, polska/gus_census2002, polska/gus_census2011, hrvatska/dzs_census2001, severna_makedonija/makstat_census2002, kosovo/kas_census2011, albania/instat_census2011, crna_gora/monstat_census2011, srbija/rzs_census2011, hrvatska/dzs_census2011, moldova/bns_census2004, moldova/bns_census2014, canada/census2021_profile, crna_gora/monstat_census2023, eeuu/acs5_2024, eeuu/acs1_2025, estonia/stat_census2021, estonia/stat_register, hrvatska/dzs_census2021, kosovo/kas_census2024, latvija/csp_register, severna_makedonija/makstat_census2021, srbija/rzs_census2022, france/insee_rp2023]
@@ -639,6 +641,8 @@ modes:
       - ["Citizen of other country|Not Canadian citizens|Citizenship other than Canadian|Another country|Citizenship of another country|Citizenship of foreign country|Persons with citizenship of foreign country|Foreign|Other citizenship|Other countries", status_foreign]
       - ["U.S. citizen, born in the United States", "#d9c9a3"]
       - ["U.S. citizen, born in Puerto Rico or U.S. Island Areas", "#c8a86a"]
+      - ["U.S. citizen, born in Puerto Rico", "#c8a86a"]   # B05001PR (Puerto Rico's own table)
+      - ["U.S. citizen, born in U.S. or U.S. Island Areas", "#d9c9a3"]
       - ["U.S. citizen, born abroad of American parent\\(s\\)", "#a8b87a"]
       - ["U.S. citizen by naturalization", "#3f6fb5"]
       - ["Not a U.S. citizen", "#b8403a"]

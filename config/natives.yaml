@@ -50,6 +50,9 @@ sources:
         - "U.S. citizen, born in Puerto Rico or U.S. Island Areas"
         - "U.S. citizen, born abroad of American parent(s)"
         - "U.S. citizen by naturalization"
+        # Puerto Rico's own table B05001PR (2026-12-07)
+        - "U.S. citizen, born in Puerto Rico"
+        - "U.S. citizen, born in U.S. or U.S. Island Areas"
   eeuu/acs5_2024_timeline:   # older 5-year releases (timeline, Q84); B05006 alone is not included
     nativity_place_of_birth: {native: ["Native"]}
     citizenship:
@@ -87,6 +90,8 @@ sources:
         - "U.S. citizen, born in Puerto Rico or U.S. Island Areas"
         - "U.S. citizen, born abroad of American parent(s)"
         - "U.S. citizen by naturalization"
+        - "U.S. citizen, born in Puerto Rico"
+        - "U.S. citizen, born in U.S. or U.S. Island Areas"
   espana/ine_ecp:   # INE Continuous Population Statistics, 1 Jan 2026 (Q58)
     citizenship_country: {native: ["Española"], neutral: [], unranked: []}
     country_of_birth: {native: ["España"]}

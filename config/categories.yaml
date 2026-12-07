@@ -18698,6 +18698,12 @@ eeuu/acs1_2025:
   - en: U.S. citizen, born in the United States
     original: U.S. citizen, born in the United States
     status: ok
+  - en: U.S. citizen, born in Puerto Rico
+    original: U.S. citizen, born in Puerto Rico
+    status: ok
+  - en: U.S. citizen, born in U.S. or U.S. Island Areas
+    original: U.S. citizen, born in U.S. or U.S. Island Areas
+    status: ok
   foreign_born_place_of_birth:
   - en: 'Africa: Africa, n.e.c.'
     original: 'Africa: Africa, n.e.c.'
@@ -19642,6 +19648,36 @@ eeuu/acs1_2025:
     status: ok
   - en: 'Oceania: Oceania, n.e.c.'
     original: 'Oceania: Oceania, n.e.c.'
+    status: ok
+  - en: Africa
+    original: Africa
+    status: ok
+  - en: 'Americas: Northern America'
+    original: 'Americas: Northern America'
+    status: ok
+  - en: 'Asia: Eastern Asia: China: China, excluding Taiwan'
+    original: 'Asia: Eastern Asia: China: China, excluding Taiwan'
+    status: ok
+  - en: 'Asia: South Central Asia'
+    original: 'Asia: South Central Asia'
+    status: ok
+  - en: 'Asia: South Eastern Asia'
+    original: 'Asia: South Eastern Asia'
+    status: ok
+  - en: 'Asia: Western Asia'
+    original: 'Asia: Western Asia'
+    status: ok
+  - en: 'Europe: Eastern Europe'
+    original: 'Europe: Eastern Europe'
+    status: ok
+  - en: 'Europe: Northern Europe'
+    original: 'Europe: Northern Europe'
+    status: ok
+  - en: 'Europe: Western Europe'
+    original: 'Europe: Western Europe'
+    status: ok
+  - en: Oceania
+    original: Oceania
     status: ok
   race_hispanic_origin:
   - en: Hispanic or Latino
@@ -20001,6 +20037,12 @@ eeuu/acs5_2024:
   - en: U.S. citizen, born in the United States
     original: U.S. citizen, born in the United States
     status: ok
+  - en: U.S. citizen, born in Puerto Rico
+    original: U.S. citizen, born in Puerto Rico
+    status: ok
+  - en: U.S. citizen, born in U.S. or U.S. Island Areas
+    original: U.S. citizen, born in U.S. or U.S. Island Areas
+    status: ok
   foreign_born_place_of_birth:
   - en: 'Africa: Africa, n.e.c.'
     original: 'Africa: Africa, n.e.c.'
@@ -20945,6 +20987,36 @@ eeuu/acs5_2024:
     status: ok
   - en: 'Oceania: Oceania, n.e.c.'
     original: 'Oceania: Oceania, n.e.c.'
+    status: ok
+  - en: Africa
+    original: Africa
+    status: ok
+  - en: 'Americas: Northern America'
+    original: 'Americas: Northern America'
+    status: ok
+  - en: 'Asia: Eastern Asia: China: China, excluding Taiwan'
+    original: 'Asia: Eastern Asia: China: China, excluding Taiwan'
+    status: ok
+  - en: 'Asia: South Central Asia'
+    original: 'Asia: South Central Asia'
+    status: ok
+  - en: 'Asia: South Eastern Asia'
+    original: 'Asia: South Eastern Asia'
+    status: ok
+  - en: 'Asia: Western Asia'
+    original: 'Asia: Western Asia'
+    status: ok
+  - en: 'Europe: Eastern Europe'
+    original: 'Europe: Eastern Europe'
+    status: ok
+  - en: 'Europe: Northern Europe'
+    original: 'Europe: Northern Europe'
+    status: ok
+  - en: 'Europe: Western Europe'
+    original: 'Europe: Western Europe'
+    status: ok
+  - en: Oceania
+    original: Oceania
     status: ok
   race_hispanic_origin:
   - en: Hispanic or Latino

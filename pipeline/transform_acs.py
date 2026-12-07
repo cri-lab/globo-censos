@@ -15,6 +15,11 @@ each region's release. Figures are never mixed within a region.
 Categories are the table leaves under the name published by the Census (rule 3),
 prefixed by the chain of parent branches exactly as published. Nothing is grouped.
 Geometry regions without data (empty or zero total) -> category 'no data'.
+
+Puerto Rico (2026-12-07): the U.S. tables B05012, B05006 and B05001 leave Puerto Rico empty; the Census publishes
+it in its own tables (B05012PR, B05006PR, B05001PR: same structure, universe the population of Puerto Rico, the
+countries of birth coarser). A table configured with `pr_parts` fills the state 72 and its 78 municipios from them,
+newest release first, as for the other regions. Categories as published by each table.
 """
 from __future__ import annotations
 
@@ -43,6 +48,7 @@ def source_id(product: int, year: int) -> str:
 # published by the Census Bureau for the United States, never a sum of states.
 LEVELS = {"county": "0500000US", "state": "0400000US", "nation": "0100000US"}
 NATION_ID = "US"
+PR_STATE = "72"   # Puerto Rico: state FIPS, prefix of its municipios
 TOTAL = 1
 
 # table -> configuration. "leaves": explicit list of leaf variables, or "auto" (every row whose
@@ -88,6 +94,7 @@ TABLES = {
         "variable": "nativity_place_of_birth",
         "share_base": "leaf_sum",
         "parts": [("B05012", [2]), ("B05006", "auto")],
+        "pr_parts": [("B05012PR", [2]), ("B05006PR", "auto")],
         "fmt": "parquet",
     },
     "C16001": {
@@ -108,6 +115,7 @@ TABLES = {
         "layer": "culture",
         "variable": "citizenship",
         "leaves": "auto",
+        "pr_parts": [("B05001PR", "auto")],
         "fmt": "csv",
     },
 }
@@ -171,6 +179,16 @@ def transform(table: str) -> pd.DataFrame:
             real = d[(d["category"] != schema.NO_DATA_CATEGORY) & ~d["region_id"].isin(done[level])]
             frames.append(real)
             done[level] |= set(real["region_id"])
+    pr_parts = TABLES[table].get("pr_parts")
+    for k, (product, year) in enumerate(PRODUCTS if pr_parts else []):
+        if not (raw_dir(product, year) / f"acsdt{product}y{year}-{pr_parts[0][0].lower()}.dat").exists():
+            continue
+        df = transform_release(table, product, year, strict=k < len(PRODUCTS) - 1, parts=pr_parts)
+        for level in ("county", "state"):
+            d = df[(df["level"] == level) & df["region_id"].str.startswith(PR_STATE)]
+            real = d[(d["category"] != schema.NO_DATA_CATEGORY) & ~d["region_id"].isin(done[level])]
+            frames.append(real)
+            done[level] |= set(real["region_id"])
     for level in LEVELS:
         missing = sorted(valid_all[level] - done[level])
         frames.append(pd.DataFrame({"region_id": missing, "level": level, "boundary_version": BOUNDARY_VERSION,
@@ -181,10 +199,11 @@ def transform(table: str) -> pd.DataFrame:
     return pd.concat(frames, ignore_index=True)[schema.COLUMNS]
 
 
-def transform_release(table: str, product: int, year: int, strict: bool = False) -> pd.DataFrame:
-    """One release. strict: a region counts only when every leaf is published (else it falls to the next release)."""
+def transform_release(table: str, product: int, year: int, strict: bool = False, parts=None) -> pd.DataFrame:
+    """One release. strict: a region counts only when every leaf is published (else it falls to the next release).
+    parts: tables to read instead of the configured ones (Puerto Rico's own tables)."""
     cfg = TABLES[table]
-    parts = cfg.get("parts") or [(table, cfg["leaves"])]
+    parts = parts or cfg.get("parts") or [(table, cfg["leaves"])]
     raw, lcols, colnames, tcol = None, [], {}, None
     for t, leaves_cfg in parts:
         r, lc, cn, tc = read_part(t, leaves_cfg, product, year)
