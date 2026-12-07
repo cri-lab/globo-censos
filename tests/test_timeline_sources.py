@@ -276,6 +276,25 @@ def test_usa_acs_2006():
     assert d.loc[d["variable"] == "language_at_home", "category"].nunique() == 12
 
 
+import transform_acs1_2007_2009_timeline as us0709  # noqa: E402
+
+
+@pytest.mark.skipif(not (us0709.RAW / "2009" / "us" / "g20091us.txt").is_file(),
+                    reason="run download_acs1_2007_2009_timeline.py")
+def test_usa_acs1_2007_2009():
+    df = us0709.transform()
+    d = _check(df, [2007, 2008, 2009], "eeuu/")
+    assert set(df["level"]) == {"state", "nation"}                        # 1-year: only the larger counties
+    nation = d[d["region_id"] == "US"]
+    birth = nation[nation["variable"] == "nativity_place_of_birth"]
+    native = birth[birth["category"] == "Native"].set_index("year")["share"]
+    assert sorted(native.index) == [2007, 2008, 2009] and native.between(0.86, 0.89).all()
+    # 2008 shells give the levels by leading spaces: same leaves as the indented 2007 shells
+    anc = d[d["variable"] == "ancestry"].groupby("year")["category"].nunique()
+    assert anc[2007] == anc[2008] == anc[2009] == 105
+    assert d.groupby(["year", "variable", "region_id"])["share"].sum().round(3).eq(1).all()
+
+
 import transform_acs1_seq_timeline as us1seq  # noqa: E402
 
 

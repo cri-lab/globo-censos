@@ -69,6 +69,14 @@ sources:
         - "U.S. citizen, born in Puerto Rico or U.S. Island Areas"
         - "U.S. citizen, born abroad of American parent(s)"
         - "U.S. citizen by naturalization"
+  eeuu/acs1_2007_2009_timeline:   # ACS 1-year 2007-2009 (timeline): "Native" row of B05002 (2007, 2008) or B05012 (2009)
+    nativity_place_of_birth: {native: ["Native"]}
+    citizenship:
+      native:
+        - "U.S. citizen, born in the United States"
+        - "U.S. citizen, born in Puerto Rico or U.S. Island Areas"
+        - "U.S. citizen, born abroad of American parent(s)"
+        - "U.S. citizen by naturalization"
   eeuu/census_decennial_timeline:   # Census 2000 Summary File 3, table P21 (timeline, Q125)
     nativity_place_of_birth: {native: ["Native"]}
     citizenship:
