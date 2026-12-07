@@ -11,7 +11,9 @@ test("figures count from their reference year on; today's view counts everything
 });
 
 test("data age colours: yellow from 2 years, orange from 3, red from 5 (France 2023 seen from 2026 = orange)", () => {
-  assert.equal(ageLevel(2025, 2026), null);
+  assert.equal(ageLevel(2025, 2026)?.years, 0);
+  assert.equal(ageLevel(2026, 2026)?.years, 0);
+  assert.equal(ageLevel(2027, 2026), null);
   assert.equal(ageLevel(2024, 2026)?.years, 2);
   assert.equal(ageLevel(2023, 2026)?.years, 3);
   assert.equal(ageLevel(2021, 2026)?.years, 5);

@@ -6,8 +6,10 @@ data/raw/russia/rosstat_vpn2002_timeline/SOURCE.md.
                             «Численность лиц соответствующей национальности» -> culture/ethnicity
   TOM_04_2_08.xls  Table 15 «Население по гражданству и возрастным группам по субъектам РФ», column «Всего»
                             -> culture/citizenship_country
-  TOM_04_01.xls    Table 1  «Национальный состав населения»: only its national total, checked against the sum of
-                            all subjects of Table 3 (and of Table 15).
+  TOM_04_01.xls    Table 1  «Национальный состав населения»: its national total, checked against the sum of
+                            all subjects of Table 3 (and of Table 15), and its nationalities: Russia as one unit at
+                            the Countries level (RUADM2017 / NUTS0 / "RU", user request 2026-12-07; citizenship of
+                            the whole Federation is not in these files: 'no data').
 No language variable: the 2002 census asked which languages a person speaks (multiple answers), not a mother
 tongue (2010's «родной язык»), so no published table partitions the population by language.
 
@@ -66,7 +68,8 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
-from transform_boundaries_russia_subjects import BOUNDARY_VERSION, LEVEL, SUBJECTS  # noqa: E402
+from transform_boundaries_russia_subjects import (BOUNDARY_VERSION, COUNTRY_ID, COUNTRY_LEVEL,  # noqa: E402
+                                                  COUNTRY_VERSION, LEVEL, SUBJECTS)
 
 SOURCE_ID = "russia/rosstat_vpn2002_timeline"
 NAME = "russia_rosstat_vpn2002_timeline"
@@ -132,6 +135,27 @@ def rows(path: Path):
             raise ValueError(f"{path.name} row {r + 1}: figure without a label")
         xf = book.xf_list[ws.cell_xf_index(r, 0)]
         yield clean(label), int(xf.alignment.indent_level), bool(book.font_list[xf.font_index].bold), val
+
+
+def national_nationality(subject_labels: set[str], path: Path = NAT_RF) -> tuple[int, list[tuple[str, int]]]:
+    """Russia as a whole from Table 1: every nationality at the top indent (deeper rows are sub-groups counted in
+    the nationality above them), sum checked against «Все население». Table 1 prints each nationality with its
+    parenthesised self-designations; the label used is the one Table 3 prints for the same nationality (matched on
+    the text before the first parenthesis, one-to-one), so that the country and its subjects share categories."""
+    total, items = None, []
+    for label, indent, _, val in rows(path):
+        if label == ALL_POPULATION:
+            total = number(val)
+        elif total is not None and indent == 0:
+            items.append((label, number(val)))
+    stem = lambda x: x.split(" (")[0]  # noqa: E731
+    by_stem = {stem(c): c for c in subject_labels}
+    if len(by_stem) != len(subject_labels) or total is None:
+        raise ValueError(f"{path.name}: Table 3 labels are not one-to-one on their stems")
+    out = [(by_stem[stem(n)], v) for n, v in items]
+    if sum(v for _, v in out) != total or len({n for n, _ in out}) != len(out):
+        raise ValueError(f"{path.name}: nationalities do not add up to the total or repeat")
+    return total, out
 
 
 def national_total(path: Path = NAT_RF) -> int:
@@ -305,6 +329,15 @@ def transform() -> tuple[pd.DataFrame, dict]:
         rows_out.extend({"region_id": code, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
                          "layer": layer, "variable": variable, "category": schema.NO_DATA_CATEGORY, "value": None,
                          "share": None, "source_id": SOURCE_ID} for layer, variable in VARIABLES)
+    # Russia as one unit at the Countries level (RUADM2017): nationality from Table 1; no published whole-Federation
+    # citizenship in the files used, so 'no data'.
+    rf_total, rf_items = national_nationality({c for _, _, items in nat.values() for c, _ in items})
+    rows_out.extend({"region_id": COUNTRY_ID, "level": COUNTRY_LEVEL, "boundary_version": COUNTRY_VERSION, "year": YEAR,
+                     "layer": "culture", "variable": "ethnicity", "category": c, "value": float(v),
+                     "share": v / rf_total, "source_id": SOURCE_ID} for c, v in rf_items if v > 0)
+    rows_out.append({"region_id": COUNTRY_ID, "level": COUNTRY_LEVEL, "boundary_version": COUNTRY_VERSION, "year": YEAR,
+                     "layer": "culture", "variable": "citizenship_country", "category": schema.NO_DATA_CATEGORY,
+                     "value": None, "share": None, "source_id": SOURCE_ID})
     df = schema.coerce(pd.DataFrame(rows_out, columns=schema.COLUMNS))
     labels = english_labels(df)
     data = df[df["category"] != schema.NO_DATA_CATEGORY]

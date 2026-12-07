@@ -2342,3 +2342,20 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Resumen de la noche: ya enviado a las 06:04 sin cambios desde entonces → no se repite el aviso. Última sesión de la ventana (07:30).
 - Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
+
+### 2026-12-07 (mañana) — sesión interactiva: cabeceras de antigüedad, Rusia como un país, Suecia año a año
+- **Antigüedad (pedido del usuario)**: ahora el color va en el **fondo de la cabecera** del panel y del tooltip, no en las letras. Hay un nivel **verde** para los datos de menos de 2 años («Up to date»), además del amarillo (≥2), el naranja (≥3) y el rojo (≥5). El panel lo dice con una frase por nivel (`timeline.json` `age_levels[].label`, textos en `en.json`). Las regiones «no data» no llevan color.
+- **Rusia en la vista por país (pedido del usuario)**: Rusia se ve como una sola unidad (`RUADM2017`, la unión de los sujetos dibujados) con las cifras de toda la Federación que publica Rosstat.
+  - 2021: país de nacimiento (columna «Всего»), etnicidad y lengua materna (hoja «Российская Федерация»). La ciudadanía es la suma de los 8 distritos federales: mismas filas en todos y suma igual a la población total; ambas cosas comprobadas.
+  - 2002: etnicidad de la tabla 1.
+  - 2010: ciudadanía (suma de los 8 distritos).
+  - El resto de modos y años de 2002/2010 quedan como «no data» a nivel país, y ahí se siguen viendo los sujetos.
+  - En la web, las regiones «siempre visibles» (ADM1) dejan de dibujarse donde su país entero tiene datos en ese modo.
+- **Suecia (SCB)**: país de nacimiento y origen sueco/extranjero por municipio, **todos los años de 2000 a 2024** (antes cada 5 años). Los crudos (~45 MB) dejan de versionarse; SOURCE.md guarda los SHA-256.
+- **Series municipales año a año** (antes cada 5 años). En todos los casos, los crudos grandes no se versionan (SOURCE.md guarda los SHA-256) y las salidas pasan a Parquet zstd:
+  - **Noruega** (SSB): ciudadanía por municipio, NUTS 2 y NUTS 3, de 2016 a 2025; ciudadanía nacional de 2000 a 2015 en los años que no da Eurostat; nacidos en el extranjero por país, de 2000 a 2025. La descarga hace una pausa de 2,5 s entre consultas, por el límite de 30 por minuto de SSB (había dado un 429).
+  - **Finlandia** (StatFin): los cinco modos por municipio, de 2000 a 2024.
+  - **Países Bajos** (CBS): nacionalidad de 2000 a 2022, país de nacimiento de 2000 a 2023 y origen migratorio de 2000 a 2020, por municipio, COROP y provincia.
+  - **Suiza** (STATPOP): ciudadanía y lugar de nacimiento por municipio, de 2010 a 2024.
+  - **Italia** (RCS): ciudadanía y país de nacimiento por municipio, provincia y región, de 2002 a 2024. Son unos 72 MB, así que van en dos ficheros (2002–2013 y desde 2014) para no pasar de los 50 MB de GitHub.
+- Tests puestos al día por cambios anteriores que no los actualizaron: grupos de Eurostat (PL/MT/IE/LI), «Юдейско» = Jewish, cifras nacionales de Suiza (`f47a0ab`).

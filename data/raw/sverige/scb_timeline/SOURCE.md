@@ -5,27 +5,84 @@
   `BE0101Q/UtlSvBakgFin` (foreign/Swedish background, detailed division, by region, age and sex, 2002-2024: no 2000 or 2001)
   and `BE0101A/BefolkningNy` (population by region, marital status, age and sex, 1968-2024; only Sweden's total,
   region 00 with the other variables eliminated, used to check the national sum of the counties).
-- **Selection**: both sexes, every age (summed in the transform), every region; years 2000, 2001, 2006, 2011, 2016, 2021 (each table only the
+- **Selection**: both sexes, every age (summed in the transform), every region; years 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 (each table only the
   years it publishes).
 - **Regional division**: each year as of 1 January of the following year (SCB table note). 2000 and 2001: Knivsta (0330) is
   empty and included in Uppsala (0380); Heby (0331) is counted in Västmanland county (19), not Uppsala county (03).
-- **Download date**: 2026-12-03
+- **Download date**: 2026-12-07
 - **Licence**: CC0 (SCB open data).
 - **Reference dates**: 31 December of each year (population register).
 - **Use**: older figures for the timeline (QUESTIONS.md Q84; 2000 = its first position, Q125); the newest year comes from `../scb/`.
 - **Files** (sha256):
   - `FolkmRegFlandK_2000.json` — 21800481ec3f8dbe915464c8249b7c8030724ea83e7549e030ce7a914f8a8c5e
   - `FolkmRegFlandK_2001.json` — d14fbf019098ac2d7917e12c9aabb1a572019f1c8fe7afeba30a1ea4c0f7a849
+  - `FolkmRegFlandK_2002.json` — 99139ac12ef5a04aa5168cbf390cd3c39fd4cf4d3769729ece071ad139f5dcc0
+  - `FolkmRegFlandK_2003.json` — 0d68c71773ee805426cb3b28ae4ad1239aee8fb6200004c7c5f0294719d4f58f
+  - `FolkmRegFlandK_2004.json` — 9930a872c83d8406ce577605949066215d0d0843403184989d0f9bcd2f209bb7
+  - `FolkmRegFlandK_2005.json` — 3e980f3dd279370a5384bfc36fc211c5c64622e7f3a84d94697f1392fbb234f5
   - `FolkmRegFlandK_2006.json` — 5e1b3393bfdb066c2ca7f49d9aa307331988307fcbe361e698e296f8521e8e0b
+  - `FolkmRegFlandK_2007.json` — 46a05da7c27850e3497f9ff63b0a0d09b9f2e20099c885fa896fd04f701117b3
+  - `FolkmRegFlandK_2008.json` — 400a4cdd671f38032af5dbc690c3c2e3b5b09d997937255ed542e209f9cdf4d0
+  - `FolkmRegFlandK_2009.json` — 5a1507dfcbf4439df0bf4804671cfabda54b05cda4509ee2e4eeae95e5b99e6a
+  - `FolkmRegFlandK_2010.json` — b73e8049f4156b4ce39f39a9ea99375bd46b6e3eb9c468ed0ce9be2e53ab5f7b
   - `FolkmRegFlandK_2011.json` — 137af6c8f037986e632db7ffeee0b632e0b4ed9b9f66294edb1de1f4b12d6a2e
+  - `FolkmRegFlandK_2012.json` — 43f9e562c3eef79c7245555011e028af595b456fdec9534e3182d29406de2fb5
+  - `FolkmRegFlandK_2013.json` — c60c2bfb6b1d01a4566b301670d65c8b3c7ace4f05bc649ea1618d08e02253ab
+  - `FolkmRegFlandK_2014.json` — 72440c1111b3eb364dc5a40589732ac0413afdad132f5aed0a146baff99e9fcf
+  - `FolkmRegFlandK_2015.json` — 74211622c90af50939c2e985315c6efbe8077e6a73500f112aef6fd2b639f5c4
   - `FolkmRegFlandK_2016.json` — 5d2b1035c6ee80d5a4129acf279524b45f2f9cd09931b50d2485d11298e5aa52
+  - `FolkmRegFlandK_2017.json` — a6f288a744c1f1a5ee09f87917dfe83b8d320771479dafd172ac25a9a8b2dd7d
+  - `FolkmRegFlandK_2018.json` — e23a5addbd1771acfe5892e1f86a83f51a9216878077b40be2767cacf6e0d82a
+  - `FolkmRegFlandK_2019.json` — 721ed71ce2972e1e9211c8168323146cd3004d857852d025f7587dd950f4a1d7
+  - `FolkmRegFlandK_2020.json` — 90000cea973c3e7515381e2746c44c16bb60c3614bbdaa7d2e5c18b1dc9221ea
   - `FolkmRegFlandK_2021.json` — 0896f613dd1a2cf5282e06fc3ed62c4e2a7d7b83668ef5d556f3d822b3d5d9b0
+  - `FolkmRegFlandK_2022.json` — 9fca8361f6bd984357477c7805cb30454fd8173f94fb5486b3debaff2b1c71d1
+  - `FolkmRegFlandK_2023.json` — 87a514cb3bd9c3a337ea544a0422167fa39fca2d6577901e258d61903f68a47f
+  - `FolkmRegFlandK_2024.json` — b242fbfd21f33cacdbd0013d9a5deda7a2cac399ac22ceb3bc44de243ec8f8ae
+  - `UtlSvBakgFin_2002_1.json` — 1bd4a3a31fd53a72f6b6442c7e80b286aaa0c6bf22adc7e01be4d5cdadee1846
+  - `UtlSvBakgFin_2002_2.json` — 011367c3270edb144782e740574213f1e7b25ee0f111f33fdc81db9df72c726f
+  - `UtlSvBakgFin_2003_1.json` — 60d504a62c2d6acdcd8f3c3c06057678591c064241d797f52f79e07b3d6d250c
+  - `UtlSvBakgFin_2003_2.json` — 1d6493e7028dc9e399e7b6ef724e630bf5e23b0ca6d9ab34519dc60d6412bb45
+  - `UtlSvBakgFin_2004_1.json` — 7672eb5029f3992abb178e4fae450766a37fe2b6949432588a58cbc9d4c63059
+  - `UtlSvBakgFin_2004_2.json` — da5b7601575aa839c4ba6c94912736292d0e6a5a79bc42b7d03974513b5a33f1
+  - `UtlSvBakgFin_2005_1.json` — 934597850bb0daf81ae6b910c519b62a0a7eda0de8f1f6bc7fb17dd9ac38ba74
+  - `UtlSvBakgFin_2005_2.json` — 3c2c73cccbd822b4b70aaada96e6338df88d49388be7b7ef1165ba5add0375cc
   - `UtlSvBakgFin_2006_1.json` — 35f5d615a8ed66d47281e6ca93b0e1f8d4739478a8da1125c2789aad5a98dd46
   - `UtlSvBakgFin_2006_2.json` — b9bad82f5d6fcaa769e51b8cf49e6d6a23b664a531c5b18215adbf8467d18d72
+  - `UtlSvBakgFin_2007_1.json` — 9489bdce016add46828948116addbe03e3c9db099cf65219ad85cfaef979f59e
+  - `UtlSvBakgFin_2007_2.json` — 73cd60d128284d13620efea500f70000bd77eb5a4b7b8eb976036c938671b9c7
+  - `UtlSvBakgFin_2008_1.json` — e8c87beecadc89b2e8148ff1f437a0a4e7de49ee97c5cd7c3ec7d28580f186a1
+  - `UtlSvBakgFin_2008_2.json` — 060858771b50b838e394a1746ae961770e503a1e9a7e91ee8812b445f6927dc2
+  - `UtlSvBakgFin_2009_1.json` — da0e4bd60101ee942bdaf88b0ecb853e17c37696b444b5c7ba710442be6c7177
+  - `UtlSvBakgFin_2009_2.json` — d4a726f81cf01d47dfa3d24b6942306532a46d829b967dcac3fcc4b583cfb60d
+  - `UtlSvBakgFin_2010_1.json` — dca205b714a8f6d9af960ced461ab2678938851410ac2bc73d7e2ca43b6b6127
+  - `UtlSvBakgFin_2010_2.json` — c4927e471b6c79bd23640e84028d49772a54be5cd0c88cf9c84de1f669cf823b
   - `UtlSvBakgFin_2011_1.json` — b3bb16a01808101fc0c8fc0c7b031d5750742a6839ce6101d218ab3138de66fe
   - `UtlSvBakgFin_2011_2.json` — c6ff27c6d64760a2b7efd3af6b401e2aa04c3528741c14c75b369f18b247312d
+  - `UtlSvBakgFin_2012_1.json` — b9f7ae4fba278170679c8a41371b540ba4199389da2d1e7ce299af28221d8fdd
+  - `UtlSvBakgFin_2012_2.json` — 6820a6d9a11ff4a59274a90c18df505b053df00d915fe95edac688f8207d80b7
+  - `UtlSvBakgFin_2013_1.json` — 8731ff60efcd45a1fec79012f8bdd1792ac822a915f1c89d57b084dd13fa3b49
+  - `UtlSvBakgFin_2013_2.json` — 11a7abffd39658a646c16fa54b3cf4255bd404b3eac0b95940dd439f3fd3f7c6
+  - `UtlSvBakgFin_2014_1.json` — 81a7aefd9501ca49cb8de5fb991de03b62aa88f85d02531cad60bd6dd01da2a2
+  - `UtlSvBakgFin_2014_2.json` — c96b92f7763e57a28cac206d2831636731c0691563881fcd793f002b674c3d7b
+  - `UtlSvBakgFin_2015_1.json` — 690cf33505adebc3bc3856cff949ba7e0f298eff5d36cb32882362c55c08e34f
+  - `UtlSvBakgFin_2015_2.json` — b46e5233e272cafb0dd16e694414047d53aba6a654595015699591e5cdfd250f
   - `UtlSvBakgFin_2016_1.json` — e652685ca91090d01046bf026cb53f169ebbfd9abd3faf702748f079bf919cee
   - `UtlSvBakgFin_2016_2.json` — 643fe5ac74be04911994bf1aa1f0e3567362fd3cc1f2447462b826369b3ca9ca
+  - `UtlSvBakgFin_2017_1.json` — 5d309f3891d4e78fca5bbe903b897bb6af82844fbc6279a494a170756c235ff4
+  - `UtlSvBakgFin_2017_2.json` — 65f8a40e9c7bd2fb1276d4089275dcc036d13f8e0248f09e0a300f83a6461bf3
+  - `UtlSvBakgFin_2018_1.json` — d3580e4179b2e1af479964f631ba6f1ebbf2e3629c94684daab373b7778407a7
+  - `UtlSvBakgFin_2018_2.json` — 80d467fa62727cd2ae9f6c7af53375141c9a596f460fa0b21ec67b8301ef105f
+  - `UtlSvBakgFin_2019_1.json` — fdd5f34022df879c03f816cf81867b08dacedcb230f4b98ccf3a470cab842f1e
+  - `UtlSvBakgFin_2019_2.json` — fdb8227b49013286b57c201f1bb176ff0b4576964546db770f26c7b0b24dd5d7
+  - `UtlSvBakgFin_2020_1.json` — b99d438da77e4296e26bae6c30170843d993e91d90ea4bf851ef6248bf51663e
+  - `UtlSvBakgFin_2020_2.json` — f697cf8b22ef5bb4ad20efb762bb6745af9a15151904e7a3d030a480d9f12e93
   - `UtlSvBakgFin_2021_1.json` — f1ce0c49e7d0999d6be84470c4e2e74b1ff9e56d15dd191fc550a00ee7e771ad
   - `UtlSvBakgFin_2021_2.json` — f310b9ab90a160c5388797a662f96d71058baf15b8b0e15e5bd2508f258d7aa5
-  - `BefolkningNy_total.json` — 1ae6907b695fb70fe409d280893bdcc5b7ce93bbfb02523b255a992595918415
+  - `UtlSvBakgFin_2022_1.json` — 04e1a074c23a2186b7dda578d1de08b30662c59965825e1be5590f000c773596
+  - `UtlSvBakgFin_2022_2.json` — 747c9f5965d6a45d5bf026d8691333000e02a2e7273b18eed8355bfee4cf1642
+  - `UtlSvBakgFin_2023_1.json` — b01a7e9f1719fccab9e692547280aecbcba7f421f5a50d317df2f90b7879d0e9
+  - `UtlSvBakgFin_2023_2.json` — 6792bf4524e5895b74d6d25c4e9cb290694f980ffe45d9c9643a137ec9c439c7
+  - `UtlSvBakgFin_2024_1.json` — 22ba4008f7d6b7ae12b3d32f51fe262df9b82f8a6d501bc4453b13485d92d4f6
+  - `UtlSvBakgFin_2024_2.json` — ac08f4959da197b62c53c26680ae4ad4ad1394de3da816f7e697936ddf71531a
+  - `BefolkningNy_total.json` — c6e58930c9688ffa09302e0d5edffa88c7070cff5523f5df39af24ab3c564613

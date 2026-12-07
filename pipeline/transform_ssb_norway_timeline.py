@@ -8,7 +8,7 @@ Same variables and rules as transform_ssb_norway.py (citizenship_country) and tr
 (foreign_born_country_of_birth, foreign-born only), one block per year at 1 January, names as published in SSB's
 English edition (rule 3):
 
-- citizenship_country, 2016 and 2021 (table 11366, which starts in 2016): the municipalities of each year are put on
+- citizenship_country, every year from 2016 (table 11366, which starts in 2016): the municipalities of each year are put on
   the LAU 2024 division with SSB's official code changes (KLASS 131). Old and 2024 codes linked by a change form a
   group; a 2024 municipality gets the year's figures only when its group is one old municipality and one 2024
   municipality (unchanged, renamed or renumbered, e.g. moved to another county); merged or split municipalities
@@ -17,7 +17,7 @@ English edition (rule 3):
   one county keeps the county; a municipality split between two counties, or moved between them, leaves both
   out unless it maps one to one). SSB rounds counts of one and two persons in counties and municipalities, so sums can differ slightly
   from the published county figures; shares are of the published categories, as in the newest year.
-- citizenship_country, Norway (NUTS 0), from table 05196 for the years before 11366 starts (2000, 2001, 2006): whole
+- citizenship_country, Norway (NUTS 0), from table 05196 for the years before 11366 starts (2000-2015): whole
   population, every citizenship; the countries must add up to the published total "999".
 - foreign_born_country_of_birth, Norway (NUTS 0), every timeline year, 2000 included (table 05185): foreign-born only; the countries
   must add up exactly to the published total of the foreign-born.
@@ -208,7 +208,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
 
 def main() -> int:
     df, labels = transform()
-    df.to_parquet(OUT, index=False)
+    df.to_parquet(OUT, index=False, compression="zstd")
     LABELS_OUT.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     print(OUT, len(df), "rows; regions with data",

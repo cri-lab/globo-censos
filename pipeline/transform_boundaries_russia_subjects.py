@@ -6,6 +6,7 @@ Reads   data/raw/russia/geoboundaries_adm1/geoBoundaries-RUS-ADM1.geojson      (
         data/raw/russia/geoboundaries_adm1/ne_10m_geography_regions_polys.zip  (Natural Earth, "URAL MOUNTAINS")
 Writes  data/boundaries/RUSUBJ2017.geojson       (region_id, level, boundary_version, name, name_en, country)
         data/boundaries/RUSUBJ2017.regions.csv   (catalog for validate.py)
+        data/boundaries/RUADM2017.geojson + .regions.csv   (country level, see below)
 
 Which subjects (CLAUDE.md: Russia up to the Urals, including whole the federal subjects that touch the Urals,
 never splitting a region):
@@ -24,6 +25,11 @@ layer from OpenStreetMap). Arkhangelsk Oblast (RU-ARK) is the oblast without the
 is its own unit (RU-NEN), as in the Rosstat sheets «Архангельская область без АО» / «Ненецкий автономный округ».
 name = the subject's name as Rosstat prints it in the 2020 census workbooks (sheet names, Russian); name_en = the
 geoBoundaries `shapeName` (English, as published there).
+
+Country level (RUADM2017, level NUTS0; as Belarus's BYADM2019): Russia as one unit "RU" = the union of the subjects
+above, the part of Russia the map draws. It carries the «Российская Федерация» lines Rosstat publishes in the same
+census tables (the whole Federation), so that the Countries level shows Russia as one country (user request
+2026-12-07) instead of its subjects.
 
 Coordinates are snapped to a 5-decimal grid with shapely.set_precision, as for the other geoBoundaries layers.
 """
@@ -47,6 +53,8 @@ RAW_GEO = RAW / "geoBoundaries-RUS-ADM1.geojson"
 NE_ZIP = RAW / "ne_10m_geography_regions_polys.zip"
 BOUNDARY_VERSION = "RUSUBJ2017"
 LEVEL = "subject"
+COUNTRY_VERSION, COUNTRY_LEVEL, COUNTRY_ID = "RUADM2017", "NUTS0", "RU"
+COUNTRY_NAME, COUNTRY_NAME_EN = "Российская Федерация", "Russia"
 GRID = 1e-5
 
 # ISO 3166-2 -> sheet name in the Rosstat VPN-2020 workbooks, by federal district.
@@ -144,7 +152,26 @@ def main() -> int:
         w.writerow(["boundary_version", "level", "region_id", "name", "name_en", "country"])
         w.writerows(catalog)
     print(f"Saved: {cat_path}")
+    write_country(g)
     return 0
+
+
+def write_country(g) -> None:
+    """RUADM2017: the drawn part of Russia as one unit "RU" (union of the subjects, snapped to the same grid)."""
+    geom = shapely.make_valid(shapely.set_precision(shapely.union_all(g.geometry.values), GRID))
+    feature = {"type": "Feature", "geometry": mapping(geom),
+               "properties": {"region_id": COUNTRY_ID, "level": COUNTRY_LEVEL, "boundary_version": COUNTRY_VERSION,
+                              "name": COUNTRY_NAME, "name_en": COUNTRY_NAME_EN, "country": COUNTRY_ID}}
+    geo_path = schema.BOUNDARIES_DIR / f"{COUNTRY_VERSION}.geojson"
+    geo_path.write_text(json.dumps({"type": "FeatureCollection", "features": [feature]},
+                                   ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Saved: {geo_path} (1 feature, {geo_path.stat().st_size / 1e6:.2f} MB)")
+    cat_path = schema.BOUNDARIES_DIR / f"{COUNTRY_VERSION}.regions.csv"
+    with cat_path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["boundary_version", "level", "region_id", "name", "name_en", "country"])
+        w.writerow((COUNTRY_VERSION, COUNTRY_LEVEL, COUNTRY_ID, COUNTRY_NAME, COUNTRY_NAME_EN, COUNTRY_ID))
+    print(f"Saved: {cat_path}")
 
 
 if __name__ == "__main__":

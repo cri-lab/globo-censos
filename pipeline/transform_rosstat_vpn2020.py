@@ -35,7 +35,10 @@ text before the first parenthesis); «Якуты (саха)», whose own parenth
 OLAP-export sheet of Ingushetia prints «Указавшие другие ответы о национальной принадлежности (не перечисленные
 выше)», which also holds the nationalities it does not list: kept as printed, a category of its own. Categories with zero persons in a subject are not written.
 
-Geography: data/boundaries/RUSUBJ2017 (ISO 3166-2 codes). Year 2021 (reference date 1 October 2021).
+Geography: data/boundaries/RUSUBJ2017 (ISO 3166-2 codes); Russia as a whole (the «Российская Федерация» sheet or
+block) at the Countries level, RUADM2017 / NUTS0 / "RU" (the drawn part of Russia as one unit, user request 2026-12-07).
+Volume 4 Table 2 prints no whole-Federation block: Russia's citizenship is the sum of its eight federal districts
+(same rows in every district, and the sum equals the Federation's total population of Table 1; both checked). Year 2021 (reference date 1 October 2021).
 Writes data/processed/russia_rosstat_vpn2020.csv.
 """
 from __future__ import annotations
@@ -49,7 +52,8 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
-from transform_boundaries_russia_subjects import BOUNDARY_VERSION, LEVEL, SUBJECTS  # noqa: E402
+from transform_boundaries_russia_subjects import (BOUNDARY_VERSION, COUNTRY_ID, COUNTRY_LEVEL,  # noqa: E402
+                                                  COUNTRY_VERSION, LEVEL, SUBJECTS)
 
 SOURCE_ID = "russia/rosstat_vpn2020"
 RAW = schema.RAW_DIR / "russia" / "rosstat_vpn2020"
@@ -80,6 +84,9 @@ CIS, OTHER_COUNTRIES, COUNTRY_NOT_STATED = "страны СНГ", "другие 
 SKIPPED_CIT = {"в том числе:", "из них имеющие два гражданства", "из них имеющие гражданство:"}
 # Names whose own parenthesis is part of the name (Rosstat prints the list of self-designations after it).
 KEEP_PARENTHESIS = {"Якуты (саха)"}
+# Labels whose list of self-designations lost its opening parenthesis in a sheet (the whole-Federation sheet prints
+# «Крымские татары крымтатар, …)»): the name is the one printed everywhere else.
+UNOPENED = ("Крымские татары",)
 
 
 def clean(value) -> str:
@@ -105,6 +112,10 @@ def nationality_name(label: str) -> str:
     for name in KEEP_PARENTHESIS:
         if label.startswith(name):
             return name
+    if "(" not in label and label.endswith(")"):
+        for name in UNOPENED:
+            if label.startswith(name + " "):
+                return name
     return label.split("(", 1)[0].strip() or label
 
 
@@ -258,8 +269,24 @@ def parse_citizenship(name: str, body: list[tuple[str, int]]) -> tuple[int, list
     return total, items
 
 
+RUSSIA = "Российская Федерация"   # sheet / block of the whole Federation
+DISTRICT_SUFFIX = "федеральный округ"
+
+
+def russia_citizenship(blocks: dict[str, list[tuple[str, int]]]) -> tuple[int, list[tuple[str, int]]]:
+    """Volume 4 Table 2 has no block for the whole Federation: the sum of its eight federal-district blocks, each
+    a full partition with the same categories (checked), whose total the caller checks against the Federation's
+    total population of Table 1."""
+    parts = [parse_citizenship(k, v) for k, v in blocks.items() if k.endswith(DISTRICT_SUFFIX)]
+    if len(parts) != 8 or len({tuple(n for n, _ in items) for _, items in parts}) != 1:
+        raise ValueError("federal-district citizenship blocks: expected 8 with the same rows")
+    names = [n for n, _ in parts[0][1]]
+    return sum(t for t, _ in parts), [(n, sum(items[i][1] for _, items in parts)) for i, n in enumerate(names)]
+
+
 def rows_for(code: str, layer: str, variable: str, total: int, items: list[tuple[str, int]]) -> list[dict]:
-    return [{"region_id": code, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
+    level, version = (COUNTRY_LEVEL, COUNTRY_VERSION) if code == COUNTRY_ID else (LEVEL, BOUNDARY_VERSION)
+    return [{"region_id": code, "level": level, "boundary_version": version, "year": YEAR,
              "layer": layer, "variable": variable, "category": cat, "value": float(v), "share": v / total,
              "source_id": SOURCE_ID} for cat, v in items if v > 0]
 
@@ -272,7 +299,8 @@ def main() -> int:
     nat_sheets, lang_sheets = sheets(NATIONALITY_XLSX), sheets(LANGUAGE_XLSX)
     cit_blocks = citizenship_blocks(CITIZENSHIP_XLSX)
     rows = []
-    for code, name in SUBJECTS.items():
+    # Russia as one unit at the Countries level (RUADM2017): the published whole-Federation sheet / block.
+    for code, name in [(COUNTRY_ID, RUSSIA), *SUBJECTS.items()]:
         lang_name = LANGUAGE_SHEET.get(name, name)
         if name not in nat_sheets or lang_name not in lang_sheets:
             raise ValueError(f"{code}: sheet {name!r} not found")
@@ -282,6 +310,12 @@ def main() -> int:
             raise ValueError(f"{code}: mother-tongue base {lang_total} != total population {total}")
         rows += rows_for(code, "culture", "ethnicity", total, nat)
         rows += rows_for(code, "language", "mother_tongue", total, lang)
+        if code == COUNTRY_ID:
+            cit_total, cit = russia_citizenship(cit_blocks)
+            if cit_total != total:
+                raise ValueError(f"{code}: citizenship total {cit_total} != total population {total}")
+            rows += rows_for(code, "culture", "citizenship_country", total, cit)
+            continue
         cit_name = CITIZENSHIP_ROW.get(name, name)
         if cit_name not in cit_blocks:
             raise ValueError(f"{code}: citizenship block {cit_name!r} not found")

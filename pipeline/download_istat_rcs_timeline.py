@@ -1,14 +1,14 @@
 r"""Download older years of ISTAT's resident population by citizenship and by country of birth (RCS, demo.istat.it),
 Italy, for the timeline (QUESTIONS.md Q84).
 
-Same files as download_istat_rcs.py (newest year), for the years of config/timeline.yaml that RCS publishes (series
+Same files as download_istat_rcs.py (newest year), for every year of config/timeline.yaml (`annual_years`) before the newest that RCS publishes (series
 since 2002), plus the ISTAT SITUAS country names valid on 1 January of each year. Each year is published in the
 municipalities and provinces of that year, so the list of every administrative and territorial change of the Italian
 municipalities since 1991 is also saved (SITUAS report 129, «Variazioni amministrative e territoriali dei comuni dal
 1991»): transform_istat_rcs_timeline.py uses it to keep only the units whose territory did not change between the
 year and the LAU 2024 reference date (never split or reassigned).
 
-Licence CC BY 4.0 (Istat): raw files versioned.
+Licence CC BY 4.0 (Istat); the yearly zips are too large to version (SOURCE.md keeps their SHA-256).
 
 Usage:  .venv\Scripts\python.exe pipeline/download_istat_rcs_timeline.py
 Writes data/raw/italia/istat_rcs_timeline/<year>/{Dati_RCS_*_<year>.zip, situas_paesi_esteri_<year>.json},
@@ -63,12 +63,13 @@ def save(path: Path, content: bytes, files: list[str]) -> None:
 
 
 def main() -> int:
-    years = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]
+    years = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["annual_years"]
     page = requests.get(base.PAGE, timeout=120, headers=base.UA)
     page.raise_for_status()
     published = [set(int(y) for y in re.findall(rf"Dati_RCS_{kind}_(\d{{4}})\.zip", page.text))
                  for kind in ("cittadinanza", "nascita")]
-    wanted = [y for y in years if all(y in p for p in published)]
+    newest = min(max(p) for p in published)    # on the map from download_istat_rcs.py: not repeated
+    wanted = [y for y in years if all(y in p for p in published) and y < newest]
     files: list[str] = []
     for year in wanted:
         out_dir = OUT / str(year)

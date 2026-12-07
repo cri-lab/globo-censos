@@ -22,14 +22,19 @@ def result():
 def test_partitions_and_geography(result):
     df, _ = result
     assert set(df["year"]) == {2002} and set(df["source_id"]) == {ru02.SOURCE_ID}
-    assert set(df["region_id"]) == set(tbr.SUBJECTS)
+    assert set(df["region_id"]) == set(tbr.SUBJECTS) | {tbr.COUNTRY_ID}  # + Russia as one unit (RUADM2017)
     assert set(df["variable"]) == {"ethnicity", "citizenship_country"}
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     sums = d.groupby(["region_id", "variable"])["share"].sum()
     assert ((sums - 1).abs() < 1e-9).all()
     # Units that are not a 2002 subject on the map's boundaries are 'no data', never split or subtracted.
     nd = df[df["category"] == schema.NO_DATA_CATEGORY]
-    assert set(nd["region_id"]) == {"RU-ARK", "RU-MOW", "RU-MOS"} and set(d["region_id"]).isdisjoint(nd["region_id"])
+    sub = nd[nd["region_id"] != tbr.COUNTRY_ID]
+    assert set(sub["region_id"]) == {"RU-ARK", "RU-MOW", "RU-MOS"} and set(d["region_id"]).isdisjoint(sub["region_id"])
+    # Russia as one unit: nationality from Table 1, citizenship 'no data' (no whole-Federation table in the files).
+    ru = df[df["region_id"] == tbr.COUNTRY_ID]
+    assert set(ru.loc[ru["category"] == schema.NO_DATA_CATEGORY, "variable"]) == {"citizenship_country"}
+    assert abs(ru.loc[ru["variable"] == "ethnicity", "share"].sum() - 1) < 1e-9
     # Same base in both variables; citizens of Russia are the majority everywhere.
     totals = d.groupby(["region_id", "variable"])["value"].sum().unstack()
     assert (totals["ethnicity"] == totals["citizenship_country"]).all()

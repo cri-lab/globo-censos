@@ -1,25 +1,25 @@
-r"""Netherlands, CBS StatLine 1 January 2000-2021 (download_cbs_netherlands_timeline_older.py) -> common format, for
+r"""Netherlands, CBS StatLine 1 January 2000-2023 (download_cbs_netherlands_timeline_older.py) -> common format, for
 the timeline (QUESTIONS.md Q84, Q108.4, Q112.2; 2000 = the first position of the timeline, Q125).
 
 Reads   data/raw/nederland/cbs_statline_older_timeline/*.json
 Writes  <out-dir>/nederland_cbs_statline_older_timeline.{csv|parquet} (parquet when the CSV would exceed 20 MB) and
         the .labels_en.json sidecar ({variable: {Dutch category: English label}}); <out-dir> = data/processed.
 
-Variables (layer culture), as published by CBS's discontinued regional series, and their years (SPECS "years"; only
-years of config/timeline.yaml that no other Netherlands source covers for the variable):
+Variables (layer culture), as published by CBS's discontinued regional series, and their years (SPECS "years": every
+year each table publishes from 2000, user request 2026-12-07; none is covered by another Netherlands source):
   citizenship_country  84727NED Nationaliteit (same variable as 85644NED in nederland/cbs_statline and
                        nederland/cbs_statline_timeline; the older table lists fewer single nationalities).
-                       2000, 2001, 2006, 2011, 2016, 2021 (2016 and 2021 replace the provincial 85644NED rows of
+                       2000-2022, every year (2016 and 2021 replace the provincial 85644NED rows of
                        nederland/cbs_statline_timeline, Q112.2: same categories in every year and municipal data).
   country_of_birth     70648ned Geboorteland ("Nederland" = born in the Netherlands, as in 85458NED).
-                       2000, 2001, 2006, 2011, 2016, 2021.
+                       2000-2023, every year.
   country_of_origin    37713 Migratieachtergrond: CBS's migration background until 2022, the predecessor of
                        herkomstland (85458NED, nederland/cbs_statline): own country of birth for the first generation,
                        otherwise the mother's, or the father's if the mother was born in the Netherlands; "Nederlandse
                        achtergrond" = both parents born in the Netherlands. The rules differ only for persons born
                        abroad to two parents born in the Netherlands (Dutch background then, their country of birth
                        as herkomstland now). VARIABLE_ORIGIN below renames it in one place.
-                       2000, 2001, 2006, 2011, 2016 (37713 ends in 2020).
+                       2000-2020, every year (37713 ends in 2020).
 
 Categories (rule 3): the leaves of each table's own hierarchy, names exactly as published (Dutch): the single
 countries / nationalities listed under each continent plus CBS's own "Overig <continent>" rows; Oceania (nationality
@@ -81,16 +81,16 @@ IGNORE_EMPTY_CHANGES = True
 SPECS = {
     "citizenship_country": dict(
         table="84727NED", dim="Nationaliteit", col="Bevolking_1", total="T001059", leaf_groups={6, 7, 8, 9},
-        extra={"NAT9274", "NAT9480"}, english=("03743eng", "Nationality"), years=[2000, 2001, 2006, 2011, 2016, 2021],
+        extra={"NAT9274", "NAT9480"}, english=("03743eng", "Nationality"), years=list(range(2000, 2023)),
         continent={6: "NAT9269", 7: "NAT9270", 8: "NAT9271", 9: "NAT9272"}),
     "country_of_birth": dict(
         table="70648ned", dim="Geboorteland", col="MannenEnVrouwen_1", total="T001175", leaf_groups={4, 6, 7, 8, 9, 10},
-        extra=set(), english=("03742eng", "CountryOfBirth"), years=[2000, 2001, 2006, 2011, 2016, 2021],
+        extra=set(), english=("03742eng", "CountryOfBirth"), years=list(range(2000, 2024)),
         continent={6: "G007933", 7: "G008519", 8: "G008520", 9: "G008524", 10: "G008531"}),
     VARIABLE_ORIGIN: dict(
         table="37713", dim="Migratieachtergrond", col="MannenEnVrouwen_1", total="T001040",
         leaf_groups={5, 7, 8, 9, 10, 11}, extra={"1012600"}, english=("37325eng", "MigrationBackground"),
-        years=[2000, 2001, 2006, 2011, 2016],
+        years=list(range(2000, 2021)),
         continent={7: "H007933", 8: "H008519", 9: "H008520", 10: "H008524", 11: "H008531"}),
 }
 
@@ -289,7 +289,7 @@ def main(argv: list[str] | None = None) -> int:
         stale.unlink(missing_ok=True)
     if len(csv) > MAX_CSV_BYTES:
         out = args.out_dir / f"{STEM}.parquet"
-        df.to_parquet(out, index=False)
+        df.to_parquet(out, index=False, compression="zstd")
     else:
         out = args.out_dir / f"{STEM}.csv"
         out.write_bytes(csv)

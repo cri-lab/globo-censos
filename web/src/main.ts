@@ -7,7 +7,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import maplibreWorkerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import { Protocol } from "pmtiles";
 import "./style.css";
-import { t, tMaybe } from "./i18n";
+import { t, tMaybe, type MessageKey } from "./i18n";
 import { DEFAULT_THRESHOLD, type ModePayload } from "./styling";
 import { formatShare, panelModel, sharesOfPopulation } from "./panel";
 import { sourceKind, tooltipModel, type TooltipRow } from "./tooltip";
@@ -466,7 +466,10 @@ function regionIdsOf(data: LoadedCollection): (string | undefined)[] {
  */
 function resolveAll(): void {
   for (const d of drawn) resolveLayer(d);
-  if (!currentLevel.newest) return;
+  if (!currentLevel.newest) {
+    hideCoveredAlways();
+    return;
+  }
   const { keep } = pickNewestLevels(
     drawn.map((d) => ({
       area: d.spec.area,
@@ -483,6 +486,33 @@ function resolveAll(): void {
     d.years = (d.years ?? []).map((y, i) => (keep[j][i] ? y : null));
     d.future = (d.future ?? []).map((f, i) => keep[j][i] && f);
   });
+}
+
+/**
+ * The first-level regions drawn under every Detail option (GeoLevel `always`: Russian subjects, Belarus oblasts...)
+ * are not drawn where another layer of the same area draws their country as a whole with figures in this mode (user
+ * request 2026-12-07: at the Countries level Russia is one country, not its subjects). Where the country unit has no
+ * figures for the mode or year, its regions stay.
+ */
+function hideCoveredAlways(): void {
+  for (const d of drawn) {
+    if (!d.spec.level.always) continue;
+    const whole = new Set<string>();
+    for (const o of drawn) {
+      if (o === d || o.spec.area !== d.spec.area || o.spec.level.always) continue;
+      countriesOf(o.data).forEach((c, i) => {
+        if (c && o.keys[i] !== null && (o.years?.[i] ?? null) !== null) whole.add(c);
+      });
+    }
+    if (!whole.size) continue;
+    countriesOf(d.data).forEach((c, i) => {
+      if (c && whole.has(c)) {
+        d.keys[i] = null;
+        if (d.years) d.years[i] = null;
+        if (d.future) d.future[i] = false;
+      }
+    });
+  }
 }
 
 /** Paint of every feature of one resolved layer for the current mode and threshold. */
@@ -1868,14 +1898,14 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   const name = String(props.name_en || props.name || props.region_id);
   const title = el("h2", name);
   titles.append(title, el("p", t(mode.label), "detail-mode"));
-  // Data age (user decision 2026-12-07): the title takes the age colour, with a line saying how old the data is.
+  // Data age (user decisions 2026-12-07): the heading's background takes the age colour (green when less than two
+  // years old), with a line saying how old the data is.
   const age = future ? null : ageLevel(model.year, ageRef());
+  head.classList.toggle("aged", !!age);
   if (age) {
-    title.style.color = age.color;
-    const line = el("p", t("age.older").replace("{n}", String(age.years)), "detail-age");
-    line.style.color = age.color;
-    titles.append(line);
-  }
+    head.style.setProperty("--age", age.color);
+    titles.append(el("p", t(age.label as MessageKey), "detail-age"));
+  } else head.style.removeProperty("--age");
   if (foundPlace && foundPlace !== name) titles.append(el("p", t("search.found_in").replace("{place}", foundPlace), "detail-found"));
   const close = iconButton("close", t("panel.close"), "icon-btn");
   close.addEventListener("click", closeDetail);
@@ -2164,10 +2194,14 @@ map.on("load", async () => {
   // Its four lines are built once and only their text changes (no new DOM per region).
   let hoverKey = "";
   const tipBox = document.createElement("div");
-  const tipLines = ["tt-region", "tt-mode", "tt-detail", "tt-toptitle", "tt-pop"].map((cls) => {
+  // Heading (region and mode), whose background shows the data age.
+  const tipHead = document.createElement("div");
+  tipHead.className = "tt-head";
+  tipBox.append(tipHead);
+  const tipLines = ["tt-region", "tt-mode", "tt-detail", "tt-toptitle", "tt-pop"].map((cls, i) => {
     const line = document.createElement("div");
     line.className = cls;
-    tipBox.append(line);
+    (i < 2 ? tipHead : tipBox).append(line);
     return line;
   });
   // Largest groups (top 5 + "Other"), rebuilt per region, between the heading and the population line.
@@ -2190,7 +2224,7 @@ map.on("load", async () => {
     }));
     tipTop.hidden = rows.length === 0;
   };
-  const showTooltip = (lines: [string, string][], at: Parameters<Popup["setLngLat"]>[0], chip?: string, regionColor?: string, top: TooltipRow[] = []): void => {
+  const showTooltip = (lines: [string, string][], at: Parameters<Popup["setLngLat"]>[0], chip?: string, ageColor?: string, top: TooltipRow[] = []): void => {
     for (const line of tipLines) {
       const text = lines.find(([cls]) => cls === line.className)?.[1];
       line.textContent = text ?? "";
@@ -2200,7 +2234,8 @@ map.on("load", async () => {
     const detailLine = tipLines[2];
     detailLine.classList.toggle("chip", !!chip);
     if (chip) detailLine.style.setProperty("--chip", chip);
-    tipLines[0].style.color = regionColor ?? "";
+    tipHead.classList.toggle("aged", !!ageColor);
+    if (ageColor) tipHead.style.setProperty("--age", ageColor);
     showTop(top);
     hover.setLngLat(at);
     if (!hover.isOpen()) hover.addTo(map);
@@ -2255,7 +2290,8 @@ map.on("load", async () => {
       const at = propsAt(hit.layer.data, hit.id, hit.layer.keys[hit.id]);
       const m = tooltipModel(future ? { ...at, [tipMode.key]: null } : at, tipMode);
       if (future) m.detail = t("timeline.notyet").replace("{year}", String(asOf));
-      const age = future ? null : ageLevel(parsePayload(at[tipMode.key])?.year, ageRef());
+      const tipPayload = parsePayload(at[tipMode.key]);
+      const age = future || !tipPayload || tipPayload.nodata ? null : ageLevel(tipPayload.year, ageRef());
       const fs = focus ? focusShares[drawn.indexOf(hit.layer)]?.[hit.id] : undefined;
       if (focus && fs !== undefined) {
         m.detail = fs ? t("focus.tooltip").replace("{group}", focus.label).replace("{share}", formatShare(fs.share))

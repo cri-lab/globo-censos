@@ -431,7 +431,13 @@ button { font: inherit; color: inherit; }
 .tt-row:not(.chip) { padding-left: 17px; grid-template-columns: 1fr auto; color: var(--text-faint); }
 .tt-row.chip::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--chip); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2); transform: translateY(1px); }
 .tt-share { font-variant-numeric: tabular-nums; padding-left: 10px; }
-.detail-age { font-size: 12px; margin: 2px 0 0; font-weight: 500; }
+.detail-age { font-size: 12px; margin: 3px 0 0; font-weight: 600; color: var(--text); }
+/* Data age (user decision 2026-12-07): the heading of the panel and of the tooltip on a background of the age colour
+   (timeline.json age_levels), the text keeps its own colour. */
+.detail-head.aged { background: color-mix(in srgb, var(--age) 34%, transparent); box-shadow: inset 4px 0 0 var(--age); }
+.tt-head.aged { margin: -10px -12px 6px; padding: 8px 12px 7px; border-radius: 11px 11px 0 0;
+  background: color-mix(in srgb, var(--age) 34%, transparent); box-shadow: inset 4px 0 0 var(--age); }
+.tt-head.aged .tt-mode { color: var(--text-dim); }
 .detail-years { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin: -2px 0 10px; }
 .detail-years .fact-label { margin-right: 4px; }
 .year-chip { border: 1px solid var(--glass-border); background: rgba(255, 255, 255, 0.05); border-radius: 999px; padding: 2px 9px;

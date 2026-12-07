@@ -1,8 +1,8 @@
 r"""Download older years of Switzerland's STATPOP (FSO) by commune, citizenship and place of birth, for the timeline
 (QUESTIONS.md Q84).
 
-Same table, selection and chunks as download_bfs_switzerland.py (newest year), for the years of config/timeline.yaml
-that the table publishes (it starts in 2010). The table gives every year in the commune state of its latest year (the
+Same table, selection and chunks as download_bfs_switzerland.py (newest year), for every year of config/timeline.yaml
+(`annual_years`) before the newest that the table publishes (it starts in 2010). The table gives every year in the commune state of its latest year (the
 FSO recalculates the past figures on today's communes), so the older years map onto the same communes and derived
 units as the newest one (transform_bfs_switzerland_timeline.py uses the newest year's mutation list).
 
@@ -47,11 +47,12 @@ SOURCE_MD = """# FSO — STATPOP: permanent resident population by commune, citi
 
 def main() -> int:
     resume = "--resume" in sys.argv[1:]
-    years = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["years"]
+    years = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))["annual_years"]
     meta = requests.get(base.API.format(lang="en", table=base.TABLE), headers=base.HEADERS, timeout=300).json()
     dims = {v["code"]: v for v in meta["variables"]}
     regions = dims[base.DIM_REGION]["values"]
-    wanted = [str(y) for y in years if str(y) in dims[base.DIM_YEAR]["values"]]
+    newest = max(int(y) for y in dims[base.DIM_YEAR]["values"])   # on the map from download_bfs_switzerland.py
+    wanted = [str(y) for y in years if str(y) in dims[base.DIM_YEAR]["values"] and y < newest]
     files: list[str] = []
     for year in wanted:
         out_dir = OUT / year

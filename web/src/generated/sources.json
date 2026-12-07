@@ -3011,7 +3011,7 @@
   {
    "source_id": "italia/istat_rcs_timeline",
    "title": "ISTAT — Popolazione residente per cittadinanza o paese di nascita (demo.istat.it, RCS), older years",
-   "downloaded": "2026-12-01",
+   "downloaded": "2026-12-07",
    "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), per ISTAT's legal notes (https://www.istat.it/note-legali/); source: Istat, demo.istat.it and SITUAS. Raw files versioned.",
    "raw_versioned": true,
    "variables": [
@@ -3025,10 +3025,29 @@
     "NUTS3"
    ],
    "years": [
+    "2002",
+    "2003",
+    "2004",
+    "2005",
     "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
     "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
     "2016",
-    "2021"
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
    ],
    "boundary_versions": [
     "LAU2024",
@@ -3895,8 +3914,8 @@
   },
   {
    "source_id": "nederland/cbs_statline_older_timeline",
-   "title": "CBS StatLine — population by nationality, country of birth and migration background, 1 January 2000, 2001, 2006, 2011, 2016, 2021",
-   "downloaded": "2026-12-03",
+   "title": "CBS StatLine — population by nationality, country of birth and migration background, 1 January 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023",
+   "downloaded": "2026-12-07",
    "licence": "CC BY 4.0 (CBS open data, https://www.cbs.nl/en-gb/about-us/website/copyright). Raw files versioned.",
    "url": "https://opendata.cbs.nl/ODataApi/odata",
    "raw_versioned": true,
@@ -3914,10 +3933,28 @@
    "years": [
     "2000",
     "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
     "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
     "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
     "2016",
-    "2021"
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
    ],
    "boundary_versions": [
     "LAU2024",
@@ -3973,7 +4010,7 @@
   {
    "source_id": "norge/ssb_05185_timeline",
    "title": "SSB (Statistics Norway) — foreign-born population by country of birth, older years",
-   "downloaded": "2026-12-03",
+   "downloaded": "2026-12-07",
    "reference": "1 January of each year (persons registered as residents in Norway).",
    "licence": "CC BY 4.0 (SSB, https://www.ssb.no/en/diverse/lisens).",
    "url": "https://data.ssb.no/api/v0/en/table/05185",
@@ -3987,10 +4024,30 @@
    "years": [
     "2000",
     "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
     "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
     "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
     "2016",
-    "2021"
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
    ],
    "boundary_versions": [
     "NUTS2024"
@@ -4043,7 +4100,7 @@
   {
    "source_id": "norge/ssb_timeline",
    "title": "SSB (Statistics Norway) — population by citizenship, older years",
-   "downloaded": "2026-12-03",
+   "downloaded": "2026-12-07",
    "reference": "1 January of each year (persons registered as residents in Norway).",
    "licence": "CC BY 4.0 (SSB, https://www.ssb.no/en/diverse/lisens).",
    "url": "https://www.ssb.no/en/statbank/table/11366/",
@@ -4060,9 +4117,22 @@
    "years": [
     "2000",
     "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
     "2006",
+    "2008",
     "2016",
-    "2021"
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
    ],
    "boundary_versions": [
     "LAU2024",
@@ -4512,12 +4582,14 @@
     "culture/ethnicity"
    ],
    "levels": [
+    "NUTS0",
     "subject"
    ],
    "years": [
     "2002"
    ],
    "boundary_versions": [
+    "RUADM2017",
     "RUSUBJ2017"
    ]
   },
@@ -4534,12 +4606,14 @@
     "language/mother_tongue"
    ],
    "levels": [
+    "NUTS0",
     "subject"
    ],
    "years": [
     "2010"
    ],
    "boundary_versions": [
+    "RUADM2017",
     "RUSUBJ2017"
    ]
   },
@@ -4556,12 +4630,14 @@
     "language/mother_tongue"
    ],
    "levels": [
+    "NUTS0",
     "subject"
    ],
    "years": [
     "2021"
    ],
    "boundary_versions": [
+    "RUADM2017",
     "RUSUBJ2017"
    ]
   },
@@ -4576,12 +4652,14 @@
     "culture/country_of_birth"
    ],
    "levels": [
+    "NUTS0",
     "subject"
    ],
    "years": [
     "2021"
    ],
    "boundary_versions": [
+    "RUADM2017",
     "RUSUBJ2017"
    ]
   },
@@ -4894,9 +4972,9 @@
   {
    "source_id": "suomi/statfi_vaerak_timeline",
    "title": "Statistics Finland — Population structure (vaerak), older years",
-   "downloaded": "2026-12-03",
-   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0), per Statistics Finland's terms of use (https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use). Source to cite: Statistics Finland, Population structure. Raw files versioned.",
-   "raw_versioned": true,
+   "downloaded": "2026-12-07",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0), per Statistics Finland's terms of use (https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use). Source to cite: Statistics Finland, Population structure. Raw files not versioned (size); regenerate with this script.",
+   "raw_versioned": false,
    "variables": [
     "culture/citizenship_country",
     "culture/country_of_birth",
@@ -4912,10 +4990,29 @@
    "years": [
     "2000",
     "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
     "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
     "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
     "2016",
-    "2021"
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
    ],
    "boundary_versions": [
     "FIMERGE2026",
@@ -4953,9 +5050,9 @@
   {
    "source_id": "sverige/scb_timeline",
    "title": "SCB (Statistics Sweden) — population by country of birth and by foreign/Swedish background, 31 December, older years",
-   "downloaded": "2026-12-03",
+   "downloaded": "2026-12-07",
    "licence": "CC0 (SCB open data).",
-   "raw_versioned": true,
+   "raw_versioned": false,
    "variables": [
     "culture/country_of_birth",
     "culture/foreign_swedish_background"
@@ -4969,10 +5066,29 @@
    "years": [
     "2000",
     "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
     "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
     "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
     "2016",
-    "2021"
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
    ],
    "boundary_versions": [
     "LAU2024",
@@ -5029,7 +5145,7 @@
   {
    "source_id": "switzerland/bfs_statpop_timeline",
    "title": "FSO — STATPOP: permanent resident population by commune, citizenship and place of birth, older years",
-   "downloaded": "2026-11-30",
+   "downloaded": "2026-12-07",
    "licence": "FSO terms of use (published data tables: OPEN-BY, \"Open use. Must provide the source\"); the PxWeb table states no terms, so raw files are not versioned (regenerate with pipeline/download_bfs_switzerland_timeline.py). Source to cite: Federal Statistical Office (FSO), STATPOP.",
    "raw_versioned": false,
    "variables": [
@@ -5041,9 +5157,21 @@
     "NUTS0"
    ],
    "years": [
+    "2010",
     "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
     "2016",
-    "2021"
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
    ],
    "boundary_versions": [
     "CHMERGE2025",

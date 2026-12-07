@@ -68,7 +68,8 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
-from transform_boundaries_russia_subjects import BOUNDARY_VERSION, LEVEL, SUBJECTS  # noqa: E402
+from transform_boundaries_russia_subjects import (BOUNDARY_VERSION, COUNTRY_ID, COUNTRY_LEVEL,  # noqa: E402
+                                                  COUNTRY_VERSION, LEVEL, SUBJECTS)
 
 SOURCE_ID = "russia/rosstat_vpn2010_timeline"
 LABEL_SOURCE = "russia/rosstat_vpn2020"   # reviewed English labels reused for identical Russian labels
@@ -385,6 +386,23 @@ def transform() -> tuple[pd.DataFrame, dict]:
                      "share": None, "source_id": SOURCE_ID}
                     for layer, variable in (("culture", "ethnicity"), ("language", "mother_tongue"),
                                             ("culture", "citizenship_country")))
+    # Russia as one unit at the Countries level (RUADM2017, user request 2026-12-07). Table 18 prints no
+    # whole-Federation block: its citizenship is the sum of the eight federal-district blocks (same rows in every
+    # district, checked; each district block is itself checked to add up). Tables 4 and 9 print
+    # no whole-Federation figures: 'no data'.
+    districts = [parse_citizenship(k, v) for k, v in cit.items() if k.endswith(key("федеральный округ"))]
+    if len(districts) != 8 or len({tuple(n for n, _ in it) for _, it in districts}) != 1:
+        raise ValueError("Table 18: expected 8 federal-district blocks with the same rows")
+    rf_total = sum(t for t, _ in districts)
+    names = [n for n, _ in districts[0][1]]
+    rows.extend({"region_id": COUNTRY_ID, "level": COUNTRY_LEVEL, "boundary_version": COUNTRY_VERSION, "year": YEAR,
+                 "layer": "culture", "variable": "citizenship_country", "category": n,
+                 "value": float(v), "share": v / rf_total, "source_id": SOURCE_ID}
+                for i, n in enumerate(names) if (v := sum(it[i][1] for _, it in districts)) > 0)
+    rows.extend({"region_id": COUNTRY_ID, "level": COUNTRY_LEVEL, "boundary_version": COUNTRY_VERSION, "year": YEAR,
+                 "layer": layer, "variable": variable, "category": schema.NO_DATA_CATEGORY, "value": None,
+                 "share": None, "source_id": SOURCE_ID}
+                for layer, variable in (("culture", "ethnicity"), ("language", "mother_tongue")))
     df = schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS))
     labels = english_labels(df)
     data = df[df["category"] != schema.NO_DATA_CATEGORY]

@@ -49273,6 +49273,9 @@ italia/istat_rcs_timeline:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+  - en: Virgin Islands of the United States
+    original: Altri Paesi
+    status: ok
 italia/istat_seriestoriche_timeline:
   citizenship:
   - en: Rest of the resident population (residents minus foreign residents)
@@ -57064,6 +57067,27 @@ norge/ssb_05185_timeline:
   - en: Rest of Oceania
     original: Rest of Oceania
     status: ok
+  - en: Anguilla
+    original: Anguilla
+    status: ok
+  - en: Bonaire, Sint Eustatius and Saba
+    original: Bonaire, Sint Eustatius and Saba
+    status: ok
+  - en: Marshall Islands
+    original: Marshall Islands
+    status: ok
+  - en: Mayotte
+    original: Mayotte
+    status: ok
+  - en: Rest of North and Central America L70
+    original: Rest of North and Central America L70
+    status: ok
+  - en: Sint Maarten
+    original: Sint Maarten
+    status: ok
+  - en: Vanuatu
+    original: Vanuatu
+    status: ok
 norge/ssb_church_members:
   national_church_membership:
   - en: Members of the Church of Norway
@@ -57660,6 +57684,15 @@ norge/ssb_timeline:
     status: ok
   - en: Zimbabwe
     original: Zimbabwe
+    status: ok
+  - en: Kiribati
+    original: Kiribati
+    status: ok
+  - en: Palestine
+    original: Palestine
+    status: ok
+  - en: Saint Kitts and Nevis
+    original: Saint Kitts and Nevis
     status: ok
 osterreich/statistik_austria_bevstand:
   citizenship_country:
@@ -67343,6 +67376,24 @@ russia/rosstat_vpn2020:
   - en: Japanese
     original: Японский
     status: ok
+  - en: Gabonese
+    original: Габонский
+    status: ok
+  - en: Kerek
+    original: Керекский
+    status: ok
+  - en: Negidal
+    original: Негидальский
+    status: ok
+  - en: Chulym Turkic
+    original: Чулымско-тюркский
+    status: ok
+  - en: Yugh
+    original: Югский
+    status: ok
+  - en: Yupik
+    original: Юитский
+    status: ok
 russia/rosstat_vpn2020_birthplace:
   country_of_birth:
   - en: Абхазия
@@ -73012,6 +73063,18 @@ suomi/statfi_vaerak_timeline:
   - en: Vanuatu
     original: Vanuatu
     status: ok
+  - en: Comoros
+    original: Comoros
+    status: ok
+  - en: Grenada
+    original: Grenada
+    status: ok
+  - en: Qatar
+    original: Qatar
+    status: ok
+  - en: Sao Tome and Príncipe
+    original: Sao Tome and Príncipe
+    status: ok
   country_of_birth:
   - en: Afghanistan
     original: Afghanistan
@@ -73601,6 +73664,15 @@ suomi/statfi_vaerak_timeline:
   - en: Vatican City
     original: Vatican City
     status: ok
+  - en: Isle of Man
+    original: Isle of Man
+    status: ok
+  - en: Marshall Islands
+    original: Marshall Islands
+    status: ok
+  - en: Palau
+    original: Palau
+    status: ok
   country_of_origin:
   - en: Afghanistan
     original: Afghanistan
@@ -74181,6 +74253,12 @@ suomi/statfi_vaerak_timeline:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+  - en: Isle of Man
+    original: Isle of Man
+    status: ok
+  - en: Liechtenstein
+    original: Liechtenstein
+    status: ok
   registered_language:
   - en: Abkhaz
     original: Abkhaz
@@ -74676,6 +74754,9 @@ suomi/statfi_vaerak_timeline:
     status: ok
   - en: Zulu
     original: Zulu
+    status: ok
+  - en: Limburgish, Limburgan, Limburger
+    original: Limburgish, Limburgan, Limburger
     status: ok
   religion:
   - en: Adventism
@@ -76423,6 +76504,9 @@ sverige/scb_timeline:
     status: ok
   - en: unknown country of birth
     original: unknown country of birth
+    status: ok
+  - en: Maldives
+    original: Maldives
     status: ok
   foreign_swedish_background:
   - en: Born in Sweden with one parent born in Sweden and one foreign born parent
@@ -78243,6 +78327,9 @@ switzerland/bfs_statpop_timeline:
     status: ok
   - en: Zimbabwe
     original: Zimbabwe
+    status: ok
+  - en: Palau
+    original: Palau
     status: ok
   country_of_birth:
   - en: Abroad

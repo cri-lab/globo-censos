@@ -1,28 +1,85 @@
 # ISTAT — Popolazione residente per cittadinanza o paese di nascita (demo.istat.it, RCS), older years
 
 - **Page**: https://demo.istat.it/app/?i=RCS&l=it; files `https://demo.istat.it/data/rcs/Dati_RCS_<cittadinanza|nascita>_<year>.zip`, same content as `../istat_rcs/`.
-- **Years**: 2006, 2011, 2016, 2021 (resident population on 1 January, Italian citizens included), each in the municipalities and
+- **Years**: 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024 (resident population on 1 January, Italian citizens included), each in the municipalities and
   provinces of that year.
 - **Country names**: ISTAT SITUAS report 466 valid on 1 January of each year (`<year>/situas_paesi_esteri_<year>.json`).
 - **Administrative changes**: ISTAT SITUAS report 129, «Variazioni amministrative e territoriali dei comuni dal 1991»
   (https://situas.istat.it/web/#/home/in-evidenza?id=129&dateFrom=1991-01-01; API `https://situas.istat.it/ShibO2Module/api/Report/Spool/1991-01-01/129`, POST, every row): one row per change and municipality (extinctions, creations, mergers,
   transfers of territory, changes of province, renumbering, name changes) with the related municipality, codes and
-  effective date (`situas_variazioni_comuni.json`, 2356 rows).
-- **Download date**: 2026-12-01
+  effective date (`situas_variazioni_comuni.json`, 2358 rows).
+- **Download date**: 2026-12-07
 - **Licence**: Creative Commons Attribution 4.0 (CC BY 4.0), per ISTAT's legal notes (https://www.istat.it/note-legali/);
   source: Istat, demo.istat.it and SITUAS. Raw files versioned.
 - **Use**: older figures for the timeline (QUESTIONS.md Q84).
 - **Files**:
+  - `2002/Dati_RCS_cittadinanza_2002.zip` (1163746 bytes, SHA-256 f7fee5bb3426c6e3b4422316d829b25b77f36fa242a4b80c9745de7ef100f56f)
+  - `2002/Dati_RCS_nascita_2002.zip` (1670131 bytes, SHA-256 fd93cdd456117917b6c699d219891f2abba289912a44e3b96893625e5284a48f)
+  - `2002/situas_paesi_esteri_2002.json` (89828 bytes, SHA-256 eee3c484bf67dd8eac7e8fc703cec314b70118a0f05f301f25bfa423922eb5c4)
+  - `2003/Dati_RCS_cittadinanza_2003.zip` (1268098 bytes, SHA-256 4fa982ee060f19c1b5e0585adb4616dc21acb41c09d05bc70543d771d2088305)
+  - `2003/Dati_RCS_nascita_2003.zip` (1783435 bytes, SHA-256 965942e2546313c15593074535abf108c1e5e6ce71c1fffe887dc4ebdac74f94)
+  - `2003/situas_paesi_esteri_2003.json` (90226 bytes, SHA-256 b62e4525bb20da6cfd862d9239739a2bfcadad6b2a6f8862f35906a384c57990)
+  - `2004/Dati_RCS_cittadinanza_2004.zip` (1456535 bytes, SHA-256 49f55d5aa3efc889bb8e447dae2302c411286db2f6793e80f54040fbc4025cf1)
+  - `2004/Dati_RCS_nascita_2004.zip` (1955104 bytes, SHA-256 51eb135a4c1f7dc51e17dff6e33945fdda98e4a79cb54ceb89686bae281ed010)
+  - `2004/situas_paesi_esteri_2004.json` (90185 bytes, SHA-256 070b6dc2f109b8d37be7f8de219fa9d469b1b9309ba8a869b80834852e88457d)
+  - `2005/Dati_RCS_cittadinanza_2005.zip` (1549689 bytes, SHA-256 e0ba829725fb49c83ec672f78a9cba0fda770f425e7a027771d9034620449ea5)
+  - `2005/Dati_RCS_nascita_2005.zip` (2049248 bytes, SHA-256 7285d481f1659b8c2f93c9aebe995679d75de63e4b04e1acce6d0036d3129003)
+  - `2005/situas_paesi_esteri_2005.json` (90112 bytes, SHA-256 0e789736aa65b466d44231d994bef93f54f33c3c6fa44dac291a967b7f6c7b0c)
   - `2006/Dati_RCS_cittadinanza_2006.zip` (1580018 bytes, SHA-256 4ecab62d133b2b5e82678680a4342dff53b7e0cfc9cfc36c11a576a06cc09e51)
   - `2006/Dati_RCS_nascita_2006.zip` (2086461 bytes, SHA-256 d4033407a2f4e4c5d6d2a7de0d07bd003e3d87a5b8b56b72256c421b243ad066)
   - `2006/situas_paesi_esteri_2006.json` (90112 bytes, SHA-256 0e789736aa65b466d44231d994bef93f54f33c3c6fa44dac291a967b7f6c7b0c)
+  - `2007/Dati_RCS_cittadinanza_2007.zip` (1589730 bytes, SHA-256 00fdc2524f822cef944db6c76f95ddcdc169f7d77449405bf9eeecd1424dc004)
+  - `2007/Dati_RCS_nascita_2007.zip` (2109063 bytes, SHA-256 338497cfbdf3f9d5cadf8d542b1ad607a2e7c5026a608297e737d09819243646)
+  - `2007/situas_paesi_esteri_2007.json` (90444 bytes, SHA-256 4db15592bd14faef85cee8b1a6ba79b121872382a5a181e77ad49d640b8f69ce)
+  - `2008/Dati_RCS_cittadinanza_2008.zip` (1695434 bytes, SHA-256 e89776e5667aa64fe18b4cdee10d194af6f180566a08c21769f3d1367b68bc7a)
+  - `2008/Dati_RCS_nascita_2008.zip` (2208513 bytes, SHA-256 60395f24afe31e06a4067fbd7df9908cac8418ae7a76c18ccac499e0859d54e4)
+  - `2008/situas_paesi_esteri_2008.json` (90444 bytes, SHA-256 4db15592bd14faef85cee8b1a6ba79b121872382a5a181e77ad49d640b8f69ce)
+  - `2009/Dati_RCS_cittadinanza_2009.zip` (1742336 bytes, SHA-256 8551d8befdbbf9ab4cde6b7bd76b79d5a6959ed28e63703c4222cb04dec2aea9)
+  - `2009/Dati_RCS_nascita_2009.zip` (2264513 bytes, SHA-256 2a42dd122d24baa2229f4d87743c6cabf13c091a9ddc29b768f6c2be301a22fb)
+  - `2009/situas_paesi_esteri_2009.json` (90710 bytes, SHA-256 a0b0f2962c4c2580653a39a618627c6c5529d6a610b77e722c4b2d5ff96e16e8)
+  - `2010/Dati_RCS_cittadinanza_2010.zip` (1728206 bytes, SHA-256 975da9525ea760691ddcd2dedbe76c5f8b2835f38841e95cedb077fbf7f1aedd)
+  - `2010/Dati_RCS_nascita_2010.zip` (2265426 bytes, SHA-256 d69ede9d8b8a0d504c4ca36d2f6b20c1c9888f22b918837d1c5eab5016335cb8)
+  - `2010/situas_paesi_esteri_2010.json` (90710 bytes, SHA-256 a0b0f2962c4c2580653a39a618627c6c5529d6a610b77e722c4b2d5ff96e16e8)
   - `2011/Dati_RCS_cittadinanza_2011.zip` (1703537 bytes, SHA-256 1bb4c784000258b5958875605f2fd7c563b6c344997ff47d80ebe6831e8e2caf)
   - `2011/Dati_RCS_nascita_2011.zip` (2258421 bytes, SHA-256 6392d1e791d0bbb3384c8d07e7b53bd7c46cca645c969d3c4d300b4d9acd9fa9)
   - `2011/situas_paesi_esteri_2011.json` (90710 bytes, SHA-256 a0b0f2962c4c2580653a39a618627c6c5529d6a610b77e722c4b2d5ff96e16e8)
+  - `2012/Dati_RCS_cittadinanza_2012.zip` (1662108 bytes, SHA-256 1e731b9334b8bc56a257d3dd3ba776b2123a24bd72f3845d0fb96edb2606ebae)
+  - `2012/Dati_RCS_nascita_2012.zip` (2248484 bytes, SHA-256 662c98078cb0fb79112f1cdc2a2cb8907993396d43b4728339c5d12a61866637)
+  - `2012/situas_paesi_esteri_2012.json` (91044 bytes, SHA-256 afaa573b20ea295bbc84023ec73023d71e335940dd8f84d5ef7433179b4ce535)
+  - `2013/Dati_RCS_cittadinanza_2013.zip` (1708725 bytes, SHA-256 ad1709c76b054e78b8effe623cd31db16bd741825d3b29ae2ebe175050c957aa)
+  - `2013/Dati_RCS_nascita_2013.zip` (2288746 bytes, SHA-256 5b600f4d836eadc1f8b236ce70513e0d7700049706a472818ef4d3cf2a37e1ee)
+  - `2013/situas_paesi_esteri_2013.json` (91044 bytes, SHA-256 afaa573b20ea295bbc84023ec73023d71e335940dd8f84d5ef7433179b4ce535)
+  - `2014/Dati_RCS_cittadinanza_2014.zip` (1736514 bytes, SHA-256 67f8ca32e0bfaca58be25d631ae34cbe467b5b3fc51c4f7212c17ec11ed4a5d0)
+  - `2014/Dati_RCS_nascita_2014.zip` (2311829 bytes, SHA-256 1662e34b0251863f61e7e26f4fa3a7e777943f467688f3e507dc5d3e603685c1)
+  - `2014/situas_paesi_esteri_2014.json` (91039 bytes, SHA-256 853bd76c271002ad370ff331a5d8bdee36335783914c57f505366a31bd83c5c3)
+  - `2015/Dati_RCS_cittadinanza_2015.zip` (1752004 bytes, SHA-256 93ac3f3ac90e8653fcfe9bb65163874677e9077dcd3a45c5fa60d770682c0ca0)
+  - `2015/Dati_RCS_nascita_2015.zip` (2322942 bytes, SHA-256 96219866ef90f85be26ca4c0305dd019a8b8b8719e1b4cf7aadc03541d65fc3a)
+  - `2015/situas_paesi_esteri_2015.json` (91039 bytes, SHA-256 853bd76c271002ad370ff331a5d8bdee36335783914c57f505366a31bd83c5c3)
   - `2016/Dati_RCS_cittadinanza_2016.zip` (1718752 bytes, SHA-256 78b010252ebc830085a56aae251c0b037845829557b4abba9cef787a824dbd36)
   - `2016/Dati_RCS_nascita_2016.zip` (2379567 bytes, SHA-256 916b67250a93226e06a2fe630dbfff2d1a67f47bf7d2582824df0cdb4cad76ad)
   - `2016/situas_paesi_esteri_2016.json` (91039 bytes, SHA-256 853bd76c271002ad370ff331a5d8bdee36335783914c57f505366a31bd83c5c3)
+  - `2017/Dati_RCS_cittadinanza_2017.zip` (1743080 bytes, SHA-256 e78c27258d2c9eaa3e97a08970ec1e6ffc97fa3072088e2d8aca11a0d02dd001)
+  - `2017/Dati_RCS_nascita_2017.zip` (2417040 bytes, SHA-256 7389181898ed724135bad288a725c92eeda0880daf853be03a63ad2b8e99d6d8)
+  - `2017/situas_paesi_esteri_2017.json` (90795 bytes, SHA-256 a350ebe115878afa9b3d8e59d66a949d8fbdc868afcc4a62115cba0245ec0c19)
+  - `2018/Dati_RCS_cittadinanza_2018.zip` (1781906 bytes, SHA-256 aaaf29574b4219778cf380622026d684316d53fd3fbb3bfa368bb34b6a45137f)
+  - `2018/Dati_RCS_nascita_2018.zip` (2456538 bytes, SHA-256 b1c56371f6b7ad9dabb6a0dbbcec690eb583b7d1b99d27a8f86935b17660dbee)
+  - `2018/situas_paesi_esteri_2018.json` (90795 bytes, SHA-256 a350ebe115878afa9b3d8e59d66a949d8fbdc868afcc4a62115cba0245ec0c19)
+  - `2019/Dati_RCS_cittadinanza_2019.zip` (1817185 bytes, SHA-256 9662625e32456212269c85b33acbd62aa297cdfd7f35cd82fe4fda8a5c635c1c)
+  - `2019/Dati_RCS_nascita_2019.zip` (2465426 bytes, SHA-256 dd507edbe48ca13de450c6f194c0ce9567cd062b345cb7513e7f576ecc6be4a8)
+  - `2019/situas_paesi_esteri_2019.json` (90843 bytes, SHA-256 3901291b1b988e5b1fbe35bba9370d6cbdd6d7d6f6fcaef7e384893282721b2e)
+  - `2020/Dati_RCS_cittadinanza_2020.zip` (1833180 bytes, SHA-256 a4b5013c0f718b193459f2656518d235ea16a53c946f44f12354d3a47f85ac0c)
+  - `2020/Dati_RCS_nascita_2020.zip` (2482887 bytes, SHA-256 50b1721f5b0ae57060dbb36db79e24bd8fef592fb871d009f318e96fdd8a77d0)
+  - `2020/situas_paesi_esteri_2020.json` (90883 bytes, SHA-256 1f82a8e6492c2d81b60f8cb367df957be199c7795c8ecb6fdcc969a326eaa3fe)
   - `2021/Dati_RCS_cittadinanza_2021.zip` (1869659 bytes, SHA-256 ee4595be24351e3b6244eb64d93776b51bb24db893263c387cac353e1a20f9b6)
   - `2021/Dati_RCS_nascita_2021.zip` (2507789 bytes, SHA-256 ee83d629c3a779d7b9f8e7964152c0540b2c4cd603e7fd89ec3c58e2cd16931c)
   - `2021/situas_paesi_esteri_2021.json` (90888 bytes, SHA-256 b0093db6f9882c7bf47f6fa92a73fcda11bb818690544a17ab105db2bcb66cdb)
-  - `situas_variazioni_comuni.json` (1707001 bytes, SHA-256 d0ae840c8001be7dc1f2962bb71c014b8de1903a465c7a66f24f89a097d711ce)
+  - `2022/Dati_RCS_cittadinanza_2022.zip` (1848497 bytes, SHA-256 62b6af572ab01e0c6024b08706fbe3f69ba43d129626e24681e923c67a679447)
+  - `2022/Dati_RCS_nascita_2022.zip` (2515843 bytes, SHA-256 f333ac4aea66a86b90b4952b455df25f402346fa5977cd0562beff923c5da44f)
+  - `2022/situas_paesi_esteri_2022.json` (90888 bytes, SHA-256 b0093db6f9882c7bf47f6fa92a73fcda11bb818690544a17ab105db2bcb66cdb)
+  - `2023/Dati_RCS_cittadinanza_2023.zip` (1890355 bytes, SHA-256 d1bcf57da0cc7e53c521a2debca0243630d5575585f2b2dc542d1f28bd124af0)
+  - `2023/Dati_RCS_nascita_2023.zip` (2550298 bytes, SHA-256 3827b5d76e12e6201cfa72f60742a3014a6730488f73bbed2f00f93eca1afaab)
+  - `2023/situas_paesi_esteri_2023.json` (90888 bytes, SHA-256 b0093db6f9882c7bf47f6fa92a73fcda11bb818690544a17ab105db2bcb66cdb)
+  - `2024/Dati_RCS_cittadinanza_2024.zip` (1935553 bytes, SHA-256 dccda782f833ff8e3a60fbaf8ee9f7e77adba15036c76e8d2740c97c07d91876)
+  - `2024/Dati_RCS_nascita_2024.zip` (2614856 bytes, SHA-256 84084e4b4bc6168da750b7f7c7e066b62714727225de5e76ddfb2edc16459049)
+  - `2024/situas_paesi_esteri_2024.json` (90888 bytes, SHA-256 b0093db6f9882c7bf47f6fa92a73fcda11bb818690544a17ab105db2bcb66cdb)
+  - `situas_variazioni_comuni.json` (1708196 bytes, SHA-256 39536331f844504e01c290e803e5a918cdc6b26bf8629fe8552b955f9a90b08d)

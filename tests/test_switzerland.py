@@ -28,10 +28,12 @@ def test_mutated_communes_include_mergers():
 def test_transform_partitions_and_gaps():
     df = ch.transform()
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
-    assert set(d["level"]) == {"LAU"} and d["region_id"].str.startswith("CH_CH").all()
-    assert set(d["boundary_version"]) == {"LAU2024", "CHMERGE2025"}
+    lau = d[d["level"] == "LAU"]
+    assert set(d["level"]) == {"LAU", "NUTS0"} and set(d.loc[d["level"] == "NUTS0", "region_id"]) == {"CH"}
+    assert lau["region_id"].str.startswith("CH_CH").all()
+    assert set(lau["boundary_version"]) == {"LAU2024", "CHMERGE2025"}
     assert ((d.groupby(["variable", "region_id"])["share"].sum() - 1).abs() < 1e-9).all()
-    n = d.groupby("variable")["region_id"].nunique()
+    n = lau.groupby("variable")["region_id"].nunique()
     assert n["citizenship_country"] == n["country_of_birth"] > 2000
     gaps = set(df[(df["category"] == schema.NO_DATA_CATEGORY) & (df["variable"] == "country_of_birth")]["region_id"])
     assert {"CH_CH4042", "CH_CH4021", "CH_CH9040"} <= gaps   # merged communes and a lake

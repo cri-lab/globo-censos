@@ -1,6 +1,6 @@
 r"""Download the Netherlands' population by nationality, country of birth and migration background on 1 January
-2000 (the first position of the timeline, QUESTIONS.md Q125), 2001, 2006 and 2011, plus nationality and country of birth on 1 January 2016 and 2021 and migration background on
-1 January 2016 (CBS StatLine, discontinued long series), for the timeline (QUESTIONS.md Q84, Q108.4, Q112.2).
+2000 (the first position of the timeline, QUESTIONS.md Q125) and every later year the tables publish: nationality
+2000-2022, country of birth 2000-2023, migration background 2000-2020 (CBS StatLine, discontinued long series), for the timeline (QUESTIONS.md Q84, Q108.4, Q112.2).
 
 The current tables (85644NED nationality, 85458NED country of birth / origin) start in 2014 and 2022. Older years
 come from CBS's discontinued regional series, which publish every region of their own year (the Netherlands, the
@@ -41,13 +41,13 @@ FEED = "https://opendata.cbs.nl/ODataFeed/odata"
 HEADERS = {"User-Agent": "Mozilla/5.0 (census-globe-pipeline)"}
 TOTAL_SEX, TOTAL_AGE = "T001038", "10000"
 # table -> (category dimension, extra fixed filter, value column, reference years): 2000 (Q125: the newest register
-# figures with a reference date up to 31 December 2000) and the years of config/timeline.yaml that the table
-# publishes (2016 and 2021 nationality: Q112.2, no longer taken from 85644NED).
+# figures with a reference date up to 31 December 2000) and every later year the table publishes (user request
+# 2026-12-07: as many years as published; nationality 2016 and 2021: Q112.2, no longer taken from 85644NED).
 TABLES = {
     "84727NED": ("Nationaliteit", f"Geslacht eq '{TOTAL_SEX}' and Leeftijd eq '{TOTAL_AGE}'", "Bevolking_1",
-                 [2000, 2001, 2006, 2011, 2016, 2021]),
-    "70648ned": ("Geboorteland", f"Leeftijd eq '{TOTAL_AGE}'", "MannenEnVrouwen_1", [2000, 2001, 2006, 2011, 2016, 2021]),
-    "37713": ("Migratieachtergrond", f"Leeftijd eq '{TOTAL_AGE}'", "MannenEnVrouwen_1", [2000, 2001, 2006, 2011, 2016]),
+                 list(range(2000, 2023))),   # 1995-2022
+    "70648ned": ("Geboorteland", f"Leeftijd eq '{TOTAL_AGE}'", "MannenEnVrouwen_1", list(range(2000, 2024))),  # 1996-2023
+    "37713": ("Migratieachtergrond", f"Leeftijd eq '{TOTAL_AGE}'", "MannenEnVrouwen_1", list(range(2000, 2021))),  # -2020
 }
 YEARS = sorted({y for *_x, years in TABLES.values() for y in years})
 ENGLISH = {"03743eng": "Nationality", "37325eng": "MigrationBackground", "03742eng": "CountryOfBirth"}

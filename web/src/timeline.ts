@@ -19,6 +19,8 @@ export function validAt(year: number | null | undefined, asOf: number | null): b
 export interface AgeLevel {
   years: number;
   color: string;
+  /** i18n key of the sentence the panel shows for this level. */
+  label: string;
 }
 /** Age levels, oldest first (timeline.json `age_levels`). */
 export const AGE_LEVELS: AgeLevel[] = [...config.age_levels].sort((a, b) => b.years - a.years);

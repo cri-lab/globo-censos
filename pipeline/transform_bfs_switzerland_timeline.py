@@ -41,7 +41,7 @@ def transform() -> pd.DataFrame:
 
 def main() -> int:
     df = transform()
-    df.to_parquet(OUT, index=False)
+    df.to_parquet(OUT, index=False, compression="zstd")
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     print(OUT, len(df), "rows; communes with data per year",
           d.groupby(["variable", "year"])["region_id"].nunique().to_dict())

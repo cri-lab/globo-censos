@@ -1,11 +1,11 @@
 """Download older years of Norway's population by citizenship and of the foreign-born by country of birth (SSB), for
 the timeline (QUESTIONS.md Q84, Q125).
 
-Same tables as the newest figures, for the years of config/timeline.yaml that StatBank publishes, plus BASELINE_YEAR
+Same tables as the newest figures, for every year of config/timeline.yaml (`annual_years`) that StatBank publishes, plus BASELINE_YEAR
 (2000, i.e. 1 January 2000: what Norway shows at the first position of the timeline, Q125):
 - 11366 "Population, by citizenship (M)" (country, counties, municipalities, historical codes included): the table
-  starts in 2016, so 2016 and 2021;
-- 05196 "Population, by sex, age and citizenship" (whole country only): 2000, 2001 and 2006, the years before 11366 starts
+  starts in 2016, so 2016-2025;
+- 05196 "Population, by sex, age and citizenship" (whole country only): 2000-2015, the years before 11366 starts
   (sex and age eliminated, i.e. both sexes, all ages);
 - 05185 "Foreign-born, by sex, country background" (whole country, foreign-born only): every timeline year, 2000 included.
 - SSB KLASS, the official classification of municipalities (131): the code changes between each year of 11366 and
@@ -24,6 +24,7 @@ from datetime import date
 from pathlib import Path
 
 import requests
+import time
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -88,13 +89,19 @@ def write(path: Path, data) -> str:
     return digest(path)
 
 
+# SSB's API answers at most 30 queries a minute per user (HTTP 429 beyond): one query every 2.5 s.
+PAUSE = 2.5
+
+
 def meta(table: str) -> dict:
+    time.sleep(PAUSE)
     r = requests.get(f"{API}/{table}", headers=HEADERS, timeout=120)
     r.raise_for_status()
     return r.json()
 
 
 def post(table: str, query: list) -> dict:
+    time.sleep(PAUSE)
     r = requests.post(f"{API}/{table}", json={"query": query, "response": {"format": "json-stat2"}},
                       headers=HEADERS, timeout=600)
     r.raise_for_status()
@@ -111,7 +118,7 @@ def everything(code: str) -> dict:
 
 def main() -> int:
     cfg = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))
-    years = [str(y) for y in sorted({BASELINE_YEAR, *cfg["years"]})]
+    years = [str(y) for y in sorted({BASELINE_YEAR, *cfg["annual_years"]})]
     OUT.mkdir(parents=True, exist_ok=True)
     OUT_FB.mkdir(parents=True, exist_ok=True)
     files, files_fb, got = [], [], {}
@@ -138,10 +145,18 @@ def main() -> int:
         files_fb.append(write(OUT_FB / f"05185_total_{y}.json", post("05185", base)))
         print("05185", y)
     for y in got["11366"]:
-        r = requests.get(f"{KLASS}/131/changes", params={"from": f"{y}-01-02", "to": KLASS_TO},
-                         headers={**HEADERS, "Accept": "application/json"}, timeout=120)
-        r.raise_for_status()
         path = OUT / f"klass_131_changes_{y}.json"
+        if y == KLASS_TO[:4]:          # the LAU 2024 division itself: no change to apply
+            path.write_text(json.dumps({"codeChanges": []}), encoding="utf-8")
+            files.append(digest(path))
+            continue
+        # Before 2024: changes from that year up to 1 January 2024; after: from 2024 up to that year (KLASS links
+        # the codes either way; the transform only groups linked codes).
+        span = {"from": f"{y}-01-02", "to": KLASS_TO} if y < KLASS_TO[:4] else {"from": KLASS_TO, "to": f"{y}-01-02"}
+        time.sleep(PAUSE)
+        r = requests.get(f"{KLASS}/131/changes", params=span, headers={**HEADERS, "Accept": "application/json"},
+                         timeout=120)
+        r.raise_for_status()
         path.write_bytes(r.content)
         files.append(digest(path))
     fmt = dict(api=API, klass=KLASS, division=DIVISION, klass_to=KLASS_TO, today=date.today().isoformat(),

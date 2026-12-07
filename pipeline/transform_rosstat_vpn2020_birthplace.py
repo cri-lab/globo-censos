@@ -14,7 +14,8 @@ the federal districts + «Субъект Российской Федерации
 printed (whitespace collapsed); zero cells are not written. Rosstat counts births in Crimea and Sevastopol inside
 «Российская Федерация» and lists «Абхазия» / «Южная Осетия» as countries: kept as published.
 
-Only the subjects drawn by the map are read (pipeline/transform_boundaries_russia_subjects.py: European Russia up
+Russia as a whole (column B «Всего», the whole Federation) is written at the Countries level (RUADM2017, level
+NUTS0, region "RU": the drawn part of Russia as one unit, user request 2026-12-07). Only the subjects drawn by the map are read (pipeline/transform_boundaries_russia_subjects.py: European Russia up
 to the Urals; Crimea and Sevastopol, drawn with Ukraine, are not read). Geography RUSUBJ2017 (ISO 3166-2). Year
 2021 (reference date 1 October 2021).
 
@@ -34,7 +35,8 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
-from transform_boundaries_russia_subjects import BOUNDARY_VERSION, LEVEL, SUBJECTS  # noqa: E402
+from transform_boundaries_russia_subjects import (BOUNDARY_VERSION, COUNTRY_ID, COUNTRY_LEVEL,  # noqa: E402
+                                                  COUNTRY_VERSION, LEVEL, SUBJECTS)
 from transform_rosstat_vpn2020 import CITIZENSHIP_ROW  # noqa: E402  (short subject names -> full names)
 
 SOURCE_ID = "russia/rosstat_vpn2020_birthplace"
@@ -44,6 +46,7 @@ NAME = "russia_rosstat_vpn2020_birthplace"
 YEAR = 2021
 VARIABLE, LAYER = "country_of_birth", "culture"
 HEADER_ROW = 5
+NATIONAL_COL, NATIONAL_HEAD = 2, "Всего"   # column B: the whole Russian Federation (row 4 heading)
 
 TOTAL = "Все население"
 RUSSIA = "Российская Федерация"
@@ -149,6 +152,13 @@ def transform(path: Path = XLSX) -> tuple[pd.DataFrame, dict]:
         out += [{"region_id": code, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
                  "layer": LAYER, "variable": VARIABLE, "category": cat, "value": float(x), "share": x / total,
                  "source_id": SOURCE_ID} for cat, x in items if x > 0]
+    # Russia as one unit at the Countries level (RUADM2017): the published whole-Federation column.
+    if clean(ws.cell(HEADER_ROW - 1, NATIONAL_COL).value) != NATIONAL_HEAD:
+        raise ValueError("national column not found")
+    total, items = column_partition(ws, NATIONAL_COL, rows, COUNTRY_ID)
+    out += [{"region_id": COUNTRY_ID, "level": COUNTRY_LEVEL, "boundary_version": COUNTRY_VERSION, "year": YEAR,
+             "layer": LAYER, "variable": VARIABLE, "category": cat, "value": float(x), "share": x / total,
+             "source_id": SOURCE_ID} for cat, x in items if x > 0]
     df = schema.coerce(pd.DataFrame(out, columns=schema.COLUMNS))
     cats = set(df["category"])
     unlabelled = cats - set(LABELS_EN)

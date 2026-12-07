@@ -75,7 +75,7 @@ import transform_ine_spain_ecp_timeline as es  # noqa: E402
 
 @pytest.mark.skipif(not (ch.RAW / "2011").is_dir(), reason="run download_bfs_switzerland_timeline.py")
 def test_switzerland():
-    d = _check(ch.transform(), [2011, 2016, 2021], "switzerland/")
+    d = _check(ch.transform(), list(range(2010, 2025)), "switzerland/")   # every year from 2010 before the newest
     lau = d[d["level"] == "LAU"]
     counts = lau.groupby(["variable", "year"])["region_id"].nunique()
     assert counts.nunique() == 1 and counts.iloc[0] > 2000            # FSO recalculates every year on today's communes
@@ -97,7 +97,7 @@ import transform_statfi_finland_timeline as fi  # noqa: E402
 
 @pytest.mark.skipif(not (fi.RAW / "2001").is_dir(), reason="run download_statfi_finland_timeline.py")
 def test_finland():
-    d = _check(fi.transform(), [2000, 2001, 2006, 2011, 2016, 2021], "suomi/")   # 2000: first timeline position (Q125)
+    d = _check(fi.transform(), list(range(2000, 2025)), "suomi/")   # 2000 (Q125) to the year before the newest (2025)
     lau = d[(d["level"] == "LAU") & (d["variable"] == "country_of_birth")]
     assert lau.groupby("year")["region_id"].nunique().nunique() == 1          # 2026 division in every year
 
@@ -116,7 +116,7 @@ def test_estonia():
 @pytest.mark.skipif(not (it.RAW / "2021").is_dir(), reason="run download_istat_rcs_timeline.py")
 def test_italy():
     df, labels = it.transform()
-    d = _check(df, [2006, 2011, 2016, 2021], "italia/")
+    d = _check(df, list(range(2002, 2025)), "italia/")   # every year of the RCS series before the newest (2025)
     n3 = d[(d["level"] == "NUTS3") & (d["variable"] == "citizenship_country")]
     y2021 = set(n3[n3["year"] == 2021]["region_id"])
     # Montecopiolo and Sassofeltrio moved from Pesaro e Urbino to Rimini in June 2021: both provinces are left out.
@@ -757,14 +757,15 @@ import transform_surs_slovenia_timeline as si_tl  # noqa: E402
 
 @pytest.mark.skipif(not no_tl.have_raw(), reason="run download_ssb_norway_timeline.py")
 def test_norway_registers():
-    d = _check(_df(no_tl), [2000, 2001, 2006, 2011, 2016, 2021], "norge/")
+    d = _check(_df(no_tl), list(range(2000, 2026)), "norge/")
     y2000 = d[d["year"] == 2000]                           # first timeline position (Q125): Norway only
     assert set(y2000["region_id"]) == {"NO"}
     assert set(y2000["variable"]) == {"citizenship_country", "foreign_born_country_of_birth"}
     ctz = d[(d["variable"] == "citizenship_country") & (d["region_id"] == "NO") & (d["year"] == 2001)].set_index("category")["value"]
     assert ctz["Norway"] == 4319099
     lau = d[(d["level"] == "LAU") & (d["variable"] == "citizenship_country")].groupby("year")["region_id"].nunique()
-    assert lau.to_dict() == {2016: 309, 2021: 355}
+    assert lau.to_dict() == {2016: 309, 2017: 310, 2018: 313, 2019: 313, **{y: 355 for y in range(2020, 2024)},
+                             2024: 357, 2025: 357}
     oslo = d[(d["region_id"] == "NO_0301") & (d["year"] == 2016)].set_index("category")["value"]
     assert oslo["Poland"] == 15091
 

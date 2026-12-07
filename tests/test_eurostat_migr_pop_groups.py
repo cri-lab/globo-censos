@@ -14,11 +14,12 @@ pytestmark = pytest.mark.skipif(not (tg.RAW / "migr_pop1ctz.json").is_file(), re
 def test_groups_partition_whole_population():
     df = tg.transform()
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
-    assert set(d["region_id"]) == {"HR", "EL", "CY"} and set(d["level"]) == {"NUTS0"}
+    assert set(d["region_id"]) == {"HR", "EL", "CY", "PL", "MT", "IE", "LI"} and set(d["level"]) == {"NUTS0"}
     assert set(d["variable"]) == {"citizenship_group", "country_of_birth_group"}
-    for _, g in d.groupby(["region_id", "variable"]):
+    for (rid, _), g in d.groupby(["region_id", "variable"]):
         assert abs(g["share"].sum() - 1) < 1e-9 and g["category"].is_unique
-        assert g.set_index("category")["share"].idxmax() == "Reporting country"
+        if rid != "LI":   # Liechtenstein: most residents are foreign citizens / foreign-born
+            assert g.set_index("category")["share"].idxmax() == "Reporting country"
     # overlapping aggregates are never used
     assert not {"Foreign country", "Foreign country and stateless", "Total"} & set(d["category"])
     assert not any("EFTA" in c or "Candidate" in c for c in d["category"])

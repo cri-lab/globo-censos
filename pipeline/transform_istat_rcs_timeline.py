@@ -38,6 +38,10 @@ SOURCE_ID = "italia/istat_rcs_timeline"
 RAW = schema.RAW_DIR / "italia" / "istat_rcs_timeline"
 OUT = schema.PROCESSED_DIR / "italia_istat_rcs_timeline.parquet"
 LABELS_OUT = schema.PROCESSED_DIR / "italia_istat_rcs_timeline.labels_en.json"
+# Every year from 2002 is ~70 MB: written as two files (years before SPLIT_YEAR, and from it) so that none exceeds
+# GitHub's 50 MB recommendation; same source, disjoint years, each with its own labels sidecar.
+SPLIT_YEAR = 2014
+OUT_LATE = schema.PROCESSED_DIR / f"italia_istat_rcs_timeline_{SPLIT_YEAR}.parquet"
 LAU_DATE = "2024-01-01"
 NAME_CHANGE = "CD-"
 newest_names: dict[int, str] = {}
@@ -135,9 +139,11 @@ def transform() -> tuple[pd.DataFrame, dict]:
 
 def main() -> int:
     df, labels = transform()
-    df.to_parquet(OUT, index=False)
-    LABELS_OUT.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
-    print(OUT, len(df), "rows")
+    text = json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True)
+    for out, part in ((OUT, df[df["year"] < SPLIT_YEAR]), (OUT_LATE, df[df["year"] >= SPLIT_YEAR])):
+        part.to_parquet(out, index=False, compression="zstd")
+        out.with_name(out.stem + ".labels_en.json").write_text(text, encoding="utf-8")
+        print(out, len(part), "rows", f"{out.stat().st_size / 1e6:.1f} MB")
     return 0
 
 

@@ -47,7 +47,7 @@ def test_processed_file_partitions_each_total():
     if not PROCESSED.is_file():
         pytest.skip("run pipeline/transform_rosstat_vpn2020.py")
     df = schema.coerce(schema.read_table(PROCESSED))
-    assert set(df["region_id"]) == set(tbr.SUBJECTS)
+    assert set(df["region_id"]) == set(tbr.SUBJECTS) | {tbr.COUNTRY_ID}  # + Russia as one unit (RUADM2017)
     assert set(df["variable"]) == {"ethnicity", "mother_tongue", "citizenship_country"}
     sums = df.groupby(["region_id", "variable"])["share"].sum()
     assert ((sums - 1).abs() < 1e-9).all()

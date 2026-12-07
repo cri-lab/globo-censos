@@ -155,7 +155,7 @@ def main() -> int:
         args.out_dir.mkdir(parents=True, exist_ok=True)
         out, labels_out = args.out_dir / OUT.name, args.out_dir / LABELS_OUT.name
     df, labels = transform()
-    df.to_parquet(out, index=False)
+    df.to_parquet(out, index=False, compression="zstd")
     labels_out.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     print(out, len(df), "rows; years", sorted(df["year"].unique()), "; categories",

@@ -76,7 +76,7 @@ def test_bulgaria_census1992_religion():
     assert d["category"].nunique() == 7
     # NSI's own English names where its 2001 English edition has the wording; otherwise the Bulgarian name
     assert labels["religion"]["Източно-православно"] == "Eastern Orthodox"
-    assert labels["religion"]["Юдейско"] == "Юдейско"
+    assert labels["religion"]["Юдейско"] == "Jewish"
     # the 2001 column of the same table = the 2001 census source of the project
     table = bg.read()
     old = _processed("balgariya_nsi_census2001_timeline")

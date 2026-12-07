@@ -8,7 +8,7 @@ published in SCB's earlier tables, PxWeb API v1 (no key), English edition:
                           sex. Year 2002 - 2024 (country, counties, municipalities; one cell per age and sex)
   BE0101A/BefolkningNy    Population by region, marital status, age and sex. Year 1968 - 2024: only Sweden's total
                           (region 00, other variables eliminated), to check the national sum of the counties in tests.
-Years: every year of config/timeline.yaml that a table publishes, plus BASELINE_YEAR (2000, i.e. 31 December 2000:
+Years: every year of config/timeline.yaml (`annual_years`) that a table publishes, plus BASELINE_YEAR (2000, i.e. 31 December 2000:
 what Sweden shows at the first position of the timeline, Q125). UtlSvBakgFin starts in 2002, so it has no 2000 or
 2001; SCB publishes no older table of foreign/Swedish background. Knivsta was split from Uppsala municipality on 1 January 2003 and Heby moved from Västmanland to Uppsala county
 on 1 January 2007: the transform leaves the affected regions of the earlier years as 'no data'.
@@ -65,7 +65,7 @@ SOURCE_MD = """# SCB (Statistics Sweden) — population by country of birth and 
 
 def years() -> list[int]:
     cfg = yaml.safe_load((schema.ROOT / "config" / "timeline.yaml").read_text(encoding="utf-8"))
-    return sorted({BASELINE_YEAR, *cfg["years"]})
+    return sorted({BASELINE_YEAR, *cfg["annual_years"]})
 
 
 def main() -> int:
@@ -90,8 +90,9 @@ def main() -> int:
                 files.append(f"  - `{path.name}` — {hashlib.sha256(path.read_bytes()).hexdigest()}")
                 print(path.name, len(r.json()["value"]), "cells")
     table, sel = TOTAL_TABLE
+    tid = {v["code"]: v["values"] for v in requests.get(f"{API}/{table}", headers=HEADERS, timeout=120).json()["variables"]}["Tid"]
     query = [{"code": c, "selection": {"filter": "item", "values": v}} for c, v in sel.items()]
-    query.append({"code": "Tid", "selection": {"filter": "item", "values": [str(y) for y in wanted]}})
+    query.append({"code": "Tid", "selection": {"filter": "item", "values": [str(y) for y in wanted if str(y) in tid]}})
     r = requests.post(f"{API}/{table}", json={"query": query, "response": {"format": "json-stat2"}},
                       headers=HEADERS, timeout=300)
     r.raise_for_status()
