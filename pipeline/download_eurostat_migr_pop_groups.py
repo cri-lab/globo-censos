@@ -6,6 +6,9 @@ other EU27 countries, non-EU27 countries, stateless, unknown), not by country; n
 exists by country (QUESTIONS.md Q68; Cyprus added 2026-11-27 under the same answer: CYSTAT itself
 publishes only Cypriot / other EU / non-EU groups after the 2021 census). Shown as a variant of the nationality and country-of-birth modes; the 2021
 census stays the main variable.
+Poland, Malta, Ireland and Liechtenstein added 2026-12-07 (user's request: no 2021 figures where newer official ones
+exist, Q48/Q58): Eurostat publishes them only in these broad groups after their 2021/2022 censuses, and the map now
+draws each country's newest figures, so these become what the country shows at the national level.
 
 Usage:  .venv\\Scripts\\python.exe pipeline/download_eurostat_migr_pop_groups.py
 Writes data/raw/europa/eurostat_migr_pop_groups/<dataset>.json + SOURCE.md (newest year only).
@@ -25,7 +28,7 @@ import schema  # noqa: E402
 
 URL = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 OUT = schema.RAW_DIR / "europa" / "eurostat_migr_pop_groups"
-COUNTRIES = ["HR", "EL", "CY"]
+COUNTRIES = ["HR", "EL", "CY", "PL", "MT", "IE", "LI"]
 DATASETS = {"migr_pop1ctz": "Population on 1 January by age group, sex and citizenship",
             "migr_pop3ctb": "Population on 1 January by age group, sex and country of birth"}
 

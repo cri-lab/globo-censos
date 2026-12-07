@@ -1,4 +1,8 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+IE,NUTS0,NUTS2024,2025,culture,citizenship_group,Reporting country,4565956.0,0.8392872570114983,europa/eurostat_migr_pop_groups
+IE,NUTS0,NUTS2024,2025,culture,citizenship_group,EU27 countries (from 2020) except reporting country,366693.0,0.06740335696080237,europa/eurostat_migr_pop_groups
+IE,NUTS0,NUTS2024,2025,culture,citizenship_group,Non-EU27 countries (from 2020) nor reporting country,506707.0,0.0931399093943361,europa/eurostat_migr_pop_groups
+IE,NUTS0,NUTS2024,2025,culture,citizenship_group,Stateless,922.0,0.00016947663336322152,europa/eurostat_migr_pop_groups
 EL,NUTS0,NUTS2024,2025,culture,citizenship_group,Reporting country,9635274.0,0.9289397228300089,europa/eurostat_migr_pop_groups
 EL,NUTS0,NUTS2024,2025,culture,citizenship_group,EU27 countries (from 2020) except reporting country,114128.0,0.011003115499065543,europa/eurostat_migr_pop_groups
 EL,NUTS0,NUTS2024,2025,culture,citizenship_group,Non-EU27 countries (from 2020) nor reporting country,622933.0,0.06005716167092559,europa/eurostat_migr_pop_groups
@@ -10,6 +14,18 @@ HR,NUTS0,NUTS2024,2025,culture,citizenship_group,Unknown,215.0,5.54931795010776e
 CY,NUTS0,NUTS2024,2025,culture,citizenship_group,Reporting country,739677.0,0.752494999827054,europa/eurostat_migr_pop_groups
 CY,NUTS0,NUTS2024,2025,culture,citizenship_group,EU27 countries (from 2020) except reporting country,99030.0,0.10074610922453066,europa/eurostat_migr_pop_groups
 CY,NUTS0,NUTS2024,2025,culture,citizenship_group,Non-EU27 countries (from 2020) nor reporting country,144259.0,0.1467588909484153,europa/eurostat_migr_pop_groups
+MT,NUTS0,NUTS2024,2025,culture,citizenship_group,Reporting country,405312.0,0.7058110579016108,europa/eurostat_migr_pop_groups
+MT,NUTS0,NUTS2024,2025,culture,citizenship_group,EU27 countries (from 2020) except reporting country,45771.0,0.07970570309098825,europa/eurostat_migr_pop_groups
+MT,NUTS0,NUTS2024,2025,culture,citizenship_group,Non-EU27 countries (from 2020) nor reporting country,123167.0,0.21448323900740096,europa/eurostat_migr_pop_groups
+PL,NUTS0,NUTS2024,2025,culture,citizenship_group,Reporting country,36069586.0,0.9882756611104406,europa/eurostat_migr_pop_groups
+PL,NUTS0,NUTS2024,2025,culture,citizenship_group,EU27 countries (from 2020) except reporting country,32317.0,0.0008854580293798245,europa/eurostat_migr_pop_groups
+PL,NUTS0,NUTS2024,2025,culture,citizenship_group,Non-EU27 countries (from 2020) nor reporting country,392169.0,0.010745093601629372,europa/eurostat_migr_pop_groups
+PL,NUTS0,NUTS2024,2025,culture,citizenship_group,Stateless,618.0,1.6932668940704014e-05,europa/eurostat_migr_pop_groups
+PL,NUTS0,NUTS2024,2025,culture,citizenship_group,Unknown,2805.0,7.685458960950608e-05,europa/eurostat_migr_pop_groups
+LI,NUTS0,NUTS2024,2025,culture,citizenship_group,Reporting country,26518.0,0.6485838673384533,europa/eurostat_migr_pop_groups
+LI,NUTS0,NUTS2024,2025,culture,citizenship_group,EU27 countries (from 2020) except reporting country,7317.0,0.17896101354987037,europa/eurostat_migr_pop_groups
+LI,NUTS0,NUTS2024,2025,culture,citizenship_group,Non-EU27 countries (from 2020) nor reporting country,7050.0,0.17243066086190872,europa/eurostat_migr_pop_groups
+LI,NUTS0,NUTS2024,2025,culture,citizenship_group,Stateless,1.0,2.4458249767646627e-05,europa/eurostat_migr_pop_groups
 ES,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 FI,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 FR,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
@@ -26,12 +42,9 @@ AL,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_
 LU,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 LV,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 ME,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
-IE,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 IS,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 IT,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 MK,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
-MT,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
-LI,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 NL,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 LT,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 HU,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
@@ -43,9 +56,11 @@ UA,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_
 SK,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 RO,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 NO,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
-PL,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 PT,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
 XK,NUTS0,NUTS2024,2025,culture,citizenship_group,no data,,,europa/eurostat_migr_pop_groups
+IE,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Reporting country,4173134.0,0.7670810204919675,europa/eurostat_migr_pop_groups
+IE,NUTS0,NUTS2024,2025,culture,country_of_birth_group,EU27 countries (from 2020) except reporting country,365376.0,0.06716127374373147,europa/eurostat_migr_pop_groups
+IE,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Non-EU27 countries (from 2020) nor reporting country,901768.0,0.16575770576430102,europa/eurostat_migr_pop_groups
 EL,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Reporting country,9230120.0,0.889878701372449,europa/eurostat_migr_pop_groups
 EL,NUTS0,NUTS2024,2025,culture,country_of_birth_group,EU27 countries (from 2020) except reporting country,233614.0,0.022522797422181214,europa/eurostat_migr_pop_groups
 EL,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Non-EU27 countries (from 2020) nor reporting country,908601.0,0.08759850120536986,europa/eurostat_migr_pop_groups
@@ -56,6 +71,17 @@ HR,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Unknown,178.0,4.5943190470
 CY,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Reporting country,712145.0,0.7244858926961868,europa/eurostat_migr_pop_groups
 CY,NUTS0,NUTS2024,2025,culture,country_of_birth_group,EU27 countries (from 2020) except reporting country,89587.0,0.09113946972733543,europa/eurostat_migr_pop_groups
 CY,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Non-EU27 countries (from 2020) nor reporting country,181234.0,0.18437463757647773,europa/eurostat_migr_pop_groups
+MT,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Reporting country,390485.0,0.6799912929908576,europa/eurostat_migr_pop_groups
+MT,NUTS0,NUTS2024,2025,culture,country_of_birth_group,EU27 countries (from 2020) except reporting country,42604.0,0.07419068350021768,europa/eurostat_migr_pop_groups
+MT,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Non-EU27 countries (from 2020) nor reporting country,141161.0,0.24581802350892468,europa/eurostat_migr_pop_groups
+PL,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Reporting country,35536952.0,0.9736819472130895,europa/eurostat_migr_pop_groups
+PL,NUTS0,NUTS2024,2025,culture,country_of_birth_group,EU27 countries (from 2020) except reporting country,239532.0,0.006562970965541608,europa/eurostat_migr_pop_groups
+PL,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Non-EU27 countries (from 2020) nor reporting country,700727.0,0.019199317651800486,europa/eurostat_migr_pop_groups
+PL,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Unknown,20284.0,0.0005557641695683499,europa/eurostat_migr_pop_groups
+LI,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Reporting country,11812.0,0.28890084625544193,europa/eurostat_migr_pop_groups
+LI,NUTS0,NUTS2024,2025,culture,country_of_birth_group,EU27 countries (from 2020) except reporting country,8650.0,0.21156386049014334,europa/eurostat_migr_pop_groups
+LI,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Non-EU27 countries (from 2020) nor reporting country,20052.0,0.4904368243408502,europa/eurostat_migr_pop_groups
+LI,NUTS0,NUTS2024,2025,culture,country_of_birth_group,Unknown,372.0,0.009098468913564545,europa/eurostat_migr_pop_groups
 ES,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 FI,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 FR,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
@@ -72,12 +98,9 @@ AL,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_
 LU,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 LV,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 ME,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
-IE,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 IS,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 IT,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 MK,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
-MT,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
-LI,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 NL,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 LT,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 HU,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
@@ -89,6 +112,5 @@ UA,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_
 SK,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 RO,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 NO,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
-PL,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 PT,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups
 XK,NUTS0,NUTS2024,2025,culture,country_of_birth_group,no data,,,europa/eurostat_migr_pop_groups

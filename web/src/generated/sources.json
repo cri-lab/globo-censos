@@ -2069,7 +2069,7 @@
   {
    "source_id": "europa/eurostat_migr_pop_groups",
    "title": "Eurostat — migr_pop1ctz / migr_pop3ctb: population on 1 January by broad groups of citizenship / country of birth",
-   "downloaded": "2026-11-27 (datasets last updated by Eurostat 2026-11-26T11:00:00+0100, 2026-11-26T23:00:00+0100)",
+   "downloaded": "2026-12-07 (datasets last updated by Eurostat 2026-11-26T11:00:00+0100, 2026-11-26T23:00:00+0100)",
    "licence": "Eurostat, free reuse with attribution (Commission Decision 2011/833/EU).",
    "reference": "1 January 2025.",
    "raw_versioned": true,
@@ -2795,7 +2795,7 @@
    "downloaded": "2026-12-06",
    "licence": "ISTAT's terms of use, Creative Commons Attribution 4.0 (CC BY 4.0), citing \"Fonte: Istat\".",
    "url": "https://seriestoriche.istat.it/",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship"
    ],
