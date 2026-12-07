@@ -416,6 +416,14 @@ candidates:
     level: country, NUTS 2
     status: none-newer
     searched: "CSP portal (2026-11-26): OSP_OD/tautassk/taut has only the 2000 and 2011 censuses; OSP_PUB/POP/IR (population and its characteristics: change, age, ethnicity, citizenship and country of birth, marital status, life expectancy) has no language table. Register tables IRE031/IRV031/IRV071 are at 1 Jan 2026 (on the map)"
+  - country: LV
+    modes: [language]
+    source: "CSP PIA77, mother tongue and language used at home by region in 2022 (Adult Education Survey, aged 18-69, percentages only)"
+    url: https://data.stat.gov.lv/api/v1/en/OSP_OD/apsekojumi/pieaug_izgl/PIA77.px
+    reference: 2022
+    level: country, NUTS 3 (statistical regions)
+    status: question
+    searched: "2026-12-07: the register-based 2021 census has no language (no administrative data, CSP); the only newer official figures are the 2022 Adult Education Survey shares (QUESTIONS.md Q150)"
   - country: EE
     modes: [nationality, birthplace]
     source: "Statistics Estonia RV066 (citizenship, national), RV068 (citizenship by place of residence), RV069U (country of birth/citizenship by county), 1 January"
@@ -556,3 +564,128 @@ candidates:
     source: "Govern d'Andorra, Enquesta de coneixements i usos lingüístics de la població d'Andorra 2022 (presentation PDF, ari.ad/images/pdf/llengua.pdf)"
     status: candidate
     searched: "2026-12-07: the only language data: a sample survey of adults (identification with several languages allowed; first language in percentages), national level, published as a presentation, not by the Department of Statistics. Not a partition of the whole population as published; not used unless the user wants survey shares (would need a question)"
+  - country: IT
+    modes: [language]
+    source: "ASTAT (Provincia autonoma di Bolzano), astat info 56/2024: Sprachgruppenzählung 2024 / Censimento linguistico 2024, declared language group of Italian citizens resident on 30 Sep 2023, by municipality (percentages, with 2011)"
+    url: https://astat.provincia.bz.it/de/publikationen/ergebnisse-sprachgruppenzahlung-2024
+    published: 2024-12-06
+    reference: 2023-09-30
+    level: South Tyrol municipalities (116, percentages only) and the province (counts)
+    status: question
+    searched: "2026-12-07: the only official language figure in Italy (no census question). Proposed as a language variant in QUESTIONS.md Q149"
+  - country: EE
+    modes: [language, religion]
+    source: "Statistics Estonia, Population and Housing Census 2021 stays the newest breakdown"
+    status: none-newer
+    searched: "2026-12-07: andmed.stat.ee search for mother tongue, native language, religion, language: mother tongue (RLV431, RL21431) and religion (RLV452, RL21451/2) only from the censuses (latest 31 Dec 2021); after that only the Labour Force Survey TT130/TT131 (population aged 15-74, first/second domestic language by ethnic nationality, national, sample). The register publishes ethnic nationality (on the map) but not mother tongue or religion"
+  - country: LT
+    modes: [language, religion]
+    source: "Statistics Lithuania, 2021 Population and Housing Census stays the newest breakdown"
+    status: none-newer
+    searched: "2026-12-07: the 2021 census results (osp.stat.gov.lt, 'Tautybė, gimtoji kalba ir tikyba') state that mother tongue, command of languages and religion are not collected or stored in state registers, so they come only from the census's own survey; no yearly figures after 2021. Ethnicity from the register is on the map (2026)"
+  - country: SI
+    modes: [ethnicity, language, religion]
+    source: "SURS, Census 2002 stays the newest breakdown"
+    status: none-newer
+    searched: "2026-12-07: SiStat search (religion, mother tongue, ethnic): ethnic affiliation, mother tongue and religion only from the 2002 census (05W1002S/05W1006S/05W1007S by municipality, 05W22xxS by statistical region, the last field census); the register-based censuses since 2011 do not cover them. Kept with its year visible (allowed: censuses from 2001)"
+  - country: AT
+    modes: [language, ethnicity]
+    source: "Statistik Austria, Census 2001 (Umgangssprache) stays the newest language figure; ethnicity is not collected"
+    status: none-newer
+    searched: "2026-12-07: the register-based censuses since 2011 (and the 2021 Registerzählung) carry no language; no Microcensus or register table of language spoken (searched statistik.at: Mikrozensus, Migration und Integration, Familien/Haushalte). Ethnicity is not asked in Austria. Language stays the 2001 census at country level (Q102.2)"
+  - country: LI
+    modes: [language, religion, ethnicity]
+    source: "Amt für Statistik Liechtenstein, Volkszählung 2020 stays the newest breakdown"
+    status: none-newer
+    searched: "2026-12-07: the Bevölkerungsstand December 2025 workbook (on the map for citizenship) has no language; its religion series (table 4.13, 'Bevölkerung nach Heimat und Konfession seit 1930') comes from the censuses only, latest 2020. Ethnicity is not asked. Next census 2030"
+  - country: UK
+    modes: [language]
+    source: "Wales: Welsh Government / ONS Annual Population Survey, ability to speak Welsh by local authority (quarterly)"
+    status: not-usable
+    searched: "2026-12-07: the only newer language series in the UK is the ability to speak Welsh (yes/no, APS, people aged 3+), the same kind of variable as Ireland's ability to speak Irish, set aside in Q102.1; the census 2021 main language stays on the map"
+  - country: UK
+    modes: [religion]
+    source: "ONS / NRS / NISRA censuses 2021-2022 stay the newest breakdown by local authority"
+    status: none-newer
+    searched: "2026-12-07: Nomis dataset catalogue search 'religion': census tables only (2001, 2011, 2021); the Annual Population Survey dataset NM_17_5 has no religion variable. No register or yearly estimate of religion by local authority"
+  - country: CZ
+    modes: [ethnicity, language, religion]
+    source: "ČSÚ, Census 2021 stays the newest breakdown"
+    status: none-newer
+    searched: "2026-12-07: ethnicity (národnost), mother tongue and religious belief come only from the census forms (voluntary questions, not in administrative registers, per ČSÚ census papers); search of ČSÚ publications found no yearly estimate or register table after the 2021 census"
+  - country: SK
+    modes: [ethnicity, language, religion]
+    source: "ŠÚ SR, Census of Population, Houses and Dwellings 2021 stays the newest breakdown"
+    status: none-newer
+    searched: "2026-12-07: nationality (národnosť), mother tongue and religion published only from the 2021 census (scitanie.sk, reference 1 Jan 2021); the yearly demographic releases (2024, 2025) give totals, age and sex only"
+  - country: RO
+    modes: [ethnicity, language, religion]
+    source: "INS, Recensământul Populației și Locuințelor 2021 stays the newest breakdown"
+    status: none-newer
+    searched: "2026-12-07: ethnicity, mother tongue and religion are voluntary self-declarations of the 2021 census (results Dec 2022 / Jul 2023); no INS yearly estimate by these characteristics found (searched INS releases; TEMPO population estimates are by age, sex and residence)"
+  - country: PL
+    modes: [ethnicity, language, religion]
+    source: "GUS, Narodowy Spis Powszechny 2021 stays the newest breakdown"
+    status: none-newer
+    searched: "2026-12-07: national-ethnic identity, language used at home and religion published only from the 2021 census (final tables Sep 2023, gmina files Dec 2023 / Apr 2024); no yearly or PESEL-based table found"
+  - country: HU
+    modes: [ethnicity, language, religion]
+    source: "KSH, Népszámlálás 2022 stays the newest breakdown"
+    status: none-newer
+    searched: "2026-12-07: nationality, mother tongue and religion from the 2022 census only; the last microcensus with them was 2016 (older); no yearly estimate or 2026 microcensus results found"
+  - country: BG
+    modes: [ethnicity, language, religion]
+    source: "NSI, Census 2021 (7 Sep 2021) stays the newest breakdown"
+    status: none-newer
+    searched: "2026-12-07: ethnic group, mother tongue and religion are voluntary census questions; NSI publishes them from the 2021 census only, no yearly release"
+  - country: HR
+    modes: [ethnicity, language, religion]
+    source: "DZS, Census 2021 stays the newest breakdown"
+    status: none-newer
+    searched: "2026-12-07: DZS publishes ethnicity (1971-2021), religion (2001-2021) and mother tongue (1991-2021) from the censuses only; population estimates are by age and sex"
+  - country: LV
+    modes: [religion]
+    source: "none: no official population figure by religion"
+    status: none-newer
+    searched: "2026-12-07: neither the 2011 nor the 2021 census asked religion; CSP KUR010 counts registered congregations by denomination (1990-2021), not people; the Ministry of Justice report lists members as declared by each organisation (each counts differently, not a statistics office). Mode stays grey"
+  - country: ES
+    modes: [language]
+    source: "Eustat Population and Housing Census 2021 (Basque Country: language spoken at home tbl0021959, first language tbl0021955, by province); Idescat EULP 2023 (Catalonia, survey 15+, by sampling area)"
+    url: https://en.eustat.eus/estadisticas/tema_16/opt_1/temas.html
+    reference: 2021-01-01
+    level: NUTS 2 ES21, NUTS 3 (Basque Country only)
+    status: question
+    searched: "2026-12-07: INE asks no language; regional offices do (Eustat exhaustive census, Idescat survey by sampling areas that are not NUTS 3). QUESTIONS.md Q151"
+  - country: LU
+    modes: [language]
+    source: "STATEC RP2021 N°8 'Linguistic diversity on the rise', Table 1 (main language, censuses 2021 and 2011, Luxembourg as a whole)"
+    url: https://statistiques.public.lu/dam-assets/catalogue-publications/rp-2021/rp08-diversit-linguistique/rp08-02-02-en.pdf
+    reference: 2021-11-08
+    level: country (LU = LU00 = LU000)
+    status: done
+    searched: "2026-12-07: LUSTAT has no dataflow with the census language questions; commune figures only as single-language WMS maps (geoportail), not tables; the 2021 census is the newest (next 2031). Religion and ethnicity: not asked"
+  - country: SE
+    modes: [language, religion]
+    source: "none: Statistics Sweden registers record neither language nor religion"
+    status: none-newer
+    searched: "2026-12-07: SCB's register-based statistics have no language or religion variable; Church of Sweden membership is published by the church itself (not an official statistics producer) and the Agency for Support to Faith Communities counts members as reported by each community. Modes stay grey"
+  - country: "NO"
+    modes: [language, ethnicity]
+    source: "none: SSB has no language or ethnicity variable (Sámi parliament electoral roll is not a population statistic)"
+    status: none-newer
+    searched: "2026-12-07: register-based statistics; religion covered by Church of Norway / faith community membership already on the map"
+  - country: DK
+    modes: [language]
+    source: "none: Statistics Denmark registers record no language"
+    status: none-newer
+    searched: "2026-12-07: register-based statistics, no language variable"
+  - country: NL
+    modes: [language]
+    source: "none: CBS publishes no language of the population (Frisian only in provincial surveys)"
+    status: none-newer
+    searched: "2026-12-07: register-based virtual census, no language variable"
+  - country: IS
+    modes: [ethnicity, language]
+    source: "none: Statistics Iceland records neither"
+    status: none-newer
+    searched: "2026-12-07: register-based statistics; background (immigrant status) and religion are already on the map"

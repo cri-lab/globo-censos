@@ -180,9 +180,24 @@ class RegroupedPayload implements ModePayload {
     const home = continentLabel(PALETTE.home_continent?.[this.country] ?? "europe");
     return mergeContinents(merged, (c) => (c.startsWith(HOME_PREFIX) || native.has(c) ? home : continentLabel(table[c])));
   }
+  /**
+   * The merged category of the reporting country's own continent ("__continent__:European") while the continental
+   * view applies, else undefined: a foreign-only table's uncovered people (nationals / born in the country) count
+   * there (user decision 2026-12-07, nonnative.ts).
+   */
+  get homeContinent(): string | undefined {
+    if (!continental || !isContinentalKey(this.modeKey)) return undefined;
+    const label = continentLabel(PALETTE.home_continent?.[this.country] ?? "europe");
+    return label ? CONTINENT_PREFIX + label : undefined;
+  }
   toJSON(): ModePayload {
     return { year: this.year, source_id: this.source_id, cats: this.cats };
   }
+}
+
+/** The home-continent category of a regrouped payload while the continental view applies (see homeContinent). */
+export function homeContinentOf(payload: unknown): string | undefined {
+  return payload instanceof RegroupedPayload ? payload.homeContinent : undefined;
 }
 
 /**

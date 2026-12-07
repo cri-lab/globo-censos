@@ -1315,3 +1315,32 @@ Opciones:
 - **A)** Mostrarla como los registros de solo extranjeros: variable «Language spoken at home other than English or Irish (speakers of other languages only)», en NUTS 3 (condados enteros, como la línea temporal de Irlanda) y en el país; el color se calcula sobre la población total de la región y el resto se pinta con el color de Irlanda como «English or Irish speakers», sin cifra (nunca se resta). 2011 y 2016 entran en la línea temporal.
 - **B)** No usarla: Irlanda sigue en gris rayado en Idioma.
 **Recomendación**: A — es dato oficial del censo más reciente y el panel deja claro que solo cuenta a los hablantes de otras lenguas.
+
+## Q149 — Tirol del Sur (Bolzano), modo Idioma: declaración de pertenencia a grupo lingüístico 2024 y 2011 por municipio (ASTAT) (no bloquea) · ABIERTA · 2026-12-07
+**Contexto**: Italia no tiene nada en el modo Idioma. La provincia de Bolzano hace por ley (art. 89 del Estatuto de autonomía) una **declaración de pertenencia a uno de los tres grupos lingüísticos** (alemán, italiano, ladino). La última es de 2024: residentes con ciudadanía italiana a 30-9-2023, 450 373 declaraciones válidas; provincia: alemán 68,61 %, italiano 26,98 %, ladino 4,41 %. El ASTAT (astat info 56/2024, PDF) da los **116 municipios** en porcentaje con dos decimales, junto con 2011. Los recuentos absolutos solo vienen para la provincia. Uso permitido citando la fuente.
+**Limitaciones**: no es la lengua materna ni la hablada en casa, sino un grupo declarado con efectos legales (cuotas de empleo público). Deja fuera a los extranjeros (≈10 % de los residentes). A nivel municipal solo hay porcentajes, sin cifras.
+**Opciones**:
+- **A)** Variante del modo Idioma «Declared language group (Italian citizens)» en los municipios de Bolzano (LAU), en la provincia (NUTS 3 ITH10) y en NUTS 2 ITH1. La provincia lleva los recuentos publicados; los municipios llevan solo el porcentaje y el panel indica que la cifra no se publica. El resto de Italia queda en gris. 2011 va a la línea temporal.
+- **B)** Solo la provincia, con recuentos.
+- **C)** No usarlo.
+**Recomendación**: A — es el único dato oficial de lengua en Italia y es muy reciente; el panel explica qué mide.
+
+## Q150 — Letonia, modo Idioma: lengua materna y lengua hablada en casa 2022 por región estadística (encuesta de educación de adultos, CSP PIA77) (no bloquea) · ABIERTA · 2026-12-07
+**Contexto**: el modo Idioma de Letonia se queda en el censo 2011 (TSG11-07), un dato de hace 15 años (nombre en rojo). El censo 2021 se hizo con registros y no tiene lengua: el CSP dice que no hay datos administrativos de lengua materna ni de la lengua hablada en casa. Lo único oficial más nuevo es la tabla **PIA77** del portal del CSP (https://data.stat.gov.lv/api/v1/en/OSP_OD/apsekojumi/pieaug_izgl/PIA77.px): «Mother tongue and language used at home by region in 2022». Viene de la **encuesta de educación de adultos 2022** y cubre a la población de **18–69 años**. Da **solo porcentajes**, sin recuentos, para Latvian (con «..Latgalian» como subpartida), Belarusian, Russian, Ukrainian y Other. Están Letonia y las 6 regiones estadísticas (LV006 Riga, LV007 Pierīga, LV008 Vidzeme, LV003 Kurzeme, LV009 Zemgale, LV005 Latgale), que son los NUTS 3 que ya usamos. País: casa 62,0 % letón, 34,6 % ruso.
+**Precedente**: en Q138 aceptaste el Microcenso austriaco por muestreo como dato actual de religión cuando el último censo era de 2001.
+**Opciones**:
+- **A)** Variantes «Language used at home (survey, aged 18–69)» (principal, como el censo 2011) y «Mother tongue (survey, aged 18–69)» en el país y en NUTS 3, marcadas como encuesta, solo con porcentajes y con el panel diciendo que la cifra no se publica. Latgalian se muestra como subpartida de Latvian, sin sumarse dos veces. El censo 2011 pasa a la línea temporal.
+- **B)** Dejar el censo 2011 como dato actual.
+**Recomendación**: A — es el dato oficial más reciente (Q58) y sigue el precedente de Q138.
+
+## Q151 — España, modo Idioma: fuentes autonómicas (País Vasco con el censo de Eustat; Cataluña con la EULP de Idescat) (no bloquea) · ABIERTA · 2026-12-07
+**Contexto**: España está en gris en el modo Idioma porque el INE no pregunta la lengua. Algunos institutos autonómicos de estadística sí lo hacen:
+- **País Vasco: censo de Eustat** (exhaustivo, con registros, 1-1-2021; serie quinquenal 2001–2021). Da la población de 2 años o más por **lengua hablada en casa** (tabla tbl0021959) y por **primera lengua** (tbl0021955), con recuentos para la Comunidad Autónoma y las tres provincias (NUTS 3 ES211 Araba, ES212 Gipuzkoa y ES213 Bizkaia). En casa (2021) aparecen «Basque» 282 338, «Spanish» 1 554 836 y además, previsiblemente, «Basque and Spanish» y «Other» (lo compruebo al descargar). También hay tabla por comarca (tbl0021962), pero no tenemos su geometría. Licencia de Eustat: reutilización citando la fuente.
+- **Cataluña: EULP 2023 de Idescat** (encuesta, población de 15 años o más). Da primera lengua, lengua de identificación y lengua habitual en % y efectivos estimados, por **ámbito territorial de muestreo** (7–8 ámbitos más Arán). No coinciden con las provincias NUTS 3, así que haría falta una geometría nueva (unión de comarcas).
+- **Galicia: IGE**, «Enquisa estrutural a fogares. Coñecemento e uso do galego» (encuesta, 2003, 2008, 2013, 2018 y 2023). La lengua habitual (2023: el 45,5 % habla gallego habitualmente) se publica en porcentajes; está por confirmar que haya desglose por provincia (NUTS 3) en sus tablas.
+- Otras comunidades (Valencia, Baleares, Navarra): sin revisar todavía.
+**Opciones**:
+- **A)** País Vasco ahora: variante «Language spoken at home (population aged 2+)» (principal) y «First language» en la Comunidad Autónoma (NUTS 2 ES21) y las tres provincias. 2021 es el dato actual y 2001–2016, si Eustat publica la serie con las mismas categorías, va a la línea temporal. El resto de España queda en gris. Cataluña, más adelante y solo si apruebas una geometría de ámbitos.
+- **B)** A más Cataluña con la geometría de ámbitos territoriales, construida uniendo comarcas del catálogo LAU.
+- **C)** Nada de fuentes autonómicas.
+**Recomendación**: A — es un censo completo, oficial y con recuentos, sin geometría nueva.

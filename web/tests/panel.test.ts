@@ -48,3 +48,18 @@ test("categories with nobody in the region are left out of the breakdown", () =>
   const s = panelModel({ year: 2024, source_id: "s", cats: [["A", 0.9, null], ["B", 0.1, null], ["C", 0, null]] });
   assert.deepEqual(s.rows.map((r) => r.raw), ["A", "B"]);
 });
+
+test("the uncovered people get population minus counted only with a same-year population (2026-12-07)", () => {
+  const raw = { year: 2026, source_id: "x/y", cats: [["A", 0.75, 300], ["B", 0.25, 100]] };
+  const m = panelModel(raw, undefined, 4000, "Natives", true);
+  assert.deepEqual([m.rows[0].category, m.rows[0].share, m.rows[0].value, m.rows[0].derived], ["Natives", "90.0 %", "3,600", true]);
+  const old = panelModel(raw, undefined, 4000, "Natives", false);
+  assert.deepEqual([old.rows[0].share, old.rows[0].value, old.rows[0].derived], ["—", "—", undefined]);
+});
+
+test("in the continental view the uncovered people join their own continent's row", () => {
+  const raw = { year: 2026, source_id: "x/y", cats: [["__continent__:Asian", 0.6, 300], ["__continent__:European", 0.4, 200]] };
+  const m = panelModel(raw, undefined, 1000, "Natives", true, "__continent__:European");
+  assert.deepEqual(m.rows.map((r) => [r.raw, r.value, r.share, r.groupShare]),
+    [["__continent__:European", "700", "70.0 %", "—"], ["__continent__:Asian", "300", "30.0 %", "60.0 %"]]);
+});

@@ -68,6 +68,9 @@ BOUNDARIES = ROOT / "data" / "boundaries"
 OUT_DIR = ROOT / "web" / "public" / "dev"
 # Total population of the regions (Phase 0c F2): separate tables, not in the common long format.
 POPULATION_DIR = PROCESSED / "population"
+# Population of the same reference date as a foreign-only table (user decision 2026-12-07): its uncovered people are
+# shown as this population minus the people counted (web/src/population.ts populationFor).
+POPULATION_MATCH_DIR = PROCESSED / "population_matched"
 
 NON_EUROPE = ("eeuu_", "canada_", "uk_")
 EUROSTAT_PREFIX = "europa_eurostat_cens_"   # the Eurostat census hub tables (NUTS 2021); other Eurostat tables are national-level sources
@@ -418,6 +421,7 @@ def build_level(area: str, level: str) -> Path:
                     if version in COMPLEMENTARY_VERSIONS:
                         # The population lookup needs the version, which the overlapping level drops here.
                         attach_population([f], cached_population())
+                        attach_population_match([f])
                         f["properties"].pop("boundary_version", None)
                     else:
                         f["properties"]["boundary_version"] = version
@@ -443,6 +447,7 @@ def build_level(area: str, level: str) -> Path:
         spans.append((start, len(features), part))
     del parts, feats, part
     attach_population(features)
+    attach_population_match(features)
     out = OUT_DIR / f"{area}_{level}.geojson"
     out.parent.mkdir(parents=True, exist_ok=True)
     modes = write_level_modes(features, spans, OUT_DIR / f"{area}_{level}")
@@ -554,6 +559,42 @@ def attach_population(features: list[dict], population: dict[tuple[str, str], li
         pop = population.get((str(p.get("boundary_version")), str(p.get("region_id"))))
         if pop is not None:
             p["population"] = pop
+            n += 1
+    return n
+
+
+_MATCH: dict | None = None
+
+
+def load_population_match(folder: Path | None = None) -> dict[tuple[str, str], list]:
+    """(boundary_version, region_id) -> [population, year, source_id, for_source] from
+    data/processed/population_matched/*.csv; a region given twice is an error (one foreign-only table per region)."""
+    global _MATCH
+    if folder is None and _MATCH is not None:
+        return _MATCH
+    out: dict[tuple[str, str], list] = {}
+    d = folder or POPULATION_MATCH_DIR
+    for f in sorted(d.glob("*.csv")) if d.is_dir() else []:
+        df = pd.read_csv(f, dtype={"region_id": str, "boundary_version": str, "source_id": str, "for_source": str})
+        for r in df.itertuples():
+            key = (r.boundary_version, r.region_id)
+            if key in out:
+                raise SystemExit(f"{f.name}: same-date population of {key} given twice")
+            out[key] = [int(r.population), int(r.year), r.source_id, r.for_source]
+    if folder is None:
+        _MATCH = out
+    return out
+
+
+def attach_population_match(features: list[dict], match: dict[tuple[str, str], list] | None = None) -> int:
+    """Add `population_match` = [total, year, source_id, for_source] where the boundary version and code match."""
+    match = load_population_match() if match is None else match
+    n = 0
+    for f in features:
+        p = f["properties"]
+        m = match.get((str(p.get("boundary_version")), str(p.get("region_id"))))
+        if m is not None:
+            p["population_match"] = m
             n += 1
     return n
 

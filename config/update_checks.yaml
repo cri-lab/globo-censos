@@ -91,6 +91,10 @@ sources:
     - kind: hash   # table 07459 metadata: its year list grows with each 1 January release
       url: https://data.ssb.no/api/v0/en/table/07459
       note: new SSB population year (each spring)
+  luxembourg/statec_rp2021_language:   # census 2021 language publication (final); the 2031 census will be a new source
+    - kind: hash
+      url: https://statistiques.public.lu/dam-assets/catalogue-publications/rp-2021/rp08-diversit-linguistique/rp08-02-02-en.pdf
+      note: STATEC replaced the RP2021 N°8 language publication (Table 1, main language)
   luxembourg/statec_communes:   # census 2021 by commune (DF_B1625 / DF_B1626): final, a change means a correction
     - kind: hash
       url: https://lustat.statec.lu/rest/dataflow/LU1/DSD_CENSUS_GROUP7_10@DF_B1625/1.0

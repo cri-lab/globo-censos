@@ -20,6 +20,7 @@ import { t, tMaybe } from "./i18n.ts";
 import type { CategoryRow, ModePayload } from "./styling.ts";
 import { parsePayload } from "./modes.ts";
 import { baseSource } from "./source-alias.ts";
+import { homeContinentOf } from "./regroup.ts";
 
 interface NativeSpec {
   native: string[];
@@ -65,13 +66,21 @@ export function wholePopulationPayload(raw: unknown, modeKey: string, population
   const pop = population as number;
   let byPop = CACHE.get(payload);
   if (!byPop) CACHE.set(payload, (byPop = new Map()));
-  const k = `${modeKey}|${pop}`;
+  // In the continental view the uncovered people (nationals / born in the country) are part of the country's own
+  // continent (user decision 2026-12-07): no separate REST_CATEGORY row then.
+  const home = homeContinentOf(raw) ?? homeContinentOf(payload);
+  const k = `${modeKey}|${pop}|${home ?? ""}`;
   let out = byPop.get(k);
   if (!out) {
     const cats = payload.cats as CategoryRow[];
     const counted = cats.reduce((sum, [, , v]) => sum + v, 0);
     const rows: CategoryRow[] = cats.map(([c, , v]) => [c, v / pop, v]);
-    rows.unshift([REST_CATEGORY, Math.max(0, 1 - counted / pop), 0]);
+    const restShare = Math.max(0, 1 - counted / pop);
+    const own = home ? rows.find(([c]) => c === home) : undefined;
+    if (own) own[1] += restShare;
+    else if (home) rows.push([home, restShare, 0]);
+    else rows.unshift([REST_CATEGORY, restShare, 0]);
+    if (home) rows.sort((a, b) => b[1] - a[1]);
     out = { ...payload, cats: rows };
     byPop.set(k, out);
   }

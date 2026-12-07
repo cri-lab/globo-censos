@@ -3701,6 +3701,48 @@
    ]
   },
   {
+   "source_id": "luxembourg/statec_rp2021_language",
+   "title": "STATEC Luxembourg — Census 2021, main language (RP2021 N°8 \"Linguistic diversity on the rise\")",
+   "reference": "census of 8 November 2021 (newest year); census of 1 February 2011 (timeline).",
+   "downloaded": "2026-12-07",
+   "licence": "Creative Commons CC0 1.0 (STATEC portal legal notice, https://statistiques.public.lu/en/support/notice.html; STATEC asks reusers to cite it as the source). PDF versioned.",
+   "url": "https://statistiques.public.lu/dam-assets/catalogue-publications/rp-2021/rp08-diversit-linguistique/rp08-02-02-en.pdf",
+   "raw_versioned": false,
+   "variables": [
+    "language/main_language"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2021"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "luxembourg/statec_rp2021_language_timeline",
+   "title": "STATEC Luxembourg — Census 2011, main language (timeline)",
+   "raw_versioned": false,
+   "variables": [
+    "language/main_language"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2011"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "magyarorszag/ksh_census1990_timeline",
    "title": "KSH — Population Census 2011, regional data: mother tongue and nationality 1930-2011; rows of the 1990 census (timeline)",
    "downloaded": "2026-12-03",

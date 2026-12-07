@@ -9,7 +9,7 @@ import { classifyRegion } from "./styling.ts";
 import { parsePayload, type MapMode } from "./modes.ts";
 import { colorFor, homeNationColor, residualFor, REST_CATEGORY } from "./palette.ts";
 import { formatShare } from "./panel.ts";
-import { populationOf } from "./population.ts";
+import { populationFor } from "./population.ts";
 import { rankedOverPopulation, restLabel, wholePopulationPayload } from "./nonnative.ts";
 import { categoryLabel, modeVariable } from "./categories.ts";
 import { baseSource } from "./source-alias.ts";
@@ -58,7 +58,7 @@ export function tooltipModel(props: Record<string, unknown>, mode: MapMode): Too
   const when = payload && !payload.nodata ? ` · ${payload.year}` : "";
   // Whole population (user decision 2026-11-29): foreign-only tables are ranked over the region's total population,
   // with the people they do not cover as one group (named, never given a figure: see nonnative.ts).
-  const population = populationOf(props)?.value;
+  const population = populationFor(props, payload)?.value;
   const overPopulation = rankedOverPopulation(payload, mode.key, population);
   const ranked = parsePayload(wholePopulationPayload(payload, mode.key, population));
   const style = classifyRegion(ranked, 0.1, residualFor(mode.key));

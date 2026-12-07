@@ -42774,7 +42774,7 @@ greenland/statgl_bexkirk:
   - en: Member of Church of Denmark
     original: Member of Church of Denmark
     status: ok
-  - en: 'Member of a Congregation (and Church of Denmark)'
+  - en: Member of a Congregation (and Church of Denmark)
     original: Member of a Congregation (and Church of Denmark)
     status: ok
   - en: Outside Church of Denmark
@@ -42791,7 +42791,7 @@ greenland/statgl_bexkirk_timeline:
   - en: Member of Church of Denmark
     original: Member of Church of Denmark
     status: ok
-  - en: 'Member of a Congregation (and Church of Denmark)'
+  - en: Member of a Congregation (and Church of Denmark)
     original: Member of a Congregation (and Church of Denmark)
     status: ok
   - en: Outside Church of Denmark
@@ -42802,7 +42802,7 @@ greenland/statgl_bexkirk_timeline:
     status: ok
 greenland/statgl_bexst6:
   citizenship_country:
-  - en: '??? (label as published)'
+  - en: ??? (label as published)
     original: ???
     status: ok
   - en: Afghanistan
@@ -42951,7 +42951,7 @@ greenland/statgl_bexst6:
     status: ok
 greenland/statgl_bexst6_timeline:
   citizenship_country:
-  - en: '??? (label as published)'
+  - en: ??? (label as published)
     original: ???
     status: ok
   - en: Afghanistan
@@ -53213,6 +53213,52 @@ luxembourg/statec_lustat:
     status: ok
   - en: Ethiopia
     original: Éthiopie
+    status: ok
+luxembourg/statec_rp2021_language:
+  main_language:
+  - en: English
+    original: English
+    status: ok
+  - en: French
+    original: French
+    status: ok
+  - en: German
+    original: German
+    status: ok
+  - en: Italian
+    original: Italian
+    status: ok
+  - en: Luxembourgish
+    original: Luxembourgish
+    status: ok
+  - en: Other language
+    original: Other language
+    status: ok
+  - en: Portuguese
+    original: Portuguese
+    status: ok
+luxembourg/statec_rp2021_language_timeline:
+  main_language:
+  - en: English
+    original: English
+    status: ok
+  - en: French
+    original: French
+    status: ok
+  - en: German
+    original: German
+    status: ok
+  - en: Italian
+    original: Italian
+    status: ok
+  - en: Luxembourgish
+    original: Luxembourgish
+    status: ok
+  - en: Other language
+    original: Other language
+    status: ok
+  - en: Portuguese
+    original: Portuguese
     status: ok
 magyarorszag/ksh_census1990_timeline:
   ethnicity:

@@ -815,8 +815,8 @@ modes:
       - *ethno_rules
     default: eth_other
 
-  language__main_language:   # ONS, NISRA, Swiss Structural Survey, CYSTAT (language spoken best), Census of Gibraltar 2022
-    sources: [liechtenstein/statistik, cyprus/cystat_census2001, switzerland/bfs_vz2000, uk/nisra_census2011, cyprus/cystat_census2011, cyprus/cystat_census2021, gibraltar/census2022, switzerland/bfs_structural_survey, uk/nisra_census2021, uk/ons_census2021_ew, uk/nrs_census2022, liechtenstein/statistik_census2020]
+  language__main_language:   # ONS, NISRA, Swiss Structural Survey, CYSTAT (language spoken best), Census of Gibraltar 2022, STATEC 2021
+    sources: [liechtenstein/statistik, cyprus/cystat_census2001, switzerland/bfs_vz2000, uk/nisra_census2011, cyprus/cystat_census2011, cyprus/cystat_census2021, gibraltar/census2022, switzerland/bfs_structural_survey, uk/nisra_census2021, uk/ons_census2021_ew, uk/nrs_census2022, liechtenstein/statistik_census2020, luxembourg/statec_rp2021_language]
     match: search
     residual: *ethno_residual
     rules: *ethno_rules

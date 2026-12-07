@@ -2371,3 +2371,13 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Lista de años de la región completa desde el primer clic: el panel descarga el historial del modo (antes solo llegaba al abrir la línea temporal).
 - Tooltip: «Modo · año», población (solo el año) justo debajo del título, top 5; sin variable ni fuente. Panel: variable y fuente al final, bajo el desglose y sus notas.
 - Ajustes y leyenda sin barra de desplazamiento interna: fuera los párrafos de ayuda (vista continental, umbral del rayado, capas; quedan como texto emergente), leyenda más compacta (8 países, «+N more», «No data» y «Not covered» en una fila).
+
+### 2026-12-07 (tarde, 3) — bucle de datos: auditoría de frescura y Luxemburgo idioma
+- Auditoría (`config/freshness_candidates.yaml`), sin nada más nuevo: EE, LT, SI, AT, LI, CZ, SK, RO, PL, HU, BG, HR (etnicidad/idioma/religión solo por censo), Reino Unido religión, Letonia religión (no hay cifra oficial de personas).
+- Preguntas nuevas: **Q149** Tirol del Sur (grupo lingüístico declarado 2024), **Q150** Letonia idioma (encuesta de adultos 2022, solo %), **Q151** España idioma (censo de Eustat en el País Vasco; EULP de Idescat en Cataluña).
+- **Luxemburgo, modo Idioma**: lengua principal del censo 2021 (STATEC RP2021 n.º 8, tabla 1, CC0), país entero; 2011 en la línea temporal. STATEC no publica tabla por comuna.
+- Corregido: las notas del panel de Groenlandia (BEEST6/BEEKIRK) no estaban enlazadas en `source-notes.ts`.
+- Antigüedad (pregunta del usuario sobre Francia 2023 en verde): al pulsar el año más reciente de la región se vuelve a la vista actual (antigüedad respecto a 2026 → naranja); en la línea temporal la frase dice «Timeline year {año}: … then».
+- Fuentes de solo extranjeros/nacidos fuera (decisión del usuario 2026-12-07, Noruega): la fila del resto («Born in Norway…») lleva cifra y % = población oficial − contados cuando ambas son del mismo año; si no, «—». Solo en la web (`panel.ts`); CLAUDE.md y la nota del panel actualizadas.
+- Población de la misma fecha para las tablas de solo extranjeros (`data/processed/population_matched/`, `population_match` en las regiones, `populationFor` en la web): Chequia 31 dic 2024 (ČSÚ OBY02A), Portugal NUTS 0/2 31 dic 2023 (INE 0012903), EE. UU. total B05012 de la misma ACS (5 años 2020–2024 y 1 año 2025), Bosnia total del censo 2013. Con ella se calculan los % y el resto. Noruega, Alemania, Eslovenia y Canadá ya coincidían por año. Polonia (permisos a 26 nov 2026) sigue sin población de esa fecha → «—». Pendiente: años antiguos de la línea temporal.
+- Vista continental: el resto (nacidos en el país / nacionales) se suma al continente del propio país en mapa, tooltip y panel (Noruega → European 91,3 %).

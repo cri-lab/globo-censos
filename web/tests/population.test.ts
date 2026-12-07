@@ -22,3 +22,13 @@ test("a population copied from the NUTS 2024 region with the same boundary says 
   assert.equal(pop?.from, "NUTS2024");
   assert.match(populationLine(pop!), /NUTS 2024 region with the same boundary/);
 });
+
+test("populationFor takes the same-date population only for its own source and year", async () => {
+  const { populationFor } = await import("../src/population.ts");
+  const props = { population: [100, 2026, "a/pop"], population_match: [90, 2024, "a/pop", "a/foreigners"] };
+  assert.deepEqual(populationFor(props, { source_id: "a/foreigners", year: 2024 }),
+    { value: 90, year: 2024, sourceId: "a/pop", matched: true });
+  assert.equal(populationFor(props, { source_id: "a/foreigners", year: 2023 })?.value, 100);
+  assert.equal(populationFor(props, { source_id: "b/other", year: 2024 })?.value, 100);
+  assert.equal(populationFor(props, null)?.value, 100);
+});

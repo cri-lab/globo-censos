@@ -36,7 +36,7 @@ import { FOCUS_ZERO, buildGroups, focusColor, groupShare, searchGroups, type Gro
 import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
 import { dataGroup, resolveKeys } from "./unified";
-import { isContinental, regroup, setContinental } from "./regroup";
+import { homeContinentOf, isContinental, regroup, setContinental } from "./regroup";
 import { STALE_YEARS, ageLevel, coverageByYear, payloadAsOf, regionYears, sliderRange, validAt, type CoverageYear } from "./timeline";
 import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeHistory, decodeMode, type EncodedHistory, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
@@ -63,7 +63,7 @@ import { THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP, clampThreshold, formatPer
 import { icon, type IconName } from "./icons";
 import { groupByKind, sheetAfterDrag, type SheetState } from "./ui";
 import { formatYearSpan, yearSpan } from "./years";
-import { formatCount, populationOf, populationShort, populationWhen } from "./population";
+import { formatCount, populationFor, populationOf, populationShort, populationWhen } from "./population";
 import type { ModeKind } from "./modes";
 
 document.title = t("app.title");
@@ -535,7 +535,7 @@ function computeFocus(): void {
     return d.keys.map((key, i) => {
       if (key === null) return undefined;
       const raw = payloadAt(d.data, i, key);
-      const p = parsePayload(wholePopulationPayload(raw, key, populationOf(payloads[i])?.value));
+      const p = parsePayload(wholePopulationPayload(raw, key, populationFor(payloads[i], parsePayload(raw))?.value));
       if (!p || p.nodata || !p.cats) return undefined;
       const variable = modeVariable(key);
       const g = groupShare(p.cats as [string, number, number | null][], (c) => categoryLabel(p.source_id, variable, c), f.label,
@@ -567,7 +567,8 @@ function paintLayer(d: DrawnLayer): FeaturePaint[] {
     if (key === null) return { ...EMPTY_PAINT };
     if (d.future?.[i]) return { fill: NODATA_BASE_COLOR, pattern: NODATA_PATTERN_ID, hatchOpacity: 1, v: 1 };
     // Whole population (user decision 2026-11-29): foreign-only tables ranked over the region's total population.
-    const payload = wholePopulationPayload(payloadOf(key, i), key, populationOf(payloads[i])?.value);
+    const rawPayload = payloadOf(key, i);
+    const payload = wholePopulationPayload(rawPayload, key, populationFor(payloads[i], parsePayload(rawPayload))?.value);
     const p = paintFor(payload, threshold, key, regionIdOf(payloads[i]));
     if (p.pattern && p.hatchColor) ensurePattern(p.pattern, p.hatchColor, p.hatchLevel);
     return { fill: p.fill, pattern: p.pattern, hatchOpacity: p.hatchOpacity, v: 1 };
@@ -1893,8 +1894,13 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   const at = propsAt(layer.data, id, key);
   const parsed = parsePayload(at[key]);
   const future = !!layer.future?.[id];
-  const denominator = sharesOfPopulation(!!nativeSpec(parsed?.source_id, key)?.foreign_only, populationOf(props)?.value);
-  const model = panelModel(future ? null : at[key], (sid, c) => categoryLabel(sid, variable, c), denominator, restLabel(parsed?.source_id));
+  const regionPop = populationFor(props, parsed);
+  const denominator = sharesOfPopulation(!!nativeSpec(parsed?.source_id, key)?.foreign_only, regionPop?.value);
+  // The people the table does not cover get a figure (population minus those counted) only when the official
+  // population has the same reference year as the table (user decision 2026-12-07).
+  const restFigure = !!regionPop && typeof parsed?.year === "number" && regionPop.year === parsed.year;
+  const model = panelModel(future ? null : at[key], (sid, c) => categoryLabel(sid, variable, c), denominator,
+    restLabel(parsed?.source_id), restFigure, homeContinentOf(at[key]));
   box.replaceChildren();
   const head = el("div", undefined, "detail-head");
   const titles = el("div");
@@ -1907,7 +1913,12 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   head.classList.toggle("aged", !!age);
   if (age) {
     head.style.setProperty("--age", age.color);
-    titles.append(el("p", t(age.label as MessageKey), "detail-age"));
+    // On the timeline the age is counted from the timeline year, so the sentence names it (a 2023 census seen at
+    // 2023 is not "less than 2 years old" today).
+    const sentence = timelineOpen && asOf !== null
+      ? t(`${age.label}_asof` as MessageKey).replace("{year}", String(asOf))
+      : t(age.label as MessageKey);
+    titles.append(el("p", sentence, "detail-age"));
   } else head.style.removeProperty("--age");
   if (foundPlace && foundPlace !== name) titles.append(el("p", t("search.found_in").replace("{place}", foundPlace), "detail-found"));
   const close = iconButton("close", t("panel.close"), "icon-btn");
@@ -1961,14 +1972,20 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   }
   const notes = notesFor(model.sourceId, variable, layer.spec.level.id, String(props.region_id ?? ""));
   if (mode.note && !notes.includes(mode.note)) notes.unshift(mode.note);
-  if (model.ofPopulation && !model.noData) notes.unshift("panel.ofpopulation");
+  if (model.ofPopulation && !model.noData) {
+    notes.unshift(model.rows.some((r) => r.derived) ? "panel.ofpopulation_derived" : "panel.ofpopulation");
+  }
   if (future) {
     scroll.append(el("p", t("timeline.notyet_panel").replace("{year}", String(asOf)), "note"));
   } else if (model.noData) {
     scroll.append(el("p", t("panel.nodata"), "note"));
   } else {
     // One line here; the full explanation goes first in "About this data".
-    if (model.ofPopulation) scroll.append(el("p", t("panel.ofpopulation_short"), "note"));
+    if (model.ofPopulation) {
+      scroll.append(el("p", regionPop?.matched
+        ? t("panel.ofpopulation_matched").replace("{when}", populationWhen(regionPop)).replace("{count}", formatCount(regionPop.value))
+        : t("panel.ofpopulation_short"), "note"));
+    }
     const table = el("table", undefined, "breakdown");
     const head = el("tr");
     const cols = model.ofPopulation
@@ -1991,7 +2008,7 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
       tr.style.setProperty("--c", color);
       tr.style.setProperty("--w", `${Math.max(0, Math.min(1, r.fraction)) * 100}%`);
       const cat = el("td", undefined, "cat");
-      cat.title = r.category;
+      cat.title = r.derived ? `${r.category}: ${t(r.rest ? "panel.rest_derived" : "panel.home_derived")}` : r.category;
       cat.append(el("span", undefined, "sw"), el("span", r.category, "name"));
       tr.append(cat, el("td", r.share, "share"));
       if (r.groupShare !== undefined) tr.append(el("td", r.groupShare, "count"));
@@ -2061,6 +2078,12 @@ function regionYearsRow(props: Record<string, unknown>, layer: DrawnLayer, shown
     b.setAttribute("aria-pressed", String(y === shown));
     b.title = t("timeline.goto").replace("{year}", String(y));
     b.addEventListener("click", () => {
+      // The region's newest year is today's view: its age is counted from the current year.
+      if (y === years[0]) {
+        setAsOf(null);
+        refreshDetailSoon();
+        return;
+      }
       if (!timelineOpen) {
         timelineOpen = true;
         syncTimelineBox();

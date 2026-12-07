@@ -7,6 +7,7 @@
  * foreign residents need it as context).
  */
 import { t, tMaybe } from "./i18n.ts";
+import { baseSource } from "./source-alias.ts";
 
 // One formatter for every count: toLocaleString builds a new one on each call (slow in hover tooltips and long panels).
 const COUNT_FORMAT = new Intl.NumberFormat("en-US");
@@ -22,6 +23,29 @@ export interface Population {
   sourceId: string;
   /** Boundary version the figure was published for, when it is not the region's own (Q59: NUTS 2024 on NUTS 2021). */
   from?: string;
+  /** Population of the same reference date as the foreign-only table it is used with (`population_match`). */
+  matched?: boolean;
+}
+
+/**
+ * Population to measure a breakdown against: the region's `population_match` = [total, year, source_id, for_source]
+ * when it was published for this payload's source and year (same reference date as a foreign-only table, user
+ * decision 2026-12-07), else the region's own population (populationOf).
+ */
+export function populationFor(props: Record<string, unknown>, payload?: { source_id?: unknown; year?: unknown } | null): Population | null {
+  let raw = props.population_match;
+  if (typeof raw === "string") {
+    try {
+      raw = JSON.parse(raw);
+    } catch {
+      raw = null;
+    }
+  }
+  if (payload && Array.isArray(raw) && raw.length >= 4 && typeof raw[0] === "number" && typeof raw[2] === "string"
+    && typeof payload.source_id === "string" && raw[3] === baseSource(payload.source_id) && raw[1] === payload.year) {
+    return { value: raw[0], year: raw[1], sourceId: raw[2], matched: true };
+  }
+  return populationOf(props);
 }
 
 export function populationOf(props: Record<string, unknown>): Population | null {
@@ -41,7 +65,9 @@ export function populationOf(props: Record<string, unknown>): Population | null 
 
 /** "1 Jan 2025, Eurostat" (UI text "popsource.<source_id>" with "{year}"; the bare year otherwise). */
 export function populationWhen(pop: Population): string {
-  const when = (tMaybe(`popsource.${pop.sourceId}`) ?? "{year}").replace("{year}", String(pop.year));
+  // a same-date population may name another day of the year than the source's usual figure ("_match")
+  const when = ((pop.matched ? tMaybe(`popsource.${pop.sourceId}_match`) : undefined) ?? tMaybe(`popsource.${pop.sourceId}`)
+    ?? "{year}").replace("{year}", String(pop.year));
   return pop.from ? `${when}; ${tMaybe(`popfrom.${pop.from}`) ?? pop.from}` : when;
 }
 
