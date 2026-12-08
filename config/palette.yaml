@@ -420,6 +420,9 @@ _religion_residual: &religion_residual
   - "Religious belief not stated"   # Armstat 2011 census (Armenia)
   - "More than one religio.*"   # Hagstova 2011 (Faroe Islands): several beliefs, not a religion of its own
   - "Religion not stated|Religion unknown|Religious affiliation unknown|Cannot determine|Information not available|not found out|Persons for whom data .*"
+  # INE historical series (Portugal 1991/2001): "Sem religião" lumps no religion, no answer and children under 15 not
+  # asked, so it neither paints nor counts for the stripes (design decision 2026-12-08)
+  - "No religion, no answer or not asked.*"
 
 _religion_rules: &religion_rules
   - ["^No |^None$|no religio|Not religious|Not believers|Atheis|Agnost|sceptic|Unbeliever|Not belong|^Not any$|NOT MEMBERS OF ANY|Does not feel|with no religious|secular", rel_none]

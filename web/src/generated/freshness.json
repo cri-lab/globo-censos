@@ -337,25 +337,18 @@
    ],
    "nationality": [
     {
-     "years": "2021",
-     "kind": "census",
+     "years": "2026",
+     "kind": "population register (Statbel), 1 Jan",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_cens_21ctz_r3",
-     "levels": "NUTS0 (1), NUTS2 (11), NUTS3 (44)"
+     "source_id": "belgique/statbel_popstranger",
+     "levels": "LAU (551), NUTS0 (1), NUTS2 (11)"
     },
     {
-     "years": "2025",
-     "kind": "official annual population statistics (Eurostat), 1 Jan",
+     "years": "2000–2025",
+     "kind": "population register (Statbel), 1 Jan",
      "variable": "citizenship_country",
-     "source_id": "europa/eurostat_migr_pop1ctz",
-     "levels": "NUTS0 (1)"
-    },
-    {
-     "years": "2009–2024",
-     "kind": "official annual population statistics (Eurostat), 1 Jan",
-     "variable": "citizenship_country",
-     "source_id": "europa/eurostat_migr_pop1ctz_timeline",
-     "levels": "NUTS0 (1)"
+     "source_id": "belgique/statbel_popstranger_timeline",
+     "levels": "LAU (581), NUTS0 (1), NUTS2 (11)"
     }
    ]
   },
@@ -1949,6 +1942,15 @@
      "variable": "citizenship_country",
      "source_id": "eire/cso_saps2022_timeline",
      "levels": "LAU (136)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2022",
+     "kind": "census",
+     "variable": "irish_ability",
+     "source_id": "eire/cso_language2022",
+     "levels": "LAU (166), NUTS0 (1), NUTS3 (8)"
     }
    ],
    "religion": [

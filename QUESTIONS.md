@@ -1392,3 +1392,58 @@ La hoja de 2000 ya está en la línea temporal con esas mismas categorías (`bel
 - **C)** Nada: Bélgica sigue con Eurostat 2021 en país de nacimiento.
 
 **Recomendación**: A — es oficial, del año más reciente (2026), por municipio, y coherente con lo que ya se muestra en 2000.
+
+## Q155 — Jersey, modo Nacionalidad (vacío): «Population and migration 2025: nationalities» de Statistics Jersey (no bloquea) · ABIERTA · 2026-12-08
+**Contexto**: Jersey no tiene modo Nacionalidad. Statistics Jersey publicó el 23-9-2026 «Population and migration 2025: nationalities and work permits» (https://stats.je/publication/population-and-migration-2025-nationalities-and-work-permits/, hoja de datos https://stats.je/d-population-and-migration-2025-datasheets-20260923/; próxima edición el 22-9-2027). Tiene tres limitaciones:
+- solo **adultos de 16 años o más**, de datos administrativos;
+- marcada como **estadística experimental** (no acreditada);
+- **«Jersey» y «British» van juntos** en una sola categoría. El resto son nacionalidades con nombre (portuguesa/madeirense, polaca, irlandesa, rumana, francesa, filipina, keniana…) más totales europeos y no europeos.
+
+**Opciones**:
+- **A)** Añadirla al modo Nacionalidad de Jersey (isla entera, fin de 2025) con una nota: «adults 16+, experimental statistics; Jersey and British combined as published». La categoría combinada se pinta como nativa.
+- **B)** No usarla: Jersey sigue sin modo Nacionalidad hasta un censo con esa pregunta.
+
+**Recomendación**: A — es la única cifra oficial de nacionalidad de Jersey. Las limitaciones se pueden indicar en el panel, y el universo (adultos) también.
+
+## Q156 — Islas Feroe, religión: miembros de la Iglesia nacional (Fólkakirkjan) por parroquia, Hagstova (no bloquea) · ABIERTA · 2026-12-08
+**Contexto**: la religión de las Feroe en el mapa es la del censo 2011. Hagstova publica cada año, a 1 de enero, los **miembros de la Iglesia nacional** (página «Parishes», https://hagstova.fo/en/society/culture-and-religion/parishes; actualizada el 10-11-2026, próxima el 24-5-2027), en 5 tablas del StatBank (carpeta https://statbank.hagstova.fo/pxweb/en/H2/H2__MM__MM03/). **Comprobado desde aquí el 2026-12-08: el StatBank sigue dando HTTP 403 (nginx)**, tanto la web como la API PxWeb, así que no he podido ver los códigos de tabla, los años ni la geografía (probablemente parroquias). Es **una sola iglesia**: daría «miembros de la Fólkakirkjan / resto», no un desglose religioso completo.
+
+**Opciones**:
+- **A)** Que abras tú el StatBank en el navegador y descargues la tabla de miembros por parroquia o municipio (CSV/XLSX) en `data/raw/faroe/hagstova_folkakirkjan/`; yo hago el script de transformación como variante del modo Religión («National Church members, 1 Jan 2026», resto = población − miembros si es del mismo año).
+- **B)** No usarla: el censo 2011 sigue como dato de religión de las Feroe hasta el censo de 2021/2025 con religión.
+
+**Recomendación**: A, si puedes descargarla: es oficial, anual y reciente; aunque sea solo una iglesia, lo indica el panel y no se mezcla con el censo.
+
+## Q157 — Polonia, religión 2022–2024: «Wyznania religijne w Polsce» del GUS (pertenencia declarada por las iglesias) (no bloquea) · ABIERTA · 2026-12-08
+**Contexto**: la religión de Polonia en el mapa es la del censo NSP 2021 (autodeclarada, por gmina). El GUS publicó el 27-11-2025 «Wyznania religijne w Polsce w latach 2022-2024» (https://stat.gov.pl/obszary-tematyczne/inne-opracowania/wyznania-religijne/wyznania-religijne-w-polsce-w-latach-2022-2024,5,4.html): **número de fieles que declara cada iglesia o confesión**, no lo que declaran las personas. Los recuentos de cada iglesia siguen criterios distintos (bautizados, miembros…), así que no suman la población ni son una partición. Desglose regional por confirmar (PDF de 40 MB sin abrir).
+
+**Opciones**:
+- **A)** Variante «Members reported by religious organisations, 2024» del modo Religión, con la población oficial como denominador. El resto quedaría como «not reported» y se avisaría de que puede haber doble cómputo.
+- **B)** No usarla: el censo 2021 sigue siendo el dato de religión de Polonia.
+
+**Recomendación**: B — no es una distribución de la población (ni partición ni autodeclaración) y mezclaría criterios de cada iglesia. Si quieres verla igualmente, A solo a nivel país.
+
+## Q159 — Portugal, modo Etnicidad (vacío): encuesta ICOT 2023 del INE (no bloquea) · ABIERTA · 2026-12-08
+**Contexto**: Portugal no tiene modo Etnicidad (el censo no pregunta). El INE publicó el 22-12-2023 la encuesta ICOT 2023 («Inquérito às Condições de Vida, Origens e Trajetórias da População Residente», https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=625453580&DESTAQUESmodo=2). Su tabla 1 da el **grupo étnico autodeclarado** (Asian, White, Gypsy, Black, Mixed origin or belonging) por **NUTS 2 (versión 2013)**, en **miles**, solo **personas de 18 a 74 años**. Es una **encuesta por muestreo**, no un recuento, y algunas celdas de Azores y Madeira están suprimidas («x») o marcadas como de poca precisión.
+
+**Opciones**:
+- **A)** Añadirla al modo Etnicidad de Portugal (país y 7 regiones NUTS 2), con nota «sample survey, ages 18-74, thousands». Las celdas suprimidas se marcan como «Not published» y no se estiman.
+- **B)** Solo a nivel país (sin celdas suprimidas).
+- **C)** No usarla: Portugal sigue sin modo Etnicidad.
+
+**Recomendación**: B — es la única cifra oficial de etnicidad de Portugal, pero las regiones insulares tienen celdas suprimidas y la geometría NUTS 2013 no coincide con la NUTS 2024 del mapa. A nivel país no hay ningún problema.
+
+## Q160 — Sitios que siguen bloqueados desde aquí (2026-12-08): ábrelos tú en el navegador si quieres (no bloquea) · ABIERTA · 2026-12-08
+**Contexto**: reintenté desde este ordenador los sitios dudosos de la sección C de `docs/data-gaps-research-2026-12-07.md`. Estos siguen sin poder leerse por script (no he intentado esquivar ningún bloqueo):
+- **Malta, censo 2021, informe final vol. 1** (país de nacimiento, nacionalidad, idioma, religión): https://nso.gov.mt/census-of-population-and-housing-2021-final-report-population-migration-and-other-social-characteristics-volume-1/ — HTTP 403 (desafío Cloudflare). Además las condiciones del NSO prohíben la extracción automática sin permiso (Q74).
+- **Islas Feroe, StatBank** (religión, idioma): https://statbank.hagstova.fo/pxweb/en/H2/H2__MM__MM03/ — HTTP 403 (nginx). Ver Q156.
+- **Escocia, Scottish Surveys Core Questions 2024** (religión, grupo étnico y país de nacimiento por council area): https://www.gov.scot/publications/scottish-surveys-core-questions-2024/ y sus documentos (https://www.gov.scot/publications/scottish-surveys-core-questions-2024/documents/) — HTTP 202 vacío (cortafuegos AWS WAF). La edición 2023 sí abre: https://www.gov.scot/publications/scottish-surveys-core-questions-2023/
+- **Andorra, Departament d'Estadística** (etnicidad, idioma, religión): https://www.estadistica.ad/portal/apps/sites/#/estadistica-ca/ — aplicación JavaScript; la búsqueda anónima del portal no devuelve nada.
+- **Rumanía, insse.ro** (publicaciones del censo 2021): https://insse.ro/cms/ — la conexión se corta (ECONNRESET). TEMPO sí funciona y no tiene nada más nuevo.
+
+**Opciones**:
+- **A)** Abres los enlaces en tu navegador; si alguno tiene tablas por región más nuevas, guardas el fichero en `data/raw/<país>/<fuente>/` y me lo dices, y yo hago el script.
+- **B)** Los dejamos como están (constan en `config/freshness_candidates.yaml` con estado `question`).
+
+**Recomendación**: A para **Escocia (SSCQ 2024)** y **Feroe**, que parecen tener datos por región; B para el resto.
+
