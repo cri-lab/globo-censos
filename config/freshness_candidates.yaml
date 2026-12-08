@@ -566,6 +566,27 @@ candidates:
     level: "Netherlands and provinces (COROP tables 37202 and 70794ned not usable: COROP borders of the time differ from NUTS 2024)"
     status: question
     searched: "2026-12-08: older years for the timeline (the map has only 2021/2025). Whole percentages that add up to 98-103 % per region, against the validator's 1 +/- 0.005: QUESTIONS.md Q152"
+  - country: RO
+    modes: [language, religion]
+    source: "INS, 2011 census final results volume II (recensamantromania.ro/wp-content/uploads/2021/11/vol2_t*.xls): historical tables by county like vol2_t1 (ethnicity 1930-2011, already used for 1992/2002); mother tongue and religion series not checked yet"
+    url: https://www.recensamantromania.ro/wp-content/uploads/2021/11/vol2_t1.xls
+    status: todo
+    searched: "2026-12-08: timeline gap of 2000 (religion and language start in 2011). INS resets connections from this machine; the Internet Archive CDX answered 429 twice, so the list of archived vol2 tables is still unknown. Retry later (one request, no workaround)"
+  - country: HR
+    modes: [religion, birthplace]
+    source: "DZS, 2011 census comparison tables (web.dzs.hr censustabshtm): religion only 2001 and 2011 (table 4)"
+    status: not-usable
+    searched: "2026-12-08: no 1991 religion or country of birth in DZS's comparison tables; 1991 ethnicity and mother tongue already on the map"
+  - country: BG
+    modes: [ethnicity, language]
+    source: "NSI, Census 2021 ethnos publication (www.nsi.bg/file/24016/Census2021-ethnos.pdf): 1992 only as percentages of three groups in a chart"
+    status: not-usable
+    searched: "2026-12-08: the 2001 comparison tables (Census/SrTables.htm) have no ethnicity or mother tongue; religion 1992 already on the map"
+  - country: LT
+    modes: [language, birthplace]
+    source: "Statistics Lithuania SDMX dataflows: country of birth and citizenship from 2001; no mother tongue series before 2001"
+    status: not-usable
+    searched: "2026-12-08: dataflow list searched (language, birth, citizenship); only ethnicity reaches 1989"
   - country: AD
     modes: [language]
     source: "Govern d'Andorra, Enquesta de coneixements i usos lingüístics de la població d'Andorra 2022 (presentation PDF, ari.ad/images/pdf/llengua.pdf)"
