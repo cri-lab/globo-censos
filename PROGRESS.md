@@ -2419,3 +2419,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Isla de Man: el informe del censo 2026 sale en junio de 2027 (anotado en `config/freshness_candidates.yaml`).
 - Problemas: el hook del turno nocturno de las 00:34 se quedó sin memoria porque coincidió con un transform de esta sesión. Su entrada entró en el commit `66254ab`.
 - Estado: QUESTIONS.md sin respuestas nuevas (Q145–Q151 ABIERTAS); no queda tarea de datos libre → bucle parado.
+
+### 2026-12-08 01:04 → 01:10 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md sin respuestas nuevas por aplicar (sin cambios desde el 2026-12-07 17:47; Q141, Q142, Q145–Q151 siguen ABIERTAS).
+- La sesión interactiva cerró su bucle a las 01:00 e hizo commit de su registro mientras arrancaba este turno; no quedan cambios suyos sin commit. Siguen sin commit, **dejados como están**, los ficheros antiguos de Malta (Q102.6) y Feroe (Q133).
+- Reintentos (uno cada uno): Andorra, `www.ideandorra.ad/geoserver/ows` sigue en **503**; Bielorrusia (Q82), API CDX del Internet Archive sigue en **429**. Alemania: `ZENSUS_TOKEN` sigue sin definir (Q75).
+- Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
