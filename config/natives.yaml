@@ -534,6 +534,10 @@ sources:
   france/insee_rp1999_timeline:   # INSEE RP 1999, metropolitan France (timeline start, Q125)
     citizenship_country: {native: ["Français de naissance", "Français par acquisition"]}
     country_of_birth: {native: ["Nés en France"], unranked: ["Nés à l'étranger, Français de naissance"]}
+  belgique/statbel_popstranger:   # Statbel nationality by municipality, 1 Jan 2026 (Q63)
+    citizenship_country: {native: ["België"]}
+  belgique/statbel_popstranger_timeline:   # Statbel nationality by municipality, 1 Jan 2000-2025 (timeline)
+    citizenship_country: {native: ["België"]}
   belgique/statbel_origin2000_timeline:   # Statbel origin groups, 1 Jan 2000 (timeline start, Q125)
     citizenship: {native: ["Belge d'origine belge", "Belge ayant une origine étrangère"]}
     country_of_birth: {native: ["Né en Belgique"]}

@@ -588,6 +588,7 @@ Opciones:
 - C) Bélgica se queda con Eurostat 2021 por ahora.
 Recomendación: A (es lo único que da 2026 con países); B como mínimo.
 Respuesta (usuario, 2026-11-29, en la sesión): A — el usuario baja de be.STAT la nacionalidad por país (y el país de nacimiento si existe) por municipio a 1 ene 2026, a data/raw/belgique/statbel_bestat/.
+**Actualización 2026-12-08 (ya no hace falta bajar nada a mano)**: los ficheros directos de Statbel sí se descargan por script, sin página antibot. **Nacionalidad**: `popstranger-1992-nl.xlsx` («Population per nationality and gender, per municipality since 1992») trae **países uno a uno** por municipio desde 1992. Ya está en el mapa: fuente `belgique/statbel_popstranger` (1-1-2026) y línea temporal 2000–2025. **País de nacimiento**: `Origin per municipality.xlsx` solo da «Born in Belgium / Born out of Belgium» dentro de cada grupo de origen, sin países, así que va a **Q154**.
 
 ## Q64 — Países Bajos: ¿añadir el «herkomstland» de CBS (origen propio o de los padres) como variante del modo etnicidad? (no bloquea) · RESPONDIDA · 2026-11-26
 Contexto: ya están en el mapa la nacionalidad y el país de nacimiento de CBS a 1 ene 2026 (municipios). La misma tabla 85458NED publica el **herkomstland** de toda la población: el país de nacimiento propio si se nació fuera; si no, el de la madre, o el del padre. Es el concepto oficial neerlandés de origen migratorio (segunda generación incluida), lo más parecido a «etnicidad» que publica Países Bajos, que hoy no tiene modo de etnicidad.
@@ -1377,3 +1378,17 @@ Opciones:
 - **C)** Usar OCR (Tesseract) con verificación automática contra los totales impresos. Habría que instalar una herramienta nueva.
 
 **Recomendación**: B, por coherencia con la regla 1 y con Q127.3. Si quieres más cobertura en 2000, la A para Gibraltar y Armenia es la menos arriesgada, porque los totales impresos permiten comprobarlo todo.
+
+## Q154 — Bélgica, país de nacimiento 2001–2026 por municipio: Statbel solo publica «nacido en Bélgica / fuera» y grupos de origen (no bloquea) · ABIERTA · 2026-12-08
+**Contexto**: la nacionalidad por país y municipio de Statbel ya está en el mapa (Q63). Para el país de nacimiento, el fichero de Statbel «Origin per municipality.xlsx» (1-1-2000 a 1-1-2026, una hoja por año; descarga directa, sin bloqueo) **no trae países**. Por municipio da:
+- «Born in Belgium» / «Born out of Belgium»;
+- cruzado con los grupos de origen: «Belgian with a Belgian background», «Belgian with a foreign background» (con o sin nacionalidad belga al registrarse, uno o los dos padres) y «Non-Belgian».
+
+La hoja de 2000 ya está en la línea temporal con esas mismas categorías (`belgique/statbel_origin2000_timeline`: origen en 3 grupos y nacido dentro/fuera). La misma carpeta tiene también «Origin by group of nationality of origin per municipality» (grupos de nacionalidad de origen: UE, Magreb…; no lo he abierto).
+
+**Opciones**:
+- **A)** Añadir 2001–2026 con las mismas categorías que el año 2000. Habría dos variantes por municipio: «Born in / out of Belgium» (modo país de nacimiento) y los 3 grupos de origen. Son categorías tal como las publica Statbel, no agrupadas por nosotros.
+- **B)** A más el fichero de grupos de nacionalidad de origen, como variante del modo etnicidad u origen (como el «herkomstland» del CBS, Q64).
+- **C)** Nada: Bélgica sigue con Eurostat 2021 en país de nacimiento.
+
+**Recomendación**: A — es oficial, del año más reciente (2026), por municipio, y coherente con lo que ya se muestra en 2000.

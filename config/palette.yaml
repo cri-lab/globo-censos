@@ -746,9 +746,17 @@ modes:
         - ["Commonwealth countries|Other countries and at sea", status_foreign]
       - *eurostat_rules
 
-  culture__citizenship_country:   # Eurostat cens_21ctz_r3
-    sources: [europa/eurostat_cens_21ctz_r3]
-    rules: *eurostat_rules
+  culture__citizenship_country:   # Eurostat cens_21ctz_r3; Statbel nationality by municipality (Belgium, Q63)
+    sources: [europa/eurostat_cens_21ctz_r3, belgique/statbel_popstranger]
+    rules:
+      # Statbel groups and former states (Dutch names as published)
+      - - ["original:Andere Landen van Europa|Ex-Joegoslavië|Ex-Unie d. Socialist. Sovjetrep.", europe]
+        - ["original:Andere landen van Afrika|Congo-Brazzaville|Congo-Kinshasha .Demo. Republiek.", africa]
+        - ["original:Andere landen van Amerika", americas]
+        - ["original:Andere landen van Azië", asia]
+        - ["original:Andere landen van Oceanië", oceania]
+        - ["original:Andere .Ontbrekend - Staatsloze.", status_other]
+      - *eurostat_rules
 
   # ----- Phase 5 national censuses (rule sets above) -----
   culture__ethnicity:   # national censuses / registers (Europe), ONS, NISRA, CSO

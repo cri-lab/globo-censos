@@ -1484,6 +1484,661 @@ belgique/statbel_origin2000_timeline:
   - en: Born outside Belgium
     original: Né hors Belgique
     status: ok
+belgique/statbel_popstranger:
+  citizenship_country:
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Albania
+    original: Albanië
+    status: ok
+  - en: Algeria
+    original: Algerije
+    status: ok
+  - en: Other (missing - stateless)
+    original: Andere (Ontbrekend - Staatsloze)
+    status: ok
+  - en: Other countries in Europe
+    original: Andere Landen van Europa
+    status: ok
+  - en: Other countries in Africa
+    original: Andere landen van Afrika
+    status: ok
+  - en: Other countries in America
+    original: Andere landen van Amerika
+    status: ok
+  - en: Other countries in Asia
+    original: Andere landen van Azië
+    status: ok
+  - en: Other countries of Oceania
+    original: Andere landen van Oceanië
+    status: ok
+  - en: Angola
+    original: Angola
+    status: ok
+  - en: Armenia
+    original: Armenië
+    status: ok
+  - en: Australia
+    original: Australië
+    status: ok
+  - en: Azerbaijan
+    original: Azerbeidzjan
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Belarus
+    original: Belarus
+    status: ok
+  - en: Belgium
+    original: België
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnië-Herzegovina
+    status: ok
+  - en: Brazil
+    original: Brazilië
+    status: ok
+  - en: Bulgaria
+    original: Bulgarije
+    status: ok
+  - en: Burundi
+    original: Burundi
+    status: ok
+  - en: Benin
+    original: Bénin
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: Chile
+    original: Chili
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Congo-Brazzaville
+    original: Congo-Brazzaville
+    status: ok
+  - en: Congo-Kinshasha (Democratic Republic)
+    original: Congo-Kinshasha (Demo. Republiek)
+    status: ok
+  - en: Cuba
+    original: Cuba
+    status: ok
+  - en: Cyprus
+    original: Cyprus
+    status: ok
+  - en: Denmark
+    original: Denemarken
+    status: ok
+  - en: Dominican Republic
+    original: Dominicaanse Republiek
+    status: ok
+  - en: Germany
+    original: Duitsland
+    status: ok
+  - en: Ecuador
+    original: Ecuador
+    status: ok
+  - en: Egypt
+    original: Egypte
+    status: ok
+  - en: Estonia
+    original: Estland
+    status: ok
+  - en: Ethiopia
+    original: Ethiopië
+    status: ok
+  - en: Former Yugoslavia
+    original: Ex-Joegoslavië
+    status: ok
+  - en: Former Czechoslovakia
+    original: Ex-Tsjecho-Slovakije
+    status: ok
+  - en: Former Union of Soviet Socialist Republics
+    original: Ex-Unie d. Socialist. Sovjetrep.
+    status: ok
+  - en: Philippines
+    original: Filipijnen
+    status: ok
+  - en: Finland
+    original: Finland
+    status: ok
+  - en: France
+    original: Frankrijk
+    status: ok
+  - en: Georgia
+    original: Georgië
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Greece
+    original: Griekenland
+    status: ok
+  - en: Guinea
+    original: Guinee
+    status: ok
+  - en: Hungary
+    original: Hongarije
+    status: ok
+  - en: Ireland
+    original: Ierland
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Indonesia
+    original: Indonesië
+    status: ok
+  - en: Iraq
+    original: Irak
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Israel
+    original: Israël
+    status: ok
+  - en: Italy
+    original: Italië
+    status: ok
+  - en: Côte d'Ivoire
+    original: Ivoorkust
+    status: ok
+  - en: Japan
+    original: Japan
+    status: ok
+  - en: Cameroon
+    original: Kameroen
+    status: ok
+  - en: Kazakhstan
+    original: Kazachstan
+    status: ok
+  - en: Kyrgyzstan
+    original: Kirgizië
+    status: ok
+  - en: Kosovo
+    original: Kosovo
+    status: ok
+  - en: Croatia
+    original: Kroatië
+    status: ok
+  - en: Latvia
+    original: Letland
+    status: ok
+  - en: Lebanon
+    original: Libanon
+    status: ok
+  - en: Lithuania
+    original: Litouwen
+    status: ok
+  - en: Luxembourg
+    original: Luxemburg
+    status: ok
+  - en: Malta
+    original: Malta
+    status: ok
+  - en: Morocco
+    original: Marokko
+    status: ok
+  - en: Mauritania
+    original: Mauritanië
+    status: ok
+  - en: Mauritius
+    original: Mauritius
+    status: ok
+  - en: Mexico
+    original: Mexico
+    status: ok
+  - en: Montenegro
+    original: Montenegro
+    status: ok
+  - en: The Netherlands
+    original: Nederland
+    status: ok
+  - en: Nepal
+    original: Nepal
+    status: ok
+  - en: Niger
+    original: Niger
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: North Macedonia
+    original: Noord-Macedonië
+    status: ok
+  - en: Norway
+    original: Noorwegen
+    status: ok
+  - en: Ukraine
+    original: Oekraïne
+    status: ok
+  - en: Uzbekistan
+    original: Oezbekistan
+    status: ok
+  - en: Austria
+    original: Oostenrijk
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Peru
+    original: Peru
+    status: ok
+  - en: Poland
+    original: Polen
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Roemenië
+    status: ok
+  - en: Russian Federation
+    original: Rusland
+    status: ok
+  - en: Rwanda
+    original: Rwanda
+    status: ok
+  - en: Senegal
+    original: Senegal
+    status: ok
+  - en: Serbia and Montenegro (and former Yugoslavia)
+    original: Serbie-Monténégro ( et ex-Yougoslavie)
+    status: ok
+  - en: Serbia
+    original: Servië
+    status: ok
+  - en: Sierra Leone
+    original: Sierra Leone
+    status: ok
+  - en: Slovenia
+    original: Slovenië
+    status: ok
+  - en: Slovakia
+    original: Slowakije
+    status: ok
+  - en: Somalia
+    original: Somalië
+    status: ok
+  - en: Spain
+    original: Spanje
+    status: ok
+  - en: Thailand
+    original: Thailand
+    status: ok
+  - en: Togo
+    original: Togo
+    status: ok
+  - en: Czechia
+    original: Tsjechië
+    status: ok
+  - en: Tunisia
+    original: Tunesië
+    status: ok
+  - en: Turkey
+    original: Turkije
+    status: ok
+  - en: United Kingdom
+    original: Verenigd Koninkrijk
+    status: ok
+  - en: United States of America
+    original: Verenigde Staten
+    status: ok
+  - en: Vietnam
+    original: Vietnam
+    status: ok
+  - en: South Africa
+    original: Zuid-Afrika
+    status: ok
+  - en: South Korea
+    original: Zuid-Korea
+    status: ok
+  - en: Sweden
+    original: Zweden
+    status: ok
+  - en: Switzerland
+    original: Zwitserland
+    status: ok
+belgique/statbel_popstranger_timeline:
+  citizenship_country:
+  - en: Afghanistan
+    original: Afghanistan
+    status: ok
+  - en: Albania
+    original: Albanië
+    status: ok
+  - en: Algeria
+    original: Algerije
+    status: ok
+  - en: Other (missing - stateless)
+    original: Andere (Ontbrekend - Staatsloze)
+    status: ok
+  - en: Other countries in Europe
+    original: Andere Landen van Europa
+    status: ok
+  - en: Other countries in Africa
+    original: Andere landen van Afrika
+    status: ok
+  - en: Other countries in America
+    original: Andere landen van Amerika
+    status: ok
+  - en: Other countries in Asia
+    original: Andere landen van Azië
+    status: ok
+  - en: Other countries of Oceania
+    original: Andere landen van Oceanië
+    status: ok
+  - en: Angola
+    original: Angola
+    status: ok
+  - en: Armenia
+    original: Armenië
+    status: ok
+  - en: Australia
+    original: Australië
+    status: ok
+  - en: Azerbaijan
+    original: Azerbeidzjan
+    status: ok
+  - en: Bangladesh
+    original: Bangladesh
+    status: ok
+  - en: Belarus
+    original: Belarus
+    status: ok
+  - en: Belgium
+    original: België
+    status: ok
+  - en: Benin
+    original: Benin
+    status: ok
+  - en: Bosnia and Herzegovina
+    original: Bosnië-Herzegovina
+    status: ok
+  - en: Brazil
+    original: Brazilië
+    status: ok
+  - en: Bulgaria
+    original: Bulgarije
+    status: ok
+  - en: Burundi
+    original: Burundi
+    status: ok
+  - en: Benin
+    original: Bénin
+    status: ok
+  - en: Canada
+    original: Canada
+    status: ok
+  - en: Chile
+    original: Chili
+    status: ok
+  - en: China
+    original: China
+    status: ok
+  - en: Colombia
+    original: Colombia
+    status: ok
+  - en: Congo-Brazzaville
+    original: Congo-Brazzaville
+    status: ok
+  - en: Congo-Kinshasha (Democratic Republic)
+    original: Congo-Kinshasha (Demo. Republiek)
+    status: ok
+  - en: Cuba
+    original: Cuba
+    status: ok
+  - en: Cyprus
+    original: Cyprus
+    status: ok
+  - en: Denmark
+    original: Denemarken
+    status: ok
+  - en: Dominican Republic
+    original: Dominicaanse Republiek
+    status: ok
+  - en: Germany
+    original: Duitsland
+    status: ok
+  - en: Ecuador
+    original: Ecuador
+    status: ok
+  - en: Egypt
+    original: Egypte
+    status: ok
+  - en: Estonia
+    original: Estland
+    status: ok
+  - en: Ethiopia
+    original: Ethiopië
+    status: ok
+  - en: Former Yugoslavia
+    original: Ex-Joegoslavië
+    status: ok
+  - en: Former Czechoslovakia
+    original: Ex-Tsjecho-Slovakije
+    status: ok
+  - en: Former Union of Soviet Socialist Republics
+    original: Ex-Unie d. Socialist. Sovjetrep.
+    status: ok
+  - en: Philippines
+    original: Filipijnen
+    status: ok
+  - en: Finland
+    original: Finland
+    status: ok
+  - en: France
+    original: Frankrijk
+    status: ok
+  - en: Georgia
+    original: Georgië
+    status: ok
+  - en: Ghana
+    original: Ghana
+    status: ok
+  - en: Greece
+    original: Griekenland
+    status: ok
+  - en: Guinea
+    original: Guinee
+    status: ok
+  - en: Hungary
+    original: Hongarije
+    status: ok
+  - en: Ireland
+    original: Ierland
+    status: ok
+  - en: India
+    original: India
+    status: ok
+  - en: Indonesia
+    original: Indonesië
+    status: ok
+  - en: Iraq
+    original: Irak
+    status: ok
+  - en: Iran
+    original: Iran
+    status: ok
+  - en: Israel
+    original: Israël
+    status: ok
+  - en: Italy
+    original: Italië
+    status: ok
+  - en: Côte d'Ivoire
+    original: Ivoorkust
+    status: ok
+  - en: Japan
+    original: Japan
+    status: ok
+  - en: Cameroon
+    original: Kameroen
+    status: ok
+  - en: Kazakhstan
+    original: Kazachstan
+    status: ok
+  - en: Kyrgyzstan
+    original: Kirgizië
+    status: ok
+  - en: Kosovo
+    original: Kosovo
+    status: ok
+  - en: Croatia
+    original: Kroatië
+    status: ok
+  - en: Latvia
+    original: Letland
+    status: ok
+  - en: Lebanon
+    original: Libanon
+    status: ok
+  - en: Lithuania
+    original: Litouwen
+    status: ok
+  - en: Luxembourg
+    original: Luxemburg
+    status: ok
+  - en: Malta
+    original: Malta
+    status: ok
+  - en: Morocco
+    original: Marokko
+    status: ok
+  - en: Mauritania
+    original: Mauritanië
+    status: ok
+  - en: Mauritius
+    original: Mauritius
+    status: ok
+  - en: Mexico
+    original: Mexico
+    status: ok
+  - en: Montenegro
+    original: Montenegro
+    status: ok
+  - en: The Netherlands
+    original: Nederland
+    status: ok
+  - en: Nepal
+    original: Nepal
+    status: ok
+  - en: Niger
+    original: Niger
+    status: ok
+  - en: Nigeria
+    original: Nigeria
+    status: ok
+  - en: North Macedonia
+    original: Noord-Macedonië
+    status: ok
+  - en: Norway
+    original: Noorwegen
+    status: ok
+  - en: Ukraine
+    original: Oekraïne
+    status: ok
+  - en: Uzbekistan
+    original: Oezbekistan
+    status: ok
+  - en: Austria
+    original: Oostenrijk
+    status: ok
+  - en: Pakistan
+    original: Pakistan
+    status: ok
+  - en: Peru
+    original: Peru
+    status: ok
+  - en: Poland
+    original: Polen
+    status: ok
+  - en: Portugal
+    original: Portugal
+    status: ok
+  - en: Romania
+    original: Roemenië
+    status: ok
+  - en: Russian Federation
+    original: Rusland
+    status: ok
+  - en: Rwanda
+    original: Rwanda
+    status: ok
+  - en: Senegal
+    original: Senegal
+    status: ok
+  - en: Serbia and Montenegro (and former Yugoslavia)
+    original: Serbie-Monténégro ( et ex-Yougoslavie)
+    status: ok
+  - en: Serbia
+    original: Servië
+    status: ok
+  - en: Serbia and Montenegro (and former Yugoslavia)
+    original: Servië-Montenegro (en ex-Joegoslavië)
+    status: ok
+  - en: Sierra Leone
+    original: Sierra Leone
+    status: ok
+  - en: Slovenia
+    original: Slovenië
+    status: ok
+  - en: Slovakia
+    original: Slowakije
+    status: ok
+  - en: Somalia
+    original: Somalië
+    status: ok
+  - en: Spain
+    original: Spanje
+    status: ok
+  - en: Thailand
+    original: Thailand
+    status: ok
+  - en: Togo
+    original: Togo
+    status: ok
+  - en: Czechia
+    original: Tsjechië
+    status: ok
+  - en: Tunisia
+    original: Tunesië
+    status: ok
+  - en: Turkey
+    original: Turkije
+    status: ok
+  - en: United Kingdom
+    original: Verenigd Koninkrijk
+    status: ok
+  - en: United States of America
+    original: Verenigde Staten
+    status: ok
+  - en: Vietnam
+    original: Vietnam
+    status: ok
+  - en: Belarus
+    original: Wit-Rusland
+    status: ok
+  - en: South Africa
+    original: Zuid-Afrika
+    status: ok
+  - en: South Korea
+    original: Zuid-Korea
+    status: ok
+  - en: Sweden
+    original: Zweden
+    status: ok
+  - en: Switzerland
+    original: Zwitserland
+    status: ok
 bih/bhas_census2013:
   ethnicity:
   - en: Albanian

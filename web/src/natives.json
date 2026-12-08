@@ -188,6 +188,30 @@
    "unranked": []
   }
  },
+ "belgique/statbel_popstranger": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "merge": true,
+   "native": [
+    "België"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "belgique/statbel_popstranger_timeline": {
+  "citizenship_country": {
+   "foreign_only": false,
+   "merge": true,
+   "native": [
+    "België"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "bih/bhas_census2013": {
   "foreign_citizenship_country": {
    "foreign_only": true,
