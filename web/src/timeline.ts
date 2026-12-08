@@ -11,9 +11,40 @@ import config from "./timeline.json" with { type: "json" };
 
 export const STALE_YEARS: number = config.stale_years;
 
+/**
+ * Oldest reference year shown in today's view (CLAUDE.md: censuses from 2001; Q125): older figures (a 1991 or 2000
+ * census kept for the start of the timeline) are drawn only while the timeline is at an earlier year.
+ */
+export const FIRST_CURRENT_YEAR = 2001;
+
+/** True unless figures of `year` are older than FIRST_CURRENT_YEAR in today's view (`asOf` null). */
+export function currentAllowed(year: number | null | undefined, asOf: number | null, first = FIRST_CURRENT_YEAR): boolean {
+  return asOf !== null || typeof year !== "number" || year >= first;
+}
+
 /** True when figures of `year` count as data at the timeline year `asOf` (null = today's view: always). */
 export function validAt(year: number | null | undefined, asOf: number | null): boolean {
   return asOf === null || (typeof year === "number" && year <= asOf);
+}
+
+/**
+ * Start-of-timeline fallback (user decision 2026-12-08): at a timeline year up to this one, a region and variable with
+ * no figures dated up to that year shows instead its earliest figures dated up to this year (the 2001/2002 round of
+ * censuses), with their real year. Never used in today's view, nor when there are figures up to the timeline year.
+ */
+export const LATER_CENSUS_CUTOFF = 2002;
+
+/** True when figures of `year` are the nearest later census allowed at the timeline year `asOf` (see LATER_CENSUS_CUTOFF). */
+export function laterCensusAt(year: number | null | undefined, asOf: number | null, cutoff = LATER_CENSUS_CUTOFF): boolean {
+  return asOf !== null && asOf <= cutoff && typeof year === "number" && year > asOf && year <= cutoff;
+}
+
+/**
+ * True when figures of `year`, picked by payloadAsOf, are drawn at the timeline year `asOf`: valid then, or the
+ * nearest later census of the start-of-timeline fallback (payloadAsOf returns one only when nothing is valid).
+ */
+export function drawableAt(year: number | null | undefined, asOf: number | null, cutoff = LATER_CENSUS_CUTOFF): boolean {
+  return validAt(year, asOf) || laterCensusAt(year, asOf, cutoff);
 }
 
 export interface AgeLevel {
@@ -27,10 +58,13 @@ export const AGE_LEVELS: AgeLevel[] = [...config.age_levels].sort((a, b) => b.ye
 /** Categories listed in the hover tooltip before "Other" (timeline.json `tooltip_top`). */
 export const TOOLTIP_TOP: number = config.tooltip_top;
 
-/** Age level of figures of `year` seen from the reference year `ref` (the first level the age reaches), or null. */
+/**
+ * Age level of figures of `year` seen from the reference year `ref` (the first level the age reaches), or null. Figures
+ * newer than `ref` (a 2001 census shown at the timeline year 2000) count as age 0.
+ */
 export function ageLevel(year: number | null | undefined, ref: number, levels: AgeLevel[] = AGE_LEVELS): AgeLevel | null {
   if (typeof year !== "number") return null;
-  const age = ref - year;
+  const age = Math.max(0, ref - year);
   return levels.find((l) => age >= l.years) ?? null;
 }
 
@@ -46,7 +80,8 @@ export interface CoverageYear {
  * Coverage strip above the slider: for each year of [min, max], how many countries have figures valid then, and how
  * many of those are recent. `groups` = the reference years each country has in the current mode (any order).
  */
-export function coverageByYear(groups: Iterable<number>[], min: number, max: number, staleYears = STALE_YEARS): CoverageYear[] {
+export function coverageByYear(groups: Iterable<number>[], min: number, max: number, staleYears = STALE_YEARS,
+  cutoff = LATER_CENSUS_CUTOFF): CoverageYear[] {
   const sorted = [...groups].map((g) => [...new Set(g)].sort((a, b) => a - b)).filter((g) => g.length > 0);
   const out: CoverageYear[] = [];
   for (let year = min; year <= max; year++) {
@@ -55,9 +90,11 @@ export function coverageByYear(groups: Iterable<number>[], min: number, max: num
     for (const g of sorted) {
       let newest: number | null = null;
       for (const y of g) if (y <= year) newest = y;
+      // Start-of-timeline fallback: the earliest figures dated up to `cutoff` (sorted ascending, so the first).
+      if (newest === null) newest = g.find((y) => laterCensusAt(y, year, cutoff)) ?? null;
       if (newest === null) continue;
       covered++;
-      if (year - newest <= staleYears) recent++;
+      if (Math.abs(year - newest) <= staleYears) recent++;
     }
     out.push({ year, covered, recent });
   }
@@ -92,21 +129,29 @@ export function regionYears(payloads: ({ year?: unknown; nodata?: unknown } | nu
 
 /**
  * Figures of one region and variable drawn at the timeline year: the newest of the current payload and its older
- * years (`history`) with a reference year up to `asOf`; the current payload when none is (drawn as "no data yet"
- * by the caller) or when the timeline is at today (null).
+ * years (`history`) with a reference year up to `asOf`; when none is and `asOf` is at most `cutoff`, the earliest of
+ * them dated up to `cutoff` (start-of-timeline fallback, see LATER_CENSUS_CUTOFF); else the current payload (drawn as
+ * "no data yet" by the caller). The current payload when the timeline is at today (null).
  */
 export function payloadAsOf<P extends { year?: unknown; nodata?: unknown }>(current: P | null, history: P[] | undefined,
-  asOf: number | null): P | null {
-  if (asOf === null || !history?.length) return current;
+  asOf: number | null, cutoff = LATER_CENSUS_CUTOFF): P | null {
+  if (asOf === null) return current;
   let best: P | null = null;
   let bestYear = -Infinity;
-  for (const p of [current, ...history]) {
-    if (!p || p.nodata || typeof p.year !== "number" || p.year > asOf) continue;
-    if (p.year > bestYear) {
-      best = p;
-      bestYear = p.year;
+  let later: P | null = null;
+  let laterYear = Infinity;
+  for (const p of [current, ...(history ?? [])]) {
+    if (!p || p.nodata || typeof p.year !== "number") continue;
+    if (p.year <= asOf) {
+      if (p.year > bestYear) {
+        best = p;
+        bestYear = p.year;
+      }
+    } else if (laterCensusAt(p.year, asOf, cutoff) && p.year < laterYear) {
+      later = p;
+      laterYear = p.year;
     }
   }
-  return best ?? current;
+  return best ?? later ?? current;
 }
 

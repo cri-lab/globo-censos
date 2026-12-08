@@ -32,6 +32,8 @@ export interface PanelModel {
 }
 
 export function formatShare(share: number): string {
+  // A real but tiny group reads "<0.1 %", not "0.0 %" (which looks like nobody).
+  if (share > 0 && share < 0.0005) return "<0.1 %";
   return `${(share * 100).toFixed(1)} %`;
 }
 

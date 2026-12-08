@@ -76,6 +76,14 @@ button { font: inherit; color: inherit; }
 .current-label { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-faint); }
 .current-mode strong { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px; }
 .segmented { display: flex; align-items: center; gap: 2px; padding: 3px; border-radius: 999px; background: rgba(255, 255, 255, 0.05); }
+/* When the top bar is too narrow for every level button they scroll sideways (no scrollbar) and the edge with more
+   buttons behind it fades (main.ts toggles more-left / more-right), instead of the buttons and the search being cut off. */
+.segmented { min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.segmented::-webkit-scrollbar { display: none; }
+.segmented button { flex: none; }
+.segmented.more-right { mask-image: linear-gradient(to right, #000 85%, transparent); }
+.segmented.more-left { mask-image: linear-gradient(to left, #000 85%, transparent); }
+.segmented.more-left.more-right { mask-image: linear-gradient(to right, transparent, #000 15%, #000 85%, transparent); }
 .segmented-label { padding: 0 8px 0 10px; font-size: 11.5px; color: var(--text-faint); }
 .segmented button {
   padding: 6px 12px; border: 0; border-radius: 999px; background: transparent; cursor: pointer;
@@ -114,6 +122,7 @@ button { font: inherit; color: inherit; }
   background: rgba(255, 255, 255, 0.06); color: var(--text-faint); cursor: text;
 }
 .search-field:focus-within { background: rgba(255, 255, 255, 0.1); color: var(--text-dim); outline: 2px solid var(--focus); outline-offset: 1px; }
+.search-field svg { flex: none; } /* the magnifier keeps its size when the field is collapsed to an icon */
 .search-field input {
   flex: 1; min-width: 0; height: 100%; border: 0; background: transparent; color: var(--text); font: inherit; outline: none;
 }
@@ -189,7 +198,7 @@ button { font: inherit; color: inherit; }
 .settings label.check input { accent-color: var(--accent, #4aa3ff); width: 15px; height: 15px; margin: 0; }
 .legend-row { display: flex; gap: 8px; align-items: center; margin: 4px 0; }
 .legend-text { color: var(--text-dim); font-size: 11.5px; margin-top: 6px; }
-.legend-families { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px; }
+.legend-families { display: grid; grid-template-columns: repeat(var(--legend-cols, 2), minmax(0, 1fr)); column-gap: 10px; } /* more columns: main.ts fitLegend */
 .legend-families .legend-row { font-size: 11.5px; line-height: 1.25; margin: 1px 0; min-width: 0; }
 .legend-families .legend-row { align-items: flex-start; }
 .legend-families .legend-row .swatch { margin-top: 1px; }
@@ -213,7 +222,7 @@ button { font: inherit; color: inherit; }
 
 /* Threshold slider */
 .range { display: flex; gap: 10px; align-items: center; }
-.range input { flex: 1; accent-color: var(--accent); }
+.range input { flex: 1; min-width: 0; accent-color: var(--accent); } /* the value stays inside narrow windows */
 .range output { min-width: 34px; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
 
 /* Region panel: slides in from the right */
@@ -257,7 +266,7 @@ button { font: inherit; color: inherit; }
 #detail table.breakdown { width: 100%; border-collapse: separate; border-spacing: 0 2px; table-layout: fixed; font-variant-numeric: tabular-nums; font-size: 12.5px; }
 #detail th { text-align: left; color: var(--text-faint); font-weight: 500; font-size: 11px; padding: 2px 6px 4px; }
 #detail th:nth-child(n+2) { text-align: right; width: 58px; white-space: normal; vertical-align: bottom; line-height: 1.2; }
-#detail th:last-child { width: 70px; }
+#detail th:last-child { width: 90px; } /* room for a nine-digit count such as 291,375,539 */
 #detail td { padding: 3px 6px; line-height: 1.35; }
 #detail td:nth-child(n+2) { text-align: right; white-space: nowrap; }
 /* Share bar behind the whole row in the category's map colour. */
@@ -329,7 +338,8 @@ button { font: inherit; color: inherit; }
 @media (min-width: 641px) and (max-width: 960px) {
   .search { position: static; flex: 0 0 34px; min-width: 0; }
   .search-field { width: 34px; padding: 0 9px; }
-  .search-field input { width: 0; }
+  .search-field input { width: 0; padding: 0; }
+  .search:focus-within .search-field input { padding: 1px 2px; }
   .search:focus-within .search-field { position: absolute; left: 12px; right: 12px; top: 9px; width: auto; z-index: 6; background: var(--glass-strong); }
   .search-results { top: calc(100% + 6px); left: 12px; right: 12px; width: auto; }
 }
@@ -339,9 +349,17 @@ button { font: inherit; color: inherit; }
   :root { --gap: 8px; --legend-w: calc(100vw - 2 * var(--gap)); }
   .sw-notice { top: auto; bottom: calc(84px + 2 * var(--gap) + env(safe-area-inset-bottom)); } /* above the bottom rail */
   #topbar { flex-wrap: wrap; gap: 8px; border-radius: var(--radius); padding: 8px 8px 8px 12px; width: auto; right: var(--gap); }
-  .brand { flex: none; }
-  .brand h1 { font-size: 14px; }
-  .search { position: static; flex: 1 1 0; min-width: 0; } /* list spans the whole top bar */
+  .brand { flex: 0 1 auto; min-width: 0; gap: 8px; }
+  .brand h1 { font-size: 14px; white-space: nowrap; }
+  .wip-tag { letter-spacing: 0.04em; padding: 2px 5px; }
+  .about-link { padding: 6px 8px; } /* title, tag, search and sources on one line at 375 px */
+  /* The search is an icon (the title and tag leave it no room) that opens over the whole top bar while focused;
+     its list spans the whole top bar. */
+  .search { position: static; flex: 0 0 34px; min-width: 0; margin-left: auto; }
+  .search-field { width: 34px; padding: 0 9px; }
+  .search-field input { width: 0; padding: 0; }
+  .search:focus-within .search-field { position: absolute; left: 8px; right: 8px; top: 8px; width: auto; z-index: 6; background: var(--glass-strong); }
+  .search:focus-within .search-field input { padding: 1px 2px; }
   .search-results { left: 0; right: 0; width: auto; top: calc(100% + 6px); max-height: 50vh; }
   .segmented { order: 3; width: 100%; overflow-x: auto; scrollbar-width: none; }
   .segmented::-webkit-scrollbar { display: none; }
@@ -359,6 +377,9 @@ button { font: inherit; color: inherit; }
   #legend-card { bottom: auto; top: calc(var(--gap) + 112px); max-height: calc(100% - 112px - 96px - 3 * var(--gap)); flex-direction: column-reverse; }
   .corner-panels { align-items: flex-start; }
   .corner-panel { width: min(var(--legend-w), calc(50vw - 2 * var(--gap))); }
+  /* One window open: the whole width (two columns of legible labels); both open: half each, the legend in one column. */
+  #legend-card:not(.settings-open) #legend-body, #legend-card.collapsed #settings-body { width: var(--legend-w); }
+  #legend-card.settings-open:not(.collapsed) #legend-body { --legend-cols: 1; }
   #detail {
     top: auto; left: 0; right: 0; bottom: 0; width: auto; height: 85vh;
     border-radius: var(--radius) var(--radius) 0 0; padding-bottom: env(safe-area-inset-bottom);
@@ -451,4 +472,5 @@ button { font: inherit; color: inherit; }
 @media (max-width: 640px) {
   #timeline { left: var(--gap); right: var(--gap); width: auto; min-width: 0; bottom: calc(84px + 2 * var(--gap) + env(safe-area-inset-bottom)); justify-content: center; } /* above the bottom rail */
   .tl-toggle { padding: 6px 12px; }
+  body:has(#mode-flyout:not([hidden])) #timeline { display: none; } /* the open variant list sits where the timeline is */
 }

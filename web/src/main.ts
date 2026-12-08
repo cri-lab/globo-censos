@@ -37,7 +37,7 @@ import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
 import { dataGroup, resolveKeys } from "./unified";
 import { homeContinentOf, isContinental, regroup, setContinental } from "./regroup";
-import { STALE_YEARS, ageLevel, coverageByYear, payloadAsOf, regionYears, sliderRange, validAt, type CoverageYear } from "./timeline";
+import { STALE_YEARS, ageLevel, coverageByYear, currentAllowed, drawableAt, payloadAsOf, regionYears, sliderRange, type CoverageYear } from "./timeline";
 import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeHistory, decodeMode, type EncodedHistory, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
 import { detectSoftwareRendering } from "./gpu";
@@ -328,7 +328,10 @@ function ensureHistory(col: LoadedCollection, key: string): Promise<void> {
   return p;
 }
 
-/** Breakdown of feature i for a mode at the timeline year (its newest figures up to that year, else today's). */
+/**
+ * Breakdown of feature i for a mode at the timeline year: its newest figures up to that year, else (start of the
+ * timeline) its earliest figures up to LATER_CENSUS_CUTOFF, else today's.
+ */
 function payloadAt(col: LoadedCollection, i: number, key: string): ModePayload | null {
   const current = col.cache.get(i, key, col.split.payloads[i][key]);
   return asOf === null ? current : payloadAsOf(current, col.history.get(key)?.[i], asOf);
@@ -351,7 +354,10 @@ interface DrawnLayer {
   keys: (string | null)[];
   /** Reference year drawn by each feature in the current mode (null = not drawn or no data), F1. */
   years?: (number | null)[];
-  /** Timeline: features whose drawn key has figures only after the timeline year (drawn as "no data yet"). */
+  /**
+   * Timeline: features whose drawn key has figures only after the timeline year (drawn as "no data yet"), except the
+   * nearest later census of the start-of-timeline fallback (timeline.ts LATER_CENSUS_CUTOFF), which is drawn.
+   */
   future?: boolean[];
   /** Signature of the hatch layer's filter and pattern expressions. */
   hatchSig?: string;
@@ -378,6 +384,8 @@ function ensurePattern(id: string, color: string, level: number): void {
 type Marked = { source: string; id: number } | null;
 let selected: Marked = null;
 let hovered: Marked = null;
+/** Hides the hover tooltip (set once the map loads): a redraw would otherwise leave it showing the old figures. */
+let hideTooltip: () => void = () => {};
 function markFeature(prev: Marked, next: Marked, key: "sel" | "hover"): Marked {
   if (prev && next && prev.source === next.source && prev.id === next.id) return prev;
   if (key === "sel") {
@@ -413,9 +421,10 @@ function resolveLayer(d: DrawnLayer): void {
   d.keys = resolveKeys({
     props: payloads,
     keys: candidateKeys(currentKind, d.spec.area, currentVariant()),
+    // Today's view never draws figures older than FIRST_CURRENT_YEAR (they are kept for the timeline).
     hasData: (key, i) => {
       const p = payloadOf(key, i);
-      return !!p && !p.nodata;
+      return !!p && !p.nodata && currentAllowed(typeof p.year === "number" ? p.year : null, asOf);
     },
     hasPayload: (key, i) => payloadOf(key, i) !== null,
     versionOf: (key) => versionFor(d.data.meta, key),
@@ -430,12 +439,22 @@ function resolveLayer(d: DrawnLayer): void {
   d.years = d.keys.map((key, i) => {
     const payload = key === null ? null : payloadOf(key, i);
     const year = payload && !payload.nodata && typeof payload.year === "number" ? payload.year : null;
-    if (year !== null && !validAt(year, asOf)) {
+    if (year !== null && (!drawableAt(year, asOf) || !currentAllowed(year, asOf))) {
       d.future![i] = true;
       return null;
     }
     return year;
   });
+}
+
+/**
+ * Message of a region drawn as "no data" for its figures' year: published after the timeline year, or (today's view)
+ * older than FIRST_CURRENT_YEAR and shown only in the timeline.
+ */
+function notYetText(year: unknown, later: MessageKey, older: MessageKey): string {
+  return asOf === null
+    ? t(older).replace("{year}", typeof year === "number" ? String(year) : "")
+    : t(later).replace("{year}", String(asOf));
 }
 
 /** Reference year of the data age colours (user decision 2026-12-07): the timeline year, else the current year. */
@@ -468,6 +487,7 @@ function resolveAll(): void {
   for (const d of drawn) resolveLayer(d);
   if (!currentLevel.newest) {
     hideCoveredAlways();
+    hideEmptyUpperLayers();
     return;
   }
   const { keep } = pickNewestLevels(
@@ -513,6 +533,32 @@ function hideCoveredAlways(): void {
       }
     });
   }
+}
+
+/**
+ * Levels drawn on top of each other (Europe's municipalities over NUTS 3, world.ts): a country with no figures at all
+ * in an upper layer for the current mode (Czechia's and Hungary's municipalities in Country of birth) is not drawn
+ * there, so its figures of the layer below show instead of being covered by "no data".
+ */
+function hideEmptyUpperLayers(): void {
+  drawn.forEach((d, j) => {
+    if (d.spec.level.always) return;
+    const below = new Set<string>();
+    for (const o of drawn.slice(0, j)) {
+      if (o.spec.area !== d.spec.area) continue;
+      countriesOf(o.data).forEach((c, i) => {
+        if (c && o.keys[i] !== null && ((o.years?.[i] ?? null) !== null || o.future?.[i])) below.add(c);
+      });
+    }
+    if (!below.size) return;
+    const here = new Set<string>();
+    countriesOf(d.data).forEach((c, i) => {
+      if (c && d.keys[i] !== null && ((d.years?.[i] ?? null) !== null || d.future?.[i])) here.add(c);
+    });
+    countriesOf(d.data).forEach((c, i) => {
+      if (c && below.has(c) && !here.has(c)) d.keys[i] = null;
+    });
+  });
 }
 
 /** Paint of every feature of one resolved layer for the current mode and threshold. */
@@ -583,6 +629,7 @@ function ensureKind(layers: { data: LoadedCollection; area: LayerSpec["area"] }[
 /** Recompute the paint properties of every feature for the current mode and threshold. */
 function repaint(): void {
   nationLegendDirty = true;
+  hideTooltip();
   const t0 = performance.now();
   const key = `${currentKind}/${currentVariant() ?? "main"}`;
   let changed = 0;
@@ -615,7 +662,9 @@ function updateYears(): void {
   yearsLabel.textContent = text;
   yearsLabel.title = differ ? t("years.differ") : "";
   yearsLegendRow.hidden = !span;
-  yearsLegendRow.replaceChildren(el("strong", text), ...(differ ? [el("span", ` · ${t("years.differ")}`)] : []));
+  // In the legend too: the top-bar line is hidden on narrower screens. The explanation only as a hint (no long text).
+  yearsLegendRow.replaceChildren(el("strong", text));
+  yearsLegendRow.title = differ ? t("years.differ") : "";
 }
 
 /**
@@ -955,6 +1004,7 @@ async function loadLevel(level: WorldLevel): Promise<void> {
   }
   const t1 = performance.now();
   for (const d of drawn) removeRegionLayers(d);
+  hideTooltip();
   selected = hovered = null; // their sources are gone
   drawn = specs.map((spec, i) => ({
     id: `regions-${spec.area}-${spec.level.id}`,
@@ -965,6 +1015,7 @@ async function loadLevel(level: WorldLevel): Promise<void> {
   }));
   resolveAll();
   for (const d of drawn) syncLayer(d, paintLayer(d));
+  updateYears(); // the span of years drawn belongs to the new level
   updateTimeline();
   if (PERF) {
     map.once("idle", () =>
@@ -1237,6 +1288,7 @@ async function applyHash(): Promise<void> {
     document.querySelectorAll<HTMLButtonElement>("#levels button[data-level]").forEach((x) =>
       x.setAttribute("aria-pressed", String(x.dataset.level === level.id)),
     );
+    revealPressedLevel();
     await loadLevel(level);
   }
   if (seq !== hashSeq) return;
@@ -1306,6 +1358,7 @@ function buildTopBar(): void {
       levels.querySelectorAll<HTMLButtonElement>("button[data-level]").forEach((x) =>
         x.setAttribute("aria-pressed", String(x.dataset.level === level.id)),
       );
+      revealPressedLevel();
       await loadLevel(level);
     });
     levels.append(b);
@@ -1317,7 +1370,10 @@ function buildTopBar(): void {
   };
   levels.addEventListener("scroll", edges, { passive: true });
   window.addEventListener("resize", edges);
-  requestAnimationFrame(edges);
+  requestAnimationFrame(() => {
+    revealPressedLevel();
+    edges();
+  });
   const help = el("p", t("levels.help"), "sr-only");
   help.id = "levels-help";
 
@@ -1327,6 +1383,17 @@ function buildTopBar(): void {
   about.href = "./sources.html";
   about.append(icon("info", 18), el("span", t("nav.sources")));
   topBar.append(brand, current, levels, help, buildSearch(), about);
+}
+
+/** When the level buttons scroll sideways (narrow top bar), keep the selected one in view. */
+function revealPressedLevel(): void {
+  const levels = document.getElementById("levels");
+  const b = levels?.querySelector<HTMLElement>('button[aria-pressed="true"]');
+  if (!levels || !b || levels.scrollWidth <= levels.clientWidth) return;
+  const left = b.offsetLeft - levels.offsetLeft;
+  if (left < levels.scrollLeft || left + b.offsetWidth > levels.scrollLeft + levels.clientWidth) {
+    levels.scrollTo({ left: Math.max(0, left - (levels.clientWidth - b.offsetWidth) / 2), behavior: "smooth" });
+  }
 }
 
 /** Left rail: one icon button per variable type; the flyout lists that type's modes. */
@@ -1433,9 +1500,10 @@ function selectKind(kind: ModeKind): Promise<void> {
   syncUrl();
   const variant = currentVariant();
   const seq = ++selectSeq;
-  modesBox.querySelectorAll<HTMLButtonElement>("button[data-kind]").forEach((x) =>
-    x.classList.toggle("active", x.dataset.kind === kind),
-  );
+  modesBox.querySelectorAll<HTMLButtonElement>("button[data-kind]").forEach((x) => {
+    x.classList.toggle("active", x.dataset.kind === kind);
+    x.setAttribute("aria-current", String(x.dataset.kind === kind)); // the drawn mode, for screen readers
+  });
   if (openKind === kind) renderFlyout(kind);
   if (currentModeLabel) currentModeLabel.textContent = modeLabel();
   // The mode's breakdowns are fetched on first use; repaint once they are in (a later click wins).
@@ -1465,6 +1533,7 @@ function buildModeRail(): void {
     b.setAttribute("aria-controls", flyout.id);
     b.setAttribute("aria-expanded", "false");
     b.classList.toggle("active", kind === currentKind);
+    b.setAttribute("aria-current", String(kind === currentKind));
     if ((MODES_BY_KIND.get(kind) ?? []).length === 0) b.classList.add("empty");
     b.title = t("controls.rail.more").replace("{kind}", t(`kind.${kind}`));
     b.append(icon(kind as IconName, 22), el("span", t(`kind.${kind}`), "rail-label"));
@@ -1512,20 +1581,33 @@ function setSettingsOpen(open: boolean): void {
   fitLegend();
 }
 
-/** Desktop: keep the open windows below the mode rail (their bodies scroll) instead of growing over it. */
+/**
+ * The legend has no inner scrollbar (user request 2026-12-07), so a long list of families (Ethnicity has about 50)
+ * would run off the top of the window: while it is taller than the room between the mode rail (the top bar on small
+ * screens) and the corner buttons, it gets more columns and grows sideways, as far as the window allows.
+ */
+const LEGEND_COLUMN_W = 150;
 function fitLegend(): void {
-  if (SMALL_SCREEN.matches) {
-    legendCard.style.removeProperty("--panel-max");
-    return;
-  }
-  const rail = modesBox.querySelector(".rail");
-  if (!rail) return;
-  const gap = 12;
-  // The windows end above the round buttons; their top stays below the mode rail.
+  legendPanel.style.removeProperty("--legend-cols");
+  legendPanel.style.removeProperty("width");
+  if (legendPanel.hidden) return;
+  const gap = SMALL_SCREEN.matches ? 8 : 12;
   const buttons = legendCard.querySelector(".corner-buttons")?.getBoundingClientRect();
-  if (!buttons) return;
-  const room = buttons.top - 8 - rail.getBoundingClientRect().bottom - gap;
-  legendCard.style.setProperty("--panel-max", `${Math.max(120, Math.floor(room))}px`);
+  const above = (SMALL_SCREEN.matches ? document.getElementById("topbar") : modesBox.querySelector(".rail"))?.getBoundingClientRect();
+  if (!buttons || !above) return;
+  const panel = legendPanel.getBoundingClientRect();
+  // Small screens: the windows hang below the top bar and must end above the bottom rail.
+  const room = SMALL_SCREEN.matches
+    ? window.innerHeight - above.bottom - gap - (modesBox.querySelector(".rail")?.getBoundingClientRect().height ?? 0) - 3 * gap
+    : buttons.top - 8 - above.bottom - gap;
+  const settingsW = settingsPanel.hidden ? 0 : settingsPanel.getBoundingClientRect().width + 8;
+  const maxW = window.innerWidth - panel.left - gap - settingsW;
+  for (let cols = 3; legendPanel.offsetHeight > room && cols <= 6; cols++) {
+    const width = cols * LEGEND_COLUMN_W + 28;
+    if (width > maxW) break;
+    legendPanel.style.setProperty("--legend-cols", String(cols));
+    legendPanel.style.width = `${width}px`;
+  }
 }
 window.addEventListener("resize", fitLegend);
 
@@ -1714,6 +1796,9 @@ function legendFamilies(): [string, string][] {
  * use these colours, which the family list alone cannot name. Rebuilt when the map settles, while the legend is open.
  */
 const nationLegend = el("div", undefined, "legend-nations");
+/** Colour families of the current mode (renderLegend); only those on screen are listed (updateNationLegend). */
+const familyLegend = el("div", undefined, "legend-families");
+let familyItems: [string, string][] = [];
 const NATION_LEGEND_MAX = 8;
 let nationLegendKey = "";
 // Set by a pan, zoom, mode or level change: the next "idle" recounts the colours on screen. Hover highlights also
@@ -1735,16 +1820,30 @@ function updateNationLegend(): void {
       if (hatch) add(hatch[1].toLowerCase(), 0.5);
     }
   }
+  // Families: only those whose colour is on screen (about 50 in Ethnicity would not fit without a scrollbar); all of
+  // them while nothing is drawn yet.
+  const shownFamilies = familyItems.filter(([, color]) => weight.has(color.toLowerCase()));
+  const families = weight.size && shownFamilies.length ? shownFamilies : familyItems;
   // Most present first; the long tail of a world view is folded ("zoom in to see them").
   const all = nationsWithColors(new Set(weight.keys())).sort((a, b) => (weight.get(b[1]) ?? 0) - (weight.get(a[1]) ?? 0));
   const nations = all.slice(0, NATION_LEGEND_MAX);
   const more = all.length - nations.length;
-  const key = nations.map(([id]) => id).join(",") + `+${more}`;
+  const key = nations.map(([id]) => id).join(",") + `+${more}|` + families.map(([label]) => label).join(",");
   if (key === nationLegendKey) return;
   nationLegendKey = key;
+  familyLegend.replaceChildren(...families.map(([label, color]) => {
+    const d = el("div", undefined, "legend-row");
+    const sw = el("span", undefined, "swatch");
+    sw.style.background = color;
+    d.append(sw, el("span", label));
+    return d;
+  }));
   nationLegend.replaceChildren();
   nationLegend.hidden = nations.length === 0;
-  if (!nations.length) return;
+  if (!nations.length) {
+    fitLegend();
+    return;
+  }
   nationLegend.append(el("p", t("legend.nations"), "legend-text"));
   const grid = el("div", undefined, "legend-families");
   for (const [id, color] of nations) {
@@ -1784,19 +1883,15 @@ function renderLegend(legend: HTMLElement): void {
       selectKind(currentKind);
     });
     legend.append(back);
+    fitLegend();
     return;
   }
+  legend.append(yearsLegendRow);
   row(t("legend.majority"));
-  const families = el("div", undefined, "legend-families");
   // The generic "own colour" swatch is replaced by the actual countries in view (nationLegend below).
-  for (const [label, color] of legendFamilies().filter(([label]) => label !== NATION_FAMILY_LABEL)) {
-    const d = el("div", undefined, "legend-row");
-    const sw = el("span", undefined, "swatch");
-    sw.style.background = color;
-    d.append(sw, el("span", label));
-    families.append(d);
-  }
-  legend.append(families, nationLegend);
+  familyItems = legendFamilies().filter(([label]) => label !== NATION_FAMILY_LABEL);
+  familyLegend.replaceChildren();
+  legend.append(familyLegend, nationLegend);
   nationLegendKey = "";
   updateNationLegend();
   // "No data" and "not covered" side by side (short legend, no inner scrollbar: user request 2026-12-07).
@@ -1808,6 +1903,7 @@ function renderLegend(legend: HTMLElement): void {
     grey.append(d);
   }
   legend.append(grey);
+  fitLegend();
 }
 
 /** Hatch legend of the settings window: how the hatching grows with the threshold picked (updates live). */
@@ -1910,15 +2006,19 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   // Data age (user decisions 2026-12-07): the heading's background takes the age colour (green when less than two
   // years old), with a line saying how old the data is.
   const age = future ? null : ageLevel(model.year, ageRef());
+  // Start-of-timeline fallback: figures newer than the timeline year (a 2001 census at 2000), said in a note below.
+  const later = !future && timelineOpen && asOf !== null && model.year !== null && model.year > asOf;
   head.classList.toggle("aged", !!age);
   if (age) {
     head.style.setProperty("--age", age.color);
     // On the timeline the age is counted from the timeline year, so the sentence names it (a 2023 census seen at
-    // 2023 is not "less than 2 years old" today).
-    const sentence = timelineOpen && asOf !== null
-      ? t(`${age.label}_asof` as MessageKey).replace("{year}", String(asOf))
-      : t(age.label as MessageKey);
-    titles.append(el("p", sentence, "detail-age"));
+    // 2023 is not "less than 2 years old" today). No sentence for figures that did not exist yet (the note says it).
+    if (!later) {
+      const sentence = timelineOpen && asOf !== null
+        ? t(`${age.label}_asof` as MessageKey).replace("{year}", String(asOf))
+        : t(age.label as MessageKey);
+      titles.append(el("p", sentence, "detail-age"));
+    }
   } else head.style.removeProperty("--age");
   if (foundPlace && foundPlace !== name) titles.append(el("p", t("search.found_in").replace("{place}", foundPlace), "detail-found"));
   const close = iconButton("close", t("panel.close"), "icon-btn");
@@ -1977,10 +2077,13 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
     notes.unshift(model.rows.some((r) => r.derived) ? "panel.ofpopulation_derived" : "panel.ofpopulation");
   }
   if (future) {
-    scroll.append(el("p", t("timeline.notyet_panel").replace("{year}", String(asOf)), "note"));
+    scroll.append(el("p", notYetText(parsed?.year, "timeline.notyet_panel", "timeline.onlyold_panel"), "note"));
   } else if (model.noData) {
     scroll.append(el("p", t("panel.nodata"), "note"));
   } else {
+    if (later) {
+      scroll.append(el("p", t("timeline.after_panel").replace("{year}", String(asOf)).replace("{real}", String(model.year)), "note"));
+    }
     // One line here; the full explanation goes first in "About this data".
     if (model.ofPopulation) {
       scroll.append(el("p", regionPop?.matched
@@ -2278,6 +2381,7 @@ map.on("load", async () => {
     hoverKey = "";
     hover.remove();
   };
+  hideTooltip = clearHover;
   // Performance: at most one lookup per frame (the latest pointer position; mice report up to 1000 moves/s), and
   // none while the map is dragged or zoomed (the tooltip would only trail the pointer, and every lookup decodes
   // tile features on the main thread). The hover comes back with the next move once the map stops.
@@ -2322,7 +2426,7 @@ map.on("load", async () => {
       const future = !!hit.layer.future?.[hit.id];
       const at = propsAt(hit.layer.data, hit.id, hit.layer.keys[hit.id]);
       const m = tooltipModel(future ? { ...at, [tipMode.key]: null } : at, tipMode);
-      if (future) m.detail = t("timeline.notyet").replace("{year}", String(asOf));
+      if (future) m.detail = notYetText(parsePayload(at[tipMode.key])?.year, "timeline.notyet", "timeline.onlyold");
       const tipPayload = parsePayload(at[tipMode.key]);
       const age = future || !tipPayload || tipPayload.nodata ? null : ageLevel(tipPayload.year, ageRef());
       const fs = focus ? focusShares[drawn.indexOf(hit.layer)]?.[hit.id] : undefined;

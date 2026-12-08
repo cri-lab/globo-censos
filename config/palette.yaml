@@ -171,7 +171,7 @@ nations:
   belgium: {color: "#c9a24f", label: "Belgium", match: '\bBelgi|\bFlemish\b|\bWalloon'}
   netherlands: {color: "#ec8a2e", label: "Netherlands", match: '\bNetherland|\bDutch\b|\bHolland|\bFrisian'}
   luxembourg: {color: "#7fa3cc", label: "Luxembourg", match: '\bLuxemb'}
-  germany: {color: "#868686", label: "Germany", match: '\bGerman(y|s)?\b'}
+  germany: {color: "#56657a", label: "Germany", match: '\bGerman(y|s)?\b'}   # 2026-12-08: slate instead of neutral grey #868686, which read as "no data" (design decision)
   austria: {color: "#e8e8e8", label: "Austria", match: '\bAustria'}
   switzerland: {color: "#d46e6e", label: "Switzerland", match: '\bSwitzerland\b|\bSwiss\b|\bRomansh'}
   liechtenstein: {color: "#4a6fbf", label: "Liechtenstein", match: '\bLiechtenstein'}
@@ -656,7 +656,7 @@ modes:
     default: eth_other   # languages naming no nation and no family rule (Polish census: 350 languages)
     rules:
       # Liechtenstein census 2020: the local German dialect in the German colour, not Liechtenstein's own (2026-11-30)
-      - ["Liechtenstein dialect", "#868686"]   # = nation colour of Germany
+      - ["Liechtenstein dialect", "#56657a"]   # = nation colour of Germany
       - *east_slavic_main   # Belstat 2019: Belarusian and Russian, the only two languages published by oblast
       - ["Speak only English", "#3f9b5a"]
       - ["Spanish", "#e0802a"]

@@ -23,6 +23,8 @@ test("no data and missing payloads give an empty no-data model", () => {
 
 test("formatShare", () => {
   assert.equal(formatShare(0.1234), "12.3 %");
+  assert.equal(formatShare(0.0004), "<0.1 %");
+  assert.equal(formatShare(0), "0.0 %");
 });
 
 test("a no-data region shows no year or source (it may come from another country's padding)", () => {

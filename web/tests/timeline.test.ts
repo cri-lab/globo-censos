@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ageLevel, coverageByYear, regionYears, sliderRange, validAt } from "../src/timeline.ts";
+import { ageLevel, coverageByYear, currentAllowed, regionYears, sliderRange, validAt } from "../src/timeline.ts";
 import { resolveKeys } from "../src/unified.ts";
 
 test("figures count from their reference year on; today's view counts everything", () => {
@@ -13,7 +13,7 @@ test("figures count from their reference year on; today's view counts everything
 test("data age colours: yellow from 2 years, orange from 3, red from 5 (France 2023 seen from 2026 = orange)", () => {
   assert.equal(ageLevel(2025, 2026)?.years, 0);
   assert.equal(ageLevel(2026, 2026)?.years, 0);
-  assert.equal(ageLevel(2027, 2026), null);
+  assert.equal(ageLevel(2027, 2026)?.years, 0);          // newer than the reference year (start-of-timeline fallback): age 0
   assert.equal(ageLevel(2024, 2026)?.years, 2);
   assert.equal(ageLevel(2023, 2026)?.years, 3);
   assert.equal(ageLevel(2021, 2026)?.years, 5);
@@ -85,4 +85,61 @@ test("history files decode to the older payloads of each feature", async () => {
   assert.equal(h[3]?.length, 2);
   assert.deepEqual(h[3]!.map((p) => p.year), [2015, 2010]);
   assert.equal(h[0], undefined);
+});
+
+test("start-of-timeline fallback: nearest later census up to the cutoff, only when nothing is valid", async () => {
+  const { payloadAsOf, drawableAt, laterCensusAt, LATER_CENSUS_CUTOFF } = await import("../src/timeline.ts");
+  assert.equal(LATER_CENSUS_CUTOFF, 2002);
+  const now = { year: 2021 };
+  const c2001 = { year: 2001 };
+  const c2002 = { year: 2002 };
+  const c1991 = { year: 1991 };
+  // Nothing up to 2000: the earliest figures up to 2002.
+  assert.equal(payloadAsOf(now, [c2002, c2001], 2000), c2001);
+  assert.equal(payloadAsOf(now, [c2002], 2000), c2002);
+  assert.equal(payloadAsOf(c2001, undefined, 2000), c2001);
+  // Figures up to the timeline year win.
+  assert.equal(payloadAsOf(now, [c2001, c1991], 2000), c1991);
+  // After the cutoff, or with only later figures, nothing changes (today's, drawn as "no data yet").
+  assert.equal(payloadAsOf(now, [{ year: 2011 }], 2000), now);
+  assert.equal(payloadAsOf(now, [{ year: 2011 }], 2005), now);
+  assert.equal(payloadAsOf(now, [c2001], null), now);
+  assert.equal(laterCensusAt(2001, 2000), true);
+  assert.equal(laterCensusAt(2003, 2000), false);
+  assert.equal(laterCensusAt(2002, 2003), false);
+  assert.equal(laterCensusAt(2001, null), false);
+  assert.equal(drawableAt(2001, 2000), true);
+  assert.equal(drawableAt(2011, 2000), false);
+});
+
+test("coverage counts the start-of-timeline fallback", () => {
+  const c = coverageByYear([[2001, 2011], [1991], [2011]], 2000, 2003);
+  assert.deepEqual(c.map((x) => x.covered), [2, 2, 2, 2]);
+});
+
+test("timeline: a country with nothing up to the year draws its earliest figures up to the cutoff", () => {
+  const p = [{ country: "IT" }, { country: "IT" }, { country: "PL" }];
+  const y: Record<string, (number | null)[]> = { a: [2011, 2011, 2002], b: [2001, 2001, null] };
+  const inp = (asOf: number | null, laterCutoff?: number | null) => ({
+    props: p,
+    keys: ["a", "b"],
+    hasData: (k: string, i: number) => y[k][i] !== null,
+    hasPayload: () => true,
+    versionOf: () => null,
+    asOf,
+    yearOf: (k: string, i: number) => y[k][i],
+    laterCutoff,
+  });
+  assert.deepEqual(resolveKeys(inp(2000)), ["b", "b", "a"]);
+  assert.deepEqual(resolveKeys(inp(2000, null)), ["a", "a", "a"]);   // no fallback: first key, "no data yet"
+  assert.deepEqual(resolveKeys(inp(2003)), ["b", "b", "a"]);         // valid figures: the usual rule
+});
+
+test("today's view hides figures older than 2001; the timeline shows them", () => {
+  assert.equal(currentAllowed(2000, null), false);
+  assert.equal(currentAllowed(1991, null), false);
+  assert.equal(currentAllowed(2001, null), true);
+  assert.equal(currentAllowed(null, null), true);
+  assert.equal(currentAllowed(1991, 2000), true);
+  assert.equal(currentAllowed(2000, 2010), true);
 });

@@ -10,6 +10,7 @@
  */
 import config from "./unified-modes.json" with { type: "json" };
 import type { ModeKind } from "./modes.ts";
+import { LATER_CENSUS_CUTOFF, laterCensusAt } from "./timeline.ts";
 
 export type AreaKey = "us" | "canada" | "europe" | "uk";
 
@@ -51,6 +52,12 @@ export interface ResolveInput {
   asOf?: number | null;
   yearOf?: (key: string, i: number) => number | null;
   priorityFirst?: boolean;
+  /**
+   * Start-of-timeline fallback (timeline.ts LATER_CENSUS_CUTOFF): a country with no figures up to `asOf` in any key
+   * draws the key with the earliest figures dated up to this year (first in priority order on a tie, or the first in
+   * priority order when `priorityFirst`). Absent: timeline.ts's constant; null: no fallback.
+   */
+  laterCutoff?: number | null;
 }
 
 /**
@@ -111,6 +118,12 @@ export function resolveKeys(input: ResolveInput): (string | null)[] {
   const hasData = asOf === null || !yearOf
     ? input.hasData
     : (key: string, i: number) => input.hasData(key, i) && (yearOf(key, i) ?? Infinity) <= asOf;
+  const cutoff = input.laterCutoff === undefined ? LATER_CENSUS_CUTOFF : input.laterCutoff;
+  // Figures shown by the start-of-timeline fallback (only reached for countries without figures up to asOf).
+  const hasLater = asOf === null || !yearOf || cutoff === null
+    ? () => false
+    : (key: string, i: number) => input.hasData(key, i) && laterCensusAt(yearOf(key, i), asOf, cutoff);
+  const drawable = (key: string, i: number): boolean => hasData(key, i) || hasLater(key, i);
   const out: (string | null)[] = new Array(props.length).fill(null);
   if (keys.length === 0) return out;
   const versions = new Map(keys.map((k) => [k, input.versionOf(k)]));
@@ -128,6 +141,8 @@ export function resolveKeys(input: ResolveInput): (string | null)[] {
       // lower-priority variable (Germany: Microcensus 2025 vs Zensus 2011) draws that variable.
       (yearOf && !input.priorityFirst ? newestKey(keys, members, inVersion, hasData, yearOf) : undefined) ??
       keys.find((k) => members.some((i) => inVersion(k, i) && hasData(k, i))) ??
+      (yearOf && !input.priorityFirst ? earliestKey(keys, members, inVersion, hasLater, yearOf) : undefined) ??
+      keys.find((k) => members.some((i) => inVersion(k, i) && hasLater(k, i))) ??
       keys.find((k) => members.some((i) => inVersion(k, i) && hasPayload(k, i))) ??
       keys[0];
     for (const i of members) if (inVersion(chosen, i) && (!unversioned(chosen, i) || hasPayload(chosen, i))) out[i] = chosen;
@@ -136,17 +151,17 @@ export function resolveKeys(input: ResolveInput): (string | null)[] {
   // drawn with figures hides the regions it is made of, which have only "no data" for that key.
   props.forEach((p, i) => {
     const key = out[i];
-    if (key === null || !Array.isArray(p.components) || !hasData(key, i)) return;
+    if (key === null || !Array.isArray(p.components) || !drawable(key, i)) return;
     const byId = indexById(props);
-    for (const c of p.components) for (const j of byId.get(String(c)) ?? []) if (out[j] === key && !hasData(key, j)) out[j] = null;
+    for (const c of p.components) for (const j of byId.get(String(c)) ?? []) if (out[j] === key && !drawable(key, j)) out[j] = null;
   });
   // The other way round: a derived unit without figures for the key (Portugal's concelhos, dissolved from the civil
   // parishes, in the modes only the parishes publish) is not drawn over components that have them.
   props.forEach((p, i) => {
     const key = out[i];
-    if (key === null || !Array.isArray(p.components) || hasData(key, i)) return;
+    if (key === null || !Array.isArray(p.components) || drawable(key, i)) return;
     const byId = indexById(props);
-    if (p.components.some((c) => (byId.get(String(c)) ?? []).some((j) => out[j] === key && hasData(key, j)))) out[i] = null;
+    if (p.components.some((c) => (byId.get(String(c)) ?? []).some((j) => out[j] === key && drawable(key, j)))) out[i] = null;
   });
   return out;
 }
@@ -160,6 +175,22 @@ function newestKey(keys: string[], members: number[], inVersion: (k: string, i: 
     let year = -Infinity;
     for (const i of members) if (inVersion(k, i) && hasData(k, i)) year = Math.max(year, yearOf(k, i) ?? -Infinity);
     if (year > bestYear) {
+      best = k;
+      bestYear = year;
+    }
+  }
+  return best;
+}
+
+/** Key whose figures in a country are the earliest (first in priority order on a tie), undefined when none has any. */
+function earliestKey(keys: string[], members: number[], inVersion: (k: string, i: number) => boolean,
+  has: (k: string, i: number) => boolean, yearOf: (k: string, i: number) => number | null): string | undefined {
+  let best: string | undefined;
+  let bestYear = Infinity;
+  for (const k of keys) {
+    let year = Infinity;
+    for (const i of members) if (inVersion(k, i) && has(k, i)) year = Math.min(year, yearOf(k, i) ?? Infinity);
+    if (year < bestYear) {
       best = k;
       bestYear = year;
     }
