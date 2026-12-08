@@ -63445,6 +63445,9 @@ polska/gus_census2021:
   - en: Jewish
     original: żydowska
     status: ok
+  - en: ''
+    original: Not published (below threshold)
+    status: needs_review
   language_at_home:
   - en: Not established
     original: Nieustalony
@@ -64496,6 +64499,9 @@ polska/gus_census2021:
   - en: Judeo-Arabic
     original: żydowsko-arabski
     status: ok
+  - en: ''
+    original: Not published (below threshold)
+    status: needs_review
   religion:
   - en: Seventh Day Adventist Reform Movement
     original: Adwentyści Dnia Siódmego - Ruch Reformacyjny

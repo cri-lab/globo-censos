@@ -41,6 +41,22 @@ def test_multi_rows_share_of_responses():
     assert {r["category"]: r["share"] for r in rows} == {"Polska": 0.75, "śląska": 0.25}
 
 
+def test_multi_rows_gmina_residual_below_threshold():
+    # Grabów-like block: Polska 5496, "Inna niż polska" 20, nothing listed -> residual 20 in the denominator
+    b = dict(major=5496, other=20, items={}, undet=0)
+    rows = {r["category"]: r for r in pl.multi_rows("ethnicity", b, ("PL_X", "LAU", "LAU2024"), residual=True)}
+    assert rows[pl.NOT_PUBLISHED_THRESHOLD]["value"] == 20 and rows["Polska"]["value"] == 5496
+    assert rows["Polska"]["share"] == pytest.approx(5496 / 5516)
+    assert abs(sum(r["share"] for r in rows.values()) - 1) < 1e-12
+    # multiple response: listed items above the subtotal -> 0 (lower bound); absent subtotal -> no residual
+    assert pl.below_threshold(dict(other=20, items={"śląska": 15, "niemiecka": 12})) == 0
+    assert pl.below_threshold(dict(other=30, items={"śląska": 15})) == 15
+    assert pl.below_threshold(dict(other=None, items={})) == 0
+    # upper levels: no residual even with a subtotal
+    rows = pl.multi_rows("ethnicity", b, ("PL", "NUTS0", "NUTS2024"))
+    assert [r["category"] for r in rows] == ["Polska"]
+
+
 @needs_raw
 def test_transform_levels_and_partitions():
     df = pl.transform()
@@ -52,6 +68,11 @@ def test_transform_levels_and_partitions():
         assert not set(v["region_id"]) & {"PL91", "PL92"}    # Mazowieckie spans two NUTS2 regions
     eth = d[d["variable"] == "ethnicity"].set_index(["region_id", "category"])["value"]
     assert eth[("PL", "śląska")] == 596224 and eth[("PL", "Polska")] == 37595069   # GUS TABL. 1
+    g = d[(d["variable"] == "ethnicity") & (d["region_id"] == "PL_1005101190404")].set_index("category")  # Grabów
+    assert g["value"].to_dict() == {"Polska": 5496, pl.NOT_PUBLISHED_THRESHOLD: 20}
+    assert g.loc["Polska", "share"] == pytest.approx(5496 / 5516, abs=1e-12)
+    up = d[d["level"].isin(["NUTS0", "NUTS2"]) & d["variable"].isin(list(pl.MULTI))]
+    assert pl.NOT_PUBLISHED_THRESHOLD not in set(up["category"])   # country/voivodeship unchanged
     rel = d[(d["variable"] == "religion") & (d["region_id"] == "PL")].set_index("category")["value"]
     assert rel.sum() == 38036118 and pl.NOT_PUBLISHED_THRESHOLD not in rel.index
 

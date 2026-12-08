@@ -13,6 +13,13 @@ to 1. Items: the majority answer ("Polska" / "Polski"), every listed non-Polish 
 "Nieustalony" (not determined). The country lists every answer; voivodeships only those given by at least 3
 persons and gminas by at least 10 (GUS footnote 1), so smaller answers are absent there (explained in the panel).
 An absent undetermined row is zero; an absent subtotal "Inna niż polska" means fewer persons than the threshold.
+Gminas only: the non-Polish answers below the threshold are the explicit residual
+"Not published (below threshold)" = max(0, subtotal "Inna niż polska" / "Inny niż polski" - sum of the listed
+non-Polish items), the same category and rule as for religion (QUESTIONS.md Q16 = B), and it enters the sum of
+responses used as the share denominator (e.g. Grabów, Ogółem 5503: Polska 5496, Inna niż polska 20, nothing listed
+-> Polska 5496 + residual 20). Because the variable is multiple-response (the subtotal counts persons, the items
+count answers), the residual is a LOWER BOUND: where the listed items exceed the subtotal it is 0. An absent
+subtotal gives no residual (its value is unknown). Country (complete list) and voivodeship rows have no residual.
 Checks: total <= majority + other +
 undetermined <= 2 x total, national items >= other, and the gmina totals and majority counts add up to the
 voivodeship ones and those to the country.
@@ -37,15 +44,17 @@ Geography:
   NUTS3 subregions: not published by GUS. Sum of the gmina figures of each subregion (user decision 2026-11-25,
                         QUESTIONS.md Q57): exact for the totals and the large groups, but an answer given by fewer
                         than 10 persons in a gmina is absent there, so small dispersed groups are undercounted (religion:
-                        they stay in "Not published (below threshold)"). Shares are recomputed from the sums. Every
+                        ethnicity, language and religion: they stay in "Not published (below threshold)"). Shares are recomputed from the sums. Every
                         gmina must map to one NUTS 3 (official LAU 2024 -> NUTS 2024 table) and every subregion must
                         have all its gminas, or it stays 'no data'. The panel says so (note.gus2021_nuts3_sum).
 Regions of those levels without data get 'no data' (validator coverage), as for the other LAU sources.
 
-Writes data/processed/polska_gus_census2021.parquet.
+Writes data/processed/polska_gus_census2021.parquet (--out PATH or env GUS_POLAND_OUT to write elsewhere).
 """
 from __future__ import annotations
 
+import argparse
+import os
 import re
 import sys
 from pathlib import Path
@@ -170,9 +179,22 @@ def multi_blocks(variable: str, level: str) -> dict[str, dict]:
     return blocks
 
 
-def multi_rows(variable: str, b: dict, tgt: tuple) -> list[dict]:
+def below_threshold(b: dict) -> int:
+    """Gmina residual of non-Polish answers below the threshold: max(0, subtotal - listed items); lower bound."""
+    if b.get("other") is None:
+        return 0
+    return max(0, b["other"] - sum(b["items"].values()))
+
+
+def multi_rows(variable: str, b: dict, tgt: tuple, residual: bool = False) -> list[dict]:
+    """Shares over the sum of the published responses; residual=True (gminas) adds "Not published (below threshold)"."""
     spec = MULTI[variable]
-    items = {spec["major"]: b["major"], **b["items"], spec["undet"]: b["undet"]}
+    items = {spec["major"]: b["major"], **b["items"]}
+    if residual:
+        if NOT_PUBLISHED_THRESHOLD in items:
+            raise ValueError(f"{variable} {tgt[0]}: item named like the residual")
+        items[NOT_PUBLISHED_THRESHOLD] = below_threshold(b)
+    items[spec["undet"]] = b["undet"]
     denom = sum(items.values())
     rid, lvl, bv = tgt
     return [dict(region_id=rid, level=lvl, boundary_version=bv, year=YEAR, layer=spec["layer"], variable=variable,
@@ -358,7 +380,7 @@ def transform() -> pd.DataFrame:
                     raise ValueError(f"{variable}: gminas of {vc} do not add up ({key})")
         rows += multi_rows(variable, nat["PL"], country)
         rows += [r for c, b in voi.items() if c in vt for r in multi_rows(variable, b, vt[c])]
-        rows += [r for c, b in gmi.items() for r in multi_rows(variable, b, gt[c])]
+        rows += [r for c, b in gmi.items() for r in multi_rows(variable, b, gt[c], residual=True)]
     nat, voi, gmi = (religion_blocks(lv) for lv in ("country", "voivodeship", "gmina"))
     gt, vt = targets({c: b["name"] for c, b in gmi.items()}, {c: b["name"] for c, b in voi.items()},
                      reg, lau_to_nuts3)
@@ -386,11 +408,15 @@ def transform() -> pd.DataFrame:
     return schema.coerce(pd.DataFrame(rows + gaps, columns=schema.COLUMNS))
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--out", type=Path, default=Path(os.environ.get("GUS_POLAND_OUT") or OUT),
+                    help="output Parquet (default: data/processed/polska_gus_census2021.parquet)")
+    out = ap.parse_args(argv).out
     df = transform()
-    df.to_parquet(OUT, index=False)
+    df.to_parquet(out, index=False)
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
-    print(OUT, len(df), "rows;", d.groupby("variable")["category"].nunique().to_dict())
+    print(out, len(df), "rows;", d.groupby("variable")["category"].nunique().to_dict())
     print("regions with data:", d.groupby(["variable", "level"])["region_id"].nunique().to_dict())
     return 0
 
