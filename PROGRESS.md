@@ -2486,3 +2486,9 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos: Andorra, `www.ideandorra.ad/geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sigue sin definir (Alemania, Q75); `statistikportal.li` y `llv.li` responden **403** desde aquí (no se esquiva; la tabla de Liechtenstein ya está en el mapa).
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica país de nacimiento Q154 y Despliegue BLOQUEADAS; Andorra geometría y Bielorrusia ciudadanía ATASCADAS; Alemania espera `ZENSUS_TOKEN`; Malta Q74/Q160; Feroe espera ficheros del usuario).
+
+### 2026-12-09 00:35 → 00:40 — turno nocturno (tarea programada) · 0 tareas
+- Sin cambios desde el turno de las 00:05: QUESTIONS.md sin respuestas nuevas (última modificación 2026-12-08 19:37); sin ficheros nuevos del usuario en `data/raw/faroe/`, `data/raw/belgique/` ni `data/raw/malta/`. Siguen sin commit, como están: Malta (Q102.6/Q160) y Feroe (Q133).
+- Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sigue sin definir (Alemania, Q75).
+- Commit: solo esta entrada.
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica Q154 y Despliegue BLOQUEADAS; Andorra geometría y Bielorrusia ciudadanía ATASCADAS; Alemania espera `ZENSUS_TOKEN`; Malta Q74/Q160; Feroe espera ficheros del usuario).
