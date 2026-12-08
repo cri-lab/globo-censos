@@ -9,6 +9,11 @@ Writes:
 
 Both versions are 1:1M; coordinates are rounded to 5 decimals (~1 m) to keep the files
 manageable. The geometries are not versioned (regenerate with the two scripts); the catalogs are.
+
+English names (`name_en`): sub-national regions use the Wikidata labels by NUTS code
+(pipeline/download_wikidata_nuts.py); country-level (NUTS0) rows use the EU short country names of the
+EU Vocabularies authority table / Interinstitutional Style Guide (pipeline/download_euvoc_countries.py,
+pipeline/country_names.py), e.g. "Czechia", "Bosnia and Herzegovina", "Kosovo".
 """
 from __future__ import annotations
 
@@ -55,6 +60,7 @@ def _snap(geometry: dict, nd: int) -> dict:
 
 def main(argv: list[str]) -> int:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from country_names import load_country_names
     from download_boundaries_gisco import VERSIONS, raw_path
 
     year = argv[0] if argv else "2024"
@@ -70,6 +76,7 @@ def main(argv: list[str]) -> int:
 
     raw = json.loads(RAW_PATH.read_text(encoding="utf-8"))
     labels = load_english_labels()
+    country_names = load_country_names()
     out_features = []
     catalog_rows = []
     for f in raw["features"]:
@@ -80,6 +87,8 @@ def main(argv: list[str]) -> int:
         region_id = p["NUTS_ID"]
         name = p.get("NUTS_NAME") or p.get("NAME_LATN")
         en = labels.get(region_id, "")
+        if level == "NUTS0" and region_id in country_names:
+            en = country_names[region_id]  # EU short country name overrides Wikidata at country level
         name_en = en if en and en != name else ""  # only when it differs from the official name
         out_features.append({
             "type": "Feature",
