@@ -39,6 +39,7 @@ ENGLISH_SOURCES = {
     "europa/eurostat_migr_pop3ctb",         # Eurostat API requested with lang=EN
     "canada/census2021_profile",            # StatCan Census Profile 2021, English edition
     "eire/cso_saps2022",                    # CSO Ireland SAPS 2022: English glossary labels
+    "eire/cso_language2022",                # CSO Ireland SAPS 2022 (language tables): English glossary labels
     "eire/cso_pea25",                       # CSO Ireland Population and Migration Estimates: English edition
     "switzerland/bfs_statpop",              # FSO STATPOP: English edition of the PxWeb table
     "suomi/statfi_vaerak",                  # Statistics Finland StatFin: English edition of the PxWeb tables

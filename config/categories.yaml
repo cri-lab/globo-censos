@@ -28130,6 +28130,61 @@ eire/cso_census_timeline:
   - en: Other stated religions
     original: Other stated religions (2)
     status: ok
+eire/cso_language2022:
+  foreign_language_spoken:
+  - en: French
+    original: French
+    status: ok
+  - en: Other (incl. not stated)
+    original: Other (incl. not stated)
+    status: ok
+  - en: Polish
+    original: Polish
+    status: ok
+  - en: Spanish
+    original: Spanish
+    status: ok
+  irish_ability:
+  - en: 'No'
+    original: 'No'
+    status: ok
+  - en: Not stated
+    original: Not stated
+    status: ok
+  - en: 'Yes'
+    original: 'Yes'
+    status: ok
+  irish_frequency:
+  - en: Daily only outside the education system
+    original: Daily only outside the education system
+    status: ok
+  - en: Daily only within the education system
+    original: Daily only within the education system
+    status: ok
+  - en: Daily within and daily outside the education system
+    original: Daily within and daily outside the education system
+    status: ok
+  - en: Daily within and less often outside the education system
+    original: Daily within and less often outside the education system
+    status: ok
+  - en: Daily within and never outside the education system
+    original: Daily within and never outside the education system
+    status: ok
+  - en: Daily within and weekly outside the education system
+    original: Daily within and weekly outside the education system
+    status: ok
+  - en: Less often only outside the education system
+    original: Less often only outside the education system
+    status: ok
+  - en: Never speaks Irish
+    original: Never speaks Irish
+    status: ok
+  - en: Not stated
+    original: Not stated
+    status: ok
+  - en: Weekly only outside the education system
+    original: Weekly only outside the education system
+    status: ok
 eire/cso_pea25:
   citizenship_country:
   - en: All countries excluding Ireland,United Kingdom and EU272020

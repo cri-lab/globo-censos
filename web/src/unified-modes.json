@@ -1,33 +1,106 @@
 {
   "_comment": "One map mode per variable (Q47). For each mode and area: the census/register variables (mode keys) in priority order. Each country draws the first one it has data for (newest and most specific first, Q48); the others are variants the user can pick inside the mode. Design decision, easy to change.",
   "birthplace": {
-    "europe": ["culture__country_of_birth__national", "culture__country_of_birth_migration_status", "culture__country_of_birth", "culture__place_of_birth", "culture__country_of_birth_detailed", "culture__country_of_birth_group", "culture__foreign_born_country_of_birth"],
-    "uk": ["culture__country_of_birth", "culture__country_of_birth_aps"],
-    "canada": ["culture__immigrant_status_place_of_birth", "culture__immigrant_place_of_birth"],
-    "us": ["culture__nativity_place_of_birth", "culture__foreign_born_place_of_birth"]
+    "europe": [
+      "culture__country_of_birth__national",
+      "culture__country_of_birth_migration_status",
+      "culture__country_of_birth",
+      "culture__place_of_birth",
+      "culture__country_of_birth_detailed",
+      "culture__country_of_birth_group",
+      "culture__foreign_born_country_of_birth"
+    ],
+    "uk": [
+      "culture__country_of_birth",
+      "culture__country_of_birth_aps"
+    ],
+    "canada": [
+      "culture__immigrant_status_place_of_birth",
+      "culture__immigrant_place_of_birth"
+    ],
+    "us": [
+      "culture__nativity_place_of_birth",
+      "culture__foreign_born_place_of_birth"
+    ]
   },
   "ethnicity": {
-    "europe": ["culture__ethnicity", "culture__second_ethnicity", "culture__country_of_origin", "culture__foreign_swedish_background"],
-    "uk": ["culture__ethnicity_aps", "culture__ethnicity", "culture__ethnicity_pupils"],
-    "canada": ["culture__ethnic_origin", "culture__visible_minority"],
-    "us": ["culture__ancestry", "culture__race_hispanic_origin"]
+    "europe": [
+      "culture__ethnicity",
+      "culture__second_ethnicity",
+      "culture__country_of_origin",
+      "culture__foreign_swedish_background"
+    ],
+    "uk": [
+      "culture__ethnicity_aps",
+      "culture__ethnicity",
+      "culture__ethnicity_pupils"
+    ],
+    "canada": [
+      "culture__ethnic_origin",
+      "culture__visible_minority"
+    ],
+    "us": [
+      "culture__ancestry",
+      "culture__race_hispanic_origin"
+    ]
   },
   "nationality": {
-    "europe": ["culture__citizenship_country__national", "culture__foreign_citizenship_country", "culture__citizenship_country", "culture__citizenship", "culture__citizenship_country_detailed", "culture__residence_permit_citizenship_country", "culture__citizenship_group"],
-    "uk": ["culture__passports_held", "culture__citizenship_aps"],
-    "canada": ["culture__citizenship"],
-    "us": ["culture__citizenship"]
+    "europe": [
+      "culture__citizenship_country__national",
+      "culture__foreign_citizenship_country",
+      "culture__citizenship_country",
+      "culture__citizenship",
+      "culture__citizenship_country_detailed",
+      "culture__residence_permit_citizenship_country",
+      "culture__citizenship_group"
+    ],
+    "uk": [
+      "culture__passports_held",
+      "culture__citizenship_aps"
+    ],
+    "canada": [
+      "culture__citizenship"
+    ],
+    "us": [
+      "culture__citizenship"
+    ]
   },
   "language": {
-    "europe": ["language__mother_tongue", "language__first_language", "language__language_at_home", "language__language_usually_spoken", "language__main_language", "language__registered_language"],
-    "uk": ["language__main_language", "language__first_language_pupils"],
-    "canada": ["language__mother_tongue"],
-    "us": ["language__language_at_home"]
+    "europe": [
+      "language__mother_tongue",
+      "language__first_language",
+      "language__language_at_home",
+      "language__language_usually_spoken",
+      "language__main_language",
+      "language__registered_language",
+      "language__irish_ability",
+      "language__irish_frequency",
+      "language__foreign_language_spoken"
+    ],
+    "uk": [
+      "language__main_language",
+      "language__first_language_pupils"
+    ],
+    "canada": [
+      "language__mother_tongue"
+    ],
+    "us": [
+      "language__language_at_home"
+    ]
   },
   "religion": {
-    "europe": ["religion__religion", "religion__national_church_membership"],
-    "uk": ["religion__religion"],
-    "canada": ["religion__religion"],
-    "us": ["religion__religious_adherents"]
+    "europe": [
+      "religion__religion",
+      "religion__national_church_membership"
+    ],
+    "uk": [
+      "religion__religion"
+    ],
+    "canada": [
+      "religion__religion"
+    ],
+    "us": [
+      "religion__religious_adherents"
+    ]
   }
 }

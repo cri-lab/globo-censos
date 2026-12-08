@@ -852,6 +852,35 @@ modes:
     rules: *ethno_rules
     default: eth_other
 
+  # CSO Census 2022 SAPS (Ireland), three separate variants (never merged): ability to speak Irish (T3_1),
+  # frequency of speaking Irish (T3_2) and foreign language spoken at home (T2_5). DESIGN DECISION: Irish in the
+  # Ireland green, darker the more often it is spoken; "Never speaks Irish" / "No" grey.
+  language__irish_ability:
+    sources: [eire/cso_language2022]
+    residual: ["Not stated"]
+    rules:
+      - ["Yes", "#3e9f4b"]
+      - ["No", "#9a9a9a"]
+  language__irish_frequency:
+    sources: [eire/cso_language2022]
+    residual: ["Not stated"]
+    rules:
+      - ["Daily within and daily outside the education system", "#1d5e2a"]
+      - ["Daily only outside the education system", "#2a7a38"]
+      - ["Daily within and weekly outside the education system", "#3e9f4b"]
+      - ["Daily within and less often outside the education system", "#5cb368"]
+      - ["Daily within and never outside the education system", "#7fc48a"]
+      - ["Daily only within the education system", "#a3d4a9"]
+      - ["Weekly only outside the education system", "#6f9a3a"]
+      - ["Less often only outside the education system", "#b5cf8a"]
+      - ["Never speaks Irish", "#9a9a9a"]
+  language__foreign_language_spoken:
+    sources: [eire/cso_language2022]
+    residual: ['Other \(incl. not stated\)']
+    rules:
+      - ["Polish", eth_slavic_west]
+      - ["French|Spanish", eth_romance]
+
   religion__religion:   # national censuses (Europe), Canada, ONS, NISRA, CSO, Swiss survey
     lightness_spread: 0   # one colour per religion everywhere (EU4 religion map)
     hue_spread: 0

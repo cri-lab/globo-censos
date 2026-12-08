@@ -67,6 +67,9 @@ export const EUROPE_MODES: MapMode[] = [
   { key: "language__language_usually_spoken", kind: "language", label: "mode.eu.nat.language_usually_spoken", variableLabel: "variable.eu.nat.language_usually_spoken" },
   { key: "language__main_language", kind: "language", label: "mode.eu.nat.main_language", variableLabel: "variable.eu.nat.main_language" },
   { key: "language__registered_language", kind: "language", label: "mode.eu.nat.registered_language", variableLabel: "variable.eu.nat.registered_language" },
+  { key: "language__irish_ability", kind: "language", label: "mode.eu.nat.irish_ability", variableLabel: "variable.eu.nat.irish_ability", note: "note.cso_language2022" },
+  { key: "language__irish_frequency", kind: "language", label: "mode.eu.nat.irish_frequency", variableLabel: "variable.eu.nat.irish_frequency", note: "note.cso_language2022" },
+  { key: "language__foreign_language_spoken", kind: "language", label: "mode.eu.nat.foreign_language_spoken", variableLabel: "variable.eu.nat.foreign_language_spoken", note: "note.cso_language2022" },
   { key: "religion__religion", kind: "religion", label: "mode.eu.nat.religion", variableLabel: "variable.eu.nat.religion" },
   { key: "religion__national_church_membership", kind: "religion", label: "mode.eu.nat.national_church_membership", variableLabel: "variable.eu.nat.national_church_membership" },
 ];

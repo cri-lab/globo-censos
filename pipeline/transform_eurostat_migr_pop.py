@@ -32,7 +32,8 @@ VERSION = "NUTS2024"
 # (transform_statec_luxembourg.py), newer than Eurostat's year.
 # NO citizenship: SSB 11366, 1 Jan 2026 (transform_ssb_norway.py); LV country of birth: CSP register, 1 Jan 2026.
 # IT both: ISTAT RCS, same 1 Jan 2025 register figures down to the municipality (transform_istat_rcs.py).
-SKIP = {"migr_pop1ctz": {"SI", "LU", "NO", "IT"}, "migr_pop3ctb": {"LV", "IT"}}
+# BE citizenship: Statbel popstranger, 1 Jan 2025 in its timeline and 1 Jan 2026 as current (transform_statbel_popstranger.py).
+SKIP = {"migr_pop1ctz": {"SI", "LU", "NO", "IT", "BE"}, "migr_pop3ctb": {"LV", "IT"}}
 
 
 def raw_path(dataset: str) -> Path:

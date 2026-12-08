@@ -1566,6 +1566,33 @@
    ]
   },
   {
+   "source_id": "eire/cso_language2022",
+   "title": "CSO — Census 2022 Small Area Population Statistics (SAPS): Irish language and foreign languages spoken (Central Statistics Office, Ireland)",
+   "downloaded": "2026-11-20 (files unchanged since; SHA-256 re-checked 2026-12-08).",
+   "licence": "https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (statistical information on the website is \"licensed under Creative Commons Attribution (CC BY 4.0)\", checked 2026-12-08). Source to cite: Central Statistics Office, Census of Population 2022, Small Area Population Statistics. Raw files versioned.",
+   "reference": "2022 (census night 3 April 2022; usually resident population).",
+   "url": "https://www.cso.ie/en/media/csoie/census/census2022/SAPS_2022_CSOLEA270923.csv",
+   "raw_versioned": false,
+   "variables": [
+    "language/foreign_language_spoken",
+    "language/irish_ability",
+    "language/irish_frequency"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2",
+    "NUTS3"
+   ],
+   "years": [
+    "2022"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "eire/cso_pea25",
    "title": "CSO — Population and Migration Estimates: estimated population by citizenship, April 2026 (Central Statistics Office, Ireland)",
    "downloaded": "2026-11-26",
@@ -6125,15 +6152,6 @@
    "raw_versioned": true
   },
   {
-   "source_id": "eire/cso_language2022",
-   "title": "CSO — Census 2022 Small Area Population Statistics (SAPS): Irish language and foreign languages spoken (Central Statistics Office, Ireland)",
-   "downloaded": "2026-11-20 (files unchanged since; SHA-256 re-checked 2026-12-08).",
-   "licence": "https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/ (statistical information on the website is \"licensed under Creative Commons Attribution (CC BY 4.0)\", checked 2026-12-08). Source to cite: Central Statistics Office, Census of Population 2022, Small Area Population Statistics. Raw files versioned.",
-   "reference": "2022 (census night 3 April 2022; usually resident population).",
-   "url": "https://www.cso.ie/en/media/csoie/census/census2022/SAPS_2022_CSOLEA270923.csv",
-   "raw_versioned": false
-  },
-  {
    "source_id": "eire/cso_pea04",
    "title": "CSO — Population and Migration Estimates: estimated population by region, April 2026 (Central Statistics Office, Ireland)",
    "downloaded": "2026-11-27",
@@ -6192,6 +6210,15 @@
    "reference": "NUTS 2024 classification (Commission Delegated Regulation (EU) 2023/674), in force from 1 January 2024, compared with NUTS 2021.",
    "url": "https://ec.europa.eu/eurostat/documents/345175/629341/NUTS2021-NUTS2024.xlsx/2b35915f-9c14-6841-8197-353408c4522d?t=1717505289640",
    "raw_versioned": true
+  },
+  {
+   "source_id": "europa/euvoc_countries",
+   "title": "EU Vocabularies — Countries and territories (English short names)",
+   "downloaded": "2026-12-08",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0); reuse of EU Vocabularies is authorised under Commission Decision 2011/833/EU. © European Union.",
+   "reference": "current state of the authority table at download date.",
+   "url": "http://publications.europa.eu/resource/authority/country",
+   "raw_versioned": false
   },
   {
    "source_id": "europa/gisco",
@@ -6575,14 +6602,6 @@
    "reference": "resident population at 30 June 2025 (mid-2025 estimates, published 1 October 2026; England and Wales by ONS, Scotland by NRS — rounded to the nearest 10 —, Northern Ireland by NISRA). Next release: summer 2027.",
    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland/mid2025/mye25tablesuk.xlsx",
    "raw_versioned": true
-  },
-  {
-   "source_id": "uk/statswales_aps_welsh",
-   "title": "Welsh Government — Annual Population Survey: ability to speak Welsh by local authority and year",
-   "downloaded": "2026-12-08",
-   "licence": "Open Government Licence v3.0 (GOV.WALES copyright statement, https://www.gov.wales/copyright-statement) — files versioned.",
-   "url": "https://api.stats.gov.wales/v1/d11ca4b4-2cc5-4695-924b-54152498e316",
-   "raw_versioned": false
   },
   {
    "source_id": "ukraine/geoboundaries_adm1",
