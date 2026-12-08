@@ -1167,7 +1167,7 @@ modes:
       - ["EU27 country \\(EU 2020\\)|Other European countries|Rest of Europe", europe]
       - ["Rest of the world|Other", status_foreign]
 
-  culture__foreign_citizenship_country:   # foreign residents only (Q58.3): Germany (Central Register of Foreigners), Czechia (ČSÚ 290038), Slovenia (SURS 05E1018S/05E1014S, 3 groups), Bosnia and Herzegovina (2013 census, Book 8 Table 10)
+  culture__foreign_citizenship_country:   # foreign residents only (Q58.3): Germany (Central Register of Foreigners), Czechia (ČSÚ DataStat CIZ003), Slovenia (SURS 05E1018S/05E1014S, 3 groups), Bosnia and Herzegovina (2013 census, Book 8 Table 10)
     sources: [deutschland/destatis_azr, italia/istat_census2001, deutschland/destatis_azr2025, cesko/czso_cizinci, eslovenia/surs_foreigners, bih/bhas_census2013]
     residual: ["Unclear and not stated", "Unclear", "Not stated", "Other citizenships .not among the 5 most frequent.", "Other citizenships .not shown separately.", "Unknown"]
     rules:

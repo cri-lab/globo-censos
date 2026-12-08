@@ -613,10 +613,11 @@
   },
   {
    "source_id": "cesko/czso_cizinci",
-   "title": "ČSÚ — Foreigners by citizenship, age and sex (open dataset 290038), 31 December 2024",
-   "downloaded": "2026-11-26",
-   "reference": "31 December 2024 (stock).",
-   "url": "https://vdb.czso.cz/pll/eweb/lkod_ld.datova_sada?nazev=Cizinci_podle_statniho_obcanstvi_veku_a_pohlavi_rok_2024",
+   "title": "ČSÚ — Foreigners by kraj and citizenship (DataStat CIZ003, selection CIZ003T001), 2026-09-30",
+   "reference": "2026-09-30 (stock).",
+   "downloaded": "2026-12-08",
+   "licence": "CC BY 4.0 — «Statistické informace Českého statistického úřadu zveřejněné prostřednictvím internetových stránek https://csu.gov.cz jsou licencovány v souladu s CC BY 4.0» (https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu). Raw files versioned.",
+   "url": "https://data.csu.gov.cz/api/dotaz/v1/data/vybery/CIZ003T001",
    "raw_versioned": true,
    "variables": [
     "culture/foreign_citizenship_country"
@@ -627,7 +628,7 @@
     "NUTS3"
    ],
    "years": [
-    "2024"
+    "2026"
    ],
    "boundary_versions": [
     "NUTS2024"

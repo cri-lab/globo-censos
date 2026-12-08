@@ -162,8 +162,8 @@ sources:
     - {kind: json, url: "https://api.stats.gov.wales/v1/fa791fd7-c5d5-4e70-b8ae-7dd9c049d2e8", fields: ["revisions.0.publish_at"], note: new PLASC year (ethnicity of pupils in Wales by local authority)}
   uk/sg_pupil_census:   # gov.scot publication page: a new "pupil-census-supplementary-statistics-<year>" xlsx each December/March (the site may answer an AWS WAF challenge: then the probe fails, retry later)
     - {kind: links, url: "https://www.gov.scot/publications/pupil-census-supplementary-statistics/", pattern: 'pupil-census-supplementary-statistics-\d{4}/', note: new edition of Scotland's pupil census supplementary statistics (ethnicity of pupils by council area)}
-  cesko/czso_cizinci:   # ČSÚ local open data catalogue: a new yearly edition of dataset 290038 (290038r<NN>) appears about July
-    - {kind: http, url: "https://vdb.czso.cz/pll/eweb/lkod_ld.datova_sada?nazev=Cizinci_podle_statniho_obcanstvi_veku_a_pohlavi_rok_2025", note: "new ČSÚ edition of foreigners by citizenship (2025); empty answer = not yet published"}
+  cesko/czso_cizinci:   # ČSÚ DataStat selection CIZ003T001 (foreigners by kraj and citizenship): the CSV changes with each new quarter
+    - {kind: hash, url: "https://data.csu.gov.cz/api/dotaz/v1/data/vybery/CIZ003T001?format=CSV", note: new ČSÚ quarter of foreigners by kraj and citizenship (DataStat CIZ003)}
   cesko/czso_population:   # DataStat catalogue record of OBY02A: the end of its temporal coverage moves with each yearly release (F2 total population)
     - {kind: text, url: "https://data.csu.gov.cz/opendata/sady/OBY02A", pattern: '"konec": "[0-9-]+"', note: new ČSÚ population year (1 January)}
   liechtenstein/statistik_bevoelkerungsstand:   # the release page links each year's final December tables (...-YYYYdez-tabellen.xlsx)
