@@ -265,6 +265,7 @@ nation_exceptions:
   - 'Turks and Caicos.*'
   - 'Indo-.*'
   - 'Without Polish citizenship'   # GUS 2011: the people who are NOT Polish citizens
+  - 'Never speaks Irish|Cannot speak Welsh'   # CSO / StatsWales: non-speakers, coloured by the mode rule, not as the nation
 
 # Home categories that do not name the nation ("Reporting country", "Native", "Non-immigrants", "Citizens"...) take
 # the colour of the source's country: source folder (first part of source_id) -> nation, or, for sources covering

@@ -25198,12 +25198,10 @@
     "Daily within and never outside the education system": "#7fc48a",
     "Daily within and weekly outside the education system": "#3e9f4b",
     "Less often only outside the education system": "#b5cf8a",
-    "Never speaks Irish": "#3e9f4b",
+    "Never speaks Irish": "#9a9a9a",
     "Weekly only outside the education system": "#6f9a3a"
    },
-   "family": {
-    "Never speaks Irish": "nation"
-   },
+   "family": {},
    "residual": [
     "Not stated"
    ]
@@ -30017,11 +30015,10 @@
   "language__welsh_speaking_ability": {
    "colors": {
     "Can speak Welsh": "#a33a6a",
-    "Cannot speak Welsh": "#a33a6a"
+    "Cannot speak Welsh": "#c8292c"
    },
    "family": {
-    "Can speak Welsh": "nation",
-    "Cannot speak Welsh": "nation"
+    "Can speak Welsh": "nation"
    },
    "residual": []
   },

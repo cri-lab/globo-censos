@@ -2478,3 +2478,5 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - La línea de Bielorrusia (Q82) queda marcada ATASCADA, como concluyó el turno de las 23:00.
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría y Bielorrusia ciudadanía ATASCADAS; Alemania espera `ZENSUS_TOKEN`; Malta Q74; Feroe espera ficheros del usuario).
+- **Paleta, idioma de Irlanda y Gales (arreglo)**: «Never speaks Irish» y «Cannot speak Welsh» cogían el color nacional por contener «Irish» / «Welsh» (Gales salía entera en el color del galés); añadidos a `nation_exceptions`, ahora gris y rojo según la regla del modo.
+- **Bucle de datos (fin, 2026-12-08)**: no queda tarea de datos libre. Pendiente: respuestas a Q154–Q160; Rusia 2002 ciudadanía nacional (Internet Archive con 429 / sin respuesta, no se insiste); censo 2025 de Liechtenstein (resultados en diciembre de 2026). Bucle parado.
