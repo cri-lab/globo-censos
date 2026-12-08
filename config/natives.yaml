@@ -520,6 +520,8 @@ sources:
     country_of_birth: {native: ["England", "Scotland", "Northern Ireland", "Wales", "United Kingdom part not specified"]}
   uk/nrs_census2001_timeline:   # 2001 census for the timeline (Q84), Scotland
     country_of_birth: {native: ["England", "Scotland", "Northern Ireland", "Wales", "UK part not specified"]}
+  uk/nisra_census1991_timeline:   # 1991 census, Northern Ireland as a whole (timeline, Q125)
+    country_of_birth: {native: ["Northern Ireland", "Great Britain"]}
   uk/nisra_census2001_timeline:   # 2001 census for the timeline (Q84), Northern Ireland (11 districts of 2015 as published)
     country_of_birth: {native: ["Northern Ireland", "England", "Scotland", "Wales"]}
   magyarorszag/ksh_census2001_2011_timeline:   # 2001 and 2011 censuses, citizenship (timeline, Q84)

@@ -80850,6 +80850,48 @@ uk/dfe_spc:
   - en: Language unclassified
     original: Language unclassified
     status: ok
+uk/nisra_census1991_timeline:
+  country_of_birth:
+  - en: Birthplace not stated
+    original: Birthplace not stated
+    status: ok
+  - en: Commonwealth countries
+    original: Commonwealth countries
+    status: ok
+  - en: Great Britain
+    original: Great Britain
+    status: ok
+  - en: Northern Ireland
+    original: Northern Ireland
+    status: ok
+  - en: Other countries and at sea
+    original: Other countries and at sea
+    status: ok
+  - en: Republic of Ireland
+    original: Republic of Ireland
+    status: ok
+  religion:
+  - en: Church of Ireland
+    original: Church of Ireland
+    status: ok
+  - en: Methodist
+    original: Methodist
+    status: ok
+  - en: None
+    original: None
+    status: ok
+  - en: Not Stated
+    original: Not Stated
+    status: ok
+  - en: Other Denomination
+    original: Other Denomination
+    status: ok
+  - en: Presbyterian
+    original: Presbyterian
+    status: ok
+  - en: Roman Catholic
+    original: Roman Catholic
+    status: ok
 uk/nisra_census2001_timeline:
   country_of_birth:
   - en: Elsewhere

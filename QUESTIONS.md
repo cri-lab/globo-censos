@@ -1344,3 +1344,19 @@ Opciones:
 - **B)** A más Cataluña con la geometría de ámbitos territoriales, construida uniendo comarcas del catálogo LAU.
 - **C)** Nada de fuentes autonómicas.
 **Recomendación**: A — es un censo completo, oficial y con recuentos, sin geometría nueva.
+
+## Q152 — Países Bajos, modo Religión en la línea temporal: tablas antiguas del CBS en porcentajes enteros (suman 98–103 %) (no bloquea) · ABIERTA · 2026-12-08
+**Contexto**: la religión de los Países Bajos solo tiene el dato actual (CBS 2021/2025, Q79 = A), así que en 2000 sale en gris. El CBS publica en StatLine (datos abiertos, CC BY 4.0, sin clave) la misma encuesta en años anteriores:
+- **37850** «Kerkelijke gezindte per provincie», **1999**: 12 provincias, adultos de 18 años o más. Categorías: Roomkatholiek, Nederlands Hervormd, Gereformeerd, Overige gezindte, Geen kerkelijke gezindte.
+- **37944** «Kerkelijke gezindte en kerkbezoek; vanaf 1849», **anual hasta 2018**: país entero, 18 años o más (desde 2004 añade Protestantse Kerk in Nederland).
+- **83288NED** «Religieuze betrokkenheid; kerkelijke gezindte; regio», **2010–2015**: país y provincias, 15 años o más, con el total de creyentes.
+- Las tablas por COROP (37202 de 1999 y 70794ned de 2000/2003) **no se usarían**: las fronteras COROP de entonces no coinciden con las NUTS 3 de 2024.
+
+**Problema**: todas dan **porcentajes enteros**, así que dentro de cada región la suma publicada va del 98 % al 103 % (Flevoland 1999: 103 %; Drenthe 1999: 98 %). El validador exige que las proporciones sumen 1 ± 0,005 (CLAUDE.md), y no se puede cumplir sin tocar las cifras publicadas.
+
+**Opciones**:
+- **A)** Usarlas tal como se publican (porcentaje / 100) y que el validador admita para esta fuente una desviación de hasta ±0,03 por redondeo. El panel diría «percentages rounded to whole numbers as published».
+- **B)** Reescalar cada región para que sume 100 %. Así se cambian las cifras publicadas, hasta 3 puntos.
+- **C)** No usarlas: los Países Bajos siguen en gris en religión antes de 2025.
+
+**Recomendación**: A — son cifras oficiales sin modificar, y el error es solo el redondeo que publica el CBS.

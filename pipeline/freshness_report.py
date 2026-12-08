@@ -13,6 +13,9 @@ date, level and a status:
   todo        a newer official source exists (or is expected) and still has to be added
   none-newer  searched for something newer than what the map shows and found nothing (say where)
   unknown     not researched yet
+  question    a source exists but its use waits for a user decision (QUESTIONS.md)
+  candidate   a possible source found, not used (reason in `searched`)
+  not-usable  a source exists but cannot be used as published (reason in `searched`)
 
 It also writes web/src/generated/freshness.json (main variable per country x mode, F1) for the
 "Sources & methodology" page.
@@ -47,7 +50,7 @@ I18N = ROOT / "web" / "src" / "i18n" / "en.json"
 KINDS = ("birthplace", "ethnicity", "nationality", "language", "religion")
 KIND_LABELS = {"birthplace": "Country of birth", "ethnicity": "Ethnicity", "nationality": "Nationality",
                "language": "Language", "religion": "Religion"}
-STATUSES = ("done", "todo", "none-newer", "unknown")
+STATUSES = ("done", "todo", "none-newer", "unknown", "question", "candidate", "not-usable")
 # Same rule as build_dev_geojson.py: national variables that also exist in the Eurostat hub get "__national".
 EUROSTAT_PREFIX = "europa/eurostat_"
 EUROSTAT_VARIABLES = {"country_of_birth", "citizenship_country"}

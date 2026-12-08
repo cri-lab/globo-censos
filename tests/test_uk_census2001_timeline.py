@@ -73,3 +73,20 @@ def test_northern_ireland():
         assert g["value"].sum() == NI_2001, variable
     lad = df[(df["level"] == ni.LAD_LEVEL) & (df["category"] != schema.NO_DATA_CATEGORY)]
     assert set(lad["region_id"]) == {f"N090000{i:02d}" for i in range(1, 12)}
+
+
+import transform_nisra_ni_census1991_timeline as ni91  # noqa: E402
+
+
+@pytest.mark.skipif(not (ni91.RAW / ni91.RELIGION).is_file(), reason="run download_nisra_ni_census1991_timeline.py")
+def test_nisra_census1991_northern_ireland():
+    df, labels = ni91.transform()
+    d = df[df["category"] != "no data"]
+    assert set(d["region_id"]) == {"TLN", "N92000002"} and set(d["year"]) == {1991}
+    for var, n in (("religion", 7), ("country_of_birth", 6)):
+        g = d[(d["variable"] == var) & (d["region_id"] == "N92000002")]
+        assert len(g) == n and g["value"].sum() == 1577836          # residents, census day 21 April 1991
+        assert abs(g["share"].sum() - 1) < 1e-9
+    rel = d[(d["variable"] == "religion") & (d["region_id"] == "TLN")].set_index("category")["value"]
+    assert rel["Roman Catholic"] == 605639 and rel["Not Stated"] == 114827
+    assert set(labels) == {"religion", "country_of_birth"}

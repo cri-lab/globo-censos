@@ -658,6 +658,31 @@
    "unranked": []
   }
  },
+ "eeuu/acs1_2007_2009_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "merge": true,
+   "native": [
+    "U.S. citizen, born in the United States",
+    "U.S. citizen, born in Puerto Rico or U.S. Island Areas",
+    "U.S. citizen, born abroad of American parent(s)",
+    "U.S. citizen by naturalization"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "nativity_place_of_birth": {
+   "foreign_only": false,
+   "merge": true,
+   "native": [
+    "Native"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "eeuu/acs1_2025": {
   "citizenship": {
    "foreign_only": false,
@@ -678,6 +703,33 @@
    "foreign_only": true,
    "merge": true,
    "native": [],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "nativity_place_of_birth": {
+   "foreign_only": false,
+   "merge": true,
+   "native": [
+    "Native"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "eeuu/acs1_seq_timeline": {
+  "citizenship": {
+   "foreign_only": false,
+   "merge": true,
+   "native": [
+    "U.S. citizen, born in the United States",
+    "U.S. citizen, born in Puerto Rico or U.S. Island Areas",
+    "U.S. citizen, born abroad of American parent(s)",
+    "U.S. citizen by naturalization",
+    "U.S. citizen, born in Puerto Rico",
+    "U.S. citizen, born in U.S. or U.S. Island Areas"
+   ],
    "neutral": [],
    "partly_native": [],
    "unranked": []
@@ -3200,6 +3252,19 @@
    "native": [
     "Born in the province of residence",
     "Born in a different province"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
+ "uk/nisra_census1991_timeline": {
+  "country_of_birth": {
+   "foreign_only": false,
+   "merge": true,
+   "native": [
+    "Northern Ireland",
+    "Great Britain"
    ],
    "neutral": [],
    "partly_native": [],

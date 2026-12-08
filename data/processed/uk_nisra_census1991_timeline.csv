@@ -1,0 +1,55 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+TLN,ITL1,UKITL2021,1991,religion,religion,Roman Catholic,605639.0,0.38384153993190673,uk/nisra_census1991_timeline
+TLN,ITL1,UKITL2021,1991,religion,religion,Presbyterian,336891.0,0.2135145857997916,uk/nisra_census1991_timeline
+TLN,ITL1,UKITL2021,1991,religion,religion,Church of Ireland,279280.0,0.17700191908411267,uk/nisra_census1991_timeline
+TLN,ITL1,UKITL2021,1991,religion,religion,Methodist,59517.0,0.03772065030839707,uk/nisra_census1991_timeline
+TLN,ITL1,UKITL2021,1991,religion,religion,Other Denomination,122448.0,0.07760502358927036,uk/nisra_census1991_timeline
+TLN,ITL1,UKITL2021,1991,religion,religion,None,59234.0,0.03754129072983504,uk/nisra_census1991_timeline
+TLN,ITL1,UKITL2021,1991,religion,religion,Not Stated,114827.0,0.0727749905566865,uk/nisra_census1991_timeline
+TLC,ITL1,UKITL2021,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+TLD,ITL1,UKITL2021,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+TLE,ITL1,UKITL2021,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+TLF,ITL1,UKITL2021,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+TLG,ITL1,UKITL2021,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+TLH,ITL1,UKITL2021,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+TLI,ITL1,UKITL2021,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+TLK,ITL1,UKITL2021,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+TLL,ITL1,UKITL2021,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+TLM,ITL1,UKITL2021,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+TLN,ITL1,UKITL2021,1991,culture,country_of_birth,Northern Ireland,1452509.0,0.9205703254330615,uk/nisra_census1991_timeline
+TLN,ITL1,UKITL2021,1991,culture,country_of_birth,Great Britain,64734.0,0.041027077592348,uk/nisra_census1991_timeline
+TLN,ITL1,UKITL2021,1991,culture,country_of_birth,Republic of Ireland,35380.0,0.022423116217401555,uk/nisra_census1991_timeline
+TLN,ITL1,UKITL2021,1991,culture,country_of_birth,Commonwealth countries,8427.0,0.005340859252799404,uk/nisra_census1991_timeline
+TLN,ITL1,UKITL2021,1991,culture,country_of_birth,Other countries and at sea,8872.0,0.00562289109894818,uk/nisra_census1991_timeline
+TLN,ITL1,UKITL2021,1991,culture,country_of_birth,Birthplace not stated,7914.0,0.005015730405441377,uk/nisra_census1991_timeline
+TLC,ITL1,UKITL2021,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline
+TLD,ITL1,UKITL2021,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline
+TLE,ITL1,UKITL2021,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline
+TLF,ITL1,UKITL2021,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline
+TLG,ITL1,UKITL2021,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline
+TLH,ITL1,UKITL2021,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline
+TLI,ITL1,UKITL2021,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline
+TLJ,ITL1,UKITL2021,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline
+TLK,ITL1,UKITL2021,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline
+TLL,ITL1,UKITL2021,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline
+TLM,ITL1,UKITL2021,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,religion,religion,Roman Catholic,605639.0,0.38384153993190673,uk/nisra_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,religion,religion,Presbyterian,336891.0,0.2135145857997916,uk/nisra_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,religion,religion,Church of Ireland,279280.0,0.17700191908411267,uk/nisra_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,religion,religion,Methodist,59517.0,0.03772065030839707,uk/nisra_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,religion,religion,Other Denomination,122448.0,0.07760502358927036,uk/nisra_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,religion,religion,None,59234.0,0.03754129072983504,uk/nisra_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,religion,religion,Not Stated,114827.0,0.0727749905566865,uk/nisra_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,culture,country_of_birth,Northern Ireland,1452509.0,0.9205703254330615,uk/nisra_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,culture,country_of_birth,Great Britain,64734.0,0.041027077592348,uk/nisra_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,culture,country_of_birth,Republic of Ireland,35380.0,0.022423116217401555,uk/nisra_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,culture,country_of_birth,Commonwealth countries,8427.0,0.005340859252799404,uk/nisra_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,culture,country_of_birth,Other countries and at sea,8872.0,0.00562289109894818,uk/nisra_census1991_timeline
+N92000002,nation,UKCTRY2023,1991,culture,country_of_birth,Birthplace not stated,7914.0,0.005015730405441377,uk/nisra_census1991_timeline
+W92000004,nation,UKCTRY2023,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline
+S92000003,nation,UKCTRY2023,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,religion,religion,no data,,,uk/nisra_census1991_timeline
+E92000001,nation,UKCTRY2023,1991,culture,country_of_birth,no data,,,uk/nisra_census1991_timeline

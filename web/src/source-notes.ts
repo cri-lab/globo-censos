@@ -71,6 +71,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "ellada/elstat_census2001_timeline", note: "note.elstat2001" },
   { source: "uk/ons_census2001_timeline", note: "note.ons2001_ew" },
   { source: "uk/nrs_census2001_timeline", note: "note.nrs2001" },
+  { source: "uk/nisra_census1991_timeline", note: "note.nisra1991" },
   { source: "uk/nisra_census2001_timeline", note: "note.nisra2001" },
   { source: "nederland/cbs_statline_older_timeline", note: "note.cbs_statline_older_timeline" },
   { source: "russia/rosstat_vpn2020_birthplace", note: "note.rosstat_vpn2020_birthplace" },

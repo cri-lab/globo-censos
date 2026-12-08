@@ -559,6 +559,13 @@ candidates:
     source: "Statistics Jersey, Census 2021 (place of birth and ethnicity are on the map)"
     status: none-newer
     searched: "2026-12-07: the 2021 census did not ask religion, language or nationality (census report, checked in transform_statsjersey_census2021.py); the yearly population estimates give totals and net migration only"
+  - country: NL
+    modes: [religion]
+    source: "CBS StatLine 37850 (provinces 1999), 37944 (national, yearly to 2018), 83288NED (national and provinces 2010-2015): church affiliation, survey percentages"
+    url: https://opendata.cbs.nl/ODataApi/odata/37850
+    level: "Netherlands and provinces (COROP tables 37202 and 70794ned not usable: COROP borders of the time differ from NUTS 2024)"
+    status: question
+    searched: "2026-12-08: older years for the timeline (the map has only 2021/2025). Whole percentages that add up to 98-103 % per region, against the validator's 1 +/- 0.005: QUESTIONS.md Q152"
   - country: AD
     modes: [language]
     source: "Govern d'Andorra, Enquesta de coneixements i usos lingüístics de la població d'Andorra 2022 (presentation PDF, ari.ad/images/pdf/llengua.pdf)"
