@@ -30012,6 +30012,17 @@
     "Unknown"
    ]
   },
+  "language__welsh_speaking_ability": {
+   "colors": {
+    "Can speak Welsh": "#a33a6a",
+    "Cannot speak Welsh": "#a33a6a"
+   },
+   "family": {
+    "Can speak Welsh": "nation",
+    "Cannot speak Welsh": "nation"
+   },
+   "residual": []
+  },
   "religion__national_church_membership": {
    "colors": {
     "Folkekirkemedlemmer": "#2f5fbf",

@@ -5954,6 +5954,78 @@
    ]
   },
   {
+   "source_id": "uk/statswales_aps_welsh",
+   "title": "Welsh Government — Annual Population Survey: ability to speak Welsh by local authority and year",
+   "downloaded": "2026-12-08",
+   "licence": "Open Government Licence v3.0 (GOV.WALES copyright statement, https://www.gov.wales/copyright-statement) — files versioned.",
+   "url": "https://api.stats.gov.wales/v1/d11ca4b4-2cc5-4695-924b-54152498e316",
+   "raw_versioned": false,
+   "variables": [
+    "language/welsh_speaking_ability"
+   ],
+   "levels": [
+    "ITL1",
+    "local_authority",
+    "nation"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "UKCTRY2023",
+    "UKITL2021",
+    "UKLAD2023"
+   ]
+  },
+  {
+   "source_id": "uk/statswales_aps_welsh_timeline",
+   "title": "Welsh Government — Annual Population Survey: ability to speak Welsh by local authority and year (timeline 2001-2025)",
+   "downloaded": "2026-12-08",
+   "licence": "Open Government Licence v3.0 (GOV.WALES copyright statement, https://www.gov.wales/copyright-statement) — files versioned.",
+   "url": "https://api.stats.gov.wales/v1/d11ca4b4-2cc5-4695-924b-54152498e316",
+   "raw_versioned": false,
+   "variables": [
+    "language/welsh_speaking_ability"
+   ],
+   "levels": [
+    "ITL1",
+    "local_authority",
+    "nation"
+   ],
+   "years": [
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "boundary_versions": [
+    "UKCTRY2023",
+    "UKITL2021",
+    "UKLAD2023"
+   ]
+  },
+  {
    "source_id": "uk/statswales_plasc",
    "title": "Welsh Government — Pupil Level Annual School Census (PLASC): pupils aged 5 and over by ethnic background",
    "downloaded": "2026-12-06",

@@ -84178,6 +84178,22 @@ uk/sg_pupil_census:
   - en: Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language
     original: Pupils whose main home language is neither English, Gaelic, Scots, Doric nor Sign Language
     status: ok
+uk/statswales_aps_welsh:
+  welsh_speaking_ability:
+  - en: Can speak Welsh
+    original: Can speak Welsh
+    status: ok
+  - en: Cannot speak Welsh
+    original: Cannot speak Welsh
+    status: ok
+uk/statswales_aps_welsh_timeline:
+  welsh_speaking_ability:
+  - en: Can speak Welsh
+    original: Can speak Welsh
+    status: ok
+  - en: Cannot speak Welsh
+    original: Cannot speak Welsh
+    status: ok
 uk/statswales_plasc:
   ethnicity_pupils:
   - en: ''

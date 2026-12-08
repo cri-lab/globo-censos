@@ -880,6 +880,12 @@ modes:
     rules:
       - ["Polish", eth_slavic_west]
       - ["French|Spanish", eth_romance]
+  # StatsWales APS (Welsh speakers aged 3+): Welsh in the Wales colour, non-speakers in the UK red (DESIGN DECISION)
+  language__welsh_speaking_ability:
+    sources: [uk/statswales_aps_welsh]
+    rules:
+      - ["Can speak Welsh", "#a33a6a"]
+      - ["Cannot speak Welsh", "#c8292c"]
 
   religion__religion:   # national censuses (Europe), Canada, ONS, NISRA, CSO, Swiss survey
     lightness_spread: 0   # one colour per religion everywhere (EU4 religion map)

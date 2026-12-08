@@ -96,6 +96,7 @@ export const UK_MODES: MapMode[] = [
   { key: "culture__citizenship_aps", kind: "nationality", label: "mode.uk.citizenship_aps", variableLabel: "variable.uk.citizenship_aps", note: "note.nomis_aps" },
   { key: "language__main_language", kind: "language", label: "mode.uk.main_language", variableLabel: "variable.uk.main_language" },
   { key: "language__first_language_pupils", kind: "language", label: "mode.uk.first_language_pupils", variableLabel: "variable.uk.first_language_pupils", note: "note.dfe_spc" },
+  { key: "language__welsh_speaking_ability", kind: "language", label: "mode.uk.welsh_speaking_ability", variableLabel: "variable.uk.welsh_speaking_ability", note: "note.statswales_aps_welsh" },
   { key: "religion__religion", kind: "religion", label: "mode.uk.religion", variableLabel: "variable.uk.religion" },
 ];
 

@@ -160,6 +160,8 @@ sources:
     - {kind: hash, url: "https://www.cbs.nl/nl-nl/maatwerk/2026/11/religie-naar-regio-2021-2025", note: CBS religion by region page changed (check for a newer five-year average)}
   uk/statswales_plasc:   # StatsWales dataset metadata: a new revision (publish_at) each August with the January school census
     - {kind: json, url: "https://api.stats.gov.wales/v1/fa791fd7-c5d5-4e70-b8ae-7dd9c049d2e8", fields: ["revisions.0.publish_at"], note: new PLASC year (ethnicity of pupils in Wales by local authority)}
+  uk/statswales_aps_welsh:   # StatsWales dataset metadata: a new revision each APS quarter (next: the Jan 2026 to Dec 2026 edition, due 20 Jan 2027)
+    - {kind: json, url: "https://api.stats.gov.wales/v1/d11ca4b4-2cc5-4695-924b-54152498e316", fields: ["revisions.0.publish_at"], note: new APS quarter (Welsh speakers aged 3+ by local authority)}
   uk/sg_pupil_census:   # gov.scot publication page: a new "pupil-census-supplementary-statistics-<year>" xlsx each December/March (the site may answer an AWS WAF challenge: then the probe fails, retry later)
     - {kind: links, url: "https://www.gov.scot/publications/pupil-census-supplementary-statistics/", pattern: 'pupil-census-supplementary-statistics-\d{4}/', note: new edition of Scotland's pupil census supplementary statistics (ethnicity of pupils by council area)}
   cesko/czso_cizinci:   # ČSÚ DataStat selection CIZ003T001 (foreigners by kraj and citizenship): the CSV changes with each new quarter
