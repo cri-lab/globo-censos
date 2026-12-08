@@ -2435,3 +2435,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos (uno cada uno): Andorra, `www.ideandorra.ad/geoserver/ows` sigue en **503**; Bielorrusia (Q82), API CDX del Internet Archive sigue en **429**. Alemania: `ZENSUS_TOKEN` sigue sin definir (Q75).
 - Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
+
+### 2026-12-08 mañana → tarde — sesión interactiva («sigue trabajando») · 2 tareas
+- Hecho: censo de Irlanda del Norte de 1991 (religión y país de nacimiento) para el inicio de la línea temporal (00767a1); candidatos de actualidad revisados sin fuente usable para el año 2000 (Croacia, Bulgaria, Lituania) y Q152 (Países Bajos, religión CBS) escrita (5db5ce6).
+- Pendiente: Rumanía volumen II (Internet Archive en 429); ACS 5 años 2021–2025 cuando se publique; Países Bajos espera Q152.
+- Cierre: el usuario reinicia el equipo (actualización de BIOS); todo subido a `origin/night`. Siguen sin commit, **dejados como están**, los ficheros de Malta (Q102.6) y Feroe (Q133).
