@@ -2440,3 +2440,6 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Hecho: censo de Irlanda del Norte de 1991 (religión y país de nacimiento) para el inicio de la línea temporal (00767a1); candidatos de actualidad revisados sin fuente usable para el año 2000 (Croacia, Bulgaria, Lituania) y Q152 (Países Bajos, religión CBS) escrita (5db5ce6).
 - Pendiente: Rumanía volumen II (Internet Archive en 429); ACS 5 años 2021–2025 cuando se publique; Países Bajos espera Q152.
 - Cierre: el usuario reinicia el equipo (actualización de BIOS); todo subido a `origin/night`. Siguen sin commit, **dejados como están**, los ficheros de Malta (Q102.6) y Feroe (Q133).
+
+### 2026-12-08 tarde — sesión interactiva («sigue trabajando», 40 GB de RAM) · 1 tarea
+- **Huecos del año 2000 revisados en paralelo (4 subagentes, 2026-12-08 tarde)**: Balcanes, antigua URSS, Mediterráneo y microestados, Europa central e islas. **Ninguna fuente legible por máquina**; 27 entradas `not-usable` nuevas en `config/freshness_candidates.yaml`. Las tablas oficiales que solo existen escaneadas (Gibraltar 1991, Armenia 1989, Guernsey 1991/1996, Bosnia 1991, Portugal 1991) → **Q153**. Bloqueos sin esquivar: Jersey (Cloudflare 403), Isla de Man (cortafuegos), INS de Rumanía (conexión cortada) e Internet Archive (429). ACS de 5 años 2021–2025: aún sin publicar (API 404).

@@ -1360,3 +1360,20 @@ Opciones:
 - **C)** No usarlas: los Países Bajos siguen en gris en religión antes de 2025.
 
 **Recomendación**: A — son cifras oficiales sin modificar, y el error es solo el redondeo que publica el CBS.
+
+## Q153 — Año 2000 (Q125): tablas oficiales que solo existen escaneadas, sin texto (no bloquea) · ABIERTA · 2026-12-08
+**Contexto**: cuatro subagentes revisaron en paralelo los huecos del año 2000 que quedaban (Balcanes, antigua URSS, Mediterráneo y microestados, Europa central e islas). No hay ningún fichero legible por máquina. Sí hay **publicaciones oficiales completas, pero escaneadas como imagen** (sin capa de texto, así que `pdftotext` no saca nada):
+- **Gibraltar, censo de 1991** (gibraltar.gov.gi, 93 págs.): tablas 2–4, población por nacionalidad, lugar de nacimiento y religión. Son las mismas tablas que ya usamos de 2001: pequeñas, limpias y con totales impresos.
+- **Armenia, censo de 1989** (Armstat, armstat.am/ru/?nid=1033): página 99, la república entera por nacionalidad (etnia). Son el total y 9 grupos, unas 10 cifras.
+- **Guernsey, censos de 1991 y 1996** (gov.gg): lugar de nacimiento.
+- **Bosnia y Herzegovina, censo de 1991** (FZS): inmigrados por municipio y el boletín comparativo 265.
+- **Portugal, censo de 1991** (INE, volumen nacional de 34 MB): naturalidad.
+
+**Precedente**: en Q127.3 (religión de Irlanda del Norte, 1991, escaneada) se aplicó la B, «sin dato», por la regla 1. Luego apareció el CSV de NISRA y ya está en el mapa.
+
+**Opciones**:
+- **A)** Transcribir **solo tablas pequeñas** (Gibraltar 1991 y Armenia 1989, página 99): cada cifra pasaría a un CSV versionado junto al PDF, con la página citada. El test comprobaría que la suma es igual al total impreso y a los porcentajes impresos. SOURCE.md diría «transcribed from the scanned official report».
+- **B)** Nada transcrito, por la regla 1: estos países y modos siguen en gris en 2000.
+- **C)** Usar OCR (Tesseract) con verificación automática contra los totales impresos. Habría que instalar una herramienta nueva.
+
+**Recomendación**: B, por coherencia con la regla 1 y con Q127.3. Si quieres más cobertura en 2000, la A para Gibraltar y Armenia es la menos arriesgada, porque los totales impresos permiten comprobarlo todo.

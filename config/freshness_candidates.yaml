@@ -571,7 +571,142 @@ candidates:
     source: "INS, 2011 census final results volume II (recensamantromania.ro/wp-content/uploads/2021/11/vol2_t*.xls): historical tables by county like vol2_t1 (ethnicity 1930-2011, already used for 1992/2002); mother tongue and religion series not checked yet"
     url: https://www.recensamantromania.ro/wp-content/uploads/2021/11/vol2_t1.xls
     status: todo
-    searched: "2026-12-08: timeline gap of 2000 (religion and language start in 2011). INS resets connections from this machine; the Internet Archive CDX answered 429 twice, so the list of archived vol2 tables is still unknown. Retry later (one request, no workaround)"
+    searched: "2026-12-08: timeline gap of 2000 (religion and language start in 2011). INS resets connections from this machine; the Internet Archive CDX answered 429 twice, so the list of archived vol2 tables is still unknown. Retry later (one request, no workaround). 2026-12-08 afternoon: CDX 429 again; INS sites still reset the connection; birthplace and citizenship 1992 not in vol2_t1 either"
+  - country: GI
+    modes: [birthplace, nationality, religion]
+    source: "Census of Gibraltar 1991 report (gibraltar.gov.gi/new/sites/default/files/Census_of_Gibraltar_1991.pdf, tables 2-4)"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): scanned pages without a text layer; figures would have to be transcribed by hand (QUESTIONS.md Q153)"
+  - country: GG
+    modes: [birthplace]
+    source: "States of Guernsey, census reports 1991 and 1996 (gov.gg/article/120778/Census-Reports-2001-and-earlier)"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): scanned pages without a text layer (Q153)"
+  - country: AM
+    modes: [ethnicity]
+    source: "Armstat, Population Census 1989 (armstat.am/ru/?nid=1033), section IV page 99: Armenian SSR by nationality"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): typewritten scan without a text layer (Q153); mother tongue only per ethnic group (own language / Armenian / Russian / other), not a language partition; the 1989 census asked no birthplace, citizenship or religion"
+  - country: BA
+    modes: [birthplace, nationality]
+    source: "FZS, 1991 census bulletins 'Doseljeno stanovnistvo po opstinama' and Bilten 265 (fzs.ba)"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): scanned pages without a text layer (Q153)"
+  - country: PT
+    modes: [birthplace]
+    source: "INE, Censos 1991 - Resultados definitivos, national volume (definitivos_1991Portugal.pdf)"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): scanned pages without a text layer (Q153); INE historical series has no place of birth"
+  - country: JE
+    modes: [birthplace, nationality, ethnicity, religion]
+    source: "States of Jersey, 2001 census report and opendata.gov.je '2001census'"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): statesassembly.je and the Jersey Archive answer a Cloudflare 403 challenge; opendata.gov.je resets the connection; not circumvented"
+  - country: IM
+    modes: [birthplace, nationality, ethnicity, language, religion]
+    source: "Isle of Man Government, 1996 and 2001 census reports (gov.im/census)"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): www.gov.im answers 'Request Rejected' to scripts; not circumvented"
+  - country: HU
+    modes: [birthplace]
+    source: "KSH, 1990 census volumes"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): only scanned volumes on library.hungaricana.hu; KSH tables give birthplace for 1930, 1949, 2001 and 2011 only"
+  - country: SK
+    modes: [birthplace]
+    source: "SUSR STATdata 1991 census cubes om7801-om7812"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): no place or country of birth cube"
+  - country: BG
+    modes: [birthplace, nationality]
+    source: "NSI, 1992 census comparison tables (SrTables.htm)"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): no citizenship or birthplace table"
+  - country: LT
+    modes: [nationality]
+    source: "Statistics Lithuania, citizenship dataflow S3R167_M3010216"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): starts on 1 Jan 2001; the 1989 census asked no citizenship"
+  - country: DE
+    modes: [birthplace, religion]
+    source: "Destatis"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): no whole-country census between 1987 (West only) and 2011; microcensus migration items from 2005; church counts are not Destatis data"
+  - country: GL
+    modes: [religion]
+    source: "Statistics Greenland BEXKIRK (Church of Denmark members)"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): starts in 2012; nothing older in the BE or BE99 folders"
+  - country: CY
+    modes: [birthplace, language, religion]
+    source: "CYSTAT, census 1992"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): only citizenship and the ethnic/religious group of Cypriot citizens are online (already used); no 1992 volumes in the publication list"
+  - country: EL
+    modes: [birthplace]
+    source: "ELSTAT, 1991 census publications SAM01-SAM07"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): no place of birth table (only previous residence and citizenship)"
+  - country: IT
+    modes: [birthplace]
+    source: "ISTAT, Serie storiche and 1991 census volumes"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): no birthplace of the whole population"
+  - country: AD
+    modes: [birthplace, nationality]
+    source: "Departament d'Estadistica, sig.govern.ad statistics API"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): population tables start in 2009-2010"
+  - country: SM
+    modes: [nationality]
+    source: "UPECEDS, Bollettino di Statistica (statistica.sm)"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): archive starts in 2008; citizenship table from 2006"
+  - country: TR
+    modes: [birthplace]
+    source: "TUIK, 2000 census"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): only a 5 % microdata sample on application (E-VAM); no provincial table online"
+  - country: XK
+    modes: [ethnicity]
+    source: "KAS ASKdata census2024_12 (ethnicity by censuses 1948-2024)"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): percentages only, 3 groups, and its 2024 column contradicts KAS's own 2024 census table; 1991 census boycotted"
+  - country: RS
+    modes: [birthplace, nationality]
+    source: "SORS, 2002 and 2011 census books"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): no 1991 citizenship or country of birth comparison"
+  - country: MK
+    modes: [birthplace, nationality]
+    source: "MakStat PxWeb census folder and Yearbook 2014"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): no citizenship or birthplace for 1994 or 2002"
+  - country: ME
+    modes: [nationality]
+    source: "MONSTAT Yearbook 2010"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): no citizenship census table"
+  - country: HR
+    modes: [nationality]
+    source: "DZS, 2011 comparison tables and Yearbook 2006"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): no 1991 citizenship"
+  - country: GE
+    modes: [language, birthplace, nationality, religion]
+    source: "Geostat yearbooks and 2002 census volume I"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): no 1989 mother tongue table; the 1989 census asked no birthplace, citizenship or religion"
+  - country: MD
+    modes: [language, birthplace, nationality, religion]
+    source: "BNS yearbooks 2017-2025 and 2004 census pages"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): no 1989 mother tongue table; the 1989 census asked no birthplace, citizenship or religion"
+  - country: BY
+    modes: [language]
+    source: "Belstat, 2009 census volume III table 5.1 and 2019 bulletin"
+    status: not-usable
+    searched: "2026-12-08 (year-2000 gap, Q125): 1999 language only as shares within 5 ethnic groups; oblast tables need the Internet Archive (429, Q82)"
   - country: HR
     modes: [religion, birthplace]
     source: "DZS, 2011 census comparison tables (web.dzs.hr censustabshtm): religion only 2001 and 2011 (table 4)"
