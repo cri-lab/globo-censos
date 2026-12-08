@@ -2426,3 +2426,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos (uno cada uno): Andorra, `www.ideandorra.ad/geoserver/ows` sigue en **503**; Bielorrusia (Q82), API CDX del Internet Archive sigue en **429**. Alemania: `ZENSUS_TOKEN` sigue sin definir (Q75).
 - Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
+
+### 2026-12-08 10:39 → 10:45 — turno nocturno (tarea programada, fuera de la ventana nocturna) · 0 tareas
+- QUESTIONS.md sin respuestas nuevas por aplicar (Q141, Q142, Q145–Q151 siguen ABIERTAS).
+- Sin cambios de la sesión interactiva; siguen sin commit, **dejados como están**, los ficheros antiguos de Malta (Q102.6) y Feroe (Q133).
+- Reintentos (uno cada uno): Andorra, `www.ideandorra.ad/geoserver/ows` sigue en **503**; Bielorrusia (Q82), API CDX del Internet Archive sigue en **429**. Alemania: `ZENSUS_TOKEN` sigue sin definir (Q75).
+- Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN` (Q75); Malta Q74; Feroe espera ficheros del usuario; Bielorrusia espera al Archive).
