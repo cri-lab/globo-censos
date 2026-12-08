@@ -2480,3 +2480,9 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q63 y Despliegue BLOQUEADAS; Andorra geometría y Bielorrusia ciudadanía ATASCADAS; Alemania espera `ZENSUS_TOKEN`; Malta Q74; Feroe espera ficheros del usuario).
 - **Paleta, idioma de Irlanda y Gales (arreglo)**: «Never speaks Irish» y «Cannot speak Welsh» cogían el color nacional por contener «Irish» / «Welsh» (Gales salía entera en el color del galés); añadidos a `nation_exceptions`, ahora gris y rojo según la regla del modo.
 - **Bucle de datos (fin, 2026-12-08)**: no queda tarea de datos libre. Pendiente: respuestas a Q154–Q160; Rusia 2002 ciudadanía nacional (Internet Archive con 429 / sin respuesta, no se insiste); censo 2025 de Liechtenstein (resultados en diciembre de 2026). Bucle parado.
+
+### 2026-12-09 00:05 → 00:15 — turno nocturno (tarea programada) · 0 tareas
+- Sin respuestas nuevas en QUESTIONS.md (Q141, Q142, Q145–Q157, Q159, Q160 siguen ABIERTAS). Sin sesión interactiva activa ni tareas «EN CURSO (sesión interactiva)». Siguen sin commit, dejados como están: Malta (`data/raw/malta/`, `download_`/`transform_nso_malta_census_timeline.py`, Q102.6) y Feroe (`download_hagstova_register_timeline.py`, Q133).
+- Reintentos: Andorra, `www.ideandorra.ad/geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sigue sin definir (Alemania, Q75); `statistikportal.li` y `llv.li` responden **403** desde aquí (no se esquiva; la tabla de Liechtenstein ya está en el mapa).
+- Commit: solo esta entrada.
+- Estado: **no queda ninguna `[ ]` libre** (Bélgica país de nacimiento Q154 y Despliegue BLOQUEADAS; Andorra geometría y Bielorrusia ciudadanía ATASCADAS; Alemania espera `ZENSUS_TOKEN`; Malta Q74/Q160; Feroe espera ficheros del usuario).
