@@ -2511,3 +2511,5 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Portugal (Q159 B, Q161 B)**: encuesta ICOT 2023 del INE, grupo étnico a nivel país (18–74 años); «Cigano» se muestra «Roma (Cigano)»; fila residual = total − grupos publicados; «Branco» en el tono románico (diseño).
 - Q157 B: Polonia sin cambios. Q156/Q160: esperan ficheros del usuario (Feroe StatBank, Escocia SSCQ 2024).
 - Un solo commit para las tres fuentes (comparten los ficheros generados de categorías y paleta).
+- **Interruptor de vista continental**: solo se muestra en país de nacimiento y nacionalidad (commit aparte).
+- **Estonia, nivel de condado (EHAK2017)**: los 15 condados (maakonnad) del registro y del censo se dibujan en la capa NUTS3, encima de las 5 regiones NUTS3, en los modos con datos (país de nacimiento, etnicidad, ciudadanía). Cada región NUTS3 estonia lista sus condados (`components`, por geometría: punto interior), así que no se pinta con «no data» encima de ellos. Comprobado en el navegador: Harju county 2026 (Estonia 78,1 %).

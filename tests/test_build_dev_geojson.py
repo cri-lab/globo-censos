@@ -148,3 +148,14 @@ def test_bosnia_entities_fill_the_nuts3_level():
     # Spain's island communities replace their island NUTS 3 units (register published by province only)
     assert bd.replaced_prefixes(rules) == {"ES53", "ES70"}
     assert bd.fill_down("europe", "NUTS2")[0].empty
+
+
+def test_estonia_nuts3_regions_list_their_counties():
+    """Each Estonian NUTS 3 region lists the EHAK 2017 counties inside it, every county exactly once."""
+    nuts = json.loads((bd.BOUNDARIES / "NUTS2024.geojson").read_text(encoding="utf-8"))["features"]
+    feats = [f for f in nuts if f["properties"].get("level") == "NUTS3" and f["properties"].get("country") == "EE"]
+    bd.add_finer_components(feats, "EHAK2017.geojson", "EE")
+    comps = [c for f in feats for c in f["properties"].get("components", [])]
+    counties = pd.read_csv(bd.BOUNDARIES / "EHAK2017.regions.csv", dtype=str)["region_id"]
+    assert sorted(comps) == sorted(counties)
+    assert {f["properties"]["region_id"]: f["properties"]["components"] for f in feats}["EE001"] == ["EE_0037"]

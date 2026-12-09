@@ -125,8 +125,11 @@ AREAS: dict[str, dict] = {
             # the Kreise only in the modes they have figures for (COMPLEMENTARY_VERSIONS).
             # Portugal: the 18 districts and 11 islands of INE's historical census series (1991 census, year 2000 of the
             # timeline), derived from the parishes and drawn over the NUTS 3 regions only where they have figures.
+            # Estonia: the 15 counties (maakonnad, EHAK 2017) of Statistics Estonia's census and register tables, drawn
+            # over Estonia's 5 NUTS 3 regions in the modes they have figures for.
             "NUTS3": [("NUTS2024.geojson", "NUTS2024"), ("NUTS2021.geojson", "NUTS2021"),
-                      ("DEAZR2025.geojson", "DEAZR2025"), ("PTDIS2024.geojson", "PTDIS2024")],
+                      ("DEAZR2025.geojson", "DEAZR2025"), ("PTDIS2024.geojson", "PTDIS2024"),
+                      ("EHAK2017.geojson", "EHAK2017")],
             "LAU": [
                 ("LAU2024.geojson", "LAU2024"),
                 ("LVMERGE2025.geojson", "LVMERGE2025"),
@@ -164,6 +167,7 @@ AREAS: dict[str, dict] = {
 # oblasts, Moldova raioane, Georgia regions, Armenia marzes, Greenland municipalities, Andorra parishes and the Guernsey islands form the ADM1 level, drawn under every Detail option because those countries
 # have no other level).
 LEVEL_ALIASES = {("europe", "LAU"): {"LAU", "municipality", "district"},
+                 ("europe", "NUTS3"): {"NUTS3", "county"},   # Estonia's counties (EHAK2017)
                  ("europe", "ADM1"): {"ADM1", "oblast", "raion", "region", "marz", "kommune", "parish", "country", "island",
                                      "subject"}}
 # Levels whose geometry files are alternative versions of the same regions (they overlap):
@@ -174,7 +178,7 @@ OVERLAPPING = {("europe", "NUTS0"), ("europe", "NUTS2"), ("europe", "NUTS3")}
 # features carry no `boundary_version` property, so the web draws them in every mode, and their rows do not count
 # for `mode_versions`.
 COMPLEMENTARY_VERSIONS = {"FOADM2026", "MDADM2024", "GEADM2024", "AMADM2024", "BYADM2019", "GLADM2026", "RUADM2017",
-                          "DEAZR2025", "PTDIS2024"}
+                          "DEAZR2025", "PTDIS2024", "EHAK2017"}
 # Countries drawn by another area or level (GISCO NUTS 2021 still includes the United Kingdom; NUTS 2024 has
 # Ukraine only as a NUTS 0 polygon without data, which would cover its oblasts of the ADM1 level).
 EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}, ("europe", "NUTS2024"): {"UA"}}
@@ -192,6 +196,26 @@ WORLD_COVERAGE = ROOT / "config" / "world_coverage.yaml"
 # exist only for the whole of it: Spain's Balearic (ES53) and Canary Islands (ES70) are NUTS 3 islands, but the
 # INE register (ECP 2026) is published by province and community, never by island (QUESTIONS.md Q58).
 FILL_DOWN = {("europe", "NUTS3"): [("NUTS2", {"BA", "ES53", "ES70"})]}
+
+
+# Official units finer than a NUTS level and drawn over it (complementary files): each NUTS region of that country
+# lists the finer units lying inside it as `components`, so the web does not draw the NUTS region with "no data" over
+# finer units that have figures (web/src/unified.ts). Membership is geometric (a unit's representative point inside the
+# NUTS polygon); no figure is derived from it. Estonia: counties (EHAK 2017) inside the 5 NUTS 3 regions.
+FINER_INSIDE = {"NUTS3": ("EHAK2017.geojson", "EE")}
+
+
+def add_finer_components(feats: list[dict], finer_file: str, country: str) -> None:
+    from shapely.geometry import shape
+    finer = json.loads((BOUNDARIES / finer_file).read_text(encoding="utf-8"))["features"]
+    points = [(str(f["properties"]["region_id"]), shape(f["geometry"]).representative_point()) for f in finer]
+    for f in feats:
+        if f["properties"].get("country") != country:
+            continue
+        poly = shape(f["geometry"])
+        inside = [rid for rid, pt in points if poly.contains(pt)]
+        if inside:
+            f["properties"]["components"] = inside
 
 
 def _has_prefix(region_id: str, prefixes: set[str]) -> bool:
@@ -407,6 +431,8 @@ def build_level(area: str, level: str) -> Path:
                    for src, cc in fill_rules)
         ]
         del geometry  # the features not drawn are freed before the next file is read
+        if version is not None and version.startswith("NUTS") and level in FINER_INSIDE:
+            add_finer_components(feats, *FINER_INSIDE[level])
         part = data
         if version is not None:
             part = data[data["boundary_version"] == version]
