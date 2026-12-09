@@ -32,3 +32,12 @@ test("English exonym wins over the official name; no-data regions say so", () =>
   // No year: a no-data payload often carries another country's source (each source pads the continent).
   assert.equal(m.mode, "Ethnicity");
 });
+
+test("classification modes (form of government) show the class without a share or a heading", () => {
+  const gov = US_MODES.find((m) => m.key === "politics__regime_type")!;
+  const m = tooltipModel({ name: "Germany", politics__regime_type: JSON.stringify({
+    year: 2024, source_id: "world/prw_regimes", cats: [["Parliamentarism, republic", 1, 1]] }) }, gov);
+  assert.equal(m.top.length, 1);
+  assert.equal(m.top[0].share, "");
+  assert.equal(m.topTitle, undefined);
+});

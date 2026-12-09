@@ -6,7 +6,7 @@
  */
 import { t, tMaybe } from "./i18n.ts";
 import { classifyRegion } from "./styling.ts";
-import { parsePayload, type MapMode } from "./modes.ts";
+import { CLASSIFICATION_KEYS, parsePayload, type MapMode } from "./modes.ts";
 import { colorFor, homeNationColor, residualFor, REST_CATEGORY } from "./palette.ts";
 import { formatShare } from "./panel.ts";
 import { populationFor } from "./population.ts";
@@ -96,6 +96,11 @@ export function tooltipModel(props: Record<string, unknown>, mode: MapMode): Too
     if (other > 0.0005) top.push({ label: t("tooltip.other"), share: formatShare(other) });
     topTitle = (rows.length > TOOLTIP_TOP ? t("tooltip.topn") : t("tooltip.groups")).replace("{n}", String(TOOLTIP_TOP))
       + (overPopulation ? ` (${t("tooltip.ofpopulation")})` : "");
+  }
+  // Classification modes (form of government): one class per region, shown without a share or a heading.
+  if (CLASSIFICATION_KEYS.has(mode.key)) {
+    for (const row of top) row.share = "";
+    topTitle = undefined;
   }
   return { region, mode: `${kind}${when}`, detail, ...(color ? { color } : {}), top, ...(topTitle ? { topTitle } : {}) };
 }
