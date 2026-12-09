@@ -2498,3 +2498,8 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sigue sin definir (Alemania, Q75).
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Bélgica Q154 y Despliegue BLOQUEADAS; Andorra geometría y Bielorrusia ciudadanía ATASCADAS; Alemania espera `ZENSUS_TOKEN`; Malta Q74/Q160; Feroe espera ficheros del usuario).
+
+### 2026-12-09 01:35 → 01:45 — turno nocturno (tarea programada) · 0 tareas
+- **Sesión interactiva activa**: el usuario respondió Q154–Q157, Q159 y Q160 («Adelante con las preguntas») y la sesión interactiva está aplicándolas (ficheros sin commit modificados hasta las 01:35: Bélgica país de nacimiento Statbel «Origin per municipality» 2001–2026, Jersey nacionalidades 2025, Portugal ICOT 2023, `config/`, `web/src/`, QUESTIONS.md con la nueva Q161). No se han tocado ni incluido en este commit.
+- Sin otras tareas libres: Bélgica (Q154) la lleva la sesión interactiva; Despliegue BLOQUEADA (usuario); Andorra geometría y Bielorrusia ciudadanía ATASCADAS; Alemania espera `ZENSUS_TOKEN`; Feroe (Q156/Q160) y Escocia SSCQ 2024 esperan a que el usuario guarde los ficheros; Polonia confesiones descartada (Q157 = B).
+- Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
