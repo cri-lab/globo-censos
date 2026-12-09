@@ -40,6 +40,11 @@ export function isContinental(): boolean {
   return continental;
 }
 
+/** Whether the continental view does anything in a map mode: only country of birth and nationality (Q144). */
+export function continentalAppliesTo(kind: string): boolean {
+  return kind === "birthplace" || kind === "nationality";
+}
+
 /** Whether a mode key is one of the continental view (country of birth and nationality variables). */
 export function isContinentalKey(modeKey: string): boolean {
   return /birth|citizen|nationalit/.test(modeVariable(modeKey));

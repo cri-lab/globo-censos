@@ -36,7 +36,7 @@ import { FOCUS_ZERO, buildGroups, focusColor, groupShare, searchGroups, type Gro
 import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
 import { dataGroup, resolveKeys } from "./unified";
-import { homeContinentOf, isContinental, regroup, setContinental } from "./regroup";
+import { continentalAppliesTo, homeContinentOf, isContinental, regroup, setContinental } from "./regroup";
 import { STALE_YEARS, ageLevel, coverageByYear, currentAllowed, drawableAt, payloadAsOf, regionYears, sliderRange, type CoverageYear } from "./timeline";
 import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeHistory, decodeMode, type EncodedHistory, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
@@ -1506,6 +1506,7 @@ function selectKind(kind: ModeKind): Promise<void> {
   });
   if (openKind === kind) renderFlyout(kind);
   if (currentModeLabel) currentModeLabel.textContent = modeLabel();
+  syncContinentalVisibility();
   // The mode's breakdowns are fetched on first use; repaint once they are in (a later click wins).
   const layers = drawn;
   return ensureKind(layers.map((d) => ({ data: d.data, area: d.spec.area })), kind).then(() => {
@@ -1731,7 +1732,17 @@ try {
   /* storage blocked: off */
 }
 
+// The switch is shown only in the modes it changes (country of birth, nationality).
+let continentalBox: HTMLElement | null = null;
+function syncContinentalVisibility(): void {
+  if (continentalBox) continentalBox.hidden = !continentalAppliesTo(currentKind);
+}
+
 function buildContinentalControl(parent: HTMLElement): void {
+  const wrap = el("div", undefined, "continental-control");
+  continentalBox = wrap;
+  parent.append(wrap);
+  parent = wrap;
   parent.append(el("h3", t("continental.heading")));
   const label = el("label", undefined, "check");
   const box = el("input");
@@ -1752,6 +1763,7 @@ function buildContinentalControl(parent: HTMLElement): void {
   label.append(box, el("span", t("continental.toggle")));
   label.title = t("continental.help");   // no help paragraph: trying the switch explains it (user request 2026-12-07)
   parent.append(label);
+  syncContinentalVisibility();
 }
 
 function buildThresholdControl(parent: HTMLElement): void {

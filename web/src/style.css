@@ -184,6 +184,7 @@ button { font: inherit; color: inherit; }
 .corner-panels { display: flex; align-items: flex-end; gap: 8px; min-height: 0; flex: 1 1 auto; }
 .corner-panel { width: var(--legend-w); padding: 12px 14px; pointer-events: auto; } /* no inner scrollbar: content kept short (user request 2026-12-07) */
 .corner-panel[hidden] { display: none; }
+.continental-control[hidden] { display: none; }
 .corner-buttons { display: flex; gap: 8px; pointer-events: auto; align-self: flex-start; }
 .corner-btn {
   width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; padding: 0;

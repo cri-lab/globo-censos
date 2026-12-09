@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { HOME_PREFIX, countryNameOf, mergeHome, mergeRows } from "../src/regroup.ts";
+import { HOME_PREFIX, continentalAppliesTo, countryNameOf, mergeHome, mergeRows } from "../src/regroup.ts";
 import { categoryLabel } from "../src/categories.ts";
 
 test("mergeRows sums the members into one row where the first of them was", () => {
@@ -50,4 +50,11 @@ test("continental view: countries merged by continent, largest first; unknown pl
   } finally {
     setContinental(false);
   }
+});
+
+test("the continental switch applies only to country of birth and nationality", () => {
+  assert.deepEqual(
+    ["birthplace", "ethnicity", "nationality", "language", "religion"].filter(continentalAppliesTo),
+    ["birthplace", "nationality"],
+  );
 });
