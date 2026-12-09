@@ -2514,6 +2514,15 @@
      "levels": "LAU (7898), NUTS0 (1), NUTS2 (21), NUTS3 (107)"
     }
    ],
+   "language": [
+    {
+     "years": "2024",
+     "kind": "sample survey (ISTAT)",
+     "variable": "mother_tongue",
+     "source_id": "italia/istat_lingue2024",
+     "levels": "NUTS0 (1), NUTS2 (21)"
+    }
+   ],
    "government": [
     {
      "years": "2024",
@@ -3308,6 +3317,15 @@
      "variable": "citizenship_country",
      "source_id": "europa/eurostat_cens_21ctz_r3",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
+    }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "census",
+     "variable": "main_language",
+     "source_id": "world/undyb_language",
+     "levels": "NUTS0 (1)"
     }
    ],
    "government": [

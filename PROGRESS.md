@@ -2583,3 +2583,24 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Commit rechazado por el hook pre-commit**: `validate.py` revisa todo `data/processed/` y falla con los ficheros sin commit de la sesión interactiva (`*_prw_regimes*.csv`: la categoría «Parliamentarism, monarchy» todavía no está en `config/categories.yaml`). No se usa `--no-verify` ni se tocan sus ficheros: esta entrada queda sin commit en PROGRESS.md y entrará en el próximo commit con el validador en verde.
 - Estado: **no queda ninguna `[ ]` libre** (Despliegue BLOQUEADA (usuario); Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN`; Malta Q74/Q160; Feroe y Escocia esperan ficheros del usuario).
 - **Forma de gobierno (Q165, 2026-12-09)**: primer modo del grupo Politics. Fuente `world/prw_regimes` (+ `_timeline` 2000–2023): Political Regimes of the World v3.0, CC0, ficheros versionados (`download_`/`transform_prw_regimes.py`). Capa nueva `politics` (`schema.LAYERS`), variable `regime_type`, un valor por país (valor 1, proporción 1) en NUTS 0 / unidades nacionales, óblasts de Ucrania, parroquias de Andorra, naciones del Reino Unido, EE. UU. y Canadá enteros, Tracia turca. Colores: formas democráticas en azules y verdes, autocracias en rojos y marrones (`config/palette.yaml`). Web: tipo `government` (icono de cúpula), el selector People | Politics ya cambia de grupo.
+
+### 2026-12-09 23:35 → 23:40 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md sin respuestas nuevas por aplicar (Q165 la aplica la sesión interactiva; Q164 en discusión, no implementar).
+- **Sesión interactiva activa** (`web/src/main.ts` modificado a las 23:34; modo «Forma de gobierno», capa `politics`): no se tocan sus ficheros sin commit. Malta (Q102.6/Q160) y el script de Feroe siguen sin commit, como están.
+- Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sin definir (Alemania, Q75); Feroe `hagstova_register_timeline/` sigue sin existir.
+- **Sin commit**: PROGRESS.md contiene también cambios sin commit de la sesión interactiva (sus entradas del 2026-12-09) y la entrada del turno de las 23:05; un commit de este fichero los arrastraría. Esta entrada y la de las 23:05 entrarán en el próximo commit de PROGRESS.md.
+- Estado: **no queda ninguna `[ ]` libre** (Despliegue BLOQUEADA (usuario); Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN`; Malta Q74/Q160; Feroe y Escocia esperan ficheros del usuario).
+
+### 2026-12-10 00:00 → — bucle nocturno interactivo: modo Idioma en Europa occidental (Q166)
+- Búsqueda de fuentes de idioma para PT, FR, BE, NL, IT, MT, MC, SM, AD, IS, NO, SE, DK, EL, JE, GG, GL (tres agentes; resultado y opciones en QUESTIONS.md Q166).
+- **Italia**: `italia/istat_lingue2024` (ISTAT, encuesta «Cittadini e il tempo libero» 2024, publicada 27‑01‑2026, CC BY 4.0): lengua materna (principal por el orden del modo) y lengua en familia con dialectos (variante), NUTS 2 + país, no respuesta como resto sin cifra. `download_`/`transform_istat_lingue.py`, colores romances en la paleta.
+- **Malta**: `world/undyb_language` (Anuario Demográfico de la ONU, tabla 27, censo 2021, 5+ años, solo país). `download_`/`transform_undyb_language.py`.
+- Sin fuente oficial: FR, EL, BE, NO, SE, DK, NL, MC, SM, GG, GL (gris). Islandia (alumnos), Andorra (encuesta), Portugal (grupos ICOT) y Jersey 2001 → pendientes de decisión (Q166).
+- Tests: `tests/test_language_west.py`.
+
+### 2026-12-10 00:05 → 00:10 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md sin respuestas nuevas por aplicar (Q166 ABIERTA, no bloquea; la lleva la sesión interactiva).
+- **Sesión interactiva activa** (bucle nocturno del modo Idioma, Q166: ISTAT 2024, UN DYB Malta; ficheros sin commit en `data/processed/`, `pipeline/`, `web/`, `config/`): no se tocan.
+- Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sin definir (Alemania, Q75); `data/raw/faroe/hagstova_register_timeline/` sigue sin existir (Q133).
+- **Sin commit**: PROGRESS.md lleva cambios sin commit de la sesión interactiva; esta entrada entrará en el próximo commit de PROGRESS.md.
+- Estado: **no queda ninguna `[ ]` libre** (Despliegue BLOQUEADA (usuario); Andorra geometría ATASCADA; Bielorrusia ciudadanía ATASCADA; Feroe espera ficheros del usuario; Alemania espera `ZENSUS_TOKEN`).

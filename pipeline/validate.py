@@ -20,7 +20,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 
 
-SHARE_ONLY_SOURCES = {"uk/nomis_aps_nm17", "nederland/cbs_religion2025"}
+SHARE_ONLY_SOURCES = {"uk/nomis_aps_nm17", "nederland/cbs_religion2025",
+                      "italia/istat_lingue2024"}  # ISTAT 2024: the unpublished non-response remainder has no count
 
 
 # Sources of older years for the timeline (QUESTIONS.md Q84): source_id "<country>/<source>_timeline", one file with

@@ -49834,6 +49834,33 @@ italia/istat_census2001_timeline:
   - en: Europe
     original: Stranieri residenti in Italia - Europa
     status: ok
+italia/istat_lingue2024:
+  language_at_home:
+  - en: Other language
+    original: Altra lingua
+    status: ok
+  - en: Not stated (100 % minus the published shares)
+    original: Not stated (100 % minus the published shares)
+    status: ok
+  - en: Both Italian and dialect
+    original: Sia italiano che dialetto
+    status: ok
+  - en: Only or mainly dialect
+    original: Solo o prevalentemente dialetto
+    status: ok
+  - en: Only or mainly Italian
+    original: Solo o prevalentemente italiano
+    status: ok
+  mother_tongue:
+  - en: Other language
+    original: Altra lingua
+    status: ok
+  - en: Italian
+    original: Italiano
+    status: ok
+  - en: Not stated (100 % minus the published shares)
+    original: Not stated (100 % minus the published shares)
+    status: ok
 italia/istat_rcs:
   citizenship_country:
   - en: Afghanistan
@@ -85562,4 +85589,27 @@ world/prw_regimes_timeline:
     status: ok
   - en: Semi-presidential republic
     original: Semi-presidentialism, republic
+    status: ok
+world/undyb_language:
+  main_language:
+  - en: Arabic
+    original: Arabic
+    status: ok
+  - en: English
+    original: English
+    status: ok
+  - en: French
+    original: French
+    status: ok
+  - en: German
+    original: German
+    status: ok
+  - en: Italian
+    original: Italian
+    status: ok
+  - en: Maltese
+    original: Maltese
+    status: ok
+  - en: Other
+    original: Other
     status: ok

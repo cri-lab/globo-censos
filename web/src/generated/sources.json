@@ -3343,6 +3343,29 @@
    ]
   },
   {
+   "source_id": "italia/istat_lingue2024",
+   "title": "ISTAT — L'uso della lingua italiana, dei dialetti e delle lingue straniere, anno 2024",
+   "reference": "2024.",
+   "downloaded": "2026-12-09",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), per ISTAT's legal notes (https://www.istat.it/note-legali/).",
+   "url": "https://www.istat.it/comunicato-stampa/luso-della-lingua-italiana-dei-dialetti-e-delle-lingue-straniere-anno-2024/",
+   "raw_versioned": false,
+   "variables": [
+    "language/language_at_home",
+    "language/mother_tongue"
+   ],
+   "levels": [
+    "NUTS0",
+    "NUTS2"
+   ],
+   "years": [
+    "2024"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "italia/istat_rcs",
    "title": "ISTAT — Popolazione residente per cittadinanza o paese di nascita (demo.istat.it, RCS)",
    "downloaded": "2026-11-28",
@@ -6235,7 +6258,7 @@
    "downloaded": "2026-12-09",
    "licence": "CC0 1.0 (Dataverse record). Files versioned.",
    "url": "https://doi.org/10.7910/DVN/AK8NVX",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "politics/regime_type"
    ],
@@ -6321,6 +6344,26 @@
     "SMADM2017",
     "UAOBL2017",
     "UKCTRY2023"
+   ]
+  },
+  {
+   "source_id": "world/undyb_language",
+   "title": "United Nations Statistics Division — Demographic Yearbook census table \"Population by language\" (UNdata)",
+   "reference": "census day 2021 (Malta).",
+   "downloaded": "2026-12-09",
+   "licence": "UNdata terms of use: data may be copied, duplicated and further distributed provided that UNdata is cited as the reference. Pages versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "language/main_language"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2021"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
    ]
   }
  ],

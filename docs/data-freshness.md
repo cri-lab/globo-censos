@@ -11,7 +11,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | Country of birth | 52 | 1991 | 2026 |
 | Ethnicity | 33 | 1989 | 2026 |
 | Nationality | 52 | 1991 | 2026 |
-| Language | 37 | 1990 | 2025 |
+| Language | 39 | 1990 | 2025 |
 | Religion | 38 | 1991 | 2026 |
 | Form of government | 50 | 2000 | 2024 |
 
@@ -439,6 +439,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | IT | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (21), NUTS3 (107) | `europa/eurostat_cens_21ctz_r3` |
 | IT | Nationality | *variant* | `citizenship_country` | 2000 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_y2000_timeline` |
 | IT | Nationality | *variant* | `citizenship` | 1991 | census | NUTS2 (19) | `italia/istat_seriestoriche_timeline` |
+| IT | Language | **main** | `mother_tongue` | 2024 | sample survey (ISTAT) | NUTS0 (1), NUTS2 (21) | `italia/istat_lingue2024` |
+| IT | Language | *variant* | `language_at_home` | 2024 | sample survey (ISTAT) | NUTS0 (1), NUTS2 (21) | `italia/istat_lingue2024` |
 | IT | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
 | IT | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | JE | Country of birth | **main** | `country_of_birth` | 2021 | census | country (1) | `jersey/statsjersey_census2021_report` |
@@ -573,6 +575,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | MT | Nationality | **main** | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21ctz_r3` |
 | MT | Nationality | *variant* | `citizenship_group` | 2000 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_y2000_timeline` |
 | MT | Nationality | *variant* | `citizenship_group` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop_groups` |
+| MT | Language | **main** | `main_language` | 2021 | census | NUTS0 (1) | `world/undyb_language` |
 | MT | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
 | MT | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | NL | Country of birth | **main** | `country_of_birth` | 2026 | population register (CBS), 1 Jan | LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40) | `nederland/cbs_statline` |
@@ -880,14 +883,14 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | GL | Ethnicity, Language, Form of government |
 | IM | Form of government |
 | IS | Ethnicity, Language |
-| IT | Ethnicity, Language, Religion |
+| IT | Ethnicity, Religion |
 | JE | Language, Religion, Form of government |
 | LI | Ethnicity |
 | LU | Ethnicity, Religion |
 | LV | Religion |
 | MC | Country of birth, Ethnicity, Language, Religion |
 | ME | Country of birth |
-| MT | Ethnicity, Language, Religion |
+| MT | Ethnicity, Religion |
 | NL | Language |
 | NO | Ethnicity, Language |
 | PT | Language |

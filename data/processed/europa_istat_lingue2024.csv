@@ -1,0 +1,800 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+ITC1,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,2784000.0,0.688,italia/istat_lingue2024
+ITC1,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,213000.0,0.053,italia/istat_lingue2024
+ITC1,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,753000.0,0.18600000000000003,italia/istat_lingue2024
+ITC1,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,265000.0,0.065,italia/istat_lingue2024
+ITC1,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.008,italia/istat_lingue2024
+ITC2,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,72000.0,0.617,italia/istat_lingue2024
+ITC2,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,7000.0,0.061,italia/istat_lingue2024
+ITC2,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,22000.0,0.184,italia/istat_lingue2024
+ITC2,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,16000.0,0.135,italia/istat_lingue2024
+ITC2,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.003,italia/istat_lingue2024
+ITC3,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,1088000.0,0.755,italia/istat_lingue2024
+ITC3,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,41000.0,0.027999999999999997,italia/istat_lingue2024
+ITC3,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,189000.0,0.131,italia/istat_lingue2024
+ITC3,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,108000.0,0.075,italia/istat_lingue2024
+ITC3,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.011000000000000001,italia/istat_lingue2024
+ITC4,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,6471000.0,0.679,italia/istat_lingue2024
+ITC4,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,406000.0,0.043,italia/istat_lingue2024
+ITC4,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,1729000.0,0.18100000000000002,italia/istat_lingue2024
+ITC4,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,830000.0,0.087,italia/istat_lingue2024
+ITC4,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.01,italia/istat_lingue2024
+ITH1,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,118000.0,0.23399999999999999,italia/istat_lingue2024
+ITH1,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,101000.0,0.201,italia/istat_lingue2024
+ITH1,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,34000.0,0.068,italia/istat_lingue2024
+ITH1,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,234000.0,0.467,italia/istat_lingue2024
+ITH1,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.03,italia/istat_lingue2024
+ITH2,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,203000.0,0.39399999999999996,italia/istat_lingue2024
+ITH2,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,120000.0,0.233,italia/istat_lingue2024
+ITH2,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,161000.0,0.312,italia/istat_lingue2024
+ITH2,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,28000.0,0.053,italia/istat_lingue2024
+ITH2,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.008,italia/istat_lingue2024
+ITH3,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,1589000.0,0.344,italia/istat_lingue2024
+ITH3,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,1052000.0,0.228,italia/istat_lingue2024
+ITH3,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,1499000.0,0.325,italia/istat_lingue2024
+ITH3,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,453000.0,0.098,italia/istat_lingue2024
+ITH3,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.005,italia/istat_lingue2024
+ITH4,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,459000.0,0.40299999999999997,italia/istat_lingue2024
+ITH4,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,96000.0,0.085,italia/istat_lingue2024
+ITH4,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,314000.0,0.276,italia/istat_lingue2024
+ITH4,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,266000.0,0.233,italia/istat_lingue2024
+ITH4,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.003,italia/istat_lingue2024
+ITH5,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,2679000.0,0.632,italia/istat_lingue2024
+ITH5,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,211000.0,0.05,italia/istat_lingue2024
+ITH5,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,982000.0,0.23199999999999998,italia/istat_lingue2024
+ITH5,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,346000.0,0.08199999999999999,italia/istat_lingue2024
+ITH5,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.004,italia/istat_lingue2024
+ITI1,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,2647000.0,0.7559999999999999,italia/istat_lingue2024
+ITI1,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,90000.0,0.026000000000000002,italia/istat_lingue2024
+ITI1,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,379000.0,0.10800000000000001,italia/istat_lingue2024
+ITI1,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,347000.0,0.099,italia/istat_lingue2024
+ITI1,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.011000000000000001,italia/istat_lingue2024
+ITI2,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,430000.0,0.528,italia/istat_lingue2024
+ITI2,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,50000.0,0.061,italia/istat_lingue2024
+ITI2,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,270000.0,0.331,italia/istat_lingue2024
+ITI2,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,63000.0,0.077,italia/istat_lingue2024
+ITI2,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.003,italia/istat_lingue2024
+ITI3,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,593000.0,0.418,italia/istat_lingue2024
+ITI3,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,203000.0,0.14300000000000002,italia/istat_lingue2024
+ITI3,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,505000.0,0.35600000000000004,italia/istat_lingue2024
+ITI3,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,105000.0,0.07400000000000001,italia/istat_lingue2024
+ITI3,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.009000000000000001,italia/istat_lingue2024
+ITI4,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,3571000.0,0.657,italia/istat_lingue2024
+ITI4,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,210000.0,0.039,italia/istat_lingue2024
+ITI4,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,1187000.0,0.218,italia/istat_lingue2024
+ITI4,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,448000.0,0.08199999999999999,italia/istat_lingue2024
+ITI4,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.004,italia/istat_lingue2024
+ITF1,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,573000.0,0.47200000000000003,italia/istat_lingue2024
+ITF1,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,123000.0,0.10099999999999999,italia/istat_lingue2024
+ITF1,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,434000.0,0.358,italia/istat_lingue2024
+ITF1,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,78000.0,0.064,italia/istat_lingue2024
+ITF1,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.005,italia/istat_lingue2024
+ITF2,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,122000.0,0.44299999999999995,italia/istat_lingue2024
+ITF2,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,32000.0,0.11699999999999999,italia/istat_lingue2024
+ITF2,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,111000.0,0.401,italia/istat_lingue2024
+ITF2,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,8000.0,0.03,italia/istat_lingue2024
+ITF2,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.009000000000000001,italia/istat_lingue2024
+ITF3,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,1837000.0,0.34700000000000003,italia/istat_lingue2024
+ITF3,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,840000.0,0.158,italia/istat_lingue2024
+ITF3,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,2393000.0,0.452,italia/istat_lingue2024
+ITF3,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,196000.0,0.037000000000000005,italia/istat_lingue2024
+ITF3,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.006,italia/istat_lingue2024
+ITF4,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,1689000.0,0.456,italia/istat_lingue2024
+ITF4,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,441000.0,0.11900000000000001,italia/istat_lingue2024
+ITF4,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,1452000.0,0.392,italia/istat_lingue2024
+ITF4,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,116000.0,0.031,italia/istat_lingue2024
+ITF4,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.002,italia/istat_lingue2024
+ITF5,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,216000.0,0.424,italia/istat_lingue2024
+ITF5,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,79000.0,0.155,italia/istat_lingue2024
+ITF5,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,199000.0,0.392,italia/istat_lingue2024
+ITF5,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,11000.0,0.023,italia/istat_lingue2024
+ITF5,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.006,italia/istat_lingue2024
+ITF6,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,542000.0,0.311,italia/istat_lingue2024
+ITF6,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,381000.0,0.218,italia/istat_lingue2024
+ITF6,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,736000.0,0.42200000000000004,italia/istat_lingue2024
+ITF6,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,74000.0,0.042,italia/istat_lingue2024
+ITF6,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.006999999999999999,italia/istat_lingue2024
+ITG1,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,1570000.0,0.34600000000000003,italia/istat_lingue2024
+ITG1,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,697000.0,0.154,italia/istat_lingue2024
+ITG1,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,2095000.0,0.461,italia/istat_lingue2024
+ITG1,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,164000.0,0.036000000000000004,italia/istat_lingue2024
+ITG1,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.003,italia/istat_lingue2024
+ITG2,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,843000.0,0.5579999999999999,italia/istat_lingue2024
+ITG2,NUTS2,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,10000.0,0.006,italia/istat_lingue2024
+ITG2,NUTS2,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,482000.0,0.319,italia/istat_lingue2024
+ITG2,NUTS2,NUTS2024,2024,language,language_at_home,Altra lingua,172000.0,0.114,italia/istat_lingue2024
+ITG2,NUTS2,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.003,italia/istat_lingue2024
+IT,NUTS0,NUTS2024,2024,language,language_at_home,Solo o prevalentemente italiano,30096000.0,0.536,italia/istat_lingue2024
+IT,NUTS0,NUTS2024,2024,language,language_at_home,Solo o prevalentemente dialetto,5404000.0,0.096,italia/istat_lingue2024
+IT,NUTS0,NUTS2024,2024,language,language_at_home,Sia italiano che dialetto,15924000.0,0.284,italia/istat_lingue2024
+IT,NUTS0,NUTS2024,2024,language,language_at_home,Altra lingua,4327000.0,0.077,italia/istat_lingue2024
+IT,NUTS0,NUTS2024,2024,language,language_at_home,Not stated (100 % minus the published shares),,0.006999999999999999,italia/istat_lingue2024
+AT11,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+AT33,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+AT34,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BE22,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BG34,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BE23,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BA01,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BE24,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BG41,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BE25,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BE31,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BA02,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BE32,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BA03,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BE10,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BE21,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BE33,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BG42,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BE34,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BE35,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+AT12,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+AT13,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+AT21,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BG31,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+AT22,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+AL01,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BG32,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+AT31,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+AL02,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+AT32,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+AL03,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BG33,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL63,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL41,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DED4,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DED5,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL42,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL43,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL64,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DEE0,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL51,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DEF0,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL65,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DEA3,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL52,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DK04,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DEA4,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DEG0,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL53,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DEA5,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DK01,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DK05,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL54,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DEB1,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DEB2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DK02,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL61,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DEB3,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EE00,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DEC0,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL62,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DED2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DK03,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL30,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE92,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE24,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CZ02,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE27,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE30,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE93,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE25,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CZ03,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DEA2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE26,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CZ04,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE40,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE50,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE60,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE94,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DEA1,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CH01,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE13,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CZ05,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE71,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE72,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CH02,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE14,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CH03,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CZ06,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE73,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CH04,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE21,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CZ07,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CH05,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CZ08,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE80,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE22,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CH06,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CH07,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE11,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE91,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE23,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CY00,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CZ01,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE12,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRB0,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRF1,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRE1,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRI1,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRF2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRE2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRI2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRF3,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRC1,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRG0,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRC2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FR10,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRD1,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRH0,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRI3,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRD2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES52,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES24,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FI19,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FI1B,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FI1C,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FI1D,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FI20,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES30,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES11,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES41,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES53,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES12,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES13,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES61,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES62,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES63,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES64,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES42,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES21,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES70,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES43,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES22,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES23,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES51,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NO02,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+LT02,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+LU00,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+LI00,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+LV00,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+LT01,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ME00,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+MK00,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+MT00,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NL11,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NL12,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NL13,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+IS00,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NL21,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NL22,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NL23,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NL32,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NL34,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NL35,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NL36,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NL41,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NL42,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HU12,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HU23,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+IE06,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HU21,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRK2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HU31,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HU22,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HU32,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRL0,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HU33,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRJ1,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRM0,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRY1,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRY2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRY3,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRY4,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRJ2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRY5,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+IE04,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+IE05,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HR03,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HR05,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HR06,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HU11,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FRK1,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HR02,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL21,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL92,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL51,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL62,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PT11,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PT15,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL52,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL63,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL61,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PT19,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PT1A,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL71,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PT1B,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL72,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL22,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL81,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL82,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL41,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL84,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL91,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL42,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL43,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NO08,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NO09,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NO0A,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NO0B,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NO06,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NO07,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SK04,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR90,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR72,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR81,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR10,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR82,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TRA1,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR21,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR83,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TRA2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TRB1,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR22,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TRB2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TRC1,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR42,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SI03,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TRC2,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SI04,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR31,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TRC3,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR51,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR52,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SK01,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR61,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SK02,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR32,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR62,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SK03,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR33,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR63,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR41,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR71,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RO22,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SE22,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RO31,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RO32,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SE33,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PT1C,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RO41,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PT1D,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PT20,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RO42,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RS11,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PT30,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SE23,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SE32,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RS12,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SE11,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SE12,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SE21,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RO11,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RS21,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SE31,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RO12,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RS22,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RO21,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+XK00,NUTS2,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EL,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ES,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FI,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+FR,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HR,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+EE,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DE,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+DK,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BA,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+AT,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BG,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CH,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CY,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+BE,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+CZ,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+AL,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+LU,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+LV,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ME,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+IE,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+IS,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+MK,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+MT,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+LI,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NL,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+LT,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+HU,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RS,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SE,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SI,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+TR,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+UA,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+SK,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+RO,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+NO,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PL,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+PT,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+XK,NUTS0,NUTS2024,2024,language,language_at_home,no data,,,italia/istat_lingue2024
+ITC1,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,3544000.0,0.8759999999999999,italia/istat_lingue2024
+ITC1,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,501000.0,0.124,italia/istat_lingue2024
+ITC2,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,106000.0,0.903,italia/istat_lingue2024
+ITC2,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,11000.0,0.096,italia/istat_lingue2024
+ITC2,NUTS2,NUTS2024,2024,language,mother_tongue,Not stated (100 % minus the published shares),,0.001,italia/istat_lingue2024
+ITC3,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,1289000.0,0.895,italia/istat_lingue2024
+ITC3,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,151000.0,0.105,italia/istat_lingue2024
+ITC4,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,8319000.0,0.873,italia/istat_lingue2024
+ITC4,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,1206000.0,0.127,italia/istat_lingue2024
+ITH1,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,151000.0,0.3,italia/istat_lingue2024
+ITH1,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,351000.0,0.6990000000000001,italia/istat_lingue2024
+ITH1,NUTS2,NUTS2024,2024,language,mother_tongue,Not stated (100 % minus the published shares),,0.001,italia/istat_lingue2024
+ITH2,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,464000.0,0.902,italia/istat_lingue2024
+ITH2,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,49000.0,0.096,italia/istat_lingue2024
+ITH2,NUTS2,NUTS2024,2024,language,mother_tongue,Not stated (100 % minus the published shares),,0.002,italia/istat_lingue2024
+ITH3,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,4047000.0,0.877,italia/istat_lingue2024
+ITH3,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,562000.0,0.122,italia/istat_lingue2024
+ITH3,NUTS2,NUTS2024,2024,language,mother_tongue,Not stated (100 % minus the published shares),,0.001,italia/istat_lingue2024
+ITH4,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,969000.0,0.851,italia/istat_lingue2024
+ITH4,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,168000.0,0.14800000000000002,italia/istat_lingue2024
+ITH4,NUTS2,NUTS2024,2024,language,mother_tongue,Not stated (100 % minus the published shares),,0.001,italia/istat_lingue2024
+ITH5,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,3620000.0,0.8540000000000001,italia/istat_lingue2024
+ITH5,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,614000.0,0.145,italia/istat_lingue2024
+ITH5,NUTS2,NUTS2024,2024,language,mother_tongue,Not stated (100 % minus the published shares),,0.001,italia/istat_lingue2024
+ITI1,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,3006000.0,0.8590000000000001,italia/istat_lingue2024
+ITI1,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,491000.0,0.14,italia/istat_lingue2024
+ITI1,NUTS2,NUTS2024,2024,language,mother_tongue,Not stated (100 % minus the published shares),,0.001,italia/istat_lingue2024
+ITI2,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,719000.0,0.882,italia/istat_lingue2024
+ITI2,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,96000.0,0.11800000000000001,italia/istat_lingue2024
+ITI3,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,1255000.0,0.8859999999999999,italia/istat_lingue2024
+ITI3,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,161000.0,0.114,italia/istat_lingue2024
+ITI4,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,4765000.0,0.877,italia/istat_lingue2024
+ITI4,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,666000.0,0.122,italia/istat_lingue2024
+ITI4,NUTS2,NUTS2024,2024,language,mother_tongue,Not stated (100 % minus the published shares),,0.001,italia/istat_lingue2024
+ITF1,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,1106000.0,0.9109999999999999,italia/istat_lingue2024
+ITF1,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,106000.0,0.08800000000000001,italia/istat_lingue2024
+ITF1,NUTS2,NUTS2024,2024,language,mother_tongue,Not stated (100 % minus the published shares),,0.001,italia/istat_lingue2024
+ITF2,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,258000.0,0.935,italia/istat_lingue2024
+ITF2,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,17000.0,0.063,italia/istat_lingue2024
+ITF2,NUTS2,NUTS2024,2024,language,mother_tongue,Not stated (100 % minus the published shares),,0.002,italia/istat_lingue2024
+ITF3,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,5026000.0,0.9490000000000001,italia/istat_lingue2024
+ITF3,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,267000.0,0.05,italia/istat_lingue2024
+ITF3,NUTS2,NUTS2024,2024,language,mother_tongue,Not stated (100 % minus the published shares),,0.001,italia/istat_lingue2024
+ITF4,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,3528000.0,0.9520000000000001,italia/istat_lingue2024
+ITF4,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,177000.0,0.048,italia/istat_lingue2024
+ITF5,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,488000.0,0.9590000000000001,italia/istat_lingue2024
+ITF5,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,21000.0,0.040999999999999995,italia/istat_lingue2024
+ITF6,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,1637000.0,0.938,italia/istat_lingue2024
+ITF6,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,107000.0,0.061,italia/istat_lingue2024
+ITF6,NUTS2,NUTS2024,2024,language,mother_tongue,Not stated (100 % minus the published shares),,0.001,italia/istat_lingue2024
+ITG1,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,4330000.0,0.9540000000000001,italia/istat_lingue2024
+ITG1,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,207000.0,0.046,italia/istat_lingue2024
+ITG2,NUTS2,NUTS2024,2024,language,mother_tongue,Italiano,1440000.0,0.9540000000000001,italia/istat_lingue2024
+ITG2,NUTS2,NUTS2024,2024,language,mother_tongue,Altra lingua,69000.0,0.046,italia/istat_lingue2024
+IT,NUTS0,NUTS2024,2024,language,mother_tongue,Italiano,50067000.0,0.892,italia/istat_lingue2024
+IT,NUTS0,NUTS2024,2024,language,mother_tongue,Altra lingua,6000000.0,0.107,italia/istat_lingue2024
+IT,NUTS0,NUTS2024,2024,language,mother_tongue,Not stated (100 % minus the published shares),,0.001,italia/istat_lingue2024
+AT11,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+AT33,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+AT34,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BE22,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BG34,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BE23,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BA01,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BE24,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BG41,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BE25,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BE31,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BA02,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BE32,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BA03,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BE10,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BE21,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BE33,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BG42,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BE34,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BE35,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+AT12,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+AT13,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+AT21,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BG31,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+AT22,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+AL01,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BG32,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+AT31,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+AL02,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+AT32,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+AL03,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BG33,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL63,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL41,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DED4,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DED5,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL42,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL43,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL64,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DEE0,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL51,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DEF0,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL65,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DEA3,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL52,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DK04,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DEA4,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DEG0,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL53,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DEA5,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DK01,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DK05,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL54,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DEB1,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DEB2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DK02,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL61,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DEB3,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EE00,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DEC0,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL62,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DED2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DK03,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL30,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE92,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE24,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CZ02,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE27,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE30,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE93,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE25,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CZ03,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DEA2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE26,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CZ04,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE40,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE50,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE60,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE94,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DEA1,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CH01,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE13,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CZ05,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE71,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE72,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CH02,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE14,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CH03,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CZ06,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE73,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CH04,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE21,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CZ07,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CH05,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CZ08,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE80,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE22,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CH06,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CH07,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE11,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE91,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE23,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CY00,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CZ01,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE12,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRB0,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRF1,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRE1,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRI1,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRF2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRE2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRI2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRF3,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRC1,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRG0,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRC2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FR10,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRD1,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRH0,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRI3,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRD2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES52,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES24,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FI19,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FI1B,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FI1C,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FI1D,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FI20,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES30,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES11,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES41,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES53,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES12,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES13,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES61,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES62,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES63,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES64,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES42,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES21,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES70,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES43,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES22,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES23,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES51,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NO02,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+LT02,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+LU00,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+LI00,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+LV00,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+LT01,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ME00,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+MK00,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+MT00,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NL11,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NL12,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NL13,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+IS00,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NL21,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NL22,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NL23,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NL32,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NL34,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NL35,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NL36,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NL41,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NL42,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HU12,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HU23,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+IE06,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HU21,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRK2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HU31,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HU22,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HU32,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRL0,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HU33,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRJ1,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRM0,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRY1,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRY2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRY3,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRY4,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRJ2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRY5,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+IE04,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+IE05,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HR03,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HR05,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HR06,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HU11,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FRK1,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HR02,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL21,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL92,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL51,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL62,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PT11,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PT15,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL52,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL63,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL61,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PT19,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PT1A,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL71,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PT1B,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL72,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL22,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL81,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL82,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL41,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL84,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL91,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL42,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL43,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NO08,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NO09,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NO0A,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NO0B,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NO06,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NO07,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SK04,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR90,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR72,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR81,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR10,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR82,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TRA1,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR21,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR83,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TRA2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TRB1,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR22,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TRB2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TRC1,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR42,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SI03,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TRC2,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SI04,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR31,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TRC3,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR51,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR52,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SK01,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR61,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SK02,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR32,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR62,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SK03,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR33,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR63,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR41,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR71,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RO22,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SE22,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RO31,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RO32,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SE33,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PT1C,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RO41,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PT1D,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PT20,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RO42,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RS11,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PT30,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SE23,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SE32,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RS12,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SE11,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SE12,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SE21,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RO11,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RS21,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SE31,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RO12,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RS22,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RO21,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+XK00,NUTS2,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EL,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ES,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FI,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+FR,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HR,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+EE,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DE,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+DK,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BA,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+AT,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BG,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CH,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CY,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+BE,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+CZ,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+AL,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+LU,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+LV,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+ME,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+IE,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+IS,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+MK,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+MT,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+LI,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NL,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+LT,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+HU,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RS,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SE,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SI,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+TR,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+UA,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+SK,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+RO,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+NO,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PL,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+PT,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
+XK,NUTS0,NUTS2024,2024,language,mother_tongue,no data,,,italia/istat_lingue2024
