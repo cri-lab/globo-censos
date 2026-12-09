@@ -2526,3 +2526,9 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sigue sin definir (Alemania, Q75); sin ficheros nuevos del usuario en `data/raw/` (Feroe StatBank, Escocia SSCQ 2024).
 - Commit: solo esta entrada y la línea de Bélgica.
 - Estado: **no queda ninguna `[ ]` libre** (Despliegue BLOQUEADA (usuario); Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN`; Malta Q74/Q160; Feroe y Escocia esperan ficheros del usuario).
+
+### 2026-12-09 03:35 → 03:40 — turno nocturno (tarea programada) · 0 tareas
+- Sin cambios desde el turno de las 03:05: ningún commit nuevo (último `ff470d0`), sin respuestas nuevas en QUESTIONS.md (Q150–Q153 y Q162 ABIERTAS, no bloquean), sin cambios sin commit de la sesión interactiva; Malta (Q102.6/Q160) sigue sin commit, como está.
+- Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sin definir (Alemania, Q75); sin ficheros nuevos del usuario en `data/raw/` (Feroe StatBank, Escocia SSCQ 2024).
+- Commit: solo esta entrada.
+- Estado: **no queda ninguna `[ ]` libre** (Despliegue BLOQUEADA (usuario); Andorra geometría ATASCADA; F2 sin subtareas libres; Alemania espera `ZENSUS_TOKEN`; Malta Q74/Q160; Feroe y Escocia esperan ficheros del usuario).
