@@ -2558,3 +2558,10 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sin definir (Alemania, Q75); sin ficheros nuevos del usuario en `data/raw/`.
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Despliegue BLOQUEADA (usuario); Andorra geometría ATASCADA; Alemania espera `ZENSUS_TOKEN`; Malta Q74/Q160; Feroe y Escocia esperan ficheros del usuario).
+
+### 2026-12-09 10:46 → 10:50 — turno nocturno (tarea programada, arrancó fuera de la ventana 23:00–07:30) · 0 tareas
+- Sin cambios desde el turno de las 05:35: ningún commit nuevo (último `5a41937`), QUESTIONS.md sin respuestas nuevas (última modificación 02:27), sin cambios sin commit de la sesión interactiva; Malta (Q102.6/Q160) y el script de Feroe siguen sin commit, como están.
+- Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sin definir (Alemania, Q75); sin ficheros nuevos del usuario en `data/raw/` (Feroe `hagstova_register_timeline/` sigue sin existir).
+- Enviado el resumen de la noche por `notify.ps1` (ya pasadas las 06:00).
+- Commit: solo esta entrada.
+- Estado: **no queda ninguna `[ ]` libre** (Despliegue BLOQUEADA (usuario); Andorra geometría ATASCADA; Bielorrusia ciudadanía ATASCADA; Alemania espera `ZENSUS_TOKEN`; Malta Q74/Q160; Feroe y Escocia esperan ficheros del usuario).
