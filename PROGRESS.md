@@ -2532,3 +2532,5 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sin definir (Alemania, Q75); sin ficheros nuevos del usuario en `data/raw/` (Feroe StatBank, Escocia SSCQ 2024).
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Despliegue BLOQUEADA (usuario); Andorra geometría ATASCADA; F2 sin subtareas libres; Alemania espera `ZENSUS_TOKEN`; Malta Q74/Q160; Feroe y Escocia esperan ficheros del usuario).
+- Capas de desarrollo reconstruidas (NUTS0/2/3 y LAU); comprobado en el navegador: Bruselas 2026 (Statbel), Harju 2026 (condados de Estonia), provincia de Valencia 2021 (ECEPOV).
+- **Bucle de datos (fin, 2026-12-09 ~04:00)**: no queda tarea de datos libre. Pendiente: Q149, Q151, Q162 (encuestas lingüísticas: Tirol del Sur, Euskadi/Cataluña, Galicia); Q156/Q160 (ficheros que debe guardar el usuario: Feroe, Escocia SSCQ 2024); Rusia y Rumanía 2002 (Internet Archive sin respuesta, no se insiste); ACS 5 años 2021–2025 (enero de 2027), censo de la Isla de Man 2026 (junio de 2027), censo 2025 de Liechtenstein. Bucle parado.
