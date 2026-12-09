@@ -1,0 +1,3961 @@
+[{"Nombre":"Total, Total, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":2762939.0}
+]
+}
+,{"Nombre":"Total, Total, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":28281.0}
+]
+}
+,{"Nombre":"Total, Total, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":106560.0}
+]
+}
+,{"Nombre":"Total, Total, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":1379024.0}
+]
+}
+,{"Nombre":"Total, Total, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":28380.0}
+]
+}
+,{"Nombre":"Total, Total, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":58552.0}
+]
+}
+,{"Nombre":"Total, Total, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":27187.0}
+]
+}
+,{"Nombre":"Total, Total, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":16500.0}
+]
+}
+,{"Nombre":"Total, Total, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":600738.0}
+]
+}
+,{"Nombre":"Total, Total, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":480972.0}
+]
+}
+,{"Nombre":"Total, Total, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":5489133.0}
+]
+}
+,{"Nombre":"Total, Total, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":1314728.0}
+]
+}
+,{"Nombre":"Total, Total, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":14926.0}
+]
+}
+,{"Nombre":"Total, Total, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":55456.0}
+]
+}
+,{"Nombre":"Total, Total, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":674357.0}
+]
+}
+,{"Nombre":"Total, Total, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":15177.0}
+]
+}
+,{"Nombre":"Total, Total, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":30758.0}
+]
+}
+,{"Nombre":"Total, Total, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":17152.0}
+]
+}
+,{"Nombre":"Total, Total, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":4085.0}
+]
+}
+,{"Nombre":"Total, Total, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":296780.0}
+]
+}
+,{"Nombre":"Total, Total, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":240092.0}
+]
+}
+,{"Nombre":"Total, Total, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":2663511.0}
+]
+}
+,{"Nombre":"Total, Total, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":1448211.0}
+]
+}
+,{"Nombre":"Total, Total, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":13356.0}
+]
+}
+,{"Nombre":"Total, Total, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":51104.0}
+]
+}
+,{"Nombre":"Total, Total, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":704667.0}
+]
+}
+,{"Nombre":"Total, Total, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":13203.0}
+]
+}
+,{"Nombre":"Total, Total, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":27794.0}
+]
+}
+,{"Nombre":"Total, Total, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":10035.0}
+]
+}
+,{"Nombre":"Total, Total, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":12415.0}
+]
+}
+,{"Nombre":"Total, Total, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":303958.0}
+]
+}
+,{"Nombre":"Total, Total, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":240880.0}
+]
+}
+,{"Nombre":"Total, Total, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":2825622.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":435365.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":1385.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":22554.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":288570.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":3891.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":9325.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":1489.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":167406.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":117545.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":1049541.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":234495.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":825.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":13401.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":142120.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":2838.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":5863.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":81536.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":58213.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":539290.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":200870.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":560.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":9153.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":146450.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":1054.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":3462.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":1489.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":85870.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":59332.0}
+]
+}
+,{"Nombre":"Total, Menos de 20 años, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":510251.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":580712.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":13539.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":42807.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":299782.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":6281.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":18757.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":14347.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":3883.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":182291.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":155525.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":1317924.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":283588.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":6918.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":17899.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":156871.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":3159.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":8684.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":8902.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":93706.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":77839.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":658041.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":297124.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":6621.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":24908.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":142910.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":3122.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":10073.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":5444.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":3410.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":88585.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":77685.0}
+]
+}
+,{"Nombre":"Total, De 20 a 39 años, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":659883.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":973334.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":11483.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":32763.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":376221.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":9074.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":23352.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":10338.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":4900.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":155106.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":138257.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":1734829.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":464681.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":6799.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":18299.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":192785.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":4922.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":14120.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":7418.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":1959.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":74573.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":70178.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":855735.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":508653.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":4685.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":14464.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":183436.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":4152.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":9233.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":2919.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":2940.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":80533.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":68079.0}
+]
+}
+,{"Nombre":"Total, De 40 a 59 años, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":879094.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":773527.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":1875.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":8435.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":414451.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":9134.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":7118.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":1013.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":5707.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":95935.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":69645.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":1386839.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":331963.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":384.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":5857.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":182580.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":4258.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":2092.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":1653.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":46966.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":33861.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":610445.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":441564.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":1491.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":2579.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":231871.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":4875.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":5026.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":182.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":4054.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":48969.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":35783.0}
+]
+}
+,{"Nombre":"Total, De 60 y más años, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":776394.0}
+]
+}
+,{"Nombre":"España, Total, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":2340282.0}
+]
+}
+,{"Nombre":"España, Total, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":1017.0}
+]
+}
+,{"Nombre":"España, Total, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":18215.0}
+]
+}
+,{"Nombre":"España, Total, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":1362910.0}
+]
+}
+,{"Nombre":"España, Total, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":3964.0}
+]
+}
+,{"Nombre":"España, Total, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":5251.0}
+]
+}
+,{"Nombre":"España, Total, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":1565.0}
+]
+}
+,{"Nombre":"España, Total, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, Total, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":589109.0}
+]
+}
+,{"Nombre":"España, Total, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":193972.0}
+]
+}
+,{"Nombre":"España, Total, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":4518109.0}
+]
+}
+,{"Nombre":"España, Total, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":1134794.0}
+]
+}
+,{"Nombre":"España, Total, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":731.0}
+]
+}
+,{"Nombre":"España, Total, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":11391.0}
+]
+}
+,{"Nombre":"España, Total, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":668460.0}
+]
+}
+,{"Nombre":"España, Total, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":2570.0}
+]
+}
+,{"Nombre":"España, Total, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":3058.0}
+]
+}
+,{"Nombre":"España, Total, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, Total, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, Total, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":291177.0}
+]
+}
+,{"Nombre":"España, Total, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":93115.0}
+]
+}
+,{"Nombre":"España, Total, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":2205353.0}
+]
+}
+,{"Nombre":"España, Total, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":1205488.0}
+]
+}
+,{"Nombre":"España, Total, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":286.0}
+]
+}
+,{"Nombre":"España, Total, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":6823.0}
+]
+}
+,{"Nombre":"España, Total, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":694450.0}
+]
+}
+,{"Nombre":"España, Total, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":1394.0}
+]
+}
+,{"Nombre":"España, Total, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":2193.0}
+]
+}
+,{"Nombre":"España, Total, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":1509.0}
+]
+}
+,{"Nombre":"España, Total, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, Total, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":297932.0}
+]
+}
+,{"Nombre":"España, Total, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":100857.0}
+]
+}
+,{"Nombre":"España, Total, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":2312757.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":388472.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":1017.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":15690.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":282880.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":3297.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":3809.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":1418.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":165961.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":86686.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":950444.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":211107.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":731.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":10316.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":139124.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":2570.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":2884.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":80813.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":41435.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":488980.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":177364.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":286.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":5375.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":143755.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":727.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":925.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":1418.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":85147.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":45251.0}
+]
+}
+,{"Nombre":"España, Menos de 20 años, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":461464.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":416133.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":2439.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":293306.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":667.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":173807.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":35683.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":922112.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":211878.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":1040.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":156152.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":89194.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":16957.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":475297.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":204255.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":1400.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":137153.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":667.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":84613.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":18726.0}
+]
+}
+,{"Nombre":"España, De 20 a 39 años, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":446814.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":806839.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":373535.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":153921.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":25760.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":1361210.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":398052.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":190893.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":74490.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":13182.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":676741.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":408787.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":182642.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":79431.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":12578.0}
+]
+}
+,{"Nombre":"España, De 40 a 59 años, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":684469.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":728839.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":413189.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":1054.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":95420.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":45843.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":1284344.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":313756.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":182290.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":46680.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":21542.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":564334.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":415082.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":230899.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"España, De 60 y más años, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":48740.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":24301.0}
+]
+}
+,{"Nombre":"España, De 60 y más años, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"España", "Codigo":"espana"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":720010.0}
+]
+}
+,{"Nombre":"Otro país, Total, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":422656.0}
+]
+}
+,{"Nombre":"Otro país, Total, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":27264.0}
+]
+}
+,{"Nombre":"Otro país, Total, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":88346.0}
+]
+}
+,{"Nombre":"Otro país, Total, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":16114.0}
+]
+}
+,{"Nombre":"Otro país, Total, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":24416.0}
+]
+}
+,{"Nombre":"Otro país, Total, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":53301.0}
+]
+}
+,{"Nombre":"Otro país, Total, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":25621.0}
+]
+}
+,{"Nombre":"Otro país, Total, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":14675.0}
+]
+}
+,{"Nombre":"Otro país, Total, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":11629.0}
+]
+}
+,{"Nombre":"Otro país, Total, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":287000.0}
+]
+}
+,{"Nombre":"Otro país, Total, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":971023.0}
+]
+}
+,{"Nombre":"Otro país, Total, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":179934.0}
+]
+}
+,{"Nombre":"Otro país, Total, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":14195.0}
+]
+}
+,{"Nombre":"Otro país, Total, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":44064.0}
+]
+}
+,{"Nombre":"Otro país, Total, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":5897.0}
+]
+}
+,{"Nombre":"Otro país, Total, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":12607.0}
+]
+}
+,{"Nombre":"Otro país, Total, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":27701.0}
+]
+}
+,{"Nombre":"Otro país, Total, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":17096.0}
+]
+}
+,{"Nombre":"Otro país, Total, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":4085.0}
+]
+}
+,{"Nombre":"Otro país, Total, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":5603.0}
+]
+}
+,{"Nombre":"Otro país, Total, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":146977.0}
+]
+}
+,{"Nombre":"Otro país, Total, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":458159.0}
+]
+}
+,{"Nombre":"Otro país, Total, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":242722.0}
+]
+}
+,{"Nombre":"Otro país, Total, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":13069.0}
+]
+}
+,{"Nombre":"Otro país, Total, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":44281.0}
+]
+}
+,{"Nombre":"Otro país, Total, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":10217.0}
+]
+}
+,{"Nombre":"Otro país, Total, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":11809.0}
+]
+}
+,{"Nombre":"Otro país, Total, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":25600.0}
+]
+}
+,{"Nombre":"Otro país, Total, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":8526.0}
+]
+}
+,{"Nombre":"Otro país, Total, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":10590.0}
+]
+}
+,{"Nombre":"Otro país, Total, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":6026.0}
+]
+}
+,{"Nombre":"Otro país, Total, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":140023.0}
+]
+}
+,{"Nombre":"Otro país, Total, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Total", "Codigo":"total"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":512865.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":46894.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":367.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":6864.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":5690.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":595.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":5516.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":1445.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":30859.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":99097.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":23388.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":94.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":3086.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":2995.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":268.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":2979.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":722.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":16779.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":50310.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":23506.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":274.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":3779.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":2695.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":327.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":2537.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":723.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":14081.0}
+]
+}
+,{"Nombre":"Otro país, Menos de 20 años, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"Menos de 20 años", "Codigo":"menosde20anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":48787.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":164579.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":13539.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":40368.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":6476.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":5614.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":18680.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":14347.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":3883.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":8484.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":119842.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":395812.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":71710.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":6918.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":16859.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":719.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":3159.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":8608.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":8902.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":4512.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":60883.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":182744.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":92869.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":6621.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":23509.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":5757.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":2455.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":10073.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":5444.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":3410.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":3972.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":58960.0}
+]
+}
+,{"Nombre":"Otro país, De 20 a 39 años, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 20 a 39 años", "Codigo":"de20a39anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":213069.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":166495.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":11483.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":32678.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":2686.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":9074.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":23041.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":10191.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":4289.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":1185.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":112497.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":373619.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":66629.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":6799.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":18263.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":1892.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":4922.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":14088.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":7362.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":1959.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":83.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":56996.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":178994.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":99866.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":4685.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":14416.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":null}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":4152.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":8953.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":2828.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":2330.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":1102.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":55501.0}
+]
+}
+,{"Nombre":"Otro país, De 40 a 59 años, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 40 a 59 años", "Codigo":"de40a59anos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":194625.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Ambos Sexos, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":44688.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Ambos Sexos, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":1875.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Ambos Sexos, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":8435.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Ambos Sexos, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":1262.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Ambos Sexos, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":9134.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Ambos Sexos, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":6064.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Ambos Sexos, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":1013.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Ambos Sexos, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":5707.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Ambos Sexos, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":515.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Ambos Sexos, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":23802.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Ambos Sexos, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Ambos Sexos", "Codigo":"ambossexos"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":102495.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Hombre, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":18207.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Hombre, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":384.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Hombre, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":5857.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Hombre, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":290.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Hombre, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":4258.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Hombre, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":2026.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Hombre, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":831.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Hombre, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":1653.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Hombre, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":286.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Hombre, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":12320.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Hombre, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Hombre", "Codigo":"hombre"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":46111.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Mujer, Castellano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano", "Codigo":"castellano"}
+]
+, "Data":[{"Valor":26481.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Mujer, Rumano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Rumano", "Codigo":"rumano"}
+]
+, "Data":[{"Valor":1491.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Mujer, Árabe", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Árabe", "Codigo":"arabe"}
+]
+, "Data":[{"Valor":2579.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Mujer, Catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Catalán", "Codigo":"catalan"}
+]
+, "Data":[{"Valor":972.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Mujer, Inglés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Inglés", "Codigo":"ingles"}
+]
+, "Data":[{"Valor":4875.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Mujer, Francés", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Francés", "Codigo":"frances"}
+]
+, "Data":[{"Valor":4038.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Mujer, Italiano", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Italiano", "Codigo":"italiano"}
+]
+, "Data":[{"Valor":182.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Mujer, Alemán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Alemán", "Codigo":"aleman"}
+]
+, "Data":[{"Valor":4054.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Mujer, Castellano y catalán", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Castellano y catalán", "Codigo":"castellanoycatalan"}
+]
+, "Data":[{"Valor":229.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Mujer, Otra", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Otra", "Codigo":"otra"}
+]
+, "Data":[{"Valor":11482.0}
+]
+}
+,{"Nombre":"Otro país, De 60 y más años, Mujer, Total", "MetaData":[{"T3_Variable":"Lugar de nacimiento", "Nombre":"Otro país", "Codigo":"otropais"}
+,{"T3_Variable":"Edad", "Nombre":"De 60 y más años", "Codigo":"de60ymasanos"}
+,{"T3_Variable":"Sexo", "Nombre":"Mujer", "Codigo":"mujer"}
+,{"T3_Variable":"Lengua", "Nombre":"Total", "Codigo":"total"}
+]
+, "Data":[{"Valor":56384.0}
+]
+}
+]

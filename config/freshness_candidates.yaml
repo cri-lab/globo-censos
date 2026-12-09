@@ -818,7 +818,23 @@ candidates:
     reference: 2021-01-01
     level: NUTS 2 ES21, NUTS 3 (Basque Country only)
     status: question
-    searched: "2026-12-07: INE asks no language; regional offices do (Eustat exhaustive census, Idescat survey by sampling areas that are not NUTS 3). QUESTIONS.md Q151"
+    searched: "2026-12-07: regional offices publish language (Eustat exhaustive census, Idescat survey by sampling areas that are not NUTS 3). QUESTIONS.md Q151. Correction 2026-12-09: INE does publish language Spain-wide, in the ECEPOV-2021 survey (added as espana/ine_ecepov2021)"
+  - country: ES
+    modes: [language]
+    source: "INE ECEPOV-2021, most frequent initial language (lengua inicial), tables 55485, 55528-55546, 55673-55724"
+    url: https://www.ine.es/dynt3/inebase/es/index.htm?padre=9008&capsel=9027
+    reference: 2021-01-01
+    level: NUTS 0, NUTS 2, NUTS 3 (provinces)
+    status: done
+    searched: "2026-12-09: added as espana/ine_ecepov2021 (sample survey of the 2021 census programme); the next ECEPOV would be newer"
+  - country: ES
+    modes: [language]
+    source: "IGE EEF 2023 (Galicia), table 2953: people aged 5+ by language usually spoken, Galicia and provinces, percentages only"
+    url: https://www.ige.gal/estatico/html/gl/OperacionsEstruturais/PDF/Resumo_resultados_EEF_Conecemento_galego_2023.pdf
+    reference: 2023
+    level: NUTS 2 ES11, NUTS 3
+    status: question
+    searched: "2026-12-09: survey, shares only; QUESTIONS.md Q162"
   - country: LU
     modes: [language]
     source: "STATEC RP2021 N°8 'Linguistic diversity on the rise', Table 1 (main language, censuses 2021 and 2011, Luxembourg as a whole)"

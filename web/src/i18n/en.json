@@ -203,6 +203,8 @@
   "sourcekind.eslovenia/surs_register": "population register, 1 Jan {year}",
   "sourcekind.slovensko/susr_register": "population register, 31 Dec {year}",
   "sourcekind.espana/ine_ecp": "population register (INE ECP), 1 Jan {year}",
+  "sourcekind.espana/ine_ecepov2021": "ECEPOV sample survey {year}",
+  "note.ine_ecepov2021": "Most frequent initial language (lengua inicial: the first language or languages learned at home in early childhood), from INE's sample survey on essential characteristics of the population and housing (ECEPOV-2021, part of the 2021 census programme), 1 January 2021. Each person is counted once: single languages, the most frequent pairs (e.g. Spanish and Catalan) and Other, as published; the languages listed differ by province. Cells INE leaves empty are shown together as \"Not published (suppressed cells)\" (total minus the published languages). The Balearic and Canary Islands are shown by community. Source: INE (Spain), free reuse citing INE.",
   "sourcekind.espana/ine_censo_anual": "annual census (INE, register-based), 1 Jan {year}",
   "sourcekind.nederland/cbs_statline": "population register (CBS), 1 Jan {year}",
   "sourcekind.italia/istat_rcs": "population register (ISTAT), 1 Jan {year}",

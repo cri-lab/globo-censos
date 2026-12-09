@@ -32240,6 +32240,80 @@ espana/ine_censo_anual:
   - en: Venezuela
     original: Venezuela
     status: ok
+espana/ine_ecepov2021:
+  mother_tongue:
+  - en: German
+    original: Alemán
+    status: ok
+  - en: Spanish
+    original: Castellano
+    status: ok
+  - en: Spanish and English
+    original: Castellano e inglés
+    status: ok
+  - en: Spanish and Italian
+    original: Castellano e italiano
+    status: ok
+  - en: Spanish and German
+    original: Castellano y alemán
+    status: ok
+  - en: Spanish and Catalan
+    original: Castellano y catalán
+    status: ok
+  - en: Spanish and Basque
+    original: Castellano y euskera
+    status: ok
+  - en: Spanish and French
+    original: Castellano y francés
+    status: ok
+  - en: Spanish and Galician
+    original: Castellano y gallego
+    status: ok
+  - en: Spanish and Romanian
+    original: Castellano y rumano
+    status: ok
+  - en: Spanish and Valencian
+    original: Castellano y valenciano
+    status: ok
+  - en: Spanish and Arabic
+    original: Castellano y árabe
+    status: ok
+  - en: Catalan
+    original: Catalán
+    status: ok
+  - en: Basque
+    original: Euskera
+    status: ok
+  - en: French
+    original: Francés
+    status: ok
+  - en: French and Arabic
+    original: Francés y árabe
+    status: ok
+  - en: Galician
+    original: Gallego
+    status: ok
+  - en: English
+    original: Inglés
+    status: ok
+  - en: Italian
+    original: Italiano
+    status: ok
+  - en: 'Not published (suppressed cells: total minus published languages)'
+    original: 'Not published (suppressed cells: total minus published languages)'
+    status: ok
+  - en: Other
+    original: Otra
+    status: ok
+  - en: Romanian
+    original: Rumano
+    status: ok
+  - en: Valencian
+    original: Valenciano
+    status: ok
+  - en: Arabic
+    original: Árabe
+    status: ok
 espana/ine_ecp:
   citizenship_country:
   - en: Germany

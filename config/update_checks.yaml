@@ -51,6 +51,9 @@ sources:
     - kind: hash
       url: https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer?f=json
 
+  espana/ine_ecepov2021:
+    - kind: manual
+      reason: one-off survey of the 2021 census programme (ECEPOV-2021); a next ECEPOV would be a new source.
   espana/ine_ecp:
     - kind: hash   # list of the ECP tables with their Ultima_Modificacion dates: changes with each release
       url: https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/ECP

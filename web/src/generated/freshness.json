@@ -328,11 +328,25 @@
   "BE": {
    "birthplace": [
     {
+     "years": "2026",
+     "kind": "population register (Statbel), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "belgique/statbel_origin",
+     "levels": "LAU (551), NUTS0 (1), NUTS2 (11)"
+    },
+    {
      "years": "2000",
      "kind": "?",
      "variable": "country_of_birth",
      "source_id": "belgique/statbel_origin2000_timeline",
      "levels": "LAU (563), NUTS0 (1), NUTS2 (11)"
+    },
+    {
+     "years": "2001–2025",
+     "kind": "population register (Statbel), 1 Jan",
+     "variable": "country_of_birth",
+     "source_id": "belgique/statbel_origin_timeline",
+     "levels": "LAU (581), NUTS0 (1), NUTS2 (11)"
     }
    ],
    "nationality": [
@@ -1240,6 +1254,15 @@
      "source_id": "espana/ine_padron2000_timeline",
      "levels": "NUTS0 (1), NUTS2 (19), NUTS3 (49)"
     }
+   ],
+   "language": [
+    {
+     "years": "2021",
+     "kind": "ECEPOV sample survey",
+     "variable": "mother_tongue",
+     "source_id": "espana/ine_ecepov2021",
+     "levels": "NUTS0 (1), NUTS2 (19), NUTS3 (49)"
+    }
    ]
   },
   "FI": {
@@ -2126,6 +2149,22 @@
      "source_id": "jersey/statsjersey_census2021_report",
      "levels": "country (1)"
     }
+   ],
+   "nationality": [
+    {
+     "years": "2025",
+     "kind": "administrative data, end of  (experimental statistics)",
+     "variable": "citizenship_country",
+     "source_id": "jersey/statsjersey_nationalities",
+     "levels": "country (1)"
+    },
+    {
+     "years": "2016–2024",
+     "kind": "administrative data, end of  (experimental statistics)",
+     "variable": "citizenship_country",
+     "source_id": "jersey/statsjersey_nationalities_timeline",
+     "levels": "country (1)"
+    }
    ]
   },
   "LI": {
@@ -2964,6 +3003,15 @@
      "variable": "country_of_birth",
      "source_id": "portugal/ine_census2011_timeline",
      "levels": "NUTS0 (1), NUTS2 (9), NUTS3 (26)"
+    }
+   ],
+   "ethnicity": [
+    {
+     "years": "2023",
+     "kind": "ICOT sample survey",
+     "variable": "ethnicity",
+     "source_id": "portugal/ine_icot2023",
+     "levels": "NUTS0 (1)"
     }
    ],
    "nationality": [

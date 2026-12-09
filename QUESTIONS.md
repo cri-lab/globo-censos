@@ -1475,3 +1475,17 @@ La hoja de 2000 ya está en la línea temporal con esas mismas categorías (`bel
 **Nota de descarga**: el servidor del INE cortaba la conexión al script (`requests`, ECONNRESET, 3 veces), pero los dos libros se descargaron con `curl` sin nada especial. Si prefieres que eso cuente como bloqueo y no se use, dímelo y la fuente se retira.
 
 **Respuesta del usuario (2026-12-09)**: B — se muestra «Roma (Cigano)»; la fila residual se mantiene; la descarga con curl se acepta. Además, Bélgica: en país de nacimiento manda la regla del dato más reciente (Statbel 2026, nacido dentro/fuera, por delante de Eurostat 2025 por país).
+
+## Q162 — España, idioma: ECEPOV‑2021 añadida; ¿también la encuesta gallega IGE 2023? (no bloquea) · ABIERTA · 2026-12-09
+**Contexto**: el modo Idioma de España estaba vacío. He encontrado que el INE **sí** publica la lengua en toda España: la encuesta ECEPOV‑2021 (parte del programa del censo 2021), «lengua inicial más frecuente», por provincia, comunidad y país (1‑1‑2021). La he añadido como variable principal de España en el modo Idioma (`mother_tongue`), con las categorías tal como las publica el INE (lenguas solas, parejas como «Castellano y catalán», y «Otra»). Dos detalles:
+- Es una **encuesta por muestreo**, no un recuento (se indica en el panel).
+- En 5 provincias (Ávila, Badajoz, Córdoba, Palencia, Salamanca) el INE deja celdas vacías; esas personas se muestran juntas como «Not published (suppressed cells)» = total − lenguas publicadas (como en Polonia y Portugal).
+
+Además, el IGE publica la **Enquisa estrutural a fogares 2023** (Galicia y sus 4 provincias, personas de 5+ años, lengua en que hablan habitualmente: «sempre galego», «máis galego ca castelán»…), pero **solo en porcentajes** y por encuesta (tabla 2953).
+
+**Opciones**:
+- **A)** Dejar ECEPOV‑2021 como está y no añadir el IGE (Galicia queda con la ECEPOV 2021).
+- **B)** Añadir también el IGE 2023 como variante del modo Idioma en Galicia (más reciente, pero sin recuentos: el panel mostraría porcentajes sin cifras).
+- **C)** Quitar ECEPOV‑2021 (España vuelve a gris en Idioma).
+
+**Recomendación**: A ahora; B solo si quieres el dato más reciente de Galicia aunque sea en porcentajes (como Tirol del Sur, Q149).

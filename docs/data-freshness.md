@@ -9,9 +9,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | Mode | Countries | Oldest main-variable year | Newest main-variable year |
 |---|---|---|---|
 | Country of birth | 51 | 1991 | 2026 |
-| Ethnicity | 32 | 1989 | 2026 |
-| Nationality | 51 | 1991 | 2026 |
-| Language | 36 | 1990 | 2025 |
+| Ethnicity | 33 | 1989 | 2026 |
+| Nationality | 52 | 1991 | 2026 |
+| Language | 37 | 1990 | 2025 |
 | Religion | 38 | 1991 | 2026 |
 
 ## What the map shows today
@@ -65,14 +65,18 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | BA | Language | **main** | `mother_tongue` | 1991 | census | NUTS0 (1) | `bih/fzs_census1991_timeline` |
 | BA | Religion | **main** | `religion` | 2013 | census | NUTS0 (1), NUTS2 (3) | `bih/bhas_census2013` |
 | BA | Religion | **main** | `religion` | 1991 | census | NUTS0 (1) | `bih/fzs_census1991_timeline` |
+| BE | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statbel), 1 Jan | LAU (551), NUTS0 (1), NUTS2 (11) | `belgique/statbel_origin` |
 | BE | Country of birth | **main** | `country_of_birth` | 2000 | ? | LAU (563), NUTS0 (1), NUTS2 (11) | `belgique/statbel_origin2000_timeline` |
+| BE | Country of birth | **main** | `country_of_birth` | 2001–2025 | population register (Statbel), 1 Jan | LAU (581), NUTS0 (1), NUTS2 (11) | `belgique/statbel_origin_timeline` |
 | BE | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (11), NUTS3 (44) | `europa/eurostat_cens_21cob_r3` |
 | BE | Country of birth | *variant* | `country_of_birth` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb` |
 | BE | Country of birth | *variant* | `country_of_birth` | 2009–2024 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |
 | BE | Nationality | **main** | `citizenship_country` | 2026 | population register (Statbel), 1 Jan | LAU (551), NUTS0 (1), NUTS2 (11) | `belgique/statbel_popstranger` |
 | BE | Nationality | **main** | `citizenship_country` | 2000–2025 | population register (Statbel), 1 Jan | LAU (581), NUTS0 (1), NUTS2 (11) | `belgique/statbel_popstranger_timeline` |
 | BE | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (11), NUTS3 (44) | `europa/eurostat_cens_21ctz_r3` |
+| BE | Nationality | *variant* | `citizenship` | 2026 | population register (Statbel), 1 Jan | LAU (551), NUTS0 (1), NUTS2 (11) | `belgique/statbel_origin` |
 | BE | Nationality | *variant* | `citizenship` | 2000 | ? | LAU (563), NUTS0 (1), NUTS2 (11) | `belgique/statbel_origin2000_timeline` |
+| BE | Nationality | *variant* | `citizenship` | 2001–2025 | population register (Statbel), 1 Jan | LAU (581), NUTS0 (1), NUTS2 (11) | `belgique/statbel_origin_timeline` |
 | BG | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (6), NUTS3 (28) | `europa/eurostat_cens_21cob_r3` |
 | BG | Country of birth | **main** | `country_of_birth` | 2001 | census  (Eurostat, 2001 census round) | NUTS0 (1) | `europa/eurostat_census2001_birth_timeline` |
 | BG | Country of birth | **main** | `country_of_birth` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb` |
@@ -237,6 +241,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | ES | Nationality | **main** | `citizenship_country` | 2002–2025 | population register (INE ECP), 1 Jan | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_ecp_timeline` |
 | ES | Nationality | **main** | `citizenship_country` | 2000 | ? | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_padron2000_timeline` |
 | ES | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (19), NUTS3 (59) | `europa/eurostat_cens_21ctz_r3` |
+| ES | Language | **main** | `mother_tongue` | 2021 | ECEPOV sample survey | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_ecepov2021` |
 | FI | Country of birth | **main** | `country_of_birth` | 2025 | population register, 31 Dec | LAU (308), NUTS0 (1) | `suomi/statfi_vaerak` |
 | FI | Country of birth | **main** | `country_of_birth` | 2000–2024 | population register, 31 Dec | LAU (308), NUTS0 (1) | `suomi/statfi_vaerak_timeline` |
 | FI | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (19) | `europa/eurostat_cens_21cob_r3` |
@@ -387,6 +392,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | IT | Nationality | *variant* | `citizenship` | 1991 | census | NUTS2 (19) | `italia/istat_seriestoriche_timeline` |
 | JE | Country of birth | **main** | `country_of_birth` | 2021 | census | country (1) | `jersey/statsjersey_census2021_report` |
 | JE | Ethnicity | **main** | `ethnicity` | 2021 | census | country (1) | `jersey/statsjersey_census2021_report` |
+| JE | Nationality | **main** | `citizenship_country` | 2025 | administrative data, end of  (experimental statistics) | country (1) | `jersey/statsjersey_nationalities` |
+| JE | Nationality | **main** | `citizenship_country` | 2016–2024 | administrative data, end of  (experimental statistics) | country (1) | `jersey/statsjersey_nationalities_timeline` |
 | LI | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `europa/eurostat_cens_21cob_r3` |
 | LI | Country of birth | **main** | `country_of_birth` | 2009–2022 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |
 | LI | Country of birth | *variant* | `country_of_birth_group` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop_groups` |
@@ -543,6 +550,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | PT | Country of birth | **main** | `country_of_birth` | 2011 | census | NUTS0 (1), NUTS2 (9), NUTS3 (26) | `portugal/ine_census2011_timeline` |
 | PT | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (7), NUTS3 (25) | `europa/eurostat_cens_21cob_r3` |
 | PT | Country of birth | *variant* | `country_of_birth_group` | 2025 | official population estimate (INE), 31 Dec | NUTS0 (1) | `portugal/ine_estimativas` |
+| PT | Ethnicity | **main** | `ethnicity` | 2023 | ICOT sample survey | NUTS0 (1) | `portugal/ine_icot2023` |
 | PT | Nationality | **main** | `citizenship_country` | 2001 | census | NUTS0 (1), NUTS2 (4), NUTS3 (3) | `portugal/ine_census2001_timeline` |
 | PT | Nationality | **main** | `citizenship_country` | 2011 | census | NUTS0 (1), NUTS2 (9), NUTS3 (26) | `portugal/ine_census2011_timeline` |
 | PT | Nationality | **main** | `citizenship_country` | 2025 | official population estimate (INE), 31 Dec | NUTS0 (1) | `portugal/ine_estimativas` |
@@ -681,6 +689,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | UK | Language | **main** | `main_language` | 2011 | census | ITL1 (10), local_authority (307), nation (2) | `uk/ons_census2021_ew_timeline` |
 | UK | Language | *variant* | `first_language_pupils` | 2026 | school census, Jan , pupils only | ITL1 (9), local_authority (153), nation (1) | `uk/dfe_spc` |
 | UK | Language | *variant* | `first_language_pupils` | 2025 | pupil census, Sep , pupils only | ITL1 (1), local_authority (32), nation (1) | `uk/sg_pupil_census` |
+| UK | Language | *variant* | `welsh_speaking_ability` | 2026 | Annual Population Survey, 12 months to | ITL1 (1), local_authority (22), nation (1) | `uk/statswales_aps_welsh` |
+| UK | Language | *variant* | `welsh_speaking_ability` | 2001–2025 | Annual Population Survey, 12 months to | ITL1 (1), local_authority (22), nation (1) | `uk/statswales_aps_welsh_timeline` |
 | UK | Religion | **main** | `religion` | 1991 | census | ITL1 (1), nation (1) | `uk/nisra_census1991_timeline` |
 | UK | Religion | **main** | `religion` | 2001 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2001_timeline` |
 | UK | Religion | **main** | `religion` | 2011 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2011_timeline` |
@@ -760,7 +770,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | DE | Ethnicity |
 | DK | Language |
 | EL | Ethnicity, Language, Religion |
-| ES | Ethnicity, Language, Religion |
+| ES | Ethnicity, Religion |
 | FO | Ethnicity |
 | FR | Ethnicity, Language, Religion |
 | GG | Ethnicity, Nationality, Language, Religion |
@@ -768,7 +778,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | GL | Ethnicity, Language |
 | IS | Ethnicity, Language |
 | IT | Ethnicity, Language, Religion |
-| JE | Nationality, Language, Religion |
+| JE | Language, Religion |
 | LI | Ethnicity |
 | LU | Ethnicity, Religion |
 | LV | Religion |
@@ -777,7 +787,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | MT | Ethnicity, Language, Religion |
 | NL | Language |
 | NO | Ethnicity, Language |
-| PT | Ethnicity, Language |
+| PT | Language |
 | RU | Religion |
 | SE | Language, Religion |
 | SM | Country of birth, Ethnicity, Language, Religion |
@@ -836,7 +846,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | EL | Ethnicity, Language, Religion | none: ELSTAT's 2021 census has no such topics |  |  |  | none-newer | 2026-12-07: statistics.gr 2021 census pages list no such topics (questionnaire image not read) |
 | EL | Country of birth | ELSTAT, 1991 census publications SAM01-SAM07 |  |  |  | not-usable | 2026-12-08 (year-2000 gap, Q125): no place of birth table (only previous residence and citizenship) |
 | ES | Country of birth, Nationality | [INE, Estadística Continua de Población (tables 56936/56937 national, 77019/56943 communities, 77023/56948 provinces)](https://www.ine.es/jaxiT3/Tabla.htm?t=77023) | 2026-01-01 |  | country, communities (NUTS 2), provinces (NUTS 3; groups of countries) | done | INE Tempus3 API, operation ECP (2026-11-26); municipal Padrón by nationality / country of birth (1 Jan 2025) still to add |
-| ES | Language | [Eustat Population and Housing Census 2021 (Basque Country: language spoken at home tbl0021959, first language tbl0021955, by province); Idescat EULP 2023 (Catalonia, survey 15+, by sampling area)](https://en.eustat.eus/estadisticas/tema_16/opt_1/temas.html) | 2021-01-01 |  | NUTS 2 ES21, NUTS 3 (Basque Country only) | question | 2026-12-07: INE asks no language; regional offices do (Eustat exhaustive census, Idescat survey by sampling areas that are not NUTS 3). QUESTIONS.md Q151 |
+| ES | Language | [INE ECEPOV-2021, most frequent initial language (lengua inicial), tables 55485, 55528-55546, 55673-55724](https://www.ine.es/dynt3/inebase/es/index.htm?padre=9008&capsel=9027) | 2021-01-01 |  | NUTS 0, NUTS 2, NUTS 3 (provinces) | done | 2026-12-09: added as espana/ine_ecepov2021 (sample survey of the 2021 census programme); the next ECEPOV would be newer |
+| ES | Language | [Eustat Population and Housing Census 2021 (Basque Country: language spoken at home tbl0021959, first language tbl0021955, by province); Idescat EULP 2023 (Catalonia, survey 15+, by sampling area)](https://en.eustat.eus/estadisticas/tema_16/opt_1/temas.html) | 2021-01-01 |  | NUTS 2 ES21, NUTS 3 (Basque Country only) | question | 2026-12-07: regional offices publish language (Eustat exhaustive census, Idescat survey by sampling areas that are not NUTS 3). QUESTIONS.md Q151. Correction 2026-12-09: INE does publish language Spain-wide, in the ECEPOV-2021 survey (added as espana/ine_ecepov2021) |
+| ES | Language | [IGE EEF 2023 (Galicia), table 2953: people aged 5+ by language usually spoken, Galicia and provinces, percentages only](https://www.ige.gal/estatico/html/gl/OperacionsEstruturais/PDF/Resumo_resultados_EEF_Conecemento_galego_2023.pdf) | 2023 |  | NUTS 2 ES11, NUTS 3 | question | 2026-12-09: survey, shares only; QUESTIONS.md Q162 |
 | FI | Country of birth, Nationality, Language, Religion | [Statistics Finland StatFin vaerak 11rh, 11rq, 11rl, 11rm, 11rx (population structure, Population Information System)](https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vaerak) | 2025-12-31 |  | country, NUTS 3, municipalities (as published per table) | done | StatFin vaerak table list (2026-11-26): every table used ends in 2025 (31 Dec 2025), which is on the map; 31 Dec 2026 is due in spring 2027 |
 | FO | Country of birth, Nationality | [Hagstova, population register IB01041 (birth country) and IB01051 (citizenship), monthly to October 2026](https://statbank.hagstova.fo/api/v1/en/H2/IB/IB01) | 2026-10-01 |  | whole Faroe Islands only (no sýslur), drawn on a whole-Faroe polygon at the country level (Q69 = 1) | done | 2026-11-26: Hagstova PxWeb API, October 2026 the newest month; the 2011 census stays on the sýslur |
 | FO | Language | Hagstova, Census 2011 stays the newest |  |  |  | none-newer | 2026-12-08: hagstova.fo population and society topic lists have no language page; statbank API still 403; no newer census found |

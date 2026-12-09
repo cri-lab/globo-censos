@@ -2513,3 +2513,9 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Un solo commit para las tres fuentes (comparten los ficheros generados de categorías y paleta).
 - **Interruptor de vista continental**: solo se muestra en país de nacimiento y nacionalidad (commit aparte).
 - **Estonia, nivel de condado (EHAK2017)**: los 15 condados (maakonnad) del registro y del censo se dibujan en la capa NUTS3, encima de las 5 regiones NUTS3, en los modos con datos (país de nacimiento, etnicidad, ciudadanía). Cada región NUTS3 estonia lista sus condados (`components`, por geometría: punto interior), así que no se pinta con «no data» encima de ellos. Comprobado en el navegador: Harju county 2026 (Estonia 78,1 %).
+- **España, idioma (ECEPOV‑2021 del INE)**: lengua inicial más frecuente por provincia (49 + Baleares y Canarias por comunidad), comunidad y país, 1‑1‑2021, encuesta del programa del censo; modo `language__mother_tongue`. La búsqueda de datos más nuevos (agente) encontró que el INE sí publica lengua: corregido `freshness_candidates.yaml`. Celdas vacías del INE en 5 provincias → «Not published (suppressed cells)». Galicia IGE 2023 → Q162.
+
+### 2026-12-09 02:35 → 02:40 — turno nocturno (tarea programada) · 0 tareas
+- **Sesión interactiva activa** (ficheros sin commit tocados hasta las 02:27: España ECEPOV‑2021, Estonia condados, `config/`, `web/src/`, QUESTIONS.md con Q162). No se ha tocado nada suyo.
+- Sin tareas libres: Feroe (Q133) sigue esperando los JSON-stat2 del usuario; condados ingleses (Q85) y concelhos de Portugal (Q105.1) aplazados a sesión atendida; Andorra `geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sin definir (Alemania, Q75).
+- **Sin commit**: PROGRESS.md tiene cambios sin commit (también en el índice) de la sesión interactiva; para no mezclarlos, esta entrada se deja en el fichero para que entre con su próximo commit.
