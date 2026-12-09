@@ -103,5 +103,19 @@
     "us": [
       "religion__religious_adherents"
     ]
+  },
+  "government": {
+    "europe": [
+      "politics__regime_type"
+    ],
+    "uk": [
+      "politics__regime_type"
+    ],
+    "canada": [
+      "politics__regime_type"
+    ],
+    "us": [
+      "politics__regime_type"
+    ]
   }
 }

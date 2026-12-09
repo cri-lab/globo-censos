@@ -14737,5 +14737,27 @@
    "not stated (total minus the published mother tongues)": "Not stated (total minus the published mother tongues)",
    "other language": "Other language"
   }
+ },
+ "world/prw_regimes": {
+  "regime_type": {
+   "Parliamentarism": "Parliamentary system",
+   "Parliamentarism, hybrid": "Parliamentary system (hybrid head of state)",
+   "Parliamentarism, monarchy": "Parliamentary monarchy",
+   "Parliamentarism, republic": "Parliamentary republic",
+   "Presidentialism, republic": "Presidential republic",
+   "Semi-monarchy, monarchy": "Semi-monarchy",
+   "Semi-presidentialism, republic": "Semi-presidential republic"
+  }
+ },
+ "world/prw_regimes_timeline": {
+  "regime_type": {
+   "Parliamentarism": "Parliamentary system",
+   "Parliamentarism, hybrid": "Parliamentary system (hybrid head of state)",
+   "Parliamentarism, monarchy": "Parliamentary monarchy",
+   "Parliamentarism, republic": "Parliamentary republic",
+   "Presidentialism, republic": "Presidential republic",
+   "Semi-monarchy, monarchy": "Semi-monarchy",
+   "Semi-presidentialism, republic": "Semi-presidential republic"
+  }
  }
 }

@@ -1275,3 +1275,22 @@ modes:
       - *birthplace_national_rules
       - *eurostat_rules
     default: world_other
+
+  politics__regime_type:   # Political Regimes of the World v3.0 (Q165): democratic forms in blues and greens, autocracies in reds and browns
+    sources: [world/prw_regimes]
+    nations: false
+    rules:
+      - ["original:Parliamentarism, republic", "#3f7fbf"]
+      - ["original:Parliamentarism, monarchy", "#7b5fb3"]
+      - ["original:Parliamentarism, hybrid", "#5f8fa8"]
+      - ["original:Parliamentarism", "#4d8fc4"]
+      - ["original:Semi-presidentialism, republic", "#2a9d8f"]
+      - ["original:Presidentialism, republic", "#8ab83a"]
+      - ["original:Semi-monarchy, monarchy", "#b07ac9"]
+      - ["original:Personalist rule", "#b8322b"]
+      - ["original:Absolute monarchy", "#6b3d1f"]
+      - ["original:Single-party rule", "#8c1d1d"]
+      - ["original:Multi-party authoritarian rule", "#d0663a"]
+      - ["original:Military rule", "#556b2f"]
+      - ["original:Monarchic oligarchy|Other oligarchy", "#8a6a4a"]
+      - ["original:Occupation, civil war or otherwise unclear", "#9a9a9a"]

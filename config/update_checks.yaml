@@ -703,3 +703,5 @@ sources:
     - kind: hash   # one workbook with a sheet per year (1 Jan 2000 onwards); a new sheet each year
       url: "https://statbel.fgov.be/sites/default/files/files/documents/bevolking/5.13%20Herkomst/Origine%20par%20commune.xlsx"
       note: new yearly sheet of origin by municipality (re-run download_statbel_origin.py + transform)
+  world/prw_regimes:   # Political Regimes of the World (Dataverse series of Anckar & Fredriksson): a v4.0 would be a new dataset in the series
+    - {kind: json, url: "https://dataverse.harvard.edu/api/search?q=%22Political%20Regimes%20of%20the%20World%22&type=dataset&sort=date&order=desc&per_page=1", fields: ["data.items.0.global_id"], note: new release of Political Regimes of the World (update the DOI and file ids in download_prw_regimes.py, re-run download + transform)}

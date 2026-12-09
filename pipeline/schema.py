@@ -14,7 +14,7 @@ COLUMNS = [
     "region_id", "level", "boundary_version", "year", "layer",
     "variable", "category", "value", "share", "source_id",
 ]
-LAYERS = ("culture", "religion", "language")
+LAYERS = ("culture", "religion", "language", "politics")
 # Explicit gap marker: one row per (region, layer, variable, year) with this
 # category and empty value/share. Never estimated (rule 3).
 NO_DATA_CATEGORY = "no data"

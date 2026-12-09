@@ -47,9 +47,9 @@ CANDIDATES = ROOT / "config" / "freshness_candidates.yaml"
 UNIFIED = ROOT / "web" / "src" / "unified-modes.json"
 I18N = ROOT / "web" / "src" / "i18n" / "en.json"
 
-KINDS = ("birthplace", "ethnicity", "nationality", "language", "religion")
+KINDS = ("birthplace", "ethnicity", "nationality", "language", "religion", "government")
 KIND_LABELS = {"birthplace": "Country of birth", "ethnicity": "Ethnicity", "nationality": "Nationality",
-               "language": "Language", "religion": "Religion"}
+               "language": "Language", "religion": "Religion", "government": "Form of government"}
 STATUSES = ("done", "todo", "none-newer", "unknown", "question", "candidate", "not-usable")
 # Same rule as build_dev_geojson.py: national variables that also exist in the Eurostat hub get "__national".
 EUROSTAT_PREFIX = "europa/eurostat_"
@@ -86,6 +86,13 @@ def country_and_area(source_id: str, region_id: str) -> tuple[str, str]:
     for prefix, (country, area) in NON_EUROPE.items():
         if source_id.startswith(prefix):
             return country, area
+    if source_id.startswith("world/"):   # one source for every area (form of government, Q165)
+        if region_id == "US":
+            return "US", "us"
+        if region_id == "01":
+            return "CA", "canada"
+        if region_id[:3] in ("E92", "N92", "S92", "W92"):
+            return "UK", "uk"
     return region_id[:2].upper(), "europe"
 
 

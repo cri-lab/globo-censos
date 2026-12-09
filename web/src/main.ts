@@ -14,7 +14,7 @@ import { sourceKind, tooltipModel, type TooltipRow } from "./tooltip";
 import { dataConfig, devGeojsonUrl, devModeUrl, devPropsUrl, devSearchUrl, devTilesUrl } from "./data-urls";
 import { fold, parseIndex, search, type IndexedRow } from "./search";
 import { readState, writeState, type ViewState } from "./urlstate";
-import { MODE_GROUPS, MODE_KINDS, groupOfKind, paintFor, parsePayload, type MapMode } from "./modes";
+import { CLASSIFICATION_KEYS, MODE_GROUPS, MODE_KINDS, groupOfKind, paintFor, parsePayload, type MapMode } from "./modes";
 import { candidateKeys, kindKeys } from "./unified";
 import { familiesFor } from "./palette";
 import { AREAS } from "./areas";
@@ -1527,6 +1527,8 @@ let selectSeq = 0;
 /** Resolves once the mode is painted (or a later selection took over). */
 function selectKind(kind: ModeKind): Promise<void> {
   currentKind = kind;
+  // A mode of another group (URL, search, group switch): show that group's modes in the menu.
+  if (railGroup !== null && groupOfKind(kind).id !== railGroup) buildModeRail();
   syncUrl();
   const variant = currentVariant();
   const seq = ++selectSeq;
@@ -1553,6 +1555,8 @@ function modeTitle(mode: WorldMode): string {
 }
 
 const MENU_FOLDED_KEY = "orbis.menuFolded";
+/** Group whose modes the menu lists (null until the menu is built). */
+let railGroup: string | null = null;
 function buildModeRail(): void {
   modesBox.replaceChildren();
   // Menu card (user request 2026-12-09, Zoom Earth style): a translucent dark card that unfolds from the logo.
@@ -1584,6 +1588,7 @@ function buildModeRail(): void {
   groupSwitch.setAttribute("role", "radiogroup");
   groupSwitch.setAttribute("aria-label", t("groups.label"));
   const activeGroup = groupOfKind(currentKind);
+  railGroup = activeGroup.id;
   for (const g of MODE_GROUPS) {
     const b = el("button", t(`group.${g.id}`));
     b.type = "button";
@@ -1593,6 +1598,12 @@ function buildModeRail(): void {
       b.disabled = true;
       b.title = t(`group.${g.id}.soon`);
     }
+    // Picking a group draws its first mode (its main variable) and lists the group's modes.
+    b.addEventListener("click", () => {
+      if (g.id === railGroup || g.kinds.length === 0) return;
+      setFlyout(null);
+      selectVariant(g.kinds[0], null);
+    });
     groupSwitch.append(b);
   }
   const rail = el("div", undefined, "rail");
@@ -2196,7 +2207,10 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
     }
     const table = el("table", undefined, "breakdown");
     const head = el("tr");
-    const cols = model.ofPopulation
+    const classOnly = CLASSIFICATION_KEYS.has(key);
+    const cols = classOnly
+      ? (["panel.category"] as const)
+      : model.ofPopulation
       ? (["panel.category", "panel.share_population", "panel.share_counted", "panel.count"] as const)
       : (["panel.category", "panel.share", "panel.count"] as const);
     for (const key of cols) {
@@ -2218,7 +2232,13 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
       const cat = el("td", undefined, "cat");
       cat.title = r.derived ? `${r.category}: ${t(r.rest ? "panel.rest_derived" : "panel.home_derived")}` : r.category;
       cat.append(el("span", undefined, "sw"), el("span", r.category, "name"));
-      tr.append(cat, el("td", r.share, "share"));
+      tr.append(cat);
+      if (classOnly) {
+        table.append(tr);
+        rows.push([tr, fold(r.category)]);
+        continue;
+      }
+      tr.append(el("td", r.share, "share"));
       if (r.groupShare !== undefined) tr.append(el("td", r.groupShare, "count"));
       tr.append(el("td", r.value, "count"));
       table.append(tr);

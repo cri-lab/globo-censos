@@ -30090,6 +30090,22 @@
    },
    "residual": []
   },
+  "politics__regime_type": {
+   "colors": {
+    "Absolute monarchy": "#6b3d1f",
+    "Occupation, civil war or otherwise unclear": "#9a9a9a",
+    "Parliamentarism": "#4d8fc4",
+    "Parliamentarism, hybrid": "#5f8fa8",
+    "Parliamentarism, monarchy": "#7b5fb3",
+    "Parliamentarism, republic": "#3f7fbf",
+    "Personalist rule": "#b8322b",
+    "Presidentialism, republic": "#8ab83a",
+    "Semi-monarchy, monarchy": "#b07ac9",
+    "Semi-presidentialism, republic": "#2a9d8f"
+   },
+   "family": {},
+   "residual": []
+  },
   "religion__national_church_membership": {
    "colors": {
     "Folkekirkemedlemmer": "#2f5fbf",

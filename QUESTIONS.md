@@ -1510,3 +1510,10 @@ Contexto: el usuario pidió (2026-12-07, retomado el 2026-12-09) un modo de mapa
 2. **Colores**: por **familia del partido más votado** (socialdemócratas, conservadores, liberales, verdes, extrema derecha…), tomada de una clasificación académica publicada (p. ej. ParlGov), no inventada; rayado con la segunda familia como en los demás modos.
 3. **Fuentes en Europa**: primero **EU-NED** (conjunto académico, NUTS 2/3), citado; después, país por país, los ficheros de cada comisión electoral a medida que crezca la actualización automática.
 **No implementar todavía** (usuario 2026-12-09): antes de añadir nada a la web hay que discutirlo; por ahora solo investigación de fuentes.
+
+## Q165 — Forma de gobierno: fuente y territorios · RESPONDIDA · 2026-12-09
+Decisiones del usuario (2026-12-09):
+1. **Fuente**: *Political Regimes of the World* v3.0 (Anckar y Fredriksson, Harvard Dataverse, CC0), **tal como se publica**: un tipo de régimen por país y año (2000–2024). Democracias por forma (república parlamentaria, semipresidencial o presidencial; monarquía parlamentaria; semimonarquía), autocracias por tipo de régimen (personalista, de partido, militar, monarquía absoluta, oligarquía). Rusia, Bielorrusia, Turquía desde 2016 y Serbia desde 2020 salen como «Personalist rule»; Mónaco como «Absolute monarchy».
+2. **Territorios no independientes** (Groenlandia, Feroe, Jersey, Guernsey, Isla de Man, Gibraltar): gris, sin dato.
+
+Criterios del agente (revisables, no bloquean): Serbia y Montenegro 2000–2005 = «Yugoslavia, Fed. Rep.» del conjunto; Kosovo sin dato hasta 2008; las unidades que el mapa ya dibuja aparte por estar fuera del control del gobierno (Abjasia, Osetia del Sur, Transnistria, Bender) quedan sin dato; Crimea y Sebastopol llevan el valor de Ucrania (forman parte de sus óblasts en el mapa); Turquía solo en la Tracia (NUTS 3 TR211–TR213).

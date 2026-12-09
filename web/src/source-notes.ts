@@ -40,6 +40,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "russia/rosstat_vpn2020", note: "note.rosstat2020" },
   // Hidden from the map (config/hidden_sources.yaml, Q77) except the places of birth (user decision 2026-12-09).
   { source: "ukraine/ukrstat_census2001", variable: "place_of_birth", note: "note.ukrstat2001_birth" },
+  { source: "world/prw_regimes", note: "note.prw_regimes" },
   { source: "ukraine/ukrstat_census2001", variable: "ethnicity", note: "note.ukrstat2001_hidden" },
   { source: "ukraine/ukrstat_census2001", variable: "mother_tongue", note: "note.ukrstat2001_hidden" },
   { source: "ukraine/ukrstat_census2001", variable: "citizenship_country", note: "note.ukrstat2001_hidden" },

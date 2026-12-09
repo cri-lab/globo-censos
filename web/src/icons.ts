@@ -30,6 +30,14 @@ export const ICONS = {
     ["path", "M5.5 10.5v7.5M9.8 10.5v7.5M14.2 10.5v7.5M18.5 10.5v7.5"],
     ["path", "M3 20.5h18"],
   ],
+  // Form of government: a domed parliament building (not the columned building of religion).
+  government: [
+    ["path", "M12 3.2v2.3"],
+    ["path", "M6.5 11a5.5 5.5 0 0 1 11 0"],
+    ["path", "M4.5 11h15"],
+    ["path", "M7 11v7M10.3 11v7M13.7 11v7M17 11v7"],
+    ["path", "M3.5 20.5h17"],
+  ],
   legend: [
     ["path", "M4 6h3M4 12h3M4 18h3"],
     ["path", "M10 6h10M10 12h10M10 18h10"],

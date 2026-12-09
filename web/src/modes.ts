@@ -8,14 +8,16 @@ import { classifyRegion, type ModePayload } from "./styling.ts";
 import { colorFor, residualFor } from "./palette.ts";
 import { NODATA_BASE_COLOR, NODATA_PATTERN_ID, patternId } from "./hatch.ts";
 
-export type ModeKind = "birthplace" | "ethnicity" | "nationality" | "language" | "religion";
+export type ModeKind = "birthplace" | "ethnicity" | "nationality" | "language" | "religion" | "government";
 
-export const MODE_KINDS: ModeKind[] = ["birthplace", "ethnicity", "nationality", "language", "religion"];
+export const MODE_KINDS: ModeKind[] = ["birthplace", "ethnicity", "nationality", "language", "religion", "government"];
+/** The census modes (group "People"). */
+export const PEOPLE_KINDS: ModeKind[] = ["birthplace", "ethnicity", "nationality", "language", "religion"];
 
 /**
  * Groups of map modes in the menu (user decision 2026-12-09): "People" holds the census modes, "Politics" will hold
- * elections and the form of government (QUESTIONS.md Q164, still under discussion). A group without modes is shown
- * disabled ("coming soon") and cannot be picked.
+ * the form of government (Q165; elections, Q164, still under discussion). A group without modes is shown disabled
+ * ("coming soon") and cannot be picked.
  */
 export type ModeGroupId = "people" | "politics";
 export interface ModeGroup {
@@ -23,9 +25,15 @@ export interface ModeGroup {
   kinds: ModeKind[];
 }
 export const MODE_GROUPS: ModeGroup[] = [
-  { id: "people", kinds: MODE_KINDS },
-  { id: "politics", kinds: [] },
+  { id: "people", kinds: PEOPLE_KINDS },
+  { id: "politics", kinds: ["government"] },
 ];
+
+/**
+ * Modes whose data are one class per region (a national attribute, value 1 and share 1), not a breakdown of counts:
+ * panel and tooltip show the class alone, without share or count columns.
+ */
+export const CLASSIFICATION_KEYS: ReadonlySet<string> = new Set(["politics__regime_type"]);
 
 /** The group a mode kind belongs to (the first group when none lists it). */
 export function groupOfKind(kind: ModeKind, groups: ModeGroup[] = MODE_GROUPS): ModeGroup {
@@ -53,6 +61,7 @@ export const US_MODES: MapMode[] = [
   { key: "culture__citizenship", kind: "nationality", label: "mode.us.citizenship", variableLabel: "variable.B05001" },
   { key: "language__language_at_home", kind: "language", label: "mode.us.language", variableLabel: "variable.C16001" },
   { key: "religion__religious_adherents", kind: "religion", label: "mode.us.religion", variableLabel: "variable.usrc2020" },   // notes per source (source-notes.ts): 2020 and 2000 differ
+  { key: "politics__regime_type", kind: "government", label: "mode.regime_type", variableLabel: "variable.regime_type" },
 ];
 
 /**
@@ -92,6 +101,7 @@ export const EUROPE_MODES: MapMode[] = [
   { key: "language__foreign_language_spoken", kind: "language", label: "mode.eu.nat.foreign_language_spoken", variableLabel: "variable.eu.nat.foreign_language_spoken", note: "note.cso_language2022" },
   { key: "religion__religion", kind: "religion", label: "mode.eu.nat.religion", variableLabel: "variable.eu.nat.religion" },
   { key: "religion__national_church_membership", kind: "religion", label: "mode.eu.nat.national_church_membership", variableLabel: "variable.eu.nat.national_church_membership" },
+  { key: "politics__regime_type", kind: "government", label: "mode.regime_type", variableLabel: "variable.regime_type" },
 ];
 
 /** Canada (Census 2021, Census Profile by census division). */
@@ -103,6 +113,7 @@ export const CANADA_MODES: MapMode[] = [
   { key: "culture__citizenship", kind: "nationality", label: "mode.ca.citizenship", variableLabel: "variable.ca.citizenship" },
   { key: "language__mother_tongue", kind: "language", label: "mode.ca.mother_tongue", variableLabel: "variable.ca.mother_tongue" },
   { key: "religion__religion", kind: "religion", label: "mode.ca.religion", variableLabel: "variable.ca.religion" },
+  { key: "politics__regime_type", kind: "government", label: "mode.regime_type", variableLabel: "variable.regime_type" },
 ];
 
 /** United Kingdom (Census 2021: ONS England & Wales, NISRA Northern Ireland; Scotland pending, Q30). */
@@ -118,6 +129,7 @@ export const UK_MODES: MapMode[] = [
   { key: "language__first_language_pupils", kind: "language", label: "mode.uk.first_language_pupils", variableLabel: "variable.uk.first_language_pupils", note: "note.dfe_spc" },
   { key: "language__welsh_speaking_ability", kind: "language", label: "mode.uk.welsh_speaking_ability", variableLabel: "variable.uk.welsh_speaking_ability", note: "note.statswales_aps_welsh" },
   { key: "religion__religion", kind: "religion", label: "mode.uk.religion", variableLabel: "variable.uk.religion" },
+  { key: "politics__regime_type", kind: "government", label: "mode.regime_type", variableLabel: "variable.regime_type" },
 ];
 
 export interface PaintProps {

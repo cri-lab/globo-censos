@@ -85502,3 +85502,64 @@ ukraine/ukrstat_census2001:
   - en: place of birth not stated
     original: place of birth not stated
     status: ok
+world/prw_regimes:
+  regime_type:
+  - en: Parliamentary monarchy
+    original: Parliamentarism, monarchy
+    status: ok
+  - en: Presidential republic
+    original: Presidentialism, republic
+    status: ok
+  - en: Absolute monarchy
+    original: Absolute monarchy
+    status: ok
+  - en: Parliamentary system
+    original: Parliamentarism
+    status: ok
+  - en: Parliamentary system (hybrid head of state)
+    original: Parliamentarism, hybrid
+    status: ok
+  - en: Parliamentary republic
+    original: Parliamentarism, republic
+    status: ok
+  - en: Personalist rule
+    original: Personalist rule
+    status: ok
+  - en: Semi-monarchy
+    original: Semi-monarchy, monarchy
+    status: ok
+  - en: Semi-presidential republic
+    original: Semi-presidentialism, republic
+    status: ok
+world/prw_regimes_timeline:
+  regime_type:
+  - en: Parliamentary monarchy
+    original: Parliamentarism, monarchy
+    status: ok
+  - en: Presidential republic
+    original: Presidentialism, republic
+    status: ok
+  - en: Absolute monarchy
+    original: Absolute monarchy
+    status: ok
+  - en: Occupation, civil war or otherwise unclear
+    original: Occupation, civil war or otherwise unclear
+    status: ok
+  - en: Parliamentary system
+    original: Parliamentarism
+    status: ok
+  - en: Parliamentary system (hybrid head of state)
+    original: Parliamentarism, hybrid
+    status: ok
+  - en: Parliamentary republic
+    original: Parliamentarism, republic
+    status: ok
+  - en: Personalist rule
+    original: Personalist rule
+    status: ok
+  - en: Semi-monarchy
+    original: Semi-monarchy, monarchy
+    status: ok
+  - en: Semi-presidential republic
+    original: Semi-presidentialism, republic
+    status: ok

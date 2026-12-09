@@ -13,6 +13,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | Nationality | 52 | 1991 | 2026 |
 | Language | 37 | 1990 | 2025 |
 | Religion | 38 | 1991 | 2026 |
+| Form of government | 50 | 2000 | 2024 |
 
 ## What the map shows today
 
@@ -20,6 +21,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 |---|---|---|---|---|---|---|---|
 | AD | Country of birth | **main** | `country_of_birth` | 2025 | population statistics | parish (7) | `andorra/estadistica_poblacio` |
 | AD | Nationality | **main** | `citizenship_country` | 2025 | population statistics | parish (7) | `andorra/estadistica_poblacio` |
+| AD | Form of government | **main** | `regime_type` | 2024 | academic classification | parish (7) | `world/prw_regimes` |
+| AD | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | parish (7) | `world/prw_regimes_timeline` |
 | AL | Country of birth | **main** | `country_of_birth` | 2011 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2011_timeline` |
 | AL | Country of birth | **main** | `country_of_birth` | 2023 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2023` |
 | AL | Ethnicity | **main** | `ethnicity` | 2011 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2011_timeline` |
@@ -30,6 +33,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | AL | Language | *variant* | `language_at_home` | 2023 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2023` |
 | AL | Religion | **main** | `religion` | 2011 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2011_timeline` |
 | AL | Religion | **main** | `religion` | 2023 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2023` |
+| AL | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| AL | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | AM | Country of birth | **main** | `place_of_birth` | 2001 | census | NUTS0 (1) | `armenia/armstat_census2001_timeline` |
 | AM | Country of birth | **main** | `place_of_birth` | 2011 | census | NUTS0 (1), marz (11) | `armenia/armstat_census2011_timeline` |
 | AM | Country of birth | **main** | `place_of_birth` | 2022 | census | NUTS0 (1), marz (11) | `armenia/armstat_census2022` |
@@ -44,6 +49,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | AM | Language | **main** | `mother_tongue` | 2011 | census | NUTS0 (1) | `armenia/armstat_census2011_timeline` |
 | AM | Religion | **main** | `religion` | 2011 | census | NUTS0 (1) | `armenia/armstat_census2011_timeline` |
 | AM | Religion | **main** | `religion` | 2022 | census | NUTS0 (1), marz (11) | `armenia/armstat_census2022` |
+| AM | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| AM | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | AT | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statistik Austria), 1 Jan | LAU (2092), NUTS0 (1), NUTS2 (9), NUTS3 (35) | `osterreich/statistik_austria_bevstand` |
 | AT | Country of birth | **main** | `country_of_birth` | 2011–2021 | register-based census or annual register-based statistics (Statistik Austria), 31 Oct | NUTS0 (1), NUTS2 (9) | `osterreich/statistik_austria_bevstand_timeline` |
 | AT | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (9), NUTS3 (35) | `europa/eurostat_cens_21cob_r3` |
@@ -57,6 +64,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | AT | Language | **main** | `language_usually_spoken` | 2001 | census (Statistik Austria), 15 May | NUTS0 (1) | `osterreich/statistik_austria_vz2001_timeline` |
 | AT | Religion | **main** | `religion` | 2021 | Microcensus sample survey (Statistik Austria),  average | NUTS0 (1), NUTS2 (9) | `osterreich/statistik_austria_religion2021` |
 | AT | Religion | **main** | `religion` | 1991–2001 | census (Statistik Austria), 15 May | NUTS0 (1), NUTS2 (9) | `osterreich/statistik_austria_vz2001_timeline` |
+| AT | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| AT | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | BA | Country of birth | **main** | `place_of_birth` | 2013 | census | NUTS0 (1), NUTS2 (3) | `bih/bhas_census2013` |
 | BA | Ethnicity | **main** | `ethnicity` | 2013 | census | NUTS0 (1), NUTS2 (3) | `bih/bhas_census2013` |
 | BA | Ethnicity | **main** | `ethnicity` | 1991 | census | NUTS0 (1) | `bih/fzs_census1991_timeline` |
@@ -65,6 +74,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | BA | Language | **main** | `mother_tongue` | 1991 | census | NUTS0 (1) | `bih/fzs_census1991_timeline` |
 | BA | Religion | **main** | `religion` | 2013 | census | NUTS0 (1), NUTS2 (3) | `bih/bhas_census2013` |
 | BA | Religion | **main** | `religion` | 1991 | census | NUTS0 (1) | `bih/fzs_census1991_timeline` |
+| BA | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| BA | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | BE | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statbel), 1 Jan | LAU (551), NUTS0 (1), NUTS2 (11) | `belgique/statbel_origin` |
 | BE | Country of birth | **main** | `country_of_birth` | 2000 | ? | LAU (563), NUTS0 (1), NUTS2 (11) | `belgique/statbel_origin2000_timeline` |
 | BE | Country of birth | **main** | `country_of_birth` | 2001–2025 | population register (Statbel), 1 Jan | LAU (581), NUTS0 (1), NUTS2 (11) | `belgique/statbel_origin_timeline` |
@@ -77,6 +88,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | BE | Nationality | *variant* | `citizenship` | 2026 | population register (Statbel), 1 Jan | LAU (551), NUTS0 (1), NUTS2 (11) | `belgique/statbel_origin` |
 | BE | Nationality | *variant* | `citizenship` | 2000 | ? | LAU (563), NUTS0 (1), NUTS2 (11) | `belgique/statbel_origin2000_timeline` |
 | BE | Nationality | *variant* | `citizenship` | 2001–2025 | population register (Statbel), 1 Jan | LAU (581), NUTS0 (1), NUTS2 (11) | `belgique/statbel_origin_timeline` |
+| BE | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| BE | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | BG | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (6), NUTS3 (28) | `europa/eurostat_cens_21cob_r3` |
 | BG | Country of birth | **main** | `country_of_birth` | 2001 | census  (Eurostat, 2001 census round) | NUTS0 (1) | `europa/eurostat_census2001_birth_timeline` |
 | BG | Country of birth | **main** | `country_of_birth` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb` |
@@ -95,12 +108,16 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | BG | Religion | **main** | `religion` | 2001 | census | NUTS0 (1), NUTS2 (6), NUTS3 (28) | `balgariya/nsi_census2001_timeline` |
 | BG | Religion | **main** | `religion` | 2011 | census , persons who answered the voluntary question | NUTS0 (1), NUTS2 (6), NUTS3 (28) | `balgariya/nsi_census2011_timeline` |
 | BG | Religion | **main** | `religion` | 2021 | census | LAU (265), NUTS0 (1), NUTS2 (6), NUTS3 (28) | `balgariya/nsi_census2021` |
+| BG | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| BG | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | BY | Ethnicity | **main** | `ethnicity` | 1999–2009 | census | NUTS0 (1), oblast (7) | `belarus/belstat_census2009_timeline` |
 | BY | Ethnicity | **main** | `ethnicity` | 2019 | census | NUTS0 (1), oblast (7) | `belarus/belstat_census2019` |
 | BY | Language | **main** | `mother_tongue` | 2009 | census | NUTS0 (1), oblast (7) | `belarus/belstat_census2009_timeline` |
 | BY | Language | **main** | `mother_tongue` | 2019 | census | NUTS0 (1), oblast (7) | `belarus/belstat_census2019` |
 | BY | Language | *variant* | `language_at_home` | 2009 | census | NUTS0 (1), oblast (7) | `belarus/belstat_census2009_timeline` |
 | BY | Language | *variant* | `language_at_home` | 2019 | census | NUTS0 (1), oblast (7) | `belarus/belstat_census2019` |
+| BY | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| BY | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | CA | Country of birth | **main** | `immigrant_status_place_of_birth` | 2021 | census | census_division (293), country (1), province (13) | `canada/census2021_profile` |
 | CA | Country of birth | **main** | `immigrant_status_place_of_birth` | 1996–2016 | census | census_division (276), country (1), province (13) | `canada/census_timeline` |
 | CA | Country of birth | *variant* | `immigrant_place_of_birth` | 2021 | census | census_division (293), country (1), province (13) | `canada/census2021_profile` |
@@ -115,6 +132,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | CA | Language | **main** | `mother_tongue` | 1996–2016 | census | census_division (276), country (1), province (13) | `canada/census_timeline` |
 | CA | Religion | **main** | `religion` | 2021 | census | census_division (293), country (1), province (13) | `canada/census2021_profile` |
 | CA | Religion | **main** | `religion` | 2001–2011 | census | census_division (254), country (1), province (13) | `canada/census_timeline` |
+| CA | Form of government | **main** | `regime_type` | 2024 | academic classification | country (1) | `world/prw_regimes` |
+| CA | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | country (1) | `world/prw_regimes_timeline` |
 | CH | Country of birth | **main** | `country_of_birth` | 2025 | population register, 31 Dec | LAU (2113) | `switzerland/bfs_statpop` |
 | CH | Country of birth | **main** | `country_of_birth` | 2025 | population register, 31 Dec | NUTS0 (1), NUTS2 (7), NUTS3 (26) | `switzerland/bfs_statpop_birth` |
 | CH | Country of birth | **main** | `country_of_birth` | 2010–2024 | population register, 31 Dec | LAU (2113) | `switzerland/bfs_statpop_timeline` |
@@ -132,6 +151,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | CH | Religion | **main** | `religion` | 2024 | sample survey | NUTS0 (1), NUTS2 (7), NUTS3 (26) | `switzerland/bfs_structural_survey` |
 | CH | Religion | **main** | `religion` | 2016–2021 | sample survey | NUTS0 (1), NUTS2 (7), NUTS3 (26) | `switzerland/bfs_structural_survey_timeline` |
 | CH | Religion | **main** | `religion` | 2000 | census, 5 Dec | LAU (1853), NUTS0 (1), NUTS2 (7), NUTS3 (24) | `switzerland/bfs_vz2000_timeline` |
+| CH | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| CH | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | CY | Country of birth | **main** | `country_of_birth` | 2001 | census | NUTS0 (1) | `cyprus/cystat_census2001_timeline` |
 | CY | Country of birth | **main** | `country_of_birth` | 2011 | census | NUTS0 (1), district (5) | `cyprus/cystat_census2011_timeline` |
 | CY | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), district (5) | `cyprus/cystat_census2021` |
@@ -149,6 +170,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | CY | Religion | **main** | `religion` | 2001 | census | NUTS0 (1), district (5) | `cyprus/cystat_census2001_timeline` |
 | CY | Religion | **main** | `religion` | 2011 | census | NUTS0 (1) | `cyprus/cystat_census2011_timeline` |
 | CY | Religion | **main** | `religion` | 2021 | census | NUTS0 (1) | `cyprus/cystat_census2021` |
+| CY | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| CY | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | CY | — (not in any mode) |  | `ethnicity_cypriot_citizens` | 1992 | census | NUTS0 (1) | `cyprus/cystat_census1992_timeline` |
 | CZ | Country of birth | **main** | `country_of_birth` | 1991 | census | NUTS0 (1) | `cesko/czso_census1991_timeline` |
 | CZ | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (14) | `europa/eurostat_cens_21cob_r3` |
@@ -173,6 +196,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | CZ | Religion | **main** | `religion` | 2001 | census | NUTS0 (1), NUTS2 (3), NUTS3 (6) | `cesko/czso_census2001_timeline` |
 | CZ | Religion | **main** | `religion` | 2011 | census | NUTS0 (1), NUTS2 (3), NUTS3 (7) | `cesko/czso_census2011_timeline` |
 | CZ | Religion | **main** | `religion` | 2021 | census | LAU (6254), NUTS0 (1), NUTS2 (8), NUTS3 (14) | `cesko/czso_census2021` |
+| CZ | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| CZ | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | DE | Country of birth | **main** | `country_of_birth` | 2011 | census | NUTS0 (1), NUTS2 (33), NUTS3 (383) | `deutschland/zensus2011_timeline` |
 | DE | Country of birth | *variant* | `country_of_birth_migration_status` | 2025 | Microcensus sample survey (Destatis),  average, first results | NUTS0 (1) | `deutschland/destatis_mz2025` |
 | DE | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (38), NUTS3 (401) | `europa/eurostat_cens_21cob_r3` |
@@ -187,6 +212,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | DE | Language | **main** | `language_at_home` | 2025 | Microcensus sample survey (Destatis),  average, first results | NUTS0 (1) | `deutschland/destatis_mz2025` |
 | DE | Religion | **main** | `religion` | 2022 | census (Zensus), 15 May | LAU (10774), NUTS0 (1), NUTS2 (38), NUTS3 (400) | `deutschland/destatis_zensus2022_religion` |
 | DE | Religion | **main** | `religion` | 2011 | census | LAU (10774), NUTS0 (1), NUTS2 (38), NUTS3 (400) | `deutschland/zensus2011_timeline` |
+| DE | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| DE | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | DK | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statistics Denmark), 1 Jan | NUTS0 (1) | `danmark/dst_bef5` |
 | DK | Country of birth | **main** | `country_of_birth` | 2000–2025 | population register (Statistics Denmark), 1 Jan | NUTS0 (1) | `danmark/dst_bef5_timeline` |
 | DK | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (11) | `europa/eurostat_cens_21cob_r3` |
@@ -199,6 +226,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | DK | Religion | **main** | `national_church_membership` | 2026 | church register (Statistics Denmark), 1 Jan | LAU (99), NUTS2 (5), NUTS3 (11) | `danmark/dst_church` |
 | DK | Religion | **main** | `national_church_membership` | 2000 | population register (Statistics Denmark), 1 Jan | NUTS0 (1) | `danmark/dst_church2000_timeline` |
 | DK | Religion | **main** | `national_church_membership` | 2026 | church register (Statistics Denmark), 1 Oct | NUTS0 (1) | `danmark/dst_church_quarterly` |
+| DK | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| DK | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | EE | Country of birth | **main** | `country_of_birth` | 2000–2011 | census | NUTS0 (1), NUTS2 (1) | `estonia/stat_census_timeline` |
 | EE | Country of birth | **main** | `country_of_birth` | 2026 | population register, 1 Jan | NUTS0 (1), NUTS2 (1), county (15) | `estonia/stat_register` |
 | EE | Country of birth | **main** | `country_of_birth` | 2018–2025 | population register, 1 Jan | NUTS0 (1), NUTS2 (1), county (15) | `estonia/stat_register_timeline` |
@@ -218,6 +247,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | EE | Language | **main** | `mother_tongue` | 2000–2011 | census | NUTS0 (1), NUTS2 (1) | `estonia/stat_census_timeline` |
 | EE | Religion | **main** | `religion` | 2021 | census | LAU (79), NUTS0 (1), NUTS2 (1), NUTS3 (5), county (15) | `estonia/stat_census2021` |
 | EE | Religion | **main** | `religion` | 2000–2011 | census | LAU (79), NUTS0 (1), NUTS2 (1), NUTS3 (5), county (15) | `estonia/stat_census_timeline` |
+| EE | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| EE | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | EL | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (13), NUTS3 (52) | `europa/eurostat_cens_21cob_r3` |
 | EL | Country of birth | **main** | `country_of_birth` | 2001 | census  (Eurostat, 2001 census round) | NUTS0 (1) | `europa/eurostat_census2001_birth_timeline` |
 | EL | Country of birth | *variant* | `place_of_birth` | 2011 | census | NUTS0 (1), NUTS2 (12) | `ellada/elstat_census2011_timeline` |
@@ -229,6 +260,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | EL | Nationality | *variant* | `citizenship_group` | 1991 | census | NUTS0 (1), NUTS2 (13), NUTS3 (45) | `ellada/elstat_census1991_timeline` |
 | EL | Nationality | *variant* | `citizenship_group` | 2011 | census | NUTS0 (1), NUTS2 (12), NUTS3 (51) | `ellada/elstat_census2011_timeline` |
 | EL | Nationality | *variant* | `citizenship_group` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop_groups` |
+| EL | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| EL | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | ES | Country of birth | **main** | `country_of_birth` | 2001 | census | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_censo2001_timeline` |
 | ES | Country of birth | **main** | `country_of_birth` | 2026 | annual census (INE, register-based), 1 Jan | LAU (8132) | `espana/ine_censo_anual` |
 | ES | Country of birth | **main** | `country_of_birth` | 2026 | population register (INE ECP), 1 Jan | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_ecp` |
@@ -242,6 +275,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | ES | Nationality | **main** | `citizenship_country` | 2000 | ? | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_padron2000_timeline` |
 | ES | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (19), NUTS3 (59) | `europa/eurostat_cens_21ctz_r3` |
 | ES | Language | **main** | `mother_tongue` | 2021 | ECEPOV sample survey | NUTS0 (1), NUTS2 (19), NUTS3 (49) | `espana/ine_ecepov2021` |
+| ES | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| ES | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | FI | Country of birth | **main** | `country_of_birth` | 2025 | population register, 31 Dec | LAU (308), NUTS0 (1) | `suomi/statfi_vaerak` |
 | FI | Country of birth | **main** | `country_of_birth` | 2000–2024 | population register, 31 Dec | LAU (308), NUTS0 (1) | `suomi/statfi_vaerak_timeline` |
 | FI | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (5), NUTS3 (19) | `europa/eurostat_cens_21cob_r3` |
@@ -254,6 +289,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | FI | Language | **main** | `registered_language` | 2000–2024 | population register, 31 Dec | LAU (308), NUTS0 (1), NUTS3 (19) | `suomi/statfi_vaerak_timeline` |
 | FI | Religion | **main** | `religion` | 2025 | population register, 31 Dec | NUTS0 (1) | `suomi/statfi_vaerak` |
 | FI | Religion | **main** | `religion` | 2000–2024 | population register, 31 Dec | NUTS0 (1) | `suomi/statfi_vaerak_timeline` |
+| FI | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| FI | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | FO | Country of birth | **main** | `country_of_birth` | 2011 | census | NUTS0 (1), region (6) | `faroe/hagstova_census2011` |
 | FO | Country of birth | **main** | `country_of_birth` | 2026 | population register (Statistics Faroe Islands), Oct | NUTS0 (1) | `faroe/hagstova_register` |
 | FO | Nationality | **main** | `citizenship_country` | 2011 | census | NUTS0 (1), region (6) | `faroe/hagstova_census2011` |
@@ -274,6 +311,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | FR | Nationality | *variant* | `citizenship` | 2008–2018 | census (INSEE RP ), 1 Jan | LAU (34844) | `france/insee_rp_timeline` |
 | FR | Nationality | *variant* | `citizenship_country_detailed` | 2023 | census (INSEE RP 2023, surveys 2021-2025), 1 Jan | NUTS0 (1), NUTS2 (7), NUTS3 (52) | `france/insee_rp2023` |
 | FR | Nationality | *variant* | `citizenship_country_detailed` | 2008–2018 | census (INSEE RP ), 1 Jan | NUTS0 (1), NUTS2 (6), NUTS3 (51) | `france/insee_rp_timeline` |
+| FR | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| FR | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | GE | Country of birth | **main** | `country_of_birth` | 2002 | census | NUTS0 (1) | `georgia/geostat_census2002_timeline` |
 | GE | Country of birth | **main** | `country_of_birth` | 2014 | census | NUTS0 (1) | `georgia/geostat_census2014_timeline` |
 | GE | Country of birth | **main** | `country_of_birth` | 2024 | census | NUTS0 (1) | `georgia/geostat_census2024_migration` |
@@ -289,6 +328,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | GE | Religion | **main** | `religion` | 2002 | census | NUTS0 (1), region (7) | `georgia/geostat_census2002_timeline` |
 | GE | Religion | **main** | `religion` | 2014 | census | NUTS0 (1), region (11) | `georgia/geostat_census2014_timeline` |
 | GE | Religion | **main** | `religion` | 2024 | census | NUTS0 (1), municipality (63), region (11) | `georgia/geostat_census2024` |
+| GE | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| GE | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | GG | Country of birth | **main** | `country_of_birth` | 2001 | census | island (1) | `guernsey/census2001_timeline` |
 | GG | Country of birth | **main** | `country_of_birth` | 2023 | population register, 31 Mar | island (1) | `guernsey/ecensus` |
 | GI | Country of birth | **main** | `country_of_birth` | 2001 | census | country (1) | `gibraltar/census2001_timeline` |
@@ -325,6 +366,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | HR | Religion | **main** | `religion` | 2001 | census | NUTS0 (1), NUTS3 (21) | `hrvatska/dzs_census2001_timeline` |
 | HR | Religion | **main** | `religion` | 2011 | census | NUTS0 (1), NUTS3 (21) | `hrvatska/dzs_census2011_timeline` |
 | HR | Religion | **main** | `religion` | 2021 | census | NUTS0 (1), NUTS3 (21) | `hrvatska/dzs_census2021` |
+| HR | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| HR | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | HU | Country of birth | **main** | `country_of_birth` | 2001–2011 | census | NUTS0 (1) | `magyarorszag/ksh_census2011_birthplace_timeline` |
 | HU | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (20) | `europa/eurostat_cens_21cob_r3` |
 | HU | Country of birth | *variant* | `country_of_birth` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb` |
@@ -344,6 +387,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | HU | Language | *variant* | `language_at_home` | 2001–2011 | census | LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20) | `magyarorszag/ksh_census2022_timeline` |
 | HU | Religion | **main** | `religion` | 2022 | census | LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20) | `magyarorszag/ksh_census2022` |
 | HU | Religion | **main** | `religion` | 2001–2011 | census | LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20) | `magyarorszag/ksh_census2022_timeline` |
+| HU | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| HU | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | IE | Country of birth | **main** | `country_of_birth` | 1996–2016 | census | NUTS0 (1), NUTS3 (8) | `eire/cso_census_timeline` |
 | IE | Country of birth | **main** | `country_of_birth` | 2022 | census | LAU (166) | `eire/cso_saps2022` |
 | IE | Country of birth | **main** | `country_of_birth` | 2016 | census | LAU (136) | `eire/cso_saps2022_timeline` |
@@ -367,6 +412,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | IE | Religion | **main** | `religion` | 1991–2006 | census | NUTS0 (1), NUTS3 (8) | `eire/cso_census_timeline` |
 | IE | Religion | **main** | `religion` | 2022 | census | LAU (166), NUTS0 (1), NUTS3 (8) | `eire/cso_saps2022` |
 | IE | Religion | **main** | `religion` | 2011–2016 | census | LAU (136), NUTS0 (1), NUTS3 (8) | `eire/cso_saps2022_timeline` |
+| IE | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| IE | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | IM | Country of birth | **main** | `country_of_birth` | 2021 | census | country (1) | `isle_of_man/census2021` |
 | IM | Ethnicity | **main** | `ethnicity` | 2021 | census | country (1) | `isle_of_man/census2021` |
 | IM | Nationality | **main** | `citizenship_country` | 2021 | census | country (1) | `isle_of_man/census2021` |
@@ -380,6 +427,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | IS | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21ctz_r3` |
 | IS | Religion | **main** | `religion` | 2026 | population register (Statistics Iceland), 1 Jan | NUTS0 (1), NUTS2 (1) | `island/hagstofa_religion` |
 | IS | Religion | **main** | `religion` | 2000–2025 | population register (Statistics Iceland), 1 Jan | NUTS0 (1), NUTS2 (1) | `island/hagstofa_religion_timeline` |
+| IS | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| IS | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | IT | Country of birth | **main** | `country_of_birth` | 2025 | population register (ISTAT), 1 Jan | LAU (7892), NUTS0 (1), NUTS2 (21), NUTS3 (107) | `italia/istat_rcs` |
 | IT | Country of birth | **main** | `country_of_birth` | 2002–2024 | population register (ISTAT), 1 Jan | LAU (7898), NUTS0 (1), NUTS2 (21), NUTS3 (107) | `italia/istat_rcs_timeline` |
 | IT | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (21), NUTS3 (107) | `europa/eurostat_cens_21cob_r3` |
@@ -390,6 +439,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | IT | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (21), NUTS3 (107) | `europa/eurostat_cens_21ctz_r3` |
 | IT | Nationality | *variant* | `citizenship_country` | 2000 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_y2000_timeline` |
 | IT | Nationality | *variant* | `citizenship` | 1991 | census | NUTS2 (19) | `italia/istat_seriestoriche_timeline` |
+| IT | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| IT | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | JE | Country of birth | **main** | `country_of_birth` | 2021 | census | country (1) | `jersey/statsjersey_census2021_report` |
 | JE | Ethnicity | **main** | `ethnicity` | 2021 | census | country (1) | `jersey/statsjersey_census2021_report` |
 | JE | Nationality | **main** | `citizenship_country` | 2025 | administrative data, end of  (experimental statistics) | country (1) | `jersey/statsjersey_nationalities` |
@@ -408,6 +459,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | LI | Language | *variant* | `main_language` | 2000 | census, 5 Dec | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `liechtenstein/statistik_timeline` |
 | LI | Religion | **main** | `religion` | 2020 | census, 31 Dec | LAU (11), NUTS0 (1), NUTS2 (1), NUTS3 (1) | `liechtenstein/statistik_census2020` |
 | LI | Religion | **main** | `religion` | 2000 | census, 5 Dec | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `liechtenstein/statistik_timeline` |
+| LI | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| LI | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | LT | Country of birth | **main** | `country_of_birth` | 2001–2011 | census | LAU (60), NUTS3 (10) | `lietuva/lsd_census_timeline` |
 | LT | Country of birth | **main** | `country_of_birth` | 2026 | population register, 1 Jan | NUTS0 (1) | `lietuva/lsd_register` |
 | LT | Country of birth | **main** | `country_of_birth` | 2001–2025 | population register, 1 Jan | NUTS0 (1) | `lietuva/lsd_register_timeline` |
@@ -425,6 +478,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | LT | Language | **main** | `mother_tongue` | 2001–2011 | census | LAU (60), NUTS0 (1), NUTS3 (10) | `lietuva/lsd_census_timeline` |
 | LT | Religion | **main** | `religion` | 2021 | census | LAU (60), NUTS0 (1), NUTS2 (2), NUTS3 (10) | `lietuva/lsd_census2021` |
 | LT | Religion | **main** | `religion` | 2001–2011 | census | LAU (60), NUTS0 (1), NUTS3 (10) | `lietuva/lsd_census_timeline` |
+| LT | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| LT | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | LU | Country of birth | **main** | `country_of_birth` | 1991–2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `luxembourg/statec_census_timeline` |
 | LU | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `europa/eurostat_cens_21cob_r3` |
 | LU | Country of birth | *variant* | `country_of_birth` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb` |
@@ -437,6 +492,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | LU | Nationality | *variant* | `citizenship_group` | 2021 | census, 8 Nov | LAU (100), NUTS0 (1), NUTS2 (1), NUTS3 (1) | `luxembourg/statec_communes` |
 | LU | Language | **main** | `main_language` | 2021 | census, 8 Nov | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `luxembourg/statec_rp2021_language` |
 | LU | Language | **main** | `main_language` | 2011 | census, 1 Feb | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `luxembourg/statec_rp2021_language_timeline` |
+| LU | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| LU | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | LV | Country of birth | **main** | `country_of_birth` | 2011 | census | LAU (7), NUTS0 (1), NUTS2 (1) | `latvija/csp_census_timeline` |
 | LV | Country of birth | **main** | `country_of_birth` | 2026 | population register, 1 Jan | LAU (42), NUTS0 (1), NUTS2 (1), NUTS3 (5) | `latvija/csp_register` |
 | LV | Country of birth | **main** | `country_of_birth` | 2012–2025 | population register, 1 Jan | LAU (43), NUTS0 (1), NUTS2 (1), NUTS3 (5) | `latvija/csp_register_timeline` |
@@ -455,8 +512,12 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | LV | Nationality | *variant* | `citizenship` | 2000 | census, 31 Mar | NUTS0 (1), NUTS2 (1) | `latvija/csp_y2000_timeline` |
 | LV | Language | **main** | `mother_tongue` | 2000 | census, 31 Mar | LAU (7), NUTS0 (1), NUTS2 (1) | `latvija/csp_y2000_timeline` |
 | LV | Language | *variant* | `language_at_home` | 2011 | census | NUTS0 (1), NUTS2 (1) | `latvija/csp_census2011` |
+| LV | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| LV | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | MC | Nationality | **main** | `citizenship_country` | 2000 | census | country (1) | `monaco/census2000_timeline` |
 | MC | Nationality | **main** | `citizenship_country` | 2025 | register-based census | country (1) | `monaco/imsee_census2025` |
+| MC | Form of government | **main** | `regime_type` | 2024 | academic classification | country (1) | `world/prw_regimes` |
+| MC | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | country (1) | `world/prw_regimes_timeline` |
 | MD | Country of birth | **main** | `country_of_birth` | 2004 | census | NUTS0 (1) | `moldova/bns_census2004_timeline` |
 | MD | Country of birth | **main** | `country_of_birth` | 2024 | census | NUTS0 (1) | `moldova/bns_rpl2024_migration` |
 | MD | Ethnicity | **main** | `ethnicity` | 1989 | census | NUTS0 (3) | `moldova/bns_census1989_timeline` |
@@ -475,6 +536,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | MD | Religion | **main** | `religion` | 2004 | census | NUTS0 (1), raion (35) | `moldova/bns_census2004_timeline` |
 | MD | Religion | **main** | `religion` | 2014 | census | NUTS0 (1), raion (35) | `moldova/bns_census2014_timeline` |
 | MD | Religion | **main** | `religion` | 2024 | census | NUTS0 (1), raion (35) | `moldova/bns_rpl2024` |
+| MD | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| MD | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | ME | Ethnicity | **main** | `ethnicity` | 1991 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census1991_timeline` |
 | ME | Ethnicity | **main** | `ethnicity` | 2003 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2003_timeline` |
 | ME | Ethnicity | **main** | `ethnicity` | 2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2011_timeline` |
@@ -490,6 +553,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | ME | Religion | **main** | `religion` | 2003 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2003_timeline` |
 | ME | Religion | **main** | `religion` | 2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2011_timeline` |
 | ME | Religion | **main** | `religion` | 2023 | census | NUTS0 (1), NUTS2 (1), NUTS3 (1) | `crna_gora/monstat_census2023` |
+| ME | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| ME | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | MK | Country of birth | **main** | `place_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (8) | `severna_makedonija/makstat_census2021` |
 | MK | Ethnicity | **main** | `ethnicity` | 1994 | census | NUTS0 (1), NUTS2 (1) | `severna_makedonija/makstat_census1994_timeline` |
 | MK | Ethnicity | **main** | `ethnicity` | 2002 | census | LAU (80), NUTS0 (1), NUTS2 (1), NUTS3 (8) | `severna_makedonija/makstat_census2002_timeline` |
@@ -501,11 +566,15 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | MK | Language | *variant* | `language_at_home` | 2021 | census | NUTS0 (1), NUTS2 (1) | `severna_makedonija/makstat_census2021` |
 | MK | Religion | **main** | `religion` | 2002 | census | NUTS0 (1), NUTS2 (1) | `severna_makedonija/makstat_census2002_timeline` |
 | MK | Religion | **main** | `religion` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (8) | `severna_makedonija/makstat_census2021` |
+| MK | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| MK | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | MT | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21cob_r3` |
 | MT | Country of birth | *variant* | `country_of_birth_group` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop_groups` |
 | MT | Nationality | **main** | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `europa/eurostat_cens_21ctz_r3` |
 | MT | Nationality | *variant* | `citizenship_group` | 2000 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_y2000_timeline` |
 | MT | Nationality | *variant* | `citizenship_group` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop_groups` |
+| MT | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| MT | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | NL | Country of birth | **main** | `country_of_birth` | 2026 | population register (CBS), 1 Jan | LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40) | `nederland/cbs_statline` |
 | NL | Country of birth | **main** | `country_of_birth` | 2000–2023 | population register (CBS), 1 Jan | LAU (342), NUTS0 (1), NUTS2 (12), NUTS3 (40) | `nederland/cbs_statline_older_timeline` |
 | NL | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (12), NUTS3 (40) | `europa/eurostat_cens_21cob_r3` |
@@ -517,6 +586,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | NL | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (12), NUTS3 (40) | `europa/eurostat_cens_21ctz_r3` |
 | NL | Nationality | *variant* | `citizenship_country` | 2023–2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | NL | Religion | **main** | `religion` | 2025 | CBS survey, average 2021–, aged 15+ | NUTS0 (1), NUTS2 (12), NUTS3 (30) | `nederland/cbs_religion2025` |
+| NL | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| NL | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | NO | Country of birth | **main** | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (6), NUTS3 (11) | `europa/eurostat_cens_21cob_r3` |
 | NO | Country of birth | **main** | `country_of_birth` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb` |
 | NO | Country of birth | **main** | `country_of_birth` | 2009–2024 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb_timeline` |
@@ -528,6 +599,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | NO | Nationality | *variant* | `citizenship_country` | 2007–2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | NO | Religion | **main** | `national_church_membership` | 2025 | church register (SSB) | LAU (357), NUTS0 (1), NUTS2 (6), NUTS3 (15) | `norge/ssb_church_members` |
 | NO | Religion | **main** | `national_church_membership` | 1999 | church register (SSB), 1 Jul | NUTS0 (1) | `norge/ssb_church_members1999_timeline` |
+| NO | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| NO | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | PL | Country of birth | **main** | `country_of_birth` | 2002 | census | NUTS0 (1), NUTS2 (15) | `polska/gus_census2002_timeline` |
 | PL | Country of birth | **main** | `country_of_birth` | 2011 | census | NUTS0 (1) | `polska/gus_census2011_timeline` |
 | PL | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (17), NUTS3 (73) | `europa/eurostat_cens_21cob_r3` |
@@ -546,6 +619,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | PL | Language | **main** | `language_at_home` | 2021 | census | LAU (2477), NUTS0 (1), NUTS2 (15), NUTS3 (73) | `polska/gus_census2021` |
 | PL | Religion | **main** | `religion` | 2011 | census | NUTS0 (1), NUTS2 (15) | `polska/gus_census2011_timeline` |
 | PL | Religion | **main** | `religion` | 2021 | census | LAU (2477), NUTS0 (1), NUTS2 (15), NUTS3 (73) | `polska/gus_census2021` |
+| PL | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| PL | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | PT | Country of birth | **main** | `country_of_birth` | 2001 | census | NUTS0 (1), NUTS2 (4), NUTS3 (3) | `portugal/ine_census2001_timeline` |
 | PT | Country of birth | **main** | `country_of_birth` | 2011 | census | NUTS0 (1), NUTS2 (9), NUTS3 (26) | `portugal/ine_census2011_timeline` |
 | PT | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (7), NUTS3 (25) | `europa/eurostat_cens_21cob_r3` |
@@ -562,6 +637,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | PT | Religion | **main** | `religion` | 2011 | census | NUTS0 (1), NUTS2 (9), NUTS3 (26) | `portugal/ine_census2011_timeline` |
 | PT | Religion | **main** | `religion` | 2021 | census | LAU (3092), NUTS0 (1), NUTS2 (9), NUTS3 (26) | `portugal/ine_census2021_religion` |
 | PT | Religion | **main** | `religion` | 1991 | census | NUTS0 (1), NUTS2 (2), NUTS3 (29) | `portugal/ine_census_historical_timeline` |
+| PT | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| PT | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | RO | Country of birth | **main** | `country_of_birth` | 2011 | census | NUTS0 (1) | `romania/ins_census2011_timeline` |
 | RO | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (42) | `europa/eurostat_cens_21cob_r3` |
 | RO | Country of birth | *variant* | `country_of_birth` | 2002 | census  (Eurostat, 2001 census round) | NUTS0 (1) | `europa/eurostat_census2001_birth_timeline` |
@@ -582,6 +659,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | RO | Language | **main** | `mother_tongue` | 2021 | census | LAU (3181), NUTS0 (1), NUTS2 (8), NUTS3 (42) | `romania/ins_census2021` |
 | RO | Religion | **main** | `religion` | 2011 | census | NUTS0 (1), NUTS2 (8), NUTS3 (42) | `romania/ins_census2011_timeline` |
 | RO | Religion | **main** | `religion` | 2021 | census | LAU (3181), NUTS0 (1), NUTS2 (8), NUTS3 (42) | `romania/ins_census2021` |
+| RO | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| RO | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | RS | Country of birth | **main** | `place_of_birth` | 2011 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2011_timeline` |
 | RS | Country of birth | **main** | `place_of_birth` | 2022 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2022` |
 | RS | Ethnicity | **main** | `ethnicity` | 1991 | census | NUTS0 (1) | `srbija/rzs_census1991_timeline` |
@@ -598,6 +677,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | RS | Religion | **main** | `religion` | 2002 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2002_timeline` |
 | RS | Religion | **main** | `religion` | 2011 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2011_timeline` |
 | RS | Religion | **main** | `religion` | 2022 | census | NUTS0 (1), NUTS2 (4), NUTS3 (25) | `srbija/rzs_census2022` |
+| RS | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| RS | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | RU | Country of birth | **main** | `country_of_birth` | 2021 | census (All-Russian Population Census 2020), 1 Oct | NUTS0 (1), subject (60) | `russia/rosstat_vpn2020_birthplace` |
 | RU | Ethnicity | **main** | `ethnicity` | 2002 | census | NUTS0 (1), subject (57) | `russia/rosstat_vpn2002_timeline` |
 | RU | Ethnicity | **main** | `ethnicity` | 2010 | census | subject (59) | `russia/rosstat_vpn2010_timeline` |
@@ -607,6 +688,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | RU | Nationality | **main** | `citizenship_country` | 2021 | census | NUTS0 (1), subject (60) | `russia/rosstat_vpn2020` |
 | RU | Language | **main** | `mother_tongue` | 2010 | census | subject (59) | `russia/rosstat_vpn2010_timeline` |
 | RU | Language | **main** | `mother_tongue` | 2021 | census | NUTS0 (1), subject (60) | `russia/rosstat_vpn2020` |
+| RU | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| RU | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | SE | Country of birth | **main** | `country_of_birth` | 2025 | population register (SCB), 31 Dec | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb` |
 | SE | Country of birth | **main** | `country_of_birth` | 2000–2024 | population register (SCB), 31 Dec | LAU (290), NUTS0 (1), NUTS2 (8), NUTS3 (21) | `sverige/scb_timeline` |
 | SE | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (21) | `europa/eurostat_cens_21cob_r3` |
@@ -616,6 +699,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | SE | Nationality | *variant* | `citizenship_country` | 2021 | census | NUTS0 (1), NUTS2 (8), NUTS3 (21) | `europa/eurostat_cens_21ctz_r3` |
 | SE | Nationality | *variant* | `citizenship_country` | 2003–2024 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_timeline` |
 | SE | Nationality | *variant* | `citizenship_group` | 2000 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop1ctz_y2000_timeline` |
+| SE | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| SE | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | SI | Country of birth | **main** | `country_of_birth` | 2011–2018 | register-based census, 1 Jan | NUTS0 (1), NUTS3 (12) | `eslovenia/surs_birth_regions_timeline` |
 | SI | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (2), NUTS3 (12) | `europa/eurostat_cens_21cob_r3` |
 | SI | Country of birth | *variant* | `country_of_birth` | 2025 | official annual population statistics (Eurostat), 1 Jan | NUTS0 (1) | `europa/eurostat_migr_pop3ctb` |
@@ -634,6 +719,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | SI | Language | *variant* | `language_at_home` | 2002 | census | NUTS0 (1), NUTS3 (8) | `eslovenia/surs_census2002` |
 | SI | Religion | **main** | `religion` | 1991 | census | NUTS0 (1) | `eslovenia/surs_census1991_timeline` |
 | SI | Religion | **main** | `religion` | 2002 | census | LAU (168), NUTS0 (1), NUTS3 (8) | `eslovenia/surs_census2002` |
+| SI | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| SI | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | SK | Country of birth | **main** | `country_of_birth` | 2025 | population register, 31 Dec | NUTS0 (1), NUTS2 (4), NUTS3 (8) | `slovensko/susr_register` |
 | SK | Country of birth | *variant* | `country_of_birth` | 2021 | census | NUTS0 (1), NUTS2 (4), NUTS3 (8) | `europa/eurostat_cens_21cob_r3` |
 | SK | Country of birth | *variant* | `country_of_birth` | 2001 | census  (Eurostat, 2001 census round) | NUTS0 (1) | `europa/eurostat_census2001_birth_timeline` |
@@ -649,9 +736,17 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | SK | Language | **main** | `mother_tongue` | 1991–2011 | census | LAU (2926), NUTS0 (1), NUTS2 (4), NUTS3 (8) | `slovensko/susr_census_timeline` |
 | SK | Religion | **main** | `religion` | 2021 | census | LAU (2926), NUTS0 (1), NUTS2 (4), NUTS3 (8) | `slovensko/susr_census2021` |
 | SK | Religion | **main** | `religion` | 1991–2011 | census | LAU (2926), NUTS0 (1), NUTS2 (4), NUTS3 (8) | `slovensko/susr_census_timeline` |
+| SK | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| SK | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | SM | Nationality | **main** | `citizenship_country` | 2026 | population register, Sep | country (1) | `san_marino/statistica_cittadinanza` |
+| SM | Form of government | **main** | `regime_type` | 2024 | academic classification | country (1) | `world/prw_regimes` |
+| SM | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | country (1) | `world/prw_regimes_timeline` |
 | TR | Country of birth | **main** | `place_of_birth` | 2025 | address-based population register | NUTS3 (3) | `turkey/tuik_adnks_t4` |
+| TR | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS3 (3) | `world/prw_regimes` |
+| TR | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS3 (3) | `world/prw_regimes_timeline` |
 | UA | Country of birth | **main** | `place_of_birth` | 2001 | census | oblast (27) | `ukraine/ukrstat_census2001` |
+| UA | Form of government | **main** | `regime_type` | 2024 | academic classification | oblast (27) | `world/prw_regimes` |
+| UA | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | oblast (27) | `world/prw_regimes_timeline` |
 | UK | Country of birth | **main** | `country_of_birth` | 1991 | census | ITL1 (1), nation (1) | `uk/nisra_census1991_timeline` |
 | UK | Country of birth | **main** | `country_of_birth` | 2001 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2001_timeline` |
 | UK | Country of birth | **main** | `country_of_birth` | 2011 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2011_timeline` |
@@ -702,6 +797,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | UK | Religion | **main** | `religion` | 2001 | census | ITL1 (10), local_authority (312), nation (2) | `uk/ons_census2001_timeline` |
 | UK | Religion | **main** | `religion` | 2021 | census | ITL1 (10), local_authority (318), nation (2) | `uk/ons_census2021_ew` |
 | UK | Religion | **main** | `religion` | 2011 | census | ITL1 (10), local_authority (307), nation (2) | `uk/ons_census2021_ew_timeline` |
+| UK | Form of government | **main** | `regime_type` | 2024 | academic classification | nation (4) | `world/prw_regimes` |
+| UK | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | nation (4) | `world/prw_regimes_timeline` |
 | UK | — (not in any mode) |  | `language_at_home` | 2011 | census | ITL1 (1), local_authority (28), nation (1) | `uk/nrs_census2011_timeline` |
 | US | Country of birth | **main** | `nativity_place_of_birth` | 2006 | ACS 1-year estimates | nation (1), state (36) | `eeuu/acs1_2006_timeline` |
 | US | Country of birth | **main** | `nativity_place_of_birth` | 2007–2009 | ACS 1-year estimates | nation (1), state (38) | `eeuu/acs1_2007_2009_timeline` |
@@ -747,6 +844,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | US | Language | **main** | `language_at_home` | 2000 | decennial census, 1 April | county (3196), nation (1), state (52) | `eeuu/census_decennial_timeline` |
 | US | Religion | **main** | `religious_adherents` | 2000 | Religious Congregations and Membership Study | county (3117), nation (1), state (51) | `eeuu/arda_rcms2000_timeline` |
 | US | Religion | **main** | `religious_adherents` | 2020 | U.S. Religion Census | county (3132), nation (1), state (51) | `eeuu/asarb_usrc2020` |
+| US | Form of government | **main** | `regime_type` | 2024 | academic classification | nation (1) | `world/prw_regimes` |
+| US | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | nation (1) | `world/prw_regimes_timeline` |
 | XK | Country of birth | **main** | `place_of_birth` | 2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (6), municipality (33) | `kosovo/kas_census2011_timeline` |
 | XK | Country of birth | **main** | `place_of_birth` | 2024 | census | NUTS0 (1), NUTS2 (1), NUTS3 (7), municipality (38) | `kosovo/kas_census2024` |
 | XK | Ethnicity | **main** | `ethnicity` | 2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (6), municipality (33) | `kosovo/kas_census2011_timeline` |
@@ -757,6 +856,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | XK | Language | **main** | `mother_tongue` | 2024 | census | NUTS0 (1), NUTS2 (1), NUTS3 (7), municipality (38) | `kosovo/kas_census2024` |
 | XK | Religion | **main** | `religion` | 2011 | census | NUTS0 (1), NUTS2 (1), NUTS3 (6), municipality (33) | `kosovo/kas_census2011_timeline` |
 | XK | Religion | **main** | `religion` | 2024 | census | NUTS0 (1), NUTS2 (1), NUTS3 (7), municipality (38) | `kosovo/kas_census2024` |
+| XK | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| XK | Form of government | **main** | `regime_type` | 2010–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 
 ## Modes without data per country
 
@@ -772,14 +873,15 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | DK | Language |
 | EL | Ethnicity, Language, Religion |
 | ES | Ethnicity, Religion |
-| FO | Ethnicity |
+| FO | Ethnicity, Form of government |
 | FR | Ethnicity, Language, Religion |
-| GG | Ethnicity, Nationality, Language, Religion |
-| GI | Ethnicity |
-| GL | Ethnicity, Language |
+| GG | Ethnicity, Nationality, Language, Religion, Form of government |
+| GI | Ethnicity, Form of government |
+| GL | Ethnicity, Language, Form of government |
+| IM | Form of government |
 | IS | Ethnicity, Language |
 | IT | Ethnicity, Language, Religion |
-| JE | Language, Religion |
+| JE | Language, Religion, Form of government |
 | LI | Ethnicity |
 | LU | Ethnicity, Religion |
 | LV | Religion |

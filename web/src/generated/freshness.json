@@ -18,6 +18,22 @@
      "source_id": "andorra/estadistica_poblacio",
      "levels": "parish (7)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "parish (7)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "parish (7)"
+    }
    ]
   },
   "AL": {
@@ -85,6 +101,22 @@
      "variable": "religion",
      "source_id": "albania/instat_census2023",
      "levels": "NUTS0 (1), NUTS3 (12)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -189,6 +221,22 @@
      "source_id": "armenia/armstat_census2022",
      "levels": "NUTS0 (1), marz (11)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "AT": {
@@ -254,6 +302,22 @@
      "variable": "religion",
      "source_id": "osterreich/statistik_austria_vz2001_timeline",
      "levels": "NUTS0 (1), NUTS2 (9)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -323,6 +387,22 @@
      "source_id": "bih/fzs_census1991_timeline",
      "levels": "NUTS0 (1)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "BE": {
@@ -363,6 +443,22 @@
      "variable": "citizenship_country",
      "source_id": "belgique/statbel_popstranger_timeline",
      "levels": "LAU (581), NUTS0 (1), NUTS2 (11)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -502,6 +598,22 @@
      "source_id": "balgariya/nsi_census2021",
      "levels": "LAU (265), NUTS0 (1), NUTS2 (6), NUTS3 (28)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "BY": {
@@ -535,6 +647,22 @@
      "variable": "mother_tongue",
      "source_id": "belarus/belstat_census2019",
      "levels": "NUTS0 (1), oblast (7)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -617,6 +745,22 @@
      "variable": "religion",
      "source_id": "canada/census_timeline",
      "levels": "census_division (254), country (1), province (13)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "country (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "country (1)"
     }
    ]
   },
@@ -712,6 +856,22 @@
      "source_id": "switzerland/bfs_vz2000_timeline",
      "levels": "LAU (1853), NUTS0 (1), NUTS2 (7), NUTS3 (24)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "CY": {
@@ -804,6 +964,22 @@
      "kind": "census",
      "variable": "religion",
      "source_id": "cyprus/cystat_census2021",
+     "levels": "NUTS0 (1)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
      "levels": "NUTS0 (1)"
     }
    ]
@@ -916,6 +1092,22 @@
      "source_id": "cesko/czso_census2021",
      "levels": "LAU (6254), NUTS0 (1), NUTS2 (8), NUTS3 (14)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "DE": {
@@ -960,6 +1152,22 @@
      "variable": "religion",
      "source_id": "deutschland/zensus2011_timeline",
      "levels": "LAU (10774), NUTS0 (1), NUTS2 (38), NUTS3 (400)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -1032,6 +1240,22 @@
      "kind": "church register (Statistics Denmark), 1 Oct",
      "variable": "national_church_membership",
      "source_id": "danmark/dst_church_quarterly",
+     "levels": "NUTS0 (1)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
      "levels": "NUTS0 (1)"
     }
    ]
@@ -1137,6 +1361,22 @@
      "source_id": "estonia/stat_census_timeline",
      "levels": "LAU (79), NUTS0 (1), NUTS2 (1), NUTS3 (5), county (15)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "EL": {
@@ -1177,6 +1417,22 @@
      "variable": "citizenship_country",
      "source_id": "ellada/elstat_census2011_timeline",
      "levels": "NUTS0 (1), NUTS2 (12)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -1263,6 +1519,22 @@
      "source_id": "espana/ine_ecepov2021",
      "levels": "NUTS0 (1), NUTS2 (19), NUTS3 (49)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "FI": {
@@ -1343,6 +1615,22 @@
      "kind": "population register, 31 Dec",
      "variable": "religion",
      "source_id": "suomi/statfi_vaerak_timeline",
+     "levels": "NUTS0 (1)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
      "levels": "NUTS0 (1)"
     }
    ]
@@ -1444,6 +1732,22 @@
      "variable": "citizenship_country",
      "source_id": "france/insee_rp_timeline",
      "levels": "NUTS0 (1), NUTS2 (22), NUTS3 (96)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -1561,6 +1865,22 @@
      "variable": "religion",
      "source_id": "georgia/geostat_census2024",
      "levels": "NUTS0 (1), municipality (63), region (11)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -1806,6 +2126,22 @@
      "source_id": "hrvatska/dzs_census2021",
      "levels": "NUTS0 (1), NUTS3 (21)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "HU": {
@@ -1887,6 +2223,22 @@
      "variable": "religion",
      "source_id": "magyarorszag/ksh_census2022_timeline",
      "levels": "LAU (3155), NUTS0 (1), NUTS2 (8), NUTS3 (20)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -1998,6 +2350,22 @@
      "source_id": "eire/cso_saps2022_timeline",
      "levels": "LAU (136), NUTS0 (1), NUTS3 (8)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "IM": {
@@ -2095,6 +2463,22 @@
      "source_id": "island/hagstofa_religion_timeline",
      "levels": "NUTS0 (1), NUTS2 (1)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "IT": {
@@ -2128,6 +2512,22 @@
      "variable": "citizenship_country",
      "source_id": "italia/istat_rcs_timeline",
      "levels": "LAU (7898), NUTS0 (1), NUTS2 (21), NUTS3 (107)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -2216,6 +2616,22 @@
      "variable": "religion",
      "source_id": "liechtenstein/statistik_timeline",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -2334,6 +2750,22 @@
      "source_id": "lietuva/lsd_census_timeline",
      "levels": "LAU (60), NUTS0 (1), NUTS3 (10)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "LU": {
@@ -2376,6 +2808,22 @@
      "variable": "main_language",
      "source_id": "luxembourg/statec_rp2021_language_timeline",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -2471,6 +2919,22 @@
      "source_id": "latvija/csp_y2000_timeline",
      "levels": "LAU (7), NUTS0 (1), NUTS2 (1)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "MC": {
@@ -2487,6 +2951,22 @@
      "kind": "register-based census",
      "variable": "citizenship_country",
      "source_id": "monaco/imsee_census2025",
+     "levels": "country (1)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "country (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
      "levels": "country (1)"
     }
    ]
@@ -2592,6 +3072,22 @@
      "source_id": "moldova/bns_rpl2024",
      "levels": "NUTS0 (1), raion (35)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "ME": {
@@ -2679,6 +3175,22 @@
      "source_id": "crna_gora/monstat_census2023",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (1)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "MK": {
@@ -2761,6 +3273,22 @@
      "source_id": "severna_makedonija/makstat_census2021",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (8)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "MT": {
@@ -2780,6 +3308,22 @@
      "variable": "citizenship_country",
      "source_id": "europa/eurostat_cens_21ctz_r3",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (2)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -2840,6 +3384,22 @@
      "source_id": "nederland/cbs_religion2025",
      "levels": "NUTS0 (1), NUTS2 (12), NUTS3 (30)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "NO": {
@@ -2895,6 +3455,22 @@
      "kind": "church register (SSB), 1 Jul",
      "variable": "national_church_membership",
      "source_id": "norge/ssb_church_members1999_timeline",
+     "levels": "NUTS0 (1)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
      "levels": "NUTS0 (1)"
     }
    ]
@@ -2986,6 +3562,22 @@
      "source_id": "polska/gus_census2021",
      "levels": "LAU (2477), NUTS0 (1), NUTS2 (15), NUTS3 (73)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "PT": {
@@ -3065,6 +3657,22 @@
      "variable": "religion",
      "source_id": "portugal/ine_census_historical_timeline",
      "levels": "NUTS0 (1), NUTS2 (2), NUTS3 (29)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -3147,6 +3755,22 @@
      "variable": "religion",
      "source_id": "romania/ins_census2021",
      "levels": "LAU (3181), NUTS0 (1), NUTS2 (8), NUTS3 (42)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -3272,6 +3896,22 @@
      "source_id": "srbija/rzs_census2022",
      "levels": "NUTS0 (1), NUTS2 (4), NUTS3 (25)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "RU": {
@@ -3345,6 +3985,22 @@
      "source_id": "russia/rosstat_vpn2020",
      "levels": "NUTS0 (1), subject (60)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "SE": {
@@ -3386,6 +4042,22 @@
      "kind": "population register (SCB), 31 Dec",
      "variable": "citizenship_country",
      "source_id": "sverige/scb",
+     "levels": "NUTS0 (1)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
      "levels": "NUTS0 (1)"
     }
    ]
@@ -3455,6 +4127,22 @@
      "variable": "religion",
      "source_id": "eslovenia/surs_census2002",
      "levels": "LAU (168), NUTS0 (1), NUTS3 (8)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -3531,6 +4219,22 @@
      "source_id": "slovensko/susr_census_timeline",
      "levels": "LAU (2926), NUTS0 (1), NUTS2 (4), NUTS3 (8)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
+    }
    ]
   },
   "SM": {
@@ -3540,6 +4244,22 @@
      "kind": "population register, Sep",
      "variable": "citizenship_country",
      "source_id": "san_marino/statistica_cittadinanza",
+     "levels": "country (1)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "country (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
      "levels": "country (1)"
     }
    ]
@@ -3553,6 +4273,22 @@
      "source_id": "turkey/tuik_adnks_t4",
      "levels": "NUTS3 (3)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS3 (3)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS3 (3)"
+    }
    ]
   },
   "UA": {
@@ -3562,6 +4298,22 @@
      "kind": "census",
      "variable": "place_of_birth",
      "source_id": "ukraine/ukrstat_census2001",
+     "levels": "oblast (27)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "oblast (27)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
      "levels": "oblast (27)"
     }
    ]
@@ -3792,6 +4544,22 @@
      "variable": "religion",
      "source_id": "uk/ons_census2021_ew_timeline",
      "levels": "ITL1 (10), local_authority (307), nation (2)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "nation (4)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "nation (4)"
     }
    ]
   },
@@ -4043,6 +4811,22 @@
      "source_id": "eeuu/asarb_usrc2020",
      "levels": "county (3132), nation (1), state (51)"
     }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "nation (1)"
+    },
+    {
+     "years": "2000–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "nation (1)"
+    }
    ]
   },
   "XK": {
@@ -4124,6 +4908,22 @@
      "variable": "religion",
      "source_id": "kosovo/kas_census2024",
      "levels": "NUTS0 (1), NUTS2 (1), NUTS3 (7), municipality (38)"
+    }
+   ],
+   "government": [
+    {
+     "years": "2024",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes",
+     "levels": "NUTS0 (1)"
+    },
+    {
+     "years": "2010–2023",
+     "kind": "academic classification",
+     "variable": "regime_type",
+     "source_id": "world/prw_regimes_timeline",
+     "levels": "NUTS0 (1)"
     }
    ]
   }
