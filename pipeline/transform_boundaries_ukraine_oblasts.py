@@ -12,6 +12,12 @@ UAOBL2017 (geoBoundaries "year represented" 2017: the same 27 units as in the 20
 territory's name as Ukrstat prints it in the territory selector of the English census website (2001 census);
 name_en = the geoBoundaries `shapeName` (English, as published there).
 
+Land only (user request 2026-12-09): geoBoundaries' units include the territorial sea (Sevastopol, Crimea and the
+southern oblasts reached far into the Black Sea and the Sea of Azov), so they are clipped to land: Ukraine's GISCO
+NUTS 2024 outline (1:1 million, the coastline used for the rest of Europe) plus the land of its neighbours (GISCO
+NUTS 0 of Poland, Slovakia, Hungary and Romania; Natural Earth 1:10m for Moldova, Belarus and Russia), so that land
+which OSM and GISCO draw slightly differently along the land borders is kept and no gap opens there.
+
 Coordinates are snapped to a 5-decimal grid with shapely.set_precision; the result must be a valid coverage
 (no gaps or overlaps; checked) for the shared-border simplification of build_dev_geojson.py.
 """
@@ -33,6 +39,10 @@ RAW_GEO = schema.RAW_DIR / "ukraine" / "geoboundaries_adm1" / "geoBoundaries-UKR
 BOUNDARY_VERSION = "UAOBL2017"
 LEVEL = "oblast"
 GRID = 1e-5
+NUTS_FILE = schema.BOUNDARIES_DIR / "NUTS2024.geojson"
+NE_ADMIN0 = schema.RAW_DIR / "world" / "natural_earth_admin0" / "ne_10m_admin_0_countries.zip"
+NUTS_NEIGHBOURS = {"UA", "PL", "SK", "HU", "RO"}
+NE_NEIGHBOURS = {"MDA", "BLR", "RUS"}
 # ISO 3166-2 -> name as printed by Ukrstat in the territory selector of the 2001 census website (English edition).
 UKRSTAT_NAMES = {
     "UA-43": "Autonomouse Republic of Crimea",
@@ -65,6 +75,31 @@ UKRSTAT_NAMES = {
 }
 
 
+def land_mask():
+    """Ukraine's land outline plus its neighbours' land (see the module docstring)."""
+    nuts = gpd.read_file(NUTS_FILE)
+    parts = list(nuts[(nuts["level"] == "NUTS0") & nuts["region_id"].isin(NUTS_NEIGHBOURS)].geometry)
+    if len(parts) != len(NUTS_NEIGHBOURS):
+        raise ValueError("land mask: a NUTS 0 outline is missing")
+    ne = gpd.read_file(f"zip://{NE_ADMIN0}")
+    ne_parts = list(ne[ne["ADM0_A3"].isin(NE_NEIGHBOURS)].geometry)
+    if len(ne_parts) != len(NE_NEIGHBOURS):
+        raise ValueError("land mask: a Natural Earth country is missing")
+    return shapely.union_all(parts + ne_parts)
+
+
+def clip_to_land(geoms):
+    """Each unit without its sea: polygons only (lines and points of the intersection dropped)."""
+    mask = land_mask()
+    shapely.prepare(mask)
+    out = []
+    for geom in geoms:
+        clipped = shapely.intersection(geom, mask)
+        polys = [p for p in shapely.get_parts(clipped) if p.geom_type == "Polygon" and p.area > 0]
+        out.append(shapely.MultiPolygon(polys) if len(polys) != 1 else polys[0])
+    return out
+
+
 def main() -> int:
     if not RAW_GEO.is_file():
         print(f"Missing {RAW_GEO}; run pipeline/download_boundaries_ukraine_oblasts.py first")
@@ -72,6 +107,7 @@ def main() -> int:
     g = gpd.read_file(RAW_GEO)
     if sorted(g["shapeISO"]) != sorted(UKRSTAT_NAMES):
         raise ValueError(f"unexpected units: {sorted(g['shapeISO'])}")
+    g["geometry"] = clip_to_land(g.geometry.values)
     g["geometry"] = shapely.set_precision(g.geometry.values, GRID)
     if not shapely.coverage_is_valid(g.geometry.values):
         raise ValueError("the first-level units are not a valid coverage after snapping")

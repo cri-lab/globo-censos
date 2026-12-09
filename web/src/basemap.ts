@@ -38,7 +38,8 @@ export const BASEMAP = {
   water: "#28537c",
   river: "#2f5f8d",
   road: "rgba(12, 17, 24, 0.27)",
-  label: { color: "#f7f9fb", halo: "rgba(8, 12, 18, 0.62)", countryColor: "rgba(255, 255, 255, 0.72)", waterColor: "#9cc3e6" },
+  // Labels: white text with a soft, wide, translucent shadow instead of a hard dark outline (design 2026-12-09).
+  label: { color: "#ffffff", halo: "rgba(4, 10, 20, 0.38)", countryColor: "rgba(255, 255, 255, 0.78)", waterColor: "#a9cbe8" },
 };
 
 const VECTOR = "basemap";
@@ -176,7 +177,7 @@ export function addBasemapOver(map: MapLibreMap, before?: string): void {
 export function addBasemapLabels(map: MapLibreMap): void {
   addSources(map);
   const l = BASEMAP.label;
-  const halo = { "text-halo-color": l.halo, "text-halo-width": 1.1, "text-halo-blur": 0.4 };
+  const halo = { "text-halo-color": l.halo, "text-halo-width": 1.6, "text-halo-blur": 1.6 };
   map.addLayer({
     id: "basemap-seas",
     type: "symbol",
@@ -191,7 +192,7 @@ export function addBasemapLabels(map: MapLibreMap): void {
       "text-letter-spacing": 0.08,
       "text-max-width": 6,
     },
-    paint: { "text-color": l.waterColor, "text-halo-color": "rgba(8, 20, 34, 0.6)", "text-halo-width": 1 },
+    paint: { "text-color": l.waterColor, "text-opacity": 0.85, "text-halo-color": "rgba(4, 16, 30, 0.3)", "text-halo-width": 1.2, "text-halo-blur": 1.2 },
   });
   map.addLayer({
     id: "basemap-countries",
@@ -205,8 +206,8 @@ export function addBasemapLabels(map: MapLibreMap): void {
       "text-field": name,
       "text-font": BASEMAP.fontBold,
       "text-transform": "uppercase",
-      "text-letter-spacing": 0.24,
-      "text-size": zoomRamp([[3, 9.5], [6, 12]]),
+      "text-letter-spacing": 0.3,
+      "text-size": zoomRamp([[3, 9], [6, 11.5]]),
       "text-max-width": 8,
       "text-padding": 6,
     },
@@ -225,8 +226,9 @@ export function addBasemapLabels(map: MapLibreMap): void {
     paint: {
       "circle-radius": ["interpolate", ["linear"], ["zoom"], 4, ["case", ["==", ["get", "capital"], 2], 2.8, 2], 8, ["case", ["==", ["get", "capital"], 2], 3.6, 2.8]],
       "circle-color": l.color,
-      "circle-stroke-color": l.halo,
-      "circle-stroke-width": 1,
+      "circle-stroke-color": "rgba(4, 10, 20, 0.35)",
+      "circle-stroke-width": 2,
+      "circle-stroke-opacity": 0.6,
     },
   });
   map.addLayer({
@@ -243,7 +245,6 @@ export function addBasemapLabels(map: MapLibreMap): void {
       "text-field": name,
       "text-font": ["case",
         ["==", ["get", "capital"], 2], ["literal", BASEMAP.fontBold],
-        ["all", ["==", ["get", "class"], "city"], ["<=", ["coalesce", ["get", "rank"], 99], 3]], ["literal", BASEMAP.fontBold],
         ["literal", BASEMAP.fontRegular]],
       "text-size": ["interpolate", ["linear"], ["zoom"],
         4, ["match", ["get", "class"], "city", ["case", ["<=", ["coalesce", ["get", "rank"], 99], 2], 12, 10.5], 9],
@@ -256,6 +257,7 @@ export function addBasemapLabels(map: MapLibreMap): void {
       "text-justify": "auto",
       "text-max-width": 8,
       "text-padding": 4,
+      "text-letter-spacing": 0.02,
     },
     paint: { "text-color": l.color, ...halo,
       "text-opacity": ["match", ["get", "class"], "village", 0.85, 1] },
