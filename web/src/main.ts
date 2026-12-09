@@ -209,12 +209,24 @@ const map = new MapLibreMap({
   container: "map", style, center: startView.center, zoom: startView.zoom, minZoom: 0,
   attributionControl: { compact: true }, // the basemap credits (basemap.ts) stay one click away
   hash: "map", // position in the address bar (urlstate.ts keeps the other view parameters beside it)
+  // A flat north-up Mercator map like Zoom Earth: no tilt or rotation (a right/ctrl drag used to tilt it and distort
+  // the countries; user request 2026-12-09).
+  dragRotate: false, pitchWithRotate: false, touchPitch: false, maxPitch: 0,
 });
+map.touchZoomRotate.disableRotation();
+map.keyboard.disableRotation();
 
-if (!LINKED_POSITION && !SMALL_SCREEN.matches) {
-  // Clear of the top bar and the mode rail (their sizes before they are built: style.css).
-  map.fitBounds(COVERED_BOUNDS, { padding: { top: 84, bottom: 16, left: 112, right: 16 }, animate: false });
+// Default framing: the covered area clear of the top bar and the mode rail (their sizes before they are built:
+// style.css); small screens use their fixed start view.
+const DEFAULT_FRAME_PADDING = { top: 84, bottom: 16, left: 112, right: 16 };
+function frameDefaultView(animate: boolean): void {
+  if (SMALL_SCREEN.matches) {
+    map.flyTo({ center: startView.center, zoom: startView.zoom, bearing: 0, pitch: 0, animate });
+  } else {
+    map.fitBounds(COVERED_BOUNDS, { padding: DEFAULT_FRAME_PADDING, bearing: 0, pitch: 0, animate, duration: 900 });
+  }
 }
+if (!LINKED_POSITION && !SMALL_SCREEN.matches) frameDefaultView(false);
 
 const MODES: WorldMode[] = worldModes();
 let currentLevel: WorldLevel = defaultWorldLevel();
@@ -1647,7 +1659,10 @@ function buildLegendCard(): void {
     setSettingsOpen(!legendCard.classList.contains("settings-open"));
     if (cardsOverlap()) setFlyout(null);
   });
-  buttons.append(legendBtn, settingsBtn);
+  // Back to the default view (user request 2026-12-09): the covered area, north up, flat.
+  const homeBtn = cornerButton("home", t("view.reset"));
+  homeBtn.addEventListener("click", () => frameDefaultView(true));
+  buttons.append(legendBtn, settingsBtn, homeBtn);
   legendCard.append(panels, buttons);
   renderLegend(legendBox);
   renderHatchLegend();
@@ -1704,8 +1719,10 @@ function applyBasemap(): void {
 
 function buildBasemapControl(parent: HTMLElement): void {
   parent.append(el("h3", t("basemap.heading")));
+  const grid = el("div", undefined, "toggle-grid");
+  parent.append(grid);
   for (const g of Object.keys(BASEMAP_GROUPS) as BasemapGroup[]) {
-    const label = el("label", undefined, "check");
+    const label = el("label", undefined, "switch small");
     const box = el("input");
     box.type = "checkbox";
     box.checked = basemapOn[g];
@@ -1718,9 +1735,9 @@ function buildBasemapControl(parent: HTMLElement): void {
       }
       setBasemapGroupVisible(map, g, box.checked);
     });
-    label.append(box, el("span", t(`basemap.${g}` as const)));
+    label.append(box, el("span", undefined, "switch-track"), el("span", t(`basemap.${g}` as const)));
     label.title = t("basemap.help");
-    parent.append(label);
+    grid.append(label);
   }
 }
 
@@ -1743,26 +1760,39 @@ function buildContinentalControl(parent: HTMLElement): void {
   continentalBox = wrap;
   parent.append(wrap);
   parent = wrap;
-  parent.append(el("h3", t("continental.heading")));
-  const label = el("label", undefined, "check");
-  const box = el("input");
-  box.type = "checkbox";
-  box.checked = isContinental();
-  box.setAttribute("aria-description", t("continental.help"));
-  box.addEventListener("change", () => {
-    setContinental(box.checked);
-    try {
-      localStorage.setItem(CONTINENTAL_KEY, box.checked ? "on" : "off");
-    } catch {
-      /* private window: the choice lasts for this visit */
-    }
-    renderLegend(legendBox);
-    scheduleRepaint();
-    refreshDetailSoon();
+  const heading = el("h3", t("continental.heading"));
+  heading.id = "continental-heading";
+  parent.append(heading);
+  // Two-option segmented control (user request 2026-12-09: a modern control instead of a checkbox); the long
+  // explanation stays a tooltip (user request 2026-12-07).
+  const group = el("div", undefined, "seg-control");
+  group.setAttribute("role", "radiogroup");
+  group.setAttribute("aria-labelledby", heading.id);
+  group.title = t("continental.help");
+  const options: [boolean, string][] = [[false, t("continental.by_country")], [true, t("continental.by_continent")]];
+  const buttons = options.map(([on, text]) => {
+    const b = el("button", text);
+    b.type = "button";
+    b.setAttribute("role", "radio");
+    b.addEventListener("click", () => {
+      if (isContinental() === on) return;
+      setContinental(on);
+      try {
+        localStorage.setItem(CONTINENTAL_KEY, on ? "on" : "off");
+      } catch {
+        /* private window: the choice lasts for this visit */
+      }
+      sync();
+      renderLegend(legendBox);
+      scheduleRepaint();
+      refreshDetailSoon();
+    });
+    return [on, b] as const;
   });
-  label.append(box, el("span", t("continental.toggle")));
-  label.title = t("continental.help");   // no help paragraph: trying the switch explains it (user request 2026-12-07)
-  parent.append(label);
+  const sync = () => { for (const [on, b] of buttons) b.setAttribute("aria-checked", String(isContinental() === on)); };
+  sync();
+  group.append(...buttons.map(([, b]) => b));
+  parent.append(group);
   syncContinentalVisibility();
 }
 

@@ -6,10 +6,10 @@
 :root {
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --ocean: #1d3f62;
-  --glass: rgba(14, 20, 28, 0.72);
-  --glass-strong: rgba(14, 20, 28, 0.86);
-  --glass-border: rgba(255, 255, 255, 0.09);
-  --blur: blur(14px) saturate(140%);
+  --glass: rgba(16, 22, 31, 0.68);
+  --glass-strong: rgba(16, 22, 31, 0.88);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --blur: blur(18px) saturate(160%);
   --text: #eef2f6;
   --text-dim: #a5b0bc;
   --text-faint: #7d8894;
@@ -18,10 +18,10 @@
   --hover: rgba(255, 255, 255, 0.07);
   --focus: #ffd479;
   --bar: rgba(90, 169, 255, 0.22);
-  --radius: 14px;
-  --radius-sm: 9px;
+  --radius: 16px;
+  --radius-sm: 10px;
   --gap: 12px;
-  --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.32), 0 1px 0 rgba(255, 255, 255, 0.04) inset;
   --rail-w: 76px;
   --flyout-w: 280px;
   --detail-w: 380px;
@@ -148,7 +148,7 @@ button { font: inherit; color: inherit; }
   color: var(--text-dim);
 }
 .rail-btn:hover { background: var(--hover); color: var(--text); }
-.rail-btn.active { color: var(--accent); }
+.rail-btn.active { color: var(--accent); background: var(--accent-soft); }
 .rail-btn[aria-expanded="true"] { background: var(--accent-soft); color: var(--text); }
 .rail-btn.active[aria-expanded="true"] { color: var(--accent); }
 .rail-btn.empty { opacity: 0.45; }
@@ -188,13 +188,28 @@ button { font: inherit; color: inherit; }
 .corner-buttons { display: flex; gap: 8px; pointer-events: auto; align-self: flex-start; }
 .corner-btn {
   width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; padding: 0;
-  border: 1px solid var(--glass-border); cursor: pointer; color: inherit;
+  border: 1px solid var(--glass-border); cursor: pointer; color: var(--text-dim);
+  transition: color 0.15s, background 0.15s, transform 0.15s var(--ease);
 }
+.corner-btn:hover { color: var(--text); background: var(--glass-strong); }
+.corner-btn:active { transform: scale(0.94); }
 .corner-btn.active { color: var(--accent, #4aa3ff); box-shadow: inset 0 0 0 1.5px currentColor; }
 .hatch-legend { margin-top: 6px; }
 .settings h3 { margin-top: 14px; }
 #legend h2, .settings h2 { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-faint); margin: 2px 0 6px; }
-.settings h3 { font-size: 12.5px; font-weight: 500; margin: 10px 0 4px; }
+.settings h3 { font-size: 12px; font-weight: 600; color: var(--text-dim); margin: 14px 0 6px; }
+.settings > h3:first-of-type, .continental-control h3 { margin-top: 6px; }
+/* Segmented two-option control (continental view) */
+.seg-control { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 2px; padding: 3px; border-radius: 999px; background: rgba(255, 255, 255, 0.06); }
+.seg-control button { padding: 6px 10px; border: 0; border-radius: 999px; background: transparent; color: var(--text-dim); font-weight: 500; font-size: 12.5px; cursor: pointer; transition: background 0.15s, color 0.15s; }
+.seg-control button:hover { color: var(--text); background: var(--hover); }
+.seg-control button[aria-checked="true"] { background: var(--accent); color: #06121f; }
+/* Map layers: compact switches in two columns */
+.toggle-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; }
+.switch.small { gap: 8px; margin: 0; font-weight: 400; font-size: 12.5px; }
+.switch.small .switch-track { width: 28px; height: 16px; }
+.switch.small .switch-track::after { width: 12px; height: 12px; }
+.switch.small input:checked + .switch-track::after { transform: translateX(12px); }
 .settings label.check { display: flex; align-items: center; gap: 8px; margin: 12px 0 2px; font-size: 12.5px; cursor: pointer; }
 .settings label.check input { accent-color: var(--accent, #4aa3ff); width: 15px; height: 15px; margin: 0; }
 .legend-row { display: flex; gap: 8px; align-items: center; margin: 4px 0; }
@@ -432,7 +447,7 @@ button { font: inherit; color: inherit; }
 }
 #timeline > * { pointer-events: auto; }
 #timeline [hidden] { display: none !important; }
-.tl-toggle { display: flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 999px; cursor: pointer; font-weight: 600; }
+.tl-toggle { display: flex; align-items: center; gap: 7px; padding: 9px 16px; border-radius: 999px; cursor: pointer; font-weight: 600; color: var(--text); transition: background 0.15s; }
 .tl-toggle:hover { background: var(--glass-strong); }
 .tl-panel { width: 100%; padding: 8px 12px 6px; }
 .tl-head { display: flex; align-items: center; gap: 10px; }
