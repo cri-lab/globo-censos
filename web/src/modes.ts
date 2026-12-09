@@ -12,6 +12,26 @@ export type ModeKind = "birthplace" | "ethnicity" | "nationality" | "language" |
 
 export const MODE_KINDS: ModeKind[] = ["birthplace", "ethnicity", "nationality", "language", "religion"];
 
+/**
+ * Groups of map modes in the menu (user decision 2026-12-09): "People" holds the census modes, "Politics" will hold
+ * elections and the form of government (QUESTIONS.md Q164, still under discussion). A group without modes is shown
+ * disabled ("coming soon") and cannot be picked.
+ */
+export type ModeGroupId = "people" | "politics";
+export interface ModeGroup {
+  id: ModeGroupId;
+  kinds: ModeKind[];
+}
+export const MODE_GROUPS: ModeGroup[] = [
+  { id: "people", kinds: MODE_KINDS },
+  { id: "politics", kinds: [] },
+];
+
+/** The group a mode kind belongs to (the first group when none lists it). */
+export function groupOfKind(kind: ModeKind, groups: ModeGroup[] = MODE_GROUPS): ModeGroup {
+  return groups.find((g) => g.kinds.includes(kind)) ?? groups[0];
+}
+
 export interface MapMode {
   /** Property name in the features: "<layer>__<variable>" (see build_tiles.py). */
   key: string;

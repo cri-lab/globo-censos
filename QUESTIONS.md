@@ -1503,3 +1503,10 @@ Además, el IGE publica la **Enquisa estrutural a fogares 2023** (Galicia y sus 
 **Recomendación**: A y B (se pueden elegir las dos).
 
 **Respuesta del usuario (2026-12-09)**: Ucrania — mostrar los lugares de nacimiento del censo 2001 (en todo el mapa, no solo la línea temporal; nacionalidad, idioma y ciudadanía siguen ocultas por Q77). Resto — **no**: siguen grises hasta su primer dato oficial (nueva búsqueda del 2026-12-09: Bielorrusia 1999 solo en microdatos IPUMS; Rusia 2002 sin tomo de lugar de nacimiento; Serbia 2002, Macedonia del Norte 2002, Bosnia 1991 solo residencia anterior o escaneos; Albania 2001 no tabulado; Montenegro 1991 y Kosovo sin tabla).
+
+## Q164 — Modo de elecciones: qué elecciones, colores y fuentes · EN DISCUSIÓN (no implementar) · 2026-12-09
+Contexto: el usuario pidió (2026-12-07, retomado el 2026-12-09) un modo de mapa de elecciones de los últimos ~20 años que se actualice solo. Decisiones del usuario (2026-12-09):
+1. **Elecciones**: legislativas nacionales (cámara baja / parlamento) en todos los países; en EE. UU., Cámara de Representantes y presidenciales como variante.
+2. **Colores**: por **familia del partido más votado** (socialdemócratas, conservadores, liberales, verdes, extrema derecha…), tomada de una clasificación académica publicada (p. ej. ParlGov), no inventada; rayado con la segunda familia como en los demás modos.
+3. **Fuentes en Europa**: primero **EU-NED** (conjunto académico, NUTS 2/3), citado; después, país por país, los ficheros de cada comisión electoral a medida que crezca la actualización automática.
+**No implementar todavía** (usuario 2026-12-09): antes de añadir nada a la web hay que discutirlo; por ahora solo investigación de fuentes.

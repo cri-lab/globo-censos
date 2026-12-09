@@ -14,7 +14,7 @@ import { sourceKind, tooltipModel, type TooltipRow } from "./tooltip";
 import { dataConfig, devGeojsonUrl, devModeUrl, devPropsUrl, devSearchUrl, devTilesUrl } from "./data-urls";
 import { fold, parseIndex, search, type IndexedRow } from "./search";
 import { readState, writeState, type ViewState } from "./urlstate";
-import { MODE_KINDS, paintFor, parsePayload, type MapMode } from "./modes";
+import { MODE_GROUPS, MODE_KINDS, groupOfKind, paintFor, parsePayload, type MapMode } from "./modes";
 import { candidateKeys, kindKeys } from "./unified";
 import { familiesFor } from "./palette";
 import { AREAS } from "./areas";
@@ -1579,10 +1579,26 @@ function buildModeRail(): void {
   current.append(el("span", t("controls.current"), "current-label"));
   currentModeLabel = el("strong", modeLabel());
   current.append(currentModeLabel, yearsLabel);
+  // Group switch above the modes (user decision 2026-12-09): People | Politics; a group without modes is disabled.
+  const groupSwitch = el("div", undefined, "seg-control group-switch");
+  groupSwitch.setAttribute("role", "radiogroup");
+  groupSwitch.setAttribute("aria-label", t("groups.label"));
+  const activeGroup = groupOfKind(currentKind);
+  for (const g of MODE_GROUPS) {
+    const b = el("button", t(`group.${g.id}`));
+    b.type = "button";
+    b.setAttribute("role", "radio");
+    b.setAttribute("aria-checked", String(g.id === activeGroup.id));
+    if (g.kinds.length === 0) {
+      b.disabled = true;
+      b.title = t(`group.${g.id}.soon`);
+    }
+    groupSwitch.append(b);
+  }
   const rail = el("div", undefined, "rail");
   rail.setAttribute("role", "group");
   rail.setAttribute("aria-label", t("controls.rail"));
-  for (const kind of MODE_KINDS) {
+  for (const kind of activeGroup.kinds) {
     const b = el("button", undefined, "rail-btn");
     b.type = "button";
     b.dataset.kind = kind;
@@ -1604,7 +1620,7 @@ function buildModeRail(): void {
     });
     rail.append(b);
   }
-  body.append(rail, current);
+  body.append(groupSwitch, rail, current);
   card.append(head, body);
   modesBox.append(card, flyout);
   setFolded(localStorage.getItem(MENU_FOLDED_KEY) === "1");

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { US_MODES, MODE_KINDS, paintFor } from "../src/modes.ts";
+import { US_MODES, MODE_GROUPS, MODE_KINDS, groupOfKind, paintFor } from "../src/modes.ts";
 
 const json = (cats: [string, number, number][]) => JSON.stringify({ year: 2024, source_id: "x/y", cats });
 
@@ -38,4 +38,10 @@ test("hierarchical census labels show only their last part, unless it is ambiguo
   assert.equal(shortLabel(sibs[0], sibs), "El Salvador");
   assert.equal(shortLabel("Asian: Other", sibs), "Asian: Other");
   assert.equal(shortLabel("Italian", sibs), "Italian");
+});
+
+test("mode groups: People holds the five census kinds, Politics is empty for now", () => {
+  assert.deepEqual(MODE_GROUPS.map((g) => g.id), ["people", "politics"]);
+  assert.deepEqual(MODE_GROUPS[0].kinds, MODE_KINDS);
+  assert.equal(groupOfKind("religion").id, "people");
 });
