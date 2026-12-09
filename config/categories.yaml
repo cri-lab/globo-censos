@@ -1466,7 +1466,43 @@ belarus/belstat_census2019:
   - en: Russian
     original: русский
     status: ok
+belgique/statbel_origin:
+  citizenship:
+  - en: Belgian of foreign origin
+    original: Belge ayant une origine étrangère
+    status: ok
+  - en: Belgian of Belgian origin
+    original: Belge d'origine belge
+    status: ok
+  - en: Non-Belgian
+    original: Non-belge
+    status: ok
+  country_of_birth:
+  - en: Born in Belgium
+    original: Né en Belgique
+    status: ok
+  - en: Born outside Belgium
+    original: Né hors Belgique
+    status: ok
 belgique/statbel_origin2000_timeline:
+  citizenship:
+  - en: Belgian of foreign origin
+    original: Belge ayant une origine étrangère
+    status: ok
+  - en: Belgian of Belgian origin
+    original: Belge d'origine belge
+    status: ok
+  - en: Non-Belgian
+    original: Non-belge
+    status: ok
+  country_of_birth:
+  - en: Born in Belgium
+    original: Né en Belgique
+    status: ok
+  - en: Born outside Belgium
+    original: Né hors Belgique
+    status: ok
+belgique/statbel_origin_timeline:
   citizenship:
   - en: Belgian of foreign origin
     original: Belge ayant une origine étrangère
@@ -52189,6 +52225,148 @@ jersey/statsjersey_census2021_report:
   - en: 'White: South African'
     original: 'White: South African'
     status: ok
+jersey/statsjersey_nationalities:
+  citizenship_country:
+  - en: Brazilian
+    original: Brazilian
+    status: ok
+  - en: Filipino
+    original: Filipino
+    status: ok
+  - en: French
+    original: French
+    status: ok
+  - en: German
+    original: German
+    status: ok
+  - en: Hungarian
+    original: Hungarian
+    status: ok
+  - en: Indian
+    original: Indian
+    status: ok
+  - en: Irish
+    original: Irish
+    status: ok
+  - en: Italian
+    original: Italian
+    status: ok
+  - en: Jersey or British
+    original: Jersey or British
+    status: ok
+  - en: Kenyan
+    original: Kenyan
+    status: ok
+  - en: Latvian
+    original: Latvian
+    status: ok
+  - en: Mauritian
+    original: Mauritian
+    status: ok
+  - en: Nigerian
+    original: Nigerian
+    status: ok
+  - en: Other European nationalities (not listed)
+    original: Other European nationalities (not listed)
+    status: ok
+  - en: Other non-European nationalities (not listed)
+    original: Other non-European nationalities (not listed)
+    status: ok
+  - en: Pakistani
+    original: Pakistani
+    status: ok
+  - en: Polish
+    original: Polish
+    status: ok
+  - en: Portuguese or Madeiran
+    original: Portuguese or Madeiran
+    status: ok
+  - en: Romanian
+    original: Romanian
+    status: ok
+  - en: South African
+    original: South African
+    status: ok
+  - en: Spanish
+    original: Spanish
+    status: ok
+  - en: Thai
+    original: Thai
+    status: ok
+  - en: Zimbabwean
+    original: Zimbabwean
+    status: ok
+jersey/statsjersey_nationalities_timeline:
+  citizenship_country:
+  - en: Brazilian
+    original: Brazilian
+    status: ok
+  - en: Filipino
+    original: Filipino
+    status: ok
+  - en: French
+    original: French
+    status: ok
+  - en: German
+    original: German
+    status: ok
+  - en: Hungarian
+    original: Hungarian
+    status: ok
+  - en: Indian
+    original: Indian
+    status: ok
+  - en: Irish
+    original: Irish
+    status: ok
+  - en: Italian
+    original: Italian
+    status: ok
+  - en: Jersey or British
+    original: Jersey or British
+    status: ok
+  - en: Kenyan
+    original: Kenyan
+    status: ok
+  - en: Latvian
+    original: Latvian
+    status: ok
+  - en: Mauritian
+    original: Mauritian
+    status: ok
+  - en: Nigerian
+    original: Nigerian
+    status: ok
+  - en: Other European nationalities (not listed)
+    original: Other European nationalities (not listed)
+    status: ok
+  - en: Other non-European nationalities (not listed)
+    original: Other non-European nationalities (not listed)
+    status: ok
+  - en: Pakistani
+    original: Pakistani
+    status: ok
+  - en: Polish
+    original: Polish
+    status: ok
+  - en: Portuguese or Madeiran
+    original: Portuguese or Madeiran
+    status: ok
+  - en: Romanian
+    original: Romanian
+    status: ok
+  - en: South African
+    original: South African
+    status: ok
+  - en: Spanish
+    original: Spanish
+    status: ok
+  - en: Thai
+    original: Thai
+    status: ok
+  - en: Zimbabwean
+    original: Zimbabwean
+    status: ok
 kosovo/kas_census2011_timeline:
   citizenship:
   - en: Bosnia and Herzegovina
@@ -67071,6 +67249,26 @@ portugal/ine_foreign_residents:
     status: ok
   - en: Ukraine
     original: Ucrânia
+    status: ok
+portugal/ine_icot2023:
+  ethnicity:
+  - en: Asian
+    original: Asiático
+    status: ok
+  - en: White
+    original: Branco
+    status: ok
+  - en: Roma (Cigano)
+    original: Cigano
+    status: ok
+  - en: Black
+    original: Negro
+    status: ok
+  - en: Mixed origin or belonging
+    original: Origem ou pertença mista
+    status: ok
+  - en: Total minus the published groups (non-response and rounding)
+    original: Total minus the published groups (non-response and rounding)
     status: ok
 romania/ins_census1992_timeline:
   ethnicity:

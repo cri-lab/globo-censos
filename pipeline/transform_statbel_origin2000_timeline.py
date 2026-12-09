@@ -65,12 +65,13 @@ def clean(s) -> str:
     return re.sub(r"\s+", " ", str(s).replace("’", "'")).strip()
 
 
-def read() -> pd.DataFrame:
-    """Rows of the sheet: name, code, the three origin totals, born in / outside Belgium and the total."""
-    ws = openpyxl.load_workbook(FILE, read_only=True)[str(YEAR)]
+def read(year: int = YEAR, file: Path = FILE, wb=None) -> pd.DataFrame:
+    """Rows of one year's sheet: name, code, the three origin totals, born in / outside Belgium and the total.
+    (Also used for the later years by transform_statbel_origin.py: every sheet has the same layout.)"""
+    ws = (wb or openpyxl.load_workbook(file, read_only=True))[str(year)]
     rows = [list(r) for r in ws.iter_rows(values_only=True)]
-    if f"01/01/{YEAR}" not in str(rows[0][0]):
-        raise ValueError(f"sheet {YEAR}: title {rows[0][0]!r}")
+    if f"01/01/{year}" not in str(rows[0][0]):
+        raise ValueError(f"sheet {year}: title {rows[0][0]!r}")
     hi = next(i for i, r in enumerate(rows) if r[0] is not None and clean(r[0]) == "Lieu de Résidence")
     groups, sub = rows[2], rows[hi - 1]
     # top heading of each block (carried to the right), and the "Total belge ayant une origine étrangère" block
@@ -88,7 +89,7 @@ def read() -> pd.DataFrame:
         if len(cols) != 1 and start is None:
             cols = cols[:1] if block != FOREIGN_ORIGIN else []
         if len(cols) != 1:
-            raise ValueError(f"sheet {YEAR}: column {block} / {part}: {cols}")
+            raise ValueError(f"sheet {year}: column {block} / {part}: {cols}")
         return cols[0]
 
     columns = {BELGIAN: col(BELGIAN, "Total"), FOREIGN_ORIGIN: col(FOREIGN_ORIGIN, "Total", total_foreign_origin),
@@ -99,12 +100,13 @@ def read() -> pd.DataFrame:
     df = pd.DataFrame(data, columns=["name", "code", *columns])
     for parts in ([BELGIAN, FOREIGN_ORIGIN, NON_BELGIAN], [BORN_IN, BORN_OUT]):
         if (df[parts].sum(axis=1) != df["total"]).any():
-            raise ValueError(f"sheet {YEAR}: {parts} do not add up to the total")
+            raise ValueError(f"sheet {year}: {parts} do not add up to the total")
     return df
 
 
-def transform() -> tuple[pd.DataFrame, dict]:
-    df = read()
+def year_rows(year: int, df: pd.DataFrame, source_id: str, lau_ok=None, drop=frozenset()) -> list[dict]:
+    """Common-format rows of one year (data and 'no data'). lau_ok: LAU ids that may be used (default: every Belgian
+    LAU 2024 code present in the sheet); drop: (variable, level) pairs left out, as 'no data', in this year."""
     nuts = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
     lau = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.regions.csv", dtype=str, keep_default_na=False)
     lau_n3 = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.nuts2024.csv", dtype=str).set_index("lau_id")["nuts3"]
@@ -138,7 +140,8 @@ def transform() -> tuple[pd.DataFrame, dict]:
             arr = arrondissements[-1]
             arr["sum"] = arr["sum"] + r[value_cols]
             if rid in be_lau:
-                units.append((rid, "LAU", "LAU2024", r))
+                if lau_ok is None or rid in lau_ok:
+                    units.append((rid, "LAU", "LAU2024", r))
                 arr["nuts2"].add(lau_n3[rid][:4])
     if country is None or brussels is None:
         raise ValueError("Belgium or Brussels row missing")
@@ -183,15 +186,22 @@ def transform() -> tuple[pd.DataFrame, dict]:
     rows = []
     for rid, level, bv, r in units:
         for variable, cats in variables.items():
-            rows += [dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer=LAYER, variable=variable,
-                          category=c, value=r[c], share=r[c] / r["total"], source_id=SOURCE_ID)
+            if (variable, level) in drop:
+                continue
+            rows += [dict(region_id=rid, level=level, boundary_version=bv, year=year, layer=LAYER, variable=variable,
+                          category=c, value=r[c], share=r[c] / r["total"], source_id=source_id)
                      for c in cats if r[c] > 0]
-    have = {u[0] for u in units}
     reg = pd.concat([nuts[nuts["level"].isin(["NUTS0", "NUTS2"])], lau])
-    rows += [dict(region_id=rid, level=lvl, boundary_version=bv, year=YEAR, layer=LAYER, variable=variable,
-                  category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
-             for variable in variables
-             for bv, lvl, rid in zip(reg["boundary_version"], reg["level"], reg["region_id"]) if rid not in have]
+    for variable in variables:
+        have = {u[0] for u in units if (variable, u[1]) not in drop}
+        rows += [dict(region_id=rid, level=lvl, boundary_version=bv, year=year, layer=LAYER, variable=variable,
+                      category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=source_id)
+                 for bv, lvl, rid in zip(reg["boundary_version"], reg["level"], reg["region_id"]) if rid not in have]
+    return rows
+
+
+def transform() -> tuple[pd.DataFrame, dict]:
+    rows = year_rows(YEAR, read(), SOURCE_ID)
     return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), LABELS_EN
 
 

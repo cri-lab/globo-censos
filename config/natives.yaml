@@ -344,6 +344,10 @@ sources:
     citizenship_country: {native: ["Monégasque"]}
   jersey/statsjersey_census2021_report:
     country_of_birth: {native: ["Jersey"]}
+  jersey/statsjersey_nationalities:
+    citizenship_country: {native: ["Jersey or British"]}
+  jersey/statsjersey_nationalities_timeline:
+    citizenship_country: {native: ["Jersey or British"]}
   guernsey/ecensus:
     country_of_birth: {native: ["Guernsey"]}
   isle_of_man/census2021:
@@ -539,6 +543,12 @@ sources:
   belgique/statbel_popstranger_timeline:   # Statbel nationality by municipality, 1 Jan 2000-2025 (timeline)
     citizenship_country: {native: ["België"]}
   belgique/statbel_origin2000_timeline:   # Statbel origin groups, 1 Jan 2000 (timeline start, Q125)
+    citizenship: {native: ["Belge d'origine belge", "Belge ayant une origine étrangère"]}
+    country_of_birth: {native: ["Né en Belgique"]}
+  belgique/statbel_origin:   # Statbel origin groups, 1 Jan 2026 (Q154 A)
+    citizenship: {native: ["Belge d'origine belge", "Belge ayant une origine étrangère"]}
+    country_of_birth: {native: ["Né en Belgique"]}
+  belgique/statbel_origin_timeline:   # Statbel origin groups, 1 Jan 2001-2025 (Q154 A)
     citizenship: {native: ["Belge d'origine belge", "Belge ayant une origine étrangère"]}
     country_of_birth: {native: ["Né en Belgique"]}
   hrvatska/dzs_census2001_timeline:   # 2001 census by county (timeline, Q84)

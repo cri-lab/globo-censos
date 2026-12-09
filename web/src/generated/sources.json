@@ -309,6 +309,29 @@
    ]
   },
   {
+   "source_id": "belgique/statbel_origin",
+   "title": "Statbel (Belgium) — Population par origine et pays de naissance, par commune (1 January 2001–2026)",
+   "downloaded": "2026-12-09",
+   "licence": "Statbel publishes its statistics for free reuse with the source cited («Source: Statbel»); the exact licence text was not checked at download time, so the raw file is not versioned until it is confirmed (regenerate with pipeline/download_statbel_origin.py).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "belgique/statbel_origin2000_timeline",
    "title": "Statbel (Belgium) — Population par origine et pays de naissance, par commune (timeline, 1 January 2000)",
    "downloaded": "2026-12-03",
@@ -325,6 +348,52 @@
    ],
    "years": [
     "2000"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "belgique/statbel_origin_timeline",
+   "title": "Statbel (Belgium) — Population par origine et pays de naissance, par commune (timeline, 1 January 2001–2025)",
+   "licence": "Statbel publishes its statistics for free reuse with the source cited («Source: Statbel»); the exact licence text was not checked (QUESTIONS.md Q126), so the raw file is not versioned (regenerate with pipeline/download_statbel_origin.py).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS2"
+   ],
+   "years": [
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
    ],
    "boundary_versions": [
     "LAU2024",
@@ -3365,6 +3434,51 @@
    ]
   },
   {
+   "source_id": "jersey/statsjersey_nationalities",
+   "title": "Statistics Jersey — adult population by nationality, end of 2016-2025 (experimental statistics)",
+   "reference": "end of each year (31 December) 2016-2025; the newest is the end of 2025.",
+   "downloaded": "2026-12-09",
+   "licence": "Creative Commons Attribution 4.0 International (https://stats.je/copyright-and-disclaimer/); attribution to Statistics Jersey. File versioned.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country"
+   ],
+   "levels": [
+    "country"
+   ],
+   "years": [
+    "2025"
+   ],
+   "boundary_versions": [
+    "JENE511"
+   ]
+  },
+  {
+   "source_id": "jersey/statsjersey_nationalities_timeline",
+   "title": "Statistics Jersey — adult population by nationality, end of 2016-2024 (timeline)",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship_country"
+   ],
+   "levels": [
+    "country"
+   ],
+   "years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "boundary_versions": [
+    "JENE511"
+   ]
+  },
+  {
    "source_id": "kosovo/kas_census2011_timeline",
    "title": "KAS — Population and Housing Census 2011, from the ASKdata census tables (Kosovo Agency of Statistics; timeline)",
    "licence": "not stated (as for 2024) — raw files not versioned; shown citing the source; permission to be requested before launch (Phase 7). Source cited as: Kosovo Agency of Statistics (KAS), Population and Housing Census 2011.",
@@ -4784,6 +4898,26 @@
    ]
   },
   {
+   "source_id": "portugal/ine_icot2023",
+   "title": "Statistics Portugal (INE) — ICOT 2023 survey: people aged 18 to 74 by self-declared ethnic group",
+   "downloaded": "2026-12-09",
+   "reference": "2023 (fieldwork January to August 2023).",
+   "licence": "INE's terms of use of its portal, which ask for the source to be cited (\"Fonte: INE\"); the exact terms are to be confirmed (Phase 7). The figures are shown citing INE.",
+   "raw_versioned": false,
+   "variables": [
+    "culture/ethnicity"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2023"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "romania/ins_census1992_timeline",
    "title": "INS — Population and Housing Census 1992: ethnicity by county (timeline)",
    "downloaded": "2026-12-02 (the workbook); 1992 rows first read on 2026-12-03.",
@@ -5959,7 +6093,7 @@
    "downloaded": "2026-12-08",
    "licence": "Open Government Licence v3.0 (GOV.WALES copyright statement, https://www.gov.wales/copyright-statement) — files versioned.",
    "url": "https://api.stats.gov.wales/v1/d11ca4b4-2cc5-4695-924b-54152498e316",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "language/welsh_speaking_ability"
    ],
@@ -6290,7 +6424,7 @@
    "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0); reuse of EU Vocabularies is authorised under Commission Decision 2011/833/EU. © European Union.",
    "reference": "current state of the authority table at download date.",
    "url": "http://publications.europa.eu/resource/authority/country",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "europa/gisco",

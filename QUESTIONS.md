@@ -1379,7 +1379,7 @@ Opciones:
 
 **Recomendación**: B, por coherencia con la regla 1 y con Q127.3. Si quieres más cobertura en 2000, la A para Gibraltar y Armenia es la menos arriesgada, porque los totales impresos permiten comprobarlo todo.
 
-## Q154 — Bélgica, país de nacimiento 2001–2026 por municipio: Statbel solo publica «nacido en Bélgica / fuera» y grupos de origen (no bloquea) · ABIERTA · 2026-12-08
+## Q154 — Bélgica, país de nacimiento 2001–2026 por municipio: Statbel solo publica «nacido en Bélgica / fuera» y grupos de origen (no bloquea) · RESPONDIDA · 2026-12-08
 **Contexto**: la nacionalidad por país y municipio de Statbel ya está en el mapa (Q63). Para el país de nacimiento, el fichero de Statbel «Origin per municipality.xlsx» (1-1-2000 a 1-1-2026, una hoja por año; descarga directa, sin bloqueo) **no trae países**. Por municipio da:
 - «Born in Belgium» / «Born out of Belgium»;
 - cruzado con los grupos de origen: «Belgian with a Belgian background», «Belgian with a foreign background» (con o sin nacionalidad belga al registrarse, uno o los dos padres) y «Non-Belgian».
@@ -1393,7 +1393,9 @@ La hoja de 2000 ya está en la línea temporal con esas mismas categorías (`bel
 
 **Recomendación**: A — es oficial, del año más reciente (2026), por municipio, y coherente con lo que ya se muestra en 2000.
 
-## Q155 — Jersey, modo Nacionalidad (vacío): «Population and migration 2025: nationalities» de Statistics Jersey (no bloquea) · ABIERTA · 2026-12-08
+**Respuesta del usuario (2026-12-09, «Adelante con las preguntas»)**: A (recomendación aceptada): Statbel «Origin per municipality» 2001–2026 con las mismas categorías que 2000; en marcha.
+
+## Q155 — Jersey, modo Nacionalidad (vacío): «Population and migration 2025: nationalities» de Statistics Jersey (no bloquea) · RESPONDIDA · 2026-12-08
 **Contexto**: Jersey no tiene modo Nacionalidad. Statistics Jersey publicó el 23-9-2026 «Population and migration 2025: nationalities and work permits» (https://stats.je/publication/population-and-migration-2025-nationalities-and-work-permits/, hoja de datos https://stats.je/d-population-and-migration-2025-datasheets-20260923/; próxima edición el 22-9-2027). Tiene tres limitaciones:
 - solo **adultos de 16 años o más**, de datos administrativos;
 - marcada como **estadística experimental** (no acreditada);
@@ -1405,7 +1407,9 @@ La hoja de 2000 ya está en la línea temporal con esas mismas categorías (`bel
 
 **Recomendación**: A — es la única cifra oficial de nacionalidad de Jersey. Las limitaciones se pueden indicar en el panel, y el universo (adultos) también.
 
-## Q156 — Islas Feroe, religión: miembros de la Iglesia nacional (Fólkakirkjan) por parroquia, Hagstova (no bloquea) · ABIERTA · 2026-12-08
+**Respuesta del usuario (2026-12-09, «Adelante con las preguntas»)**: A (recomendación aceptada): nacionalidades 2025 de Statistics Jersey, isla entera, con nota de adultos 16+ y estadística experimental; en marcha.
+
+## Q156 — Islas Feroe, religión: miembros de la Iglesia nacional (Fólkakirkjan) por parroquia, Hagstova (no bloquea) · RESPONDIDA · 2026-12-08
 **Contexto**: la religión de las Feroe en el mapa es la del censo 2011. Hagstova publica cada año, a 1 de enero, los **miembros de la Iglesia nacional** (página «Parishes», https://hagstova.fo/en/society/culture-and-religion/parishes; actualizada el 10-11-2026, próxima el 24-5-2027), en 5 tablas del StatBank (carpeta https://statbank.hagstova.fo/pxweb/en/H2/H2__MM__MM03/). **Comprobado desde aquí el 2026-12-08: el StatBank sigue dando HTTP 403 (nginx)**, tanto la web como la API PxWeb, así que no he podido ver los códigos de tabla, los años ni la geografía (probablemente parroquias). Es **una sola iglesia**: daría «miembros de la Fólkakirkjan / resto», no un desglose religioso completo.
 
 **Opciones**:
@@ -1414,7 +1418,9 @@ La hoja de 2000 ya está en la línea temporal con esas mismas categorías (`bel
 
 **Recomendación**: A, si puedes descargarla: es oficial, anual y reciente; aunque sea solo una iglesia, lo indica el panel y no se mezcla con el censo.
 
-## Q157 — Polonia, religión 2022–2024: «Wyznania religijne w Polsce» del GUS (pertenencia declarada por las iglesias) (no bloquea) · ABIERTA · 2026-12-08
+**Respuesta del usuario (2026-12-09, «Adelante con las preguntas»)**: A (recomendación aceptada): espera a que el usuario descargue la tabla del StatBank (403 desde aquí) en `data/raw/faroe/hagstova_folkakirkjan/`.
+
+## Q157 — Polonia, religión 2022–2024: «Wyznania religijne w Polsce» del GUS (pertenencia declarada por las iglesias) (no bloquea) · RESPONDIDA · 2026-12-08
 **Contexto**: la religión de Polonia en el mapa es la del censo NSP 2021 (autodeclarada, por gmina). El GUS publicó el 27-11-2025 «Wyznania religijne w Polsce w latach 2022-2024» (https://stat.gov.pl/obszary-tematyczne/inne-opracowania/wyznania-religijne/wyznania-religijne-w-polsce-w-latach-2022-2024,5,4.html): **número de fieles que declara cada iglesia o confesión**, no lo que declaran las personas. Los recuentos de cada iglesia siguen criterios distintos (bautizados, miembros…), así que no suman la población ni son una partición. Desglose regional por confirmar (PDF de 40 MB sin abrir).
 
 **Opciones**:
@@ -1423,7 +1429,9 @@ La hoja de 2000 ya está en la línea temporal con esas mismas categorías (`bel
 
 **Recomendación**: B — no es una distribución de la población (ni partición ni autodeclaración) y mezclaría criterios de cada iglesia. Si quieres verla igualmente, A solo a nivel país.
 
-## Q159 — Portugal, modo Etnicidad (vacío): encuesta ICOT 2023 del INE (no bloquea) · ABIERTA · 2026-12-08
+**Respuesta del usuario (2026-12-09, «Adelante con las preguntas»)**: B (recomendación aceptada): no se usa; el censo 2021 sigue como dato de religión de Polonia.
+
+## Q159 — Portugal, modo Etnicidad (vacío): encuesta ICOT 2023 del INE (no bloquea) · RESPONDIDA · 2026-12-08
 **Contexto**: Portugal no tiene modo Etnicidad (el censo no pregunta). El INE publicó el 22-12-2023 la encuesta ICOT 2023 («Inquérito às Condições de Vida, Origens e Trajetórias da População Residente», https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=625453580&DESTAQUESmodo=2). Su tabla 1 da el **grupo étnico autodeclarado** (Asian, White, Gypsy, Black, Mixed origin or belonging) por **NUTS 2 (versión 2013)**, en **miles**, solo **personas de 18 a 74 años**. Es una **encuesta por muestreo**, no un recuento, y algunas celdas de Azores y Madeira están suprimidas («x») o marcadas como de poca precisión.
 
 **Opciones**:
@@ -1433,7 +1441,9 @@ La hoja de 2000 ya está en la línea temporal con esas mismas categorías (`bel
 
 **Recomendación**: B — es la única cifra oficial de etnicidad de Portugal, pero las regiones insulares tienen celdas suprimidas y la geometría NUTS 2013 no coincide con la NUTS 2024 del mapa. A nivel país no hay ningún problema.
 
-## Q160 — Sitios que siguen bloqueados desde aquí (2026-12-08): ábrelos tú en el navegador si quieres (no bloquea) · ABIERTA · 2026-12-08
+**Respuesta del usuario (2026-12-09, «Adelante con las preguntas»)**: B (recomendación aceptada): ICOT 2023 solo a nivel país; en marcha.
+
+## Q160 — Sitios que siguen bloqueados desde aquí (2026-12-08): ábrelos tú en el navegador si quieres (no bloquea) · RESPONDIDA · 2026-12-08
 **Contexto**: reintenté desde este ordenador los sitios dudosos de la sección C de `docs/data-gaps-research-2026-12-07.md`. Estos siguen sin poder leerse por script (no he intentado esquivar ningún bloqueo):
 - **Malta, censo 2021, informe final vol. 1** (país de nacimiento, nacionalidad, idioma, religión): https://nso.gov.mt/census-of-population-and-housing-2021-final-report-population-migration-and-other-social-characteristics-volume-1/ — HTTP 403 (desafío Cloudflare). Además las condiciones del NSO prohíben la extracción automática sin permiso (Q74).
 - **Islas Feroe, StatBank** (religión, idioma): https://statbank.hagstova.fo/pxweb/en/H2/H2__MM__MM03/ — HTTP 403 (nginx). Ver Q156.
@@ -1447,3 +1457,21 @@ La hoja de 2000 ya está en la línea temporal con esas mismas categorías (`bel
 
 **Recomendación**: A para **Escocia (SSCQ 2024)** y **Feroe**, que parecen tener datos por región; B para el resto.
 
+**Respuesta del usuario (2026-12-09, «Adelante con las preguntas»)**: A para Escocia SSCQ 2024 y Feroe, B para el resto (recomendación aceptada): espera a que el usuario guarde los ficheros.
+
+
+## Q161 — Portugal, ICOT 2023: nombre inglés «Gypsy» y fila residual (no bloquea) · RESPONDIDA · 2026-12-09
+**Contexto**: al añadir la encuesta ICOT 2023 a nivel país (Q159 B):
+- el INE publica la categoría «Cigano», y en su propia edición inglesa la llama **«Gypsy»**. Por la regla de idioma («si el censo ya publica en inglés, el nombre inglés es el mismo») se muestra «Gypsy», pero es un término sensible;
+- los 5 grupos publicados no suman el total (7.585.000): falta un 8,8 % (no respuesta y redondeo). Para que los porcentajes sumen 1 añado la fila «Total minus the published groups (non-response and rounding)» = total − grupos publicados, como se hizo con el residual de Polonia. Es una resta de cifras publicadas, no una estimación, y se pinta como residual.
+
+**Opciones**:
+- **A)** Dejarlo así: «Gypsy» como lo publica el INE en inglés, y la fila residual.
+- **B)** Mostrar «Roma (Cigano)» en vez de «Gypsy», manteniendo el original en los datos.
+- **C)** Quitar la fila residual (los porcentajes no sumarían 1 y el validador fallaría; habría que marcar la fuente como excepción).
+
+**Recomendación**: B para el nombre (es el término habitual en las estadísticas europeas en inglés y el original sigue visible) y mantener la fila residual. Mientras no contestes, se muestra A.
+
+**Nota de descarga**: el servidor del INE cortaba la conexión al script (`requests`, ECONNRESET, 3 veces), pero los dos libros se descargaron con `curl` sin nada especial. Si prefieres que eso cuente como bloqueo y no se use, dímelo y la fuente se retira.
+
+**Respuesta del usuario (2026-12-09)**: B — se muestra «Roma (Cigano)»; la fila residual se mantiene; la descarga con curl se acepta. Además, Bélgica: en país de nacimiento manda la regla del dato más reciente (Statbel 2026, nacido dentro/fuera, por delante de Eurostat 2025 por país).

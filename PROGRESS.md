@@ -2503,3 +2503,11 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - **Sesión interactiva activa**: el usuario respondió Q154–Q157, Q159 y Q160 («Adelante con las preguntas») y la sesión interactiva está aplicándolas (ficheros sin commit modificados hasta las 01:35: Bélgica país de nacimiento Statbel «Origin per municipality» 2001–2026, Jersey nacionalidades 2025, Portugal ICOT 2023, `config/`, `web/src/`, QUESTIONS.md con la nueva Q161). No se han tocado ni incluido en este commit.
 - Sin otras tareas libres: Bélgica (Q154) la lleva la sesión interactiva; Despliegue BLOQUEADA (usuario); Andorra geometría y Bielorrusia ciudadanía ATASCADAS; Alemania espera `ZENSUS_TOKEN`; Feroe (Q156/Q160) y Escocia SSCQ 2024 esperan a que el usuario guarde los ficheros; Polonia confesiones descartada (Q157 = B).
 - Commit: solo esta entrada (`git commit --only -- PROGRESS.md`).
+
+### Sesión 2026-12-09 (respuestas a Q154–Q161)
+- Respuestas del usuario: «adelante» con las recomendaciones de Q154–Q160, más Q161 y Bélgica (AskUserQuestion).
+- **Bélgica (Q154 A)**: Statbel «Origine par commune», 1 Jan 2001–2026, por municipio (LAU2024), provincia y país: grupos de origen (`citizenship`) y nacido dentro/fuera (`country_of_birth`). Donde Eurostat da el país de nacimiento por país en el mismo año, esta fuente va como «no data». A nivel país, 2026 pasa a ser el dato por defecto del modo país de nacimiento (regla del dato más reciente, confirmada por el usuario). Crudo no versionado (licencia, Q126).
+- **Jersey (Q155 A)**: Statistics Jersey, nacionalidades de adultos de 16+ (fin de 2025, y línea temporal 2016–2024), estadística experimental; «Jersey or British» nativa.
+- **Portugal (Q159 B, Q161 B)**: encuesta ICOT 2023 del INE, grupo étnico a nivel país (18–74 años); «Cigano» se muestra «Roma (Cigano)»; fila residual = total − grupos publicados; «Branco» en el tono románico (diseño).
+- Q157 B: Polonia sin cambios. Q156/Q160: esperan ficheros del usuario (Feroe StatBank, Escocia SSCQ 2024).
+- Un solo commit para las tres fuentes (comparten los ficheros generados de categorías y paleta).

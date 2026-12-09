@@ -450,6 +450,11 @@ sources:
     - kind: hash   # the Statistics Jersey census topic page: a new census or revised profiles would appear here
       url: "https://stats.je/statistic/about-the-census/"
       note: new census (2021 is the latest; next planned 2031)
+  jersey/statsjersey_nationalities:
+    - kind: links   # new "Population and migration <year>: nationalities and work permits" report each September
+      url: https://stats.je/publications/?search_query=population+and+migration+nationalities
+      pattern: 'population-and-migration-\d{4}-nationalit'
+      note: new yearly nationalities datasheet (update DATASHEET/PUBLICATION in download_statsjersey_nationalities.py, re-run download + transform)
   jersey/statsjersey_census2021_report:
     - kind: links   # the population-characteristics page links the census report (a revised report = new link)
       url: https://stats.je/statistic/population-characteristics-census-2021/
@@ -677,6 +682,9 @@ sources:
     - {kind: http, url: "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip"}
   srbija/rzs_population:   # the database page shows the table's last update and its newest period
     - {kind: text, url: "https://data.stat.gov.rs/Home/Result/18010403?languageCode=en-US", pattern: 'Last updated on:\s*[0-9/]+', note: new SORS population estimates (table 18010403)}
+  portugal/ine_icot2023:
+    - kind: manual
+      reason: one-off INE survey (ICOT 2023); the INE file server resets scripted connections. Check the INE press releases for a new ICOT edition.
   portugal/ine_foreign_residents:   # INE indicator 0013219 (foreign residents with a residence permit)
     - {kind: json, url: "https://www.ine.pt/ine/json_indicador/pindicaMeta.jsp?varcd=0013219&lang=EN", fields: ["0.UltimoPeriodo", "0.DataUltimaAtualizacao"], note: new INE year of foreign residents by nationality (0013219)}
   portugal/ine_population_municipal:   # INE indicator 0008273 (municipal annual population estimates, population field of PTCON2024)
@@ -688,3 +696,7 @@ sources:
   liechtenstein/statistik_census2020:
     - kind: http   # the 2020 census workbook; the 2025 census results will be a new publication
       url: https://www.statistikportal.li/statistikportal/publications/213-bevoelkerungsstruktur/2020/01/1/213.2020.01.1_02_bevoelkerungsstruktur-2020-tabellen.xlsx
+  belgique/statbel_origin:
+    - kind: hash   # one workbook with a sheet per year (1 Jan 2000 onwards); a new sheet each year
+      url: "https://statbel.fgov.be/sites/default/files/files/documents/bevolking/5.13%20Herkomst/Origine%20par%20commune.xlsx"
+      note: new yearly sheet of origin by municipality (re-run download_statbel_origin.py + transform)

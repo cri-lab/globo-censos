@@ -528,7 +528,29 @@
    "русский": "Russian"
   }
  },
+ "belgique/statbel_origin": {
+  "citizenship": {
+   "Belge ayant une origine étrangère": "Belgian of foreign origin",
+   "Belge d'origine belge": "Belgian of Belgian origin",
+   "Non-belge": "Non-Belgian"
+  },
+  "country_of_birth": {
+   "Né en Belgique": "Born in Belgium",
+   "Né hors Belgique": "Born outside Belgium"
+  }
+ },
  "belgique/statbel_origin2000_timeline": {
+  "citizenship": {
+   "Belge ayant une origine étrangère": "Belgian of foreign origin",
+   "Belge d'origine belge": "Belgian of Belgian origin",
+   "Non-belge": "Non-Belgian"
+  },
+  "country_of_birth": {
+   "Né en Belgique": "Born in Belgium",
+   "Né hors Belgique": "Born outside Belgium"
+  }
+ },
+ "belgique/statbel_origin_timeline": {
   "citizenship": {
    "Belge ayant une origine étrangère": "Belgian of foreign origin",
    "Belge d'origine belge": "Belgian of Belgian origin",
@@ -11854,6 +11876,15 @@
    "Roménia": "Romania",
    "São Tomé e Príncipe": "São Tomé and Príncipe",
    "Ucrânia": "Ukraine"
+  }
+ },
+ "portugal/ine_icot2023": {
+  "ethnicity": {
+   "Asiático": "Asian",
+   "Branco": "White",
+   "Cigano": "Roma (Cigano)",
+   "Negro": "Black",
+   "Origem ou pertença mista": "Mixed origin or belonging"
   }
  },
  "romania/ins_census1992_timeline": {
