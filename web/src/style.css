@@ -518,19 +518,35 @@ button { font: inherit; color: inherit; }
 .about-link:hover { background: #2b323b; }
 .wip-tag, #wip-badge { background: rgba(32, 38, 46, 0.9); }
 /* Fold button of the detail levels: folded, only the selected level stays. */
-.segmented-fold {
-  display: grid; place-items: center; flex: none; width: 26px; height: 28px; padding: 0; margin-right: 2px;
+.segmented .segmented-fold { /* two classes: beats the padding of ".segmented button" */
+  display: grid; place-items: center; flex: none; width: 28px; height: 28px; padding: 0; margin: 0 2px 0 0;
   border: 0; border-radius: 999px; background: transparent; color: var(--text-dim); cursor: pointer;
 }
 .segmented-fold:hover { background: var(--hover); color: var(--text); }
 .segmented-fold svg { transform: rotate(180deg); transition: transform 0.2s var(--ease); }
 .segmented.folded .segmented-fold svg { transform: none; }
-.segmented.folded button[data-level]:not([aria-pressed="true"]) { display: none; }
+/* Folding is animated (user request 2026-12-09): widths, paddings and opacity ease instead of jumping. */
+:root { --fold: 0.32s var(--ease); }
+.segmented button[data-level] { max-width: 180px; transition: max-width var(--fold), padding var(--fold), margin var(--fold), opacity 0.2s, background 0.15s, color 0.15s; }
+/* The hidden buttons also give back the 2 px gap before them (margin -2px), so the folded control hugs the
+   selected level; folded, nothing scrolls, so no edge fade either (it cut "Countries" off, user review 2026-12-09). */
+.segmented.folded button[data-level]:not([aria-pressed="true"]) { max-width: 0; padding-left: 0; padding-right: 0; margin-left: -2px; opacity: 0; pointer-events: none; }
+.segmented.folded { overflow: visible; mask-image: none; }
+.segmented button[data-level] { overflow: hidden; }
+.search { transition: flex-basis var(--fold), min-width var(--fold); }
+.search-field input { transition: opacity 0.2s; }
+#topbar.folded .search:not(:focus-within) { flex: 0 0 36px; min-width: 36px; }
+#topbar.folded .search:not(:focus-within) .search-field { padding: 0 10px; }
+#topbar.folded .search:not(:focus-within) .search-field input { opacity: 0; }
+.about-link span { display: inline-block; max-width: 220px; overflow: hidden; white-space: nowrap; transition: max-width var(--fold), opacity 0.2s; }
+.about-link { transition: padding var(--fold), gap var(--fold); }
+#topbar.folded .about-link { gap: 0; padding: 6px 9px; }
+#topbar.folded .about-link span { max-width: 0; opacity: 0; }
 
 /* Menu card: logo header (folds the card), mode list, current mode and its years. */
 #modes { top: var(--gap); max-height: calc(100% - 2 * var(--gap) - 70px); gap: 10px; }
 .menu-card {
-  display: flex; flex-direction: column; width: var(--menu-w); max-height: 100%; overflow: hidden;
+  display: grid; grid-template-rows: auto 1fr; transition: grid-template-rows var(--fold); width: var(--menu-w); max-height: 100%; overflow: hidden;
   background: var(--menu-bg); -webkit-backdrop-filter: var(--menu-blur); backdrop-filter: var(--menu-blur);
   border-radius: 14px;
 }
@@ -543,7 +559,9 @@ button { font: inherit; color: inherit; }
 .brand-menu .wip-tag { flex-basis: auto; margin-left: 28px; }
 .menu-chevron { flex: none; color: var(--text-dim); transform: rotate(90deg); transition: transform 0.2s var(--ease); }
 .menu-card.folded .menu-chevron { transform: none; }
-.menu-card.folded .menu-body { display: none; }
+.menu-card.folded { grid-template-rows: auto 0fr; }
+.menu-card .menu-body { transition: opacity 0.2s; }
+.menu-card.folded .menu-body { opacity: 0; border-top-color: transparent; }
 .menu-body { display: flex; flex-direction: column; min-height: 0; overflow-y: auto; border-top: 1px solid var(--line); }
 .rail { width: auto; padding: 6px; gap: 2px; background: none; box-shadow: none; }
 .rail-btn {
@@ -583,7 +601,8 @@ button { font: inherit; color: inherit; }
   #topbar { left: var(--gap); max-width: none; background: var(--glass); padding: 8px 8px 8px 12px; }
   .brand-top { display: flex; }
   .menu-head, .menu-card .current-mode { display: none; }
-  .menu-card.folded .menu-body { display: flex; }
+  .menu-card.folded { grid-template-rows: 0fr 1fr; }
+  .menu-card.folded .menu-body { opacity: 1; }
   #modes { top: auto; max-height: 60%; }
   .menu-card { width: auto; }
   .menu-body { border-top: 0; }

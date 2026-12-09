@@ -1357,11 +1357,13 @@ function buildTopBar(): void {
   levels.setAttribute("aria-label", t("levels.heading"));
   levels.setAttribute("aria-describedby", "levels-help");
   levels.title = t("levels.help");
-  // Fold button (user request 2026-12-09): folded, the control shows only the selected level.
+  // Fold button (user request 2026-12-09): folded, the whole top bar shrinks with an animation: only the selected
+  // level stays, the search and the sources link become icons.
   const fold = el("button", undefined, "segmented-fold");
   fold.type = "button";
   const setFolded = (folded: boolean): void => {
     levels.classList.toggle("folded", folded);
+    topBar.classList.toggle("folded", folded); // the search and the sources link shrink to their icons too
     fold.setAttribute("aria-expanded", String(!folded));
     fold.title = t(folded ? "levels.unfold" : "levels.fold");
     fold.setAttribute("aria-label", fold.title);
