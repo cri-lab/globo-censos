@@ -25,3 +25,17 @@ def test_hide_sources_turns_rows_into_one_no_data_row_per_mode():
     a = df[df["region_id"] == "A"]
     assert list(a["category"]) == [schema.NO_DATA_CATEGORY] and a["share"].isna().all()
     assert sorted(df.loc[df["region_id"] == "B", "category"]) == ["p", "q"]
+
+
+def test_shown_variables_of_a_hidden_source_stay_drawn():
+    rows = [dict(region_id="A", level="oblast", boundary_version="X", year=2001, layer="culture", variable=v,
+                 category=c, value=1.0, share=0.5, source_id="hidden/src")
+            for v in ("ethnicity", "place_of_birth") for c in ("p", "q")]
+    df = b.hide_sources(schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), {"hidden/src"},
+                        {"hidden/src": {"place_of_birth"}})
+    assert list(df.loc[df["variable"] == "ethnicity", "category"]) == [schema.NO_DATA_CATEGORY]
+    assert sorted(df.loc[df["variable"] == "place_of_birth", "category"]) == ["p", "q"]
+
+
+def test_ukraine_2001_places_of_birth_are_shown():
+    assert schema.shown_variables().get("ukraine/ukrstat_census2001") == {"place_of_birth"}

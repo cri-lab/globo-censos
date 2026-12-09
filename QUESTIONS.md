@@ -1489,3 +1489,17 @@ Además, el IGE publica la **Enquisa estrutural a fogares 2023** (Galicia y sus 
 - **C)** Quitar ECEPOV‑2021 (España vuelve a gris en Idioma).
 
 **Recomendación**: A ahora; B solo si quieres el dato más reciente de Galicia aunque sea en porcentajes (como Tirol del Sur, Q149).
+
+## Q163 — Línea temporal, año 2000, país de nacimiento: Ucrania 2001 y países sin dato hasta 2002 (no bloquea) · RESPONDIDA · 2026-12-09
+**Contexto**: en el año 2000 de la línea temporal siguen grises en país de nacimiento Alemania, Bielorrusia, Ucrania, Moldavia, Rusia y casi todos los Balcanes (busco ahora otra vez censos ≤2002 de Bielorrusia 1999, Rusia 2002, Serbia 2002, Albania 2001, Montenegro/Bosnia/Kosovo 1991).
+- **Ucrania**: el censo de 2001 ya está en los datos (lugar de nacimiento por óblast), pero no se muestra por tu decisión Q77.
+- **Alemania** (primer dato: censo 2011), **Montenegro** (2003) y **Moldavia** (2004) no tienen ningún dato oficial de lugar de nacimiento hasta 2002.
+
+**Opciones**:
+- **A)** Ucrania 2001 solo en la línea temporal (años 2000–2003), con su año real; la vista actual no cambia.
+- **B)** Para los países sin nada hasta 2002, mostrar en los primeros años el primer censo posterior (Alemania 2011, Montenegro 2003, Moldavia 2004), con su año real y una nota; nunca en la vista actual.
+- **C)** Nada de lo anterior: siguen grises.
+
+**Recomendación**: A y B (se pueden elegir las dos).
+
+**Respuesta del usuario (2026-12-09)**: Ucrania — mostrar los lugares de nacimiento del censo 2001 (en todo el mapa, no solo la línea temporal; nacionalidad, idioma y ciudadanía siguen ocultas por Q77). Resto — **no**: siguen grises hasta su primer dato oficial (nueva búsqueda del 2026-12-09: Bielorrusia 1999 solo en microdatos IPUMS; Rusia 2002 sin tomo de lugar de nacimiento; Serbia 2002, Macedonia del Norte 2002, Bosnia 1991 solo residencia anterior o escaneos; Albania 2001 no tabulado; Montenegro 1991 y Kosovo sin tabla).

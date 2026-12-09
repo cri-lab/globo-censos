@@ -264,9 +264,12 @@ def _round(coords, nd=3):
     return [_round(c, nd) for c in coords]
 
 
-def hide_sources(df: pd.DataFrame, hidden: set[str]) -> pd.DataFrame:
-    """Rows of hidden sources become one `no data` row per (region, mode): the regions stay drawn, without figures."""
+def hide_sources(df: pd.DataFrame, hidden: set[str], shown: dict[str, set[str]] | None = None) -> pd.DataFrame:
+    """Rows of hidden sources become one `no data` row per (region, mode): the regions stay drawn, without figures.
+    `shown`: variables of a hidden source that stay drawn (config/hidden_sources.yaml `shown_variables`)."""
     mask = df["source_id"].astype(str).isin(hidden)
+    for sid, variables in (shown or {}).items():
+        mask &= ~((df["source_id"].astype(str) == sid) & df["variable"].astype(str).isin(variables))
     if not mask.any():
         return df
     keys = ["region_id", "level", "boundary_version", "year", "layer", "variable", "source_id"]
@@ -318,7 +321,7 @@ def _prefix_mask(s: pd.Series, prefixes: set[str]) -> np.ndarray:
 def load_level_data(area: str, level: str) -> pd.DataFrame:
     """All rows of an area's sources at a level, with national/Eurostat keys separated."""
     levels = LEVEL_ALIASES.get((area, level), {level})
-    hidden = schema.hidden_sources()
+    hidden, shown = schema.hidden_sources(), schema.shown_variables()
     frames = []
     for path in sorted(PROCESSED.glob("*")):
         if path.suffix not in (".csv", ".parquet") or not AREAS[area]["files"](path):
@@ -326,7 +329,7 @@ def load_level_data(area: str, level: str) -> pd.DataFrame:
         df = _read_level(path, levels)
         if df.empty:
             continue
-        df = hide_sources(df, hidden)
+        df = hide_sources(df, hidden, shown)
         if area == "europe" and not path.name.startswith(EUROSTAT_PREFIX):
             clash = df["variable"].isin(EUROSTAT_VARIABLES)
             df.loc[clash, "variable"] = df.loc[clash, "variable"] + NATIONAL_SUFFIX

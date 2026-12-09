@@ -2565,3 +2565,4 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Enviado el resumen de la noche por `notify.ps1` (ya pasadas las 06:00).
 - Commit: solo esta entrada.
 - Estado: **no queda ninguna `[ ]` libre** (Despliegue BLOQUEADA (usuario); Andorra geometría ATASCADA; Bielorrusia ciudadanía ATASCADA; Alemania espera `ZENSUS_TOKEN`; Malta Q74/Q160; Feroe y Escocia esperan ficheros del usuario).
+- **Ucrania, lugar de nacimiento 2001 (decisión del usuario 2026-12-09)**: se vuelve a mostrar el lugar de nacimiento del censo 2001 por óblast; nacionalidad, idioma y ciudadanía siguen ocultas (Q77). `config/hidden_sources.yaml` admite ahora `shown_variables`. Año 2000, país de nacimiento: nueva búsqueda sin resultado para BY, RU, MD, RS, ME, AL, BA, XK, MK y DE; el usuario prefiere dejarlos grises (Q163).

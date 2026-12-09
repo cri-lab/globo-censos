@@ -8,7 +8,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 
 | Mode | Countries | Oldest main-variable year | Newest main-variable year |
 |---|---|---|---|
-| Country of birth | 51 | 1991 | 2026 |
+| Country of birth | 52 | 1991 | 2026 |
 | Ethnicity | 33 | 1989 | 2026 |
 | Nationality | 52 | 1991 | 2026 |
 | Language | 37 | 1990 | 2025 |
@@ -651,6 +651,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | SK | Religion | **main** | `religion` | 1991–2011 | census | LAU (2926), NUTS0 (1), NUTS2 (4), NUTS3 (8) | `slovensko/susr_census_timeline` |
 | SM | Nationality | **main** | `citizenship_country` | 2026 | population register, Sep | country (1) | `san_marino/statistica_cittadinanza` |
 | TR | Country of birth | **main** | `place_of_birth` | 2025 | address-based population register | NUTS3 (3) | `turkey/tuik_adnks_t4` |
+| UA | Country of birth | **main** | `place_of_birth` | 2001 | census | oblast (27) | `ukraine/ukrstat_census2001` |
 | UK | Country of birth | **main** | `country_of_birth` | 1991 | census | ITL1 (1), nation (1) | `uk/nisra_census1991_timeline` |
 | UK | Country of birth | **main** | `country_of_birth` | 2001 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2001_timeline` |
 | UK | Country of birth | **main** | `country_of_birth` | 2011 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2011_timeline` |
@@ -792,6 +793,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | SE | Language, Religion |
 | SM | Country of birth, Ethnicity, Language, Religion |
 | TR | Ethnicity, Nationality, Language, Religion |
+| UA | Ethnicity, Nationality, Language, Religion |
 
 ## Newer official sources (candidates)
 

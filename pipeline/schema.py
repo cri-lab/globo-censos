@@ -60,6 +60,15 @@ def coerce(df: pd.DataFrame) -> pd.DataFrame:
 HIDDEN_SOURCES_FILE = Path(__file__).resolve().parents[1] / "config" / "hidden_sources.yaml"
 
 
+def shown_variables(path: Path = HIDDEN_SOURCES_FILE) -> dict[str, set[str]]:
+    """Variables of hidden sources that are drawn after all (config/hidden_sources.yaml `shown_variables`)."""
+    if not path.is_file():
+        return {}
+    import yaml
+    raw = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("shown_variables") or {}
+    return {str(k): set(v or []) for k, v in raw.items()}
+
+
 def hidden_sources(path: Path = HIDDEN_SOURCES_FILE) -> set[str]:
     """Source ids kept in data/processed but not drawn on the map (config/hidden_sources.yaml, QUESTIONS.md Q77)."""
     if not path.is_file():

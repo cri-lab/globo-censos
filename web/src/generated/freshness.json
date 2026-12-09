@@ -3555,6 +3555,17 @@
     }
    ]
   },
+  "UA": {
+   "birthplace": [
+    {
+     "years": "2001",
+     "kind": "census",
+     "variable": "place_of_birth",
+     "source_id": "ukraine/ukrstat_census2001",
+     "levels": "oblast (27)"
+    }
+   ]
+  },
   "UK": {
    "birthplace": [
     {

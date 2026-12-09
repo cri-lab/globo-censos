@@ -4,3 +4,7 @@
 hidden_sources:
   # Ukraine, All-Ukrainian Population Census 2001: too old next to 2021-2026 figures; no newer official data exists.
   - ukraine/ukrstat_census2001
+# Variables of a hidden source that are drawn after all (user decision 2026-12-09: Ukraine's places of birth of the
+# 2001 census are shown; its nationality, mother tongue and citizenship stay hidden).
+shown_variables:
+  ukraine/ukrstat_census2001: [place_of_birth]
