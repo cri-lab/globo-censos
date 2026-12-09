@@ -8,3 +8,4 @@ xlrd==2.0.2              # census spreadsheets (legacy .xls)
 odfpy==1.4.1             # census spreadsheets (OpenDocument .ods)
 pytest==8.3.4
 pyyaml==6.0.2
+freetype-py==2.5.1       # map label glyphs (pipeline/build_map_glyphs.py)

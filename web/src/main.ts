@@ -218,7 +218,7 @@ map.keyboard.disableRotation();
 
 // Default framing: the covered area clear of the top bar and the mode rail (their sizes before they are built:
 // style.css); small screens use their fixed start view.
-const DEFAULT_FRAME_PADDING = { top: 84, bottom: 16, left: 112, right: 16 };
+const DEFAULT_FRAME_PADDING = { top: 72, bottom: 16, left: 248, right: 16 };
 function frameDefaultView(animate: boolean): void {
   if (SMALL_SCREEN.matches) {
     map.flyTo({ center: startView.center, zoom: startView.zoom, bearing: 0, pitch: 0, animate });
@@ -1326,17 +1326,24 @@ function reopenLinkedRegion(): void {
   }
 }
 
-/** Top bar: title, current mode, detail level (segmented control) and the sources link. */
-let currentModeLabel: HTMLElement | null = null;
-function buildTopBar(): void {
-  topBar.replaceChildren();
-  const brand = el("div", undefined, "brand");
+/** Title block (logo, name, work-in-progress tag): heads the menu card on wide screens, the top bar on small ones. */
+function buildBrand(extraClass: string): HTMLElement {
+  const brand = el("div", undefined, `brand ${extraClass}`);
   brand.append(el("span", undefined, "brand-mark"), el("h1", t("app.title")));
-  // Work-in-progress notice: a badge in the top-right corner; where the top bar reaches that corner
-  // (narrower screens) the badge is hidden and this compact tag next to the title takes over (style.css).
   const wipTag = el("span", t("wip.badge"), "wip-tag");
   wipTag.title = t("wip.help");
   brand.append(wipTag);
+  return brand;
+}
+
+/** Top bar: detail level (segmented control, foldable), place search and the sources link. */
+let currentModeLabel: HTMLElement | null = null;
+const LEVELS_FOLDED_KEY = "orbis.levelsFolded";
+function buildTopBar(): void {
+  topBar.replaceChildren();
+  const brand = buildBrand("brand-top");
+  // Work-in-progress notice: a badge in the top-right corner; where the top bar reaches that corner
+  // (narrower screens) the badge is hidden and the compact tag next to the title takes over (style.css).
   if (!document.getElementById("wip-badge")) {
     const badge = el("div", t("wip.badge"), "glass");
     badge.id = "wip-badge";
@@ -1344,19 +1351,26 @@ function buildTopBar(): void {
     badge.setAttribute("role", "note");
     document.body.append(badge);
   }
-  const current = el("div", undefined, "current-mode");
-  current.setAttribute("aria-live", "polite");
-  current.append(el("span", t("controls.current"), "current-label"));
-  currentModeLabel = el("strong", modeLabel());
-  current.append(currentModeLabel, yearsLabel);
-
   const levels = el("div", undefined, "segmented");
   levels.id = "levels";
   levels.setAttribute("role", "group");
   levels.setAttribute("aria-label", t("levels.heading"));
   levels.setAttribute("aria-describedby", "levels-help");
   levels.title = t("levels.help");
-  levels.append(el("span", t("levels.heading"), "segmented-label"));
+  // Fold button (user request 2026-12-09): folded, the control shows only the selected level.
+  const fold = el("button", undefined, "segmented-fold");
+  fold.type = "button";
+  const setFolded = (folded: boolean): void => {
+    levels.classList.toggle("folded", folded);
+    fold.setAttribute("aria-expanded", String(!folded));
+    fold.title = t(folded ? "levels.unfold" : "levels.fold");
+    fold.setAttribute("aria-label", fold.title);
+    localStorage.setItem(LEVELS_FOLDED_KEY, folded ? "1" : "0");
+    requestAnimationFrame(edges);
+  };
+  fold.append(icon("chevron", 16));
+  fold.addEventListener("click", () => setFolded(!levels.classList.contains("folded")));
+  levels.append(el("span", t("levels.heading"), "segmented-label"), fold);
   for (const level of WORLD_LEVELS) {
     const b = el("button", t(level.label));
     b.type = "button";
@@ -1382,6 +1396,8 @@ function buildTopBar(): void {
   };
   levels.addEventListener("scroll", edges, { passive: true });
   window.addEventListener("resize", edges);
+  new ResizeObserver(edges).observe(levels); // also after the web font arrives or a fold
+  setFolded(localStorage.getItem(LEVELS_FOLDED_KEY) === "1");
   requestAnimationFrame(() => {
     revealPressedLevel();
     edges();
@@ -1394,7 +1410,7 @@ function buildTopBar(): void {
   about.title = t("nav.sources");
   about.href = "./sources.html";
   about.append(icon("info", 18), el("span", t("nav.sources")));
-  topBar.append(brand, current, levels, help, buildSearch(), about);
+  topBar.append(brand, levels, help, buildSearch(), about);
 }
 
 /** When the level buttons scroll sideways (narrow top bar), keep the selected one in view. */
@@ -1534,9 +1550,34 @@ function modeTitle(mode: WorldMode): string {
   return [t("mode.variables"), ...lines].join("\n");
 }
 
+const MENU_FOLDED_KEY = "orbis.menuFolded";
 function buildModeRail(): void {
   modesBox.replaceChildren();
-  const rail = el("div", undefined, "rail glass");
+  // Menu card (user request 2026-12-09, Zoom Earth style): a translucent dark card that unfolds from the logo.
+  const card = el("div", undefined, "menu-card glass");
+  const head = el("button", undefined, "menu-head");
+  head.type = "button";
+  head.setAttribute("aria-controls", "mode-menu-body");
+  const chevron = icon("chevron", 16);
+  chevron.classList.add("menu-chevron");
+  head.append(buildBrand("brand-menu"), chevron);
+  const body = el("div", undefined, "menu-body");
+  body.id = "mode-menu-body";
+  const setFolded = (folded: boolean): void => {
+    card.classList.toggle("folded", folded);
+    head.setAttribute("aria-expanded", String(!folded));
+    head.title = t(folded ? "menu.unfold" : "menu.fold");
+    localStorage.setItem(MENU_FOLDED_KEY, folded ? "1" : "0");
+    if (folded) setFlyout(null);
+    fitLegend();
+  };
+  head.addEventListener("click", () => setFolded(!card.classList.contains("folded")));
+  const current = el("div", undefined, "current-mode");
+  current.setAttribute("aria-live", "polite");
+  current.append(el("span", t("controls.current"), "current-label"));
+  currentModeLabel = el("strong", modeLabel());
+  current.append(currentModeLabel, yearsLabel);
+  const rail = el("div", undefined, "rail");
   rail.setAttribute("role", "group");
   rail.setAttribute("aria-label", t("controls.rail"));
   for (const kind of MODE_KINDS) {
@@ -1561,7 +1602,10 @@ function buildModeRail(): void {
     });
     rail.append(b);
   }
-  modesBox.append(rail, flyout);
+  body.append(rail, current);
+  card.append(head, body);
+  modesBox.append(card, flyout);
+  setFolded(localStorage.getItem(MENU_FOLDED_KEY) === "1");
   // Desktop: the flyout of the current mode starts open; small screens start with the map clear.
   setFlyout(null); // the map comes first; the variants open from the mode buttons
 }
@@ -1606,7 +1650,7 @@ function fitLegend(): void {
   if (legendPanel.hidden) return;
   const gap = SMALL_SCREEN.matches ? 8 : 12;
   const buttons = legendCard.querySelector(".corner-buttons")?.getBoundingClientRect();
-  const above = (SMALL_SCREEN.matches ? document.getElementById("topbar") : modesBox.querySelector(".rail"))?.getBoundingClientRect();
+  const above = (SMALL_SCREEN.matches ? document.getElementById("topbar") : modesBox.querySelector(".menu-card"))?.getBoundingClientRect();
   if (!buttons || !above) return;
   const panel = legendPanel.getBoundingClientRect();
   // Small screens: the windows hang below the top bar and must end above the bottom rail.

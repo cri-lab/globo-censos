@@ -9,7 +9,9 @@
  *
  * Sources (no API key; attributions shown by MapLibre and on the sources page):
  *   - OpenFreeMap vector tiles (OpenMapTiles schema, OpenStreetMap data, ODbL): water, waterways, roads, land use,
- *     place names; also its fonts for the labels.
+ *     place names.
+ *   - Label glyphs: Inter (OFL-1.1), the interface's own font, built by pipeline/build_map_glyphs.py into
+ *     web/public/fonts (user request 2026-12-09: place names in the same letters as the map-mode names).
  *   - Terrain Tiles on AWS Open Data (Mapzen terrarium encoding: SRTM, GMTED2010, ETOPO1 and others): elevation for
  *     the relief shading.
  * They are only a visual reference: no figure of the map comes from them. Every colour, width and zoom range is a
@@ -18,14 +20,18 @@
 import type { ExpressionSpecification, Map as MapLibreMap } from "maplibre-gl";
 import { t } from "./i18n.ts";
 
+/** Self-hosted glyphs; MapLibre wants an absolute URL template (the braces must stay unencoded). */
+const appBase = (import.meta.env?.BASE_URL ?? "/").replace(/\/?$/, "/");
+const origin = typeof location === "undefined" ? "" : location.origin;
+
 export const BASEMAP = {
-  glyphs: "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
+  glyphs: `${origin}${appBase}fonts/{fontstack}/{range}.pbf`,
   vectorTileJson: "https://tiles.openfreemap.org/planet",
   demTiles: "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png",
   demMaxZoom: 12,
-  fontRegular: ["Noto Sans Regular"],
-  fontBold: ["Noto Sans Bold"],
-  fontItalic: ["Noto Sans Italic"],
+  fontRegular: ["Inter-SemiBold"], // same weight as the map-mode names (style.css .rail-label)
+  fontBold: ["Inter-Bold"],
+  fontItalic: ["Inter-MediumItalic"],
   relief: {
     exaggeration: 0.5,
     shadow: "rgba(0, 0, 0, 0.6)",
