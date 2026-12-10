@@ -23,17 +23,27 @@ parties:
   # --- Parties ParlGov has but Party Facts 2023 does not link from EU-NED ---
   - {country: BE, abbr: "VLAAMS BELANG", parlgov: 993, why: link}
   - {country: BE, abbr: "CD&V", parlgov: 723, why: link}
+  - {country: BE, abbr: "PVDA", parlgov: 256, why: link}   # 2026-12-10: EU-NED gives it Party Facts 1234 (the Dutch PvdA); it is the Workers' Party of Belgium
+  - {country: BE, abbr: "PTB*PVDA", parlgov: 256, why: link}
   - {country: BG, abbr: "DB", parlgov: 57, why: link}
   - {country: CH, abbr: "FDP", parlgov: 26, why: link}
   - {country: DE, abbr: "DIE LINKE", parlgov: 791, why: link}
   - {country: DE, abbr: "PDS", parlgov: 791, why: link}
   - {country: DK, abbr: "SD", parlgov: 1629, why: link}
+  - {country: SE, abbr: "C", parlgov: 1461, why: link}          # 2026-12-10: Party Facts 7415 has no ParlGov link
   - {country: ES, abbr: "PP", parlgov: 645, why: link}
   - {country: ES, abbr: "PSOE", parlgov: 902, why: link}
   - {country: ES, abbr: "EAJ-PNV", parlgov: 1361, why: link}
   - {country: ES, abbr: "NA+", parlgov: 2723, why: link}
   - {country: FI, abbr: "PS", parlgov: 200, why: link}
   - {country: FI, abbr: "RKP", parlgov: 585, why: link}
+  - {country: FI, abbr: "VAS", parlgov: 1292, why: link}        # 2026-12-10: Left Alliance (Party Facts 1044, no ParlGov link)
+  - {country: FI, abbr: "LEFT", parlgov: 1292, why: link}
+  - {country: FI, abbr: "LIIK", parlgov: 2801, why: link}       # Movement Now
+  - {country: FI, abbr: "LIIKE", parlgov: 2801, why: link}      # Statistics Finland's abbreviation
+  - {country: FI, abbr: "PIRATE PTY", parlgov: 2412, why: link} # Pirate Party (EU-NED's Party Facts id 2687 is not the Pirates)
+  - {country: FI, abbr: "Piraattip.", parlgov: 2412, why: link}
+  - {country: FI, abbr: "SIN", parlgov: 2645, why: link}        # Blue Reform
   - {country: FR, abbr: "LR", parlgov: 658, why: link}
   - {country: FR, abbr: "MDM", parlgov: 509, why: link}
   - {country: IT, abbr: "IL POPOLO DELLA LIBERTA'", parlgov: 596, why: link}
@@ -108,3 +118,126 @@ parties:
   - {country: TR, abbr: "INDEPENDENT", class: Independents, why: independent candidates}
   - {country: FR, abbr: "DVD", class: Independents, why: "miscellaneous right (divers droite), not a party"}
   - {country: FR, abbr: "OTHER RIGHT", class: Independents, why: "same bloc as DVD (divers droite) in 1997-2017"}
+
+  # --- Link gaps found 2026-12-10 (agent check of every EU-NED party above 2 % left without a family):
+  # the same party in ParlGov (renamings, or lists ParlGov itself codes as one party), and independents.
+  - {country: "EE", abbr: "EKRE", parlgov: 417, why: link}   # ERa/EKR
+  - {country: "LT", abbr: "LITHUANIAN LIBERAL UNION", parlgov: 983, why: link}   # LiCS
+  - {country: "LV", abbr: "NA!", parlgov: 521, why: link}   # NA/TB/LNNK
+  - {country: "IE", abbr: "INDEPENDENT", class: Independents, why: independents}
+  - {country: "LV", abbr: "NACIONALA APVIENIBA VISU LATVIJAI!-TEVZEMEI UN BRIVIBAI/LNNK", parlgov: 521, why: link}   # NA/TB/LNNK
+  - {country: "LT", abbr: "FREEDOM PARTY", parlgov: 2805, why: link}   # LP
+  - {country: "IT", abbr: "LEGA", parlgov: 1436, why: link}   # LN
+  - {country: "TR", abbr: "DP", parlgov: 1141, why: link}   # DYP
+  - {country: "PL", abbr: "NL", parlgov: 629, why: link}   # SLD
+  - {country: "EE", abbr: "IE", parlgov: 1597, why: link}   # IRL
+  - {country: "GR", abbr: "KIN.AL.", parlgov: 1338, why: link}   # PASOK
+  - {country: "FR", abbr: "MODEM", parlgov: 509, why: link}   # UDF|MD
+  - {country: "IT", abbr: "AZ-IV", parlgov: 2794, why: link}   # IV
+  - {country: "LV", abbr: "NO SIRDS LATVIJAI", parlgov: 2365, why: link}   # NsL
+  - {country: "IT", abbr: "POP-SVP-PRI-UD-PRODI", parlgov: 840, why: link}   # PpP
+  - {country: "IT", abbr: "UNIONE DI CENTRO", parlgov: 226, why: link}   # UC
+  - {country: "LT", abbr: "UNION OF FARMERS' PARTY AND NEW DEMOCRACY PARTY", parlgov: 191, why: link}   # LVLS
+  - {country: "CY", abbr: "DIPA", parlgov: 2741, why: link}   # DP
+  - {country: "SK", abbr: "ZA LUDI", parlgov: 2796, why: link}   # ZAL
+  - {country: "FR", abbr: "VEC", parlgov: 873, why: link}   # V
+  - {country: "LV", abbr: "SDPS", parlgov: 1100, why: link}   # S
+  - {country: "HR", abbr: "INDEPENDENT", class: Independents, why: independents}
+  - {country: "GR", abbr: "ELLINIKI_LYSI", parlgov: 2780, why: link}   # EL
+  - {country: "LV", abbr: "LATVIJAS REĢIONU APVIENIBA", parlgov: 2366, why: link}   # LRa
+  - {country: "BE", abbr: "PTB", parlgov: 256, why: link}   # PA-PTB
+  - {country: "IE", abbr: "AONTU", parlgov: 2795, why: link}   # A
+  - {country: "LT", abbr: "UNION OF LITHUANIAN PEASANTS AND PEOPLES", parlgov: 191, why: link}   # LVLS
+  - {country: "SI", abbr: "LMS", parlgov: 2668, why: link}   # LMS
+  - {country: "ES", abbr: "IU-UPEC", parlgov: 118, why: link}   # PCE|IU
+  - {country: "LV", abbr: "LKSRSL", parlgov: 1520, why: link}   # PCTVL
+  - {country: "PT", abbr: "BE", parlgov: 557, why: link}   # BE
+  - {country: "LT", abbr: "LITHUANIAN SOCIAL DEMOCRATIC LABOUR PARTY", parlgov: 2763, why: link}   # LSDDP
+  - {country: "LV", abbr: "LATVIJAS KRIEVU SAVIENIBA", parlgov: 1520, why: link}   # PCTVL
+  - {country: "CY", abbr: "EP", parlgov: 2815, why: link}   # EP
+  - {country: "IT", abbr: "LIBERI E UGUALI", parlgov: 465, why: link}   # S
+  - {country: "IT", abbr: "SINISTRA ECOLOGIA LIBERTA'", parlgov: 465, why: link}   # S
+  - {country: "GR", abbr: "PLEFSI", parlgov: 2596, why: link}   # LE|PE
+  - {country: "GR", abbr: "PLEFSI ELEFTHERIAS", parlgov: 2596, why: link}   # LE|PE
+  - {country: "HU", abbr: "MOMENTUM", parlgov: 2659, why: link}   # MM
+  - {country: "PL", abbr: "UW", parlgov: 1104, why: link}   # D|W|U
+  - {country: "SK", abbr: "DV", parlgov: 2797, why: link}   # DV
+  - {country: "LT", abbr: "LITHUANIAN CHRISTIAN DEMOCRATIC PARTY", parlgov: 675, why: link}   # LKDP
+  - {country: "SK", abbr: "DEMOKRATI", parlgov: 2752, why: link}   # SPOLU
+  - {country: "SK", abbr: "VLAST", parlgov: 2798, why: link}   # V
+  - {country: "LT", abbr: "NS", parlgov: 2762, why: link}   # SV/NS
+  - {country: "ES", abbr: "PODEMOS-COMPROMIS-EUPV", parlgov: 2607, why: link}   # C|AV
+  - {country: "IE", abbr: "SOLIDARITY-PBP", parlgov: 2776, why: link}   # D-PRB
+  - {country: "CZ", abbr: "SNK", parlgov: 1532, why: link}   # SNK-ED
+  - {country: "ES", abbr: "PODEMOS-COM", parlgov: 2607, why: link}   # C|AV
+  - {country: "EE", abbr: "IND", class: Independents, why: independents}
+  - {country: "NO", abbr: "R", parlgov: 1638, why: link}   # RV
+  - {country: "NO", abbr: "RODT", parlgov: 1638, why: link}   # RV
+  - {country: "EE", abbr: "PP", parlgov: 2893, why: link}   # P
+  - {country: "ES", abbr: "JXCAT-JUNTS", parlgov: 2605, why: link}   # CDC|JxCat
+  - {country: "IT", abbr: "PANNELLA-BONINO", parlgov: 1296, why: link}   # R
+  - {country: "LT", abbr: "NATIONAL ALLIANCE", parlgov: 2762, why: link}   # SV/NS
+  - {country: "BE", abbr: "DÉFI", parlgov: 969, why: link}   # FDF
+  - {country: "FR", abbr: "DIV", class: Independents, why: independents}
+  - {country: "FR", abbr: "AUT", class: Independents, why: independents}
+  - {country: "FR", abbr: "DIVECO", class: Independents, why: independents}
+  - {country: "FR", abbr: "DIVERS", class: Independents, why: independents}
+
+  # --- Iceland (not in EU-NED): Statistics Iceland party names -> ParlGov party with the same native name, 2026-12-10
+  - {country: IS, abbr: "Framsóknarflokkur", parlgov: 1455, why: link}
+  - {country: IS, abbr: "Sjálfstæðisflokkur", parlgov: 1342, why: link}
+  - {country: IS, abbr: "Frjálslyndi flokkurinn", parlgov: 506, why: link}
+  - {country: IS, abbr: "Borgarahreyfingin", parlgov: 587, why: link}
+  - {country: IS, abbr: "Samfylkingin", parlgov: 1006, why: link}
+  - {country: IS, abbr: "Vinstrihreyfingin - grænt framboð", parlgov: 210, why: link}
+  - {country: IS, abbr: "Björt framtíð", parlgov: 2204, why: link}
+  - {country: IS, abbr: "Viðreisn", parlgov: 2633, why: link}
+  - {country: IS, abbr: "Flokkur fólksins", parlgov: 2632, why: link}
+  - {country: IS, abbr: "Miðflokkurinn", parlgov: 2655, why: link}
+  - {country: IS, abbr: "Sósíalistaflokkur Íslands", parlgov: 2852, why: link}
+  - {country: IS, abbr: "Aðrir og utan flokka", class: Other, why: published group of other and non-party lists}
+
+# Official national sources (pipeline/official_elections.py): an official party name -> the EU-NED abbreviation of the
+# same party in that country, where the names differ beyond case, spaces and punctuation. Links only: the family is
+# the one EU-NED's party already gets above.
+links:
+  CH:
+    "GRÜNE": GPS                 # FSO party group "GRÜNE" = Grüne Partei der Schweiz
+    "PdA/Sol.": PDA              # FSO group of the Party of Labour and solidaritéS, both Communist/Socialist in ParlGov
+  SE:
+    "Moderaterna": M
+    "Liberalerna": FP
+    "Socialdemokraterna": SAP
+    "Vänsterpartiet": VP
+    "Miljöpartiet": MP
+  PL:                            # committee names as published by the PKW
+    "KOMITET WYBORCZY PRAWO I SPRAWIEDLIWOŚĆ": PIS
+    "KOALICYJNY KOMITET WYBORCZY KOALICJA OBYWATELSKA PO .N IPL ZIELONI": KO
+    "KOALICYJNY KOMITET WYBORCZY TRZECIA DROGA POLSKA 2050 SZYMONA HOŁOWNI - POLSKIE STRONNICTWO LUDOWE": TD
+    "KOMITET WYBORCZY NOWA LEWICA": NL
+    "KOMITET WYBORCZY KONFEDERACJA WOLNOŚĆ I NIEPODLEGŁOŚĆ": KONF
+    "KOMITET WYBORCZY BEZPARTYJNI SAMORZĄDOWCY": BS
+    "KOMITET WYBORCZY POLSKA JEST JEDNA": PJJ
+    "KOMITET WYBORCZY WYBORCÓW MNIEJSZOŚĆ NIEMIECKA": MN
+  NL:
+    "GROENLINKS / Partij van de Arbeid (PvdA)": GL-PVDA
+    "Partij voor de Dieren": PVDD
+    "Nieuw Sociaal Contract (NSC)": NSC
+  HU:
+    "Mi Hazánk": MHM
+    "MNOÖ": MNOO                  # national self-government of Germans (minority list)
+  CZ:
+    "SPOLU (ODS, KDU-ČSL, TOP 09)": SPL     # the same joint list as 2021 (approved: family of its leader, ODS)
+    "STAROSTOVÉ A NEZÁVISLÍ": STAN
+    "Svoboda a přímá demokracie (SPD)": SPD
+    "PŘÍSAHA občanské hnutí": P
+  DK:                           # names without their ballot letter ("A. ")
+    "Socialdemokratiet": SD
+    "Radikale Venstre": RV
+    "Det Konservative Folkeparti": K
+    "SF - Socialistisk Folkeparti": SF
+    "Liberal Alliance": LA
+    "Venstre, Danmarks Liberale Parti": V
+  "NO":                         # quoted: a bare NO is read as false
+    "Arbeiderpartiet": DNA       # Det norske Arbeiderparti
+    "Pensjonistpartiet": PP      # Pensioners' Party (Party Facts 317)

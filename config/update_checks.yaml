@@ -709,5 +709,29 @@ sources:
     - {kind: json, url: "https://api.github.com/repos/vdeminstitute/vdemdata/commits?path=data/vdem.RData&per_page=1", fields: ["0.sha"], note: new V-Dem release in vdemdata (update COMMIT and VERSION in download_vdem_regimes.py, re-run download + transform)}
   deutschland/bundeswahlleiterin_btw:   # next regular Bundestag election 2029 (or an early one): a new year folder on the Bundestag elections page
     - {kind: text, url: "https://www.bundeswahlleiterin.de/bundestagswahlen.html", pattern: 'bundestagswahlen/20[0-9]{2}\.html', note: new Bundestag election page (add its kerg2.csv to download_bundeswahlleiterin_btw.py)}
+  schweiz/bfs_nrw:   # next National Council election October 2027: a new dataset on opendata.swiss
+    - {kind: http, url: "https://opendata.swiss/api/3/action/package_show?id=eidg-wahlen-2027", note: dataset eidg-wahlen-2027 exists (add its parteien-appendix.csv to download_bfs_nrw.py)}
+  norge/ssb_storting:   # next Storting election September 2029: table 08092 gains the year
+    - {kind: hash, url: "https://data.ssb.no/api/v0/en/table/08092", note: table 08092 changed (new election year? update YEAR in download_ssb_storting.py)}
+  sverige/scb_riksdag:   # next Riksdag election September 2030: table ME0104T3 gains the year
+    - {kind: hash, url: "https://api.scb.se/OV0104/v1/doris/en/ssd/ME/ME0104/ME0104C/ME0104T3", note: table ME0104T3 changed (new election year? update YEAR in download_scb_riksdag.py)}
+  danmark/dst_folketing:   # next Folketing election: a new FV<yy>TOT table and a new year in FVKOM
+    - {kind: hash, url: "https://api.statbank.dk/v1/tableinfo/FVKOM?format=JSON&lang=en", note: FVKOM changed (new election year? add the new FV<yy>TOT table to download_dst_folketing.py)}
+  cesko/volby_ps:   # next Chamber of Deputies election (October 2029 or early): a new psYYYY folder in the open data list
+    - {kind: text, url: "https://volby.gov.cz/opendata/opendata.htm", pattern: 'ps20[0-9]{2}', note: new Chamber of Deputies election in the open data (update BASE/CODES in download_volby_ps.py)}
+  suomi/statfi_evaa:   # next Parliamentary election (April 2027): table 13sw gains a year
+    - {kind: text, url: "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/evaa/13sw.px", pattern: '"2027"', note: new election year in StatFin 13sw (add it to YEARS in download_statfi_evaa.py)}
+  magyarorszag/nvi_ogy:   # next parliamentary election (2030): a new ogyYYYY results site
+    - {kind: http, url: "https://vtr.valasztas.hu/ogy2030/data/config.json", note: new parliamentary election results site (update SITE in download_nvi_ogy.py)}
+  nederland/kiesraad_tk:   # next House of Representatives election: a new verkiezingsuitslag-tweede-kamer-YYYY dataset
+    - {kind: text, url: "https://data.overheid.nl/data/api/3/action/package_search?q=verkiezingsuitslag-tweede-kamer&rows=50", pattern: 'verkiezingsuitslag-tweede-kamer-20(2[6-9]|[3-9][0-9])', note: new House of Representatives election on data.overheid.nl (update DATASET in download_kiesraad_tk.py)}
+  oesterreich/bmi_nrw:   # next National Council election (2029 or early): a new Nationalratswahl_YYYY page
+    - {kind: text, url: "https://www.bmi.gv.at/412/", pattern: '(?i)nationalratswahl_20(2[5-9]|[3-9][0-9])', note: new National Council election at the BMI (update PAGE/URL in download_bmi_nrw.py)}
+  polska/pkw_sejm:   # next Sejm election (autumn 2027): a new sejmsenatYYYY site
+    - {kind: http, url: "https://sejmsenat2027.pkw.gov.pl/", note: new Sejm election results site (update BASE in download_pkw_sejm.py)}
+  island/hagstofa_althingi:   # next Althingi election: a new year in KOS02121
+    - {kind: text, url: "https://px.hagstofa.is/pxen/api/v1/en/Ibuar/kosningar/althingi/althurslit/KOS02121.px", pattern: '"20(2[5-9]|[3-9][0-9])"', note: new Althingi election in KOS02121 (add the year to YEARS in download_hagstofa_althingi.py)}
+  belgie/ibz_chamber:   # next federal election (2029): a new Chamber election date in the API
+    - {kind: text, url: "https://api.electionresults.belgium.be/election/dates?ElectionTypes=Chamber&PageSize=200", pattern: '20(2[5-9]|[3-9][0-9])-', note: new Chamber election in the IBZ API (update DATE in download_ibz_chamber.py)}
   europa/euned_national:   # EU-NED (Dataverse): a new version adds elections (Switzerland 2023, Norway 2021/2025, the United Kingdom 2024 are missing in v2.0)
     - {kind: json, url: "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/IQRYP5", fields: ["data.latestVersion.versionNumber", "data.latestVersion.versionMinorNumber"], note: new EU-NED version (update the file ids in download_euned_national.py, re-run download + transform)}

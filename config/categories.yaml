@@ -1466,6 +1466,98 @@ belarus/belstat_census2019:
   - en: Russian
     original: русский
     status: ok
+belgie/ibz_chamber:
+  national_election:
+  - en: Agora
+    original: Agora
+    status: ok
+  - en: BELG.UNIE-BUB
+    original: BELG.UNIE-BUB
+    status: ok
+  - en: BLANCO
+    original: BLANCO
+    status: ok
+  - en: Christian Democratic and Flemish
+    original: CD&V
+    status: ok
+  - en: CHEZ NOUS
+    original: CHEZ NOUS
+    status: ok
+  - en: COLLECTIF CITOYEN
+    original: COLLECTIF CITOYEN
+    status: ok
+  - en: DierAnimal
+    original: DierAnimal
+    status: ok
+  - en: DéFI
+    original: DéFI
+    status: ok
+  - en: Ecolo (Green, Fr)
+    original: ECOLO
+    status: ok
+  - en: Groen (Green, Fl)
+    original: GROEN
+    status: ok
+  - en: GV-GEZOND VERSTAND
+    original: GV-GEZOND VERSTAND
+    status: ok
+  - en: LES ENGAGÉS
+    original: LES ENGAGÉS
+    status: ok
+  - en: Lutte Ouvrière
+    original: LUTTE OUVRIERE
+    status: ok
+  - en: Reformist Movement
+    original: MR
+    status: ok
+  - en: New Flemish Alliance
+    original: N-VA
+    status: ok
+  - en: Socialist Party (Fr)
+    original: PS
+    status: ok
+  - en: Workers' Party of Belgium
+    original: PTB
+    status: ok
+  - en: PTB-PVDA
+    original: PTB-PVDA
+    status: ok
+  - en: Workers' Party of Belgium
+    original: PVDA
+    status: ok
+  - en: Partij BLANCO
+    original: Parti.j BLANCO
+    status: ok
+  - en: Partij BLANCO
+    original: Partij BLANCO
+    status: ok
+  - en: RMC
+    original: RMC
+    status: ok
+  - en: Team Fouad Ahidar
+    original: Team Fouad Ahidar
+    status: ok
+  - en: Flemish Interest
+    original: VLAAMS BELANG
+    status: ok
+  - en: Volt Europa
+    original: Volt Europa
+    status: ok
+  - en: Voor U
+    original: Voor U
+    status: ok
+  - en: Voor U / Pour Vous
+    original: Voor U / Pour Vous
+    status: ok
+  - en: Vooruit (Forward)
+    original: Vooruit
+    status: ok
+  - en: l'Unie
+    original: l'Unie
+    status: ok
+  - en: Open VLD
+    original: open vld
+    status: ok
 belgique/statbel_origin:
   citizenship:
   - en: Belgian of foreign origin
@@ -9718,6 +9810,86 @@ cesko/czso_handbook2012_timeline:
   - en: Czech
     original: Český
     status: ok
+cesko/volby_ps:
+  national_election:
+  - en: '"Rebelové web: re3elove.cz"'
+    original: '"Rebelové web: re3elove.cz"'
+    status: ok
+  - en: Action of Dissatisfied Citizens
+    original: ANO 2011
+    status: ok
+  - en: Balbínova poetická strana
+    original: Balbínova poetická strana
+    status: ok
+  - en: Hnutí Generace
+    original: Hnutí Generace
+    status: ok
+  - en: Hnutí Kruh
+    original: Hnutí Kruh
+    status: ok
+  - en: Hnutí občanů a podnikatelů
+    original: Hnutí občanů a podnikatelů
+    status: ok
+  - en: Jasný Signál Nezávislých
+    original: Jasný Signál Nezávislých
+    status: ok
+  - en: Koruna Česká (monarch.str.Čech, Moravy a Slezska)
+    original: Koruna Česká (monarch.str.Čech, Moravy a Slezska)
+    status: ok
+  - en: Levice
+    original: Levice
+    status: ok
+  - en: Moravské zemské hnutí
+    original: Moravské zemské hnutí
+    status: ok
+  - en: Motoristé sobě
+    original: Motoristé sobě
+    status: ok
+  - en: Oath
+    original: PŘÍSAHA občanské hnutí
+    status: ok
+  - en: SMS – Stát Má Sloužit
+    original: SMS – Stát Má Sloužit
+    status: ok
+  - en: Together
+    original: SPOLU (ODS, KDU-ČSL, TOP 09)
+    status: ok
+  - en: Mayors and Independents -- Your Option
+    original: STAROSTOVÉ A NEZÁVISLÍ
+    status: ok
+  - en: Stačilo!
+    original: Stačilo!
+    status: ok
+  - en: Freedom and Direct Democracy
+    original: Svoboda a přímá demokracie (SPD)
+    status: ok
+  - en: 'Urza.cz: Nechceme vaše hlasy'
+    original: 'Urza.cz: Nechceme vaše hlasy'
+    status: ok
+  - en: Volt Česko
+    original: Volt Česko
+    status: ok
+  - en: Volte Pravý Blok www.cibulka.net
+    original: Volte Pravý Blok www.cibulka.net
+    status: ok
+  - en: Voluntia, protože dobrovol. je zákl. kamenem spol.
+    original: Voluntia, protože dobrovol. je zákl. kamenem spol.
+    status: ok
+  - en: VÝZVA 2025
+    original: VÝZVA 2025
+    status: ok
+  - en: ČSSD – Česká suverenita sociální demokracie
+    original: ČSSD – Česká suverenita sociální demokracie
+    status: ok
+  - en: Czech Pirate Party
+    original: Česká pirátská strana
+    status: ok
+  - en: Česká republika na 1. místě!
+    original: Česká republika na 1. místě!
+    status: ok
+  - en: ŠVÝCARSKÁ DEMOKRACIE
+    original: ŠVÝCARSKÁ DEMOKRACIE
+    status: ok
 crna_gora/monstat_census1991_timeline:
   ethnicity:
   - en: Albanians
@@ -16002,6 +16174,47 @@ danmark/dst_folk1c_timeline:
     status: ok
   - en: West Bank
     original: West Bank
+    status: ok
+danmark/dst_folketing:
+  national_election:
+  - en: A. The Social Democratic Party
+    original: A. Socialdemokratiet
+    status: ok
+  - en: B. The Danish Social-Liberal Party
+    original: B. Radikale Venstre
+    status: ok
+  - en: C. The Conservative Peoples Party
+    original: C. Det Konservative Folkeparti
+    status: ok
+  - en: F. The Socialist Peoples Party
+    original: F. SF - Socialistisk Folkeparti
+    status: ok
+  - en: H. The Citizens Party - Lars Boje Mathiesen
+    original: H. Borgernes Parti - Lars Boje Mathiesen
+    status: ok
+  - en: I. Liberal Alliance
+    original: I. Liberal Alliance
+    status: ok
+  - en: Independent candidates
+    original: Kandidater uden for partierne i alt
+    status: ok
+  - en: M. The Moderats
+    original: M. Moderaterne
+    status: ok
+  - en: O. The Danish Peoples Party
+    original: O. Dansk Folkeparti
+    status: ok
+  - en: V. Venstre, Denmarks Liberal Party
+    original: V. Venstre, Danmarks Liberale Parti
+    status: ok
+  - en: Å. The Alternative
+    original: Å. Alternativet
+    status: ok
+  - en: Æ. The Danish Democrats - Inger Støjberg
+    original: Æ. Danmarksdemokraterne - Inger Støjberg
+    status: ok
+  - en: Ø. The Red-Green Alliance
+    original: Ø. Enhedslisten - De Rød-Grønne
     status: ok
 deutschland/bundeswahlleiterin_btw:
   national_election:
@@ -52450,6 +52663,79 @@ island/hagstofa:
   - en: Zimbabwe
     original: Zimbabwe
     status: ok
+island/hagstofa_althingi:
+  national_election:
+  - en: Aðrir og utan flokka
+    original: Aðrir og utan flokka
+    status: ok
+  - en: Flokkur fólksins
+    original: Flokkur fólksins
+    status: ok
+  - en: Framsóknarflokkur
+    original: Framsóknarflokkur
+    status: ok
+  - en: Miðflokkurinn
+    original: Miðflokkurinn
+    status: ok
+  - en: Píratar
+    original: Píratar
+    status: ok
+  - en: Samfylkingin
+    original: Samfylkingin
+    status: ok
+  - en: Sjálfstæðisflokkur
+    original: Sjálfstæðisflokkur
+    status: ok
+  - en: Sósíalistaflokkur Íslands
+    original: Sósíalistaflokkur Íslands
+    status: ok
+  - en: Vinstrihreyfingin - grænt framboð
+    original: Vinstrihreyfingin - grænt framboð
+    status: ok
+  - en: Viðreisn
+    original: Viðreisn
+    status: ok
+island/hagstofa_althingi_timeline:
+  national_election:
+  - en: Aðrir og utan flokka
+    original: Aðrir og utan flokka
+    status: ok
+  - en: Björt framtíð
+    original: Björt framtíð
+    status: ok
+  - en: Borgarahreyfingin
+    original: Borgarahreyfingin
+    status: ok
+  - en: Flokkur fólksins
+    original: Flokkur fólksins
+    status: ok
+  - en: Framsóknarflokkur
+    original: Framsóknarflokkur
+    status: ok
+  - en: Frjálslyndi flokkurinn
+    original: Frjálslyndi flokkurinn
+    status: ok
+  - en: Miðflokkurinn
+    original: Miðflokkurinn
+    status: ok
+  - en: Píratar
+    original: Píratar
+    status: ok
+  - en: Samfylkingin
+    original: Samfylkingin
+    status: ok
+  - en: Sjálfstæðisflokkur
+    original: Sjálfstæðisflokkur
+    status: ok
+  - en: Sósíalistaflokkur Íslands
+    original: Sósíalistaflokkur Íslands
+    status: ok
+  - en: Vinstrihreyfingin - grænt framboð
+    original: Vinstrihreyfingin - grænt framboð
+    status: ok
+  - en: Viðreisn
+    original: Viðreisn
+    status: ok
 island/hagstofa_religion:
   religion:
   - en: Ahmadiyya Muslim Community
@@ -61067,6 +61353,59 @@ magyarorszag/ksh_census2022_timeline:
   - en: Not belong to any church, denomination
     original: Vallási közösséghez, felekezethez nem tartozó
     status: ok
+magyarorszag/nvi_ogy:
+  national_election:
+  - en: Bolgár Országos Önkormányzat
+    original: Bolgár Országos Önkormányzat
+    status: ok
+  - en: Democratic Coalition
+    original: DK
+    status: ok
+  - en: ALLIANCE OF HUNGARIAN SOLIDARITY
+    original: FIDESZ-KDNP
+    status: ok
+  - en: MGOÖ
+    original: MGOÖ
+    status: ok
+  - en: HUNGARIAN TWO-TAILED DOG PARTY
+    original: MKKP
+    status: ok
+  - en: NATIONAL SELF-GOVERNMENT OF GERMANS
+    original: MNOÖ
+    status: ok
+  - en: MROÖ
+    original: MROÖ
+    status: ok
+  - en: Magyarországi Romák Országos
+    original: Magyarországi Romák Országos
+    status: ok
+  - en: OUR HOMELAND MOVEMENT
+    original: Mi Hazánk
+    status: ok
+  - en: OHÖ
+    original: OHÖ
+    status: ok
+  - en: OLÖ
+    original: OLÖ
+    status: ok
+  - en: ORÖ
+    original: ORÖ
+    status: ok
+  - en: OSZÖ
+    original: OSZÖ
+    status: ok
+  - en: Országos Szlovén
+    original: Országos Szlovén
+    status: ok
+  - en: Országos Ukrán
+    original: Országos Ukrán
+    status: ok
+  - en: OÖÖ
+    original: OÖÖ
+    status: ok
+  - en: TISZA
+    original: TISZA
+    status: ok
 moldova/bns_census1989_timeline:
   ethnicity:
   - en: Other nationalities
@@ -62768,6 +63107,89 @@ nederland/cbs_statline_older_timeline:
     status: ok
   - en: South Africa
     original: Zuid-Afrika
+    status: ok
+nederland/kiesraad_tk:
+  national_election:
+  - en: 50PLUS
+    original: 50PLUS
+    status: ok
+  - en: BBB
+    original: BBB
+    status: ok
+  - en: BIJ1
+    original: BIJ1
+    status: ok
+  - en: Belang Van Nederland (BVNL)
+    original: Belang Van Nederland (BVNL)
+    status: ok
+  - en: CHRISTIAN DEMOCRATIC APPEAL
+    original: CDA
+    status: ok
+  - en: Christian Union
+    original: ChristenUnie
+    status: ok
+  - en: DEMOCRATS 66
+    original: D66
+    status: ok
+  - en: DE LINIE
+    original: DE LINIE
+    status: ok
+  - en: THINK
+    original: DENK
+    status: ok
+  - en: ELLECT
+    original: ELLECT
+    status: ok
+  - en: FNP
+    original: FNP
+    status: ok
+  - en: Forum for Democracy
+    original: Forum voor Democratie
+    status: ok
+  - en: GROENLINKS / Partij van de Arbeid (PvdA)
+    original: GROENLINKS / Partij van de Arbeid (PvdA)
+    status: ok
+  - en: JA21
+    original: JA21
+    status: ok
+  - en: LP (Libertaire Partij)
+    original: LP (Libertaire Partij)
+    status: ok
+  - en: NL PLAN
+    original: NL PLAN
+    status: ok
+  - en: Nieuw Sociaal Contract (NSC)
+    original: Nieuw Sociaal Contract (NSC)
+    status: ok
+  - en: Party for Freedom
+    original: PVV (Partij voor de Vrijheid)
+    status: ok
+  - en: PARTY FOR THE ANIMALS
+    original: Partij voor de Dieren
+    status: ok
+  - en: Partij voor de Rechtsstaat
+    original: Partij voor de Rechtsstaat
+    status: ok
+  - en: Piratenpartij
+    original: Piratenpartij
+    status: ok
+  - en: Socialist Party
+    original: SP (Socialistische Partij)
+    status: ok
+  - en: Reformed Political Party
+    original: Staatkundig Gereformeerde Partij (SGP)
+    status: ok
+  - en: PEOPLE'S PARTY FOR FREEDOM AND DEMOCRACY
+    original: VVD
+    status: ok
+  - en: Volt
+    original: Volt
+    status: ok
+  - en: Vrede voor Dieren
+    original: Vrede voor Dieren
+    status: ok
+  - en: Vrij Verbond
+    original: Vrij Verbond
     status: ok
 norge/ssb:
   citizenship_country:
@@ -64735,6 +65157,74 @@ norge/ssb_church_members1999_timeline:
   - en: Not a member of the Church of Norway (population minus members)
     original: Not a member of the Church of Norway (population minus members)
     status: ok
+norge/ssb_storting:
+  national_election:
+  - en: Labour Party
+    original: Arbeiderpartiet
+    status: ok
+  - en: Democratic Party of Norway
+    original: Demokratene i Norge
+    status: ok
+  - en: The Loneliness Party
+    original: Ensomhetspartiet
+    status: ok
+  - en: Peace and Justice
+    original: Fred og Rettferdighet (FOR)
+    status: ok
+  - en: Progress Party
+    original: Fremskrittspartiet
+    status: ok
+  - en: Generation Party
+    original: Generasjonspartiet
+    status: ok
+  - en: Conservative Party
+    original: Høyre
+    status: ok
+  - en: Industrial-, commerce & business Party
+    original: Industri- og Næringspartiet
+    status: ok
+  - en: Conservative
+    original: Konservativt
+    status: ok
+  - en: Christian Democratic Party
+    original: Kristelig Folkeparti
+    status: ok
+  - en: Green Party
+    original: Miljøpartiet de Grønne
+    status: ok
+  - en: Communist Party of Norway
+    original: Norges Kommunistiske Parti
+    status: ok
+  - en: The DNI Party
+    original: Partiet DNI
+    status: ok
+  - en: Partiet Sentrum
+    original: Partiet Sentrum
+    status: ok
+  - en: Pasientfokus
+    original: Pasientfokus
+    status: ok
+  - en: The Pensioners' Party
+    original: Pensjonistpartiet
+    status: ok
+  - en: Save Ullevål Hospital
+    original: Redd Ullevål sykehus
+    status: ok
+  - en: Red Party
+    original: Rødt
+    status: ok
+  - en: Centre Party
+    original: Senterpartiet
+    status: ok
+  - en: Socialist Left Party
+    original: Sosialistisk Venstreparti
+    status: ok
+  - en: The Welfare and Innovation Party
+    original: Velferd og innovasjonspartiet
+    status: ok
+  - en: Liberal Party
+    original: Venstre
+    status: ok
 norge/ssb_timeline:
   citizenship_country:
   - en: Afghanistan
@@ -65324,6 +65814,44 @@ norge/ssb_timeline:
     status: ok
   - en: Saint Kitts and Nevis
     original: Saint Kitts and Nevis
+    status: ok
+oesterreich/bmi_nrw:
+  national_election:
+  - en: BGE
+    original: BGE
+    status: ok
+  - en: BIER
+    original: BIER
+    status: ok
+  - en: Freedom Party of Austria
+    original: FPÖ
+    status: ok
+  - en: GAZA
+    original: GAZA
+    status: ok
+  - en: The Greens - The Green Alternative
+    original: GRÜNE
+    status: ok
+  - en: KEINE
+    original: KEINE
+    status: ok
+  - en: Communist Party of Austria
+    original: KPÖ
+    status: ok
+  - en: LMP
+    original: LMP
+    status: ok
+  - en: MFG
+    original: MFG
+    status: ok
+  - en: NEOS - The New Austria
+    original: NEOS
+    status: ok
+  - en: Social Democratic Party of Austria
+    original: SPÖ
+    status: ok
+  - en: Austrian People's Party
+    original: ÖVP
     status: ok
 osterreich/statistik_austria_bevstand:
   citizenship_country:
@@ -69932,6 +70460,44 @@ polska/gus_census2021:
     status: ok
   - en: '"Epiphany" Laymen''s Home Missionary Movement'
     original: Świecki Ruch Misyjny "Epifania"
+    status: ok
+polska/pkw_sejm:
+  national_election:
+  - en: CIVIC COALITION
+    original: KOALICYJNY KOMITET WYBORCZY KOALICJA OBYWATELSKA PO .N IPL ZIELONI
+    status: ok
+  - en: THIRD WAY
+    original: KOALICYJNY KOMITET WYBORCZY TRZECIA DROGA POLSKA 2050 SZYMONA HOŁOWNI - POLSKIE STRONNICTWO LUDOWE
+    status: ok
+  - en: KOMITET WYBORCZY ANTYPARTIA
+    original: KOMITET WYBORCZY ANTYPARTIA
+    status: ok
+  - en: NONPARTISAN LOCAL GOVERNMENT ACTIVISTS
+    original: KOMITET WYBORCZY BEZPARTYJNI SAMORZĄDOWCY
+    status: ok
+  - en: CONFEDERATION LIBERTY AND INDEPENDENCE
+    original: KOMITET WYBORCZY KONFEDERACJA WOLNOŚĆ I NIEPODLEGŁOŚĆ
+    status: ok
+  - en: KOMITET WYBORCZY NORMALNY KRAJ
+    original: KOMITET WYBORCZY NORMALNY KRAJ
+    status: ok
+  - en: NEW LEFT
+    original: KOMITET WYBORCZY NOWA LEWICA
+    status: ok
+  - en: POLAND IS ONE
+    original: KOMITET WYBORCZY POLSKA JEST JEDNA
+    status: ok
+  - en: LAW AND JUSTICE
+    original: KOMITET WYBORCZY PRAWO I SPRAWIEDLIWOŚĆ
+    status: ok
+  - en: KOMITET WYBORCZY RUCH NAPRAWY POLSKI
+    original: KOMITET WYBORCZY RUCH NAPRAWY POLSKI
+    status: ok
+  - en: GERMAN MINORITY
+    original: KOMITET WYBORCZY WYBORCÓW MNIEJSZOŚĆ NIEMIECKA
+    status: ok
+  - en: KOMITET WYBORCZY WYBORCÓW RUCHU DOBROBYTU I POKOJU
+    original: KOMITET WYBORCZY WYBORCÓW RUCHU DOBROBYTU I POKOJU
     status: ok
 polska/udsc_statuses:
   residence_permit_citizenship_country:
@@ -75208,6 +75774,56 @@ san_marino/statistica_cittadinanza:
   - en: Sammarinese
     original: Sammarinesi
     status: ok
+schweiz/bfs_nrw:
+  national_election:
+  - en: CSP
+    original: CSP
+    status: ok
+  - en: EDU
+    original: EDU
+    status: ok
+  - en: EVP
+    original: EVP
+    status: ok
+  - en: FDP
+    original: FDP
+    status: ok
+  - en: FGA
+    original: FGA
+    status: ok
+  - en: GLP
+    original: GLP
+    status: ok
+  - en: GREENS
+    original: GRÜNE
+    status: ok
+  - en: LPS
+    original: LPS
+    status: ok
+  - en: Lega
+    original: Lega
+    status: ok
+  - en: MCR
+    original: MCR
+    status: ok
+  - en: Centre
+    original: Mitte
+    status: ok
+  - en: PdA/Sol.
+    original: PdA/Sol.
+    status: ok
+  - en: SD
+    original: SD
+    status: ok
+  - en: SP
+    original: SP
+    status: ok
+  - en: SVP
+    original: SVP
+    status: ok
+  - en: Others
+    original: Übrige
+    status: ok
 severna_makedonija/makstat_census1994_timeline:
   ethnicity:
   - en: Austrian
@@ -77864,6 +78480,178 @@ srbija/rzs_census2022:
     status: ok
   - en: Christian, Protestant
     original: Хришћанска, протестантска
+    status: ok
+suomi/statfi_evaa:
+  national_election:
+  - en: AP
+    original: AP
+    status: ok
+  - en: EOP
+    original: EOP
+    status: ok
+  - en: FP
+    original: FP
+    status: ok
+  - en: Christian Democrats in Finland
+    original: KD
+    status: ok
+  - en: Centre Party of Finland
+    original: KESK
+    status: ok
+  - en: KL
+    original: KL
+    status: ok
+  - en: National Coalition Party
+    original: KOK
+    status: ok
+  - en: KRIP
+    original: KRIP
+    status: ok
+  - en: KaL
+    original: KaL
+    status: ok
+  - en: LIBE
+    original: LIBE
+    status: ok
+  - en: LIIKE
+    original: LIIKE
+    status: ok
+  - en: Muut
+    original: Muut
+    status: ok
+  - en: Finns Party
+    original: PS
+    status: ok
+  - en: Piraattip.
+    original: Piraattip.
+    status: ok
+  - en: Swedish People's Party of Finland
+    original: RKP
+    status: ok
+  - en: The Finnish Social Democratic Party
+    original: SDP
+    status: ok
+  - en: SKE
+    original: SKE
+    status: ok
+  - en: SKP
+    original: SKP
+    status: ok
+  - en: SML
+    original: SML
+    status: ok
+  - en: The Left Alliance
+    original: VAS
+    status: ok
+  - en: The Greens
+    original: VIHR
+    status: ok
+  - en: VKK
+    original: VKK
+    status: ok
+  - en: Vapauden liitto
+    original: VL
+    status: ok
+suomi/statfi_evaa_timeline:
+  national_election:
+  - en: EOP
+    original: EOP
+    status: ok
+  - en: FP
+    original: FP
+    status: ok
+  - en: KA (2015)
+    original: KA (2015)
+    status: ok
+  - en: Christian Democrats in Finland
+    original: KD
+    status: ok
+  - en: Centre Party of Finland
+    original: KESK
+    status: ok
+  - en: KIPU (2003)
+    original: KIPU (2003)
+    status: ok
+  - en: KL
+    original: KL
+    status: ok
+  - en: National Coalition Party
+    original: KOK
+    status: ok
+  - en: KP (2019)
+    original: KP (2019)
+    status: ok
+  - en: KTP (2019)
+    original: KTP (2019)
+    status: ok
+  - en: KaL
+    original: KaL
+    status: ok
+  - en: LIB (2007)
+    original: LIB (2007)
+    status: ok
+  - en: LIBE
+    original: LIBE
+    status: ok
+  - en: LLP (1999)
+    original: LLP (1999)
+    status: ok
+  - en: Muut
+    original: Muut
+    status: ok
+  - en: Muutos2011 (2015)
+    original: Muutos2011 (2015)
+    status: ok
+  - en: Finns Party
+    original: PS
+    status: ok
+  - en: Piraattip.
+    original: Piraattip.
+    status: ok
+  - en: REM (1999)
+    original: REM (1999)
+    status: ok
+  - en: Swedish People's Party of Finland
+    original: RKP
+    status: ok
+  - en: The Finnish Social Democratic Party
+    original: SDP
+    status: ok
+  - en: "Finnish Pensioners\x92 Party"
+    original: SEP (1999)
+    status: ok
+  - en: SIK (2007)
+    original: SIK (2007)
+    status: ok
+  - en: SKE
+    original: SKE
+    status: ok
+  - en: SKP
+    original: SKP
+    status: ok
+  - en: SKS (2007)
+    original: SKS (2007)
+    status: ok
+  - en: SSP (2011)
+    original: SSP (2011)
+    status: ok
+  - en: STL (2019)
+    original: STL (2019)
+    status: ok
+  - en: STP (2015)
+    original: STP (2015)
+    status: ok
+  - en: SVR (2011)
+    original: SVR (2011)
+    status: ok
+  - en: The Left Alliance
+    original: VAS
+    status: ok
+  - en: The Greens
+    original: VIHR
+    status: ok
+  - en: YVP (2007)
+    original: YVP (2007)
     status: ok
 suomi/statfi_vaerak:
   citizenship_country:
@@ -83610,6 +84398,35 @@ sverige/scb:
     status: ok
   - en: Foreign born
     original: Foreign born
+    status: ok
+sverige/scb_riksdag:
+  national_election:
+  - en: The Centre Party
+    original: Centerpartiet
+    status: ok
+  - en: The Christian Democratic Party
+    original: Kristdemokraterna
+    status: ok
+  - en: The Liberal Party
+    original: Liberalerna
+    status: ok
+  - en: The Green Party
+    original: Miljöpartiet
+    status: ok
+  - en: The Moderate Party
+    original: Moderaterna
+    status: ok
+  - en: The Social Democratic Party
+    original: Socialdemokraterna
+    status: ok
+  - en: The Sweden Democrats
+    original: Sverigedemokraterna
+    status: ok
+  - en: The Left Party
+    original: Vänsterpartiet
+    status: ok
+  - en: Other Parties
+    original: övriga partier
     status: ok
 sverige/scb_timeline:
   country_of_birth:

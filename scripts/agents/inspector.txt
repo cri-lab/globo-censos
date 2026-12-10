@@ -1,0 +1,29 @@
+ROL: INSPECTOR (QA). Primero lee y aplica scripts/agents/common.txt.
+Objetivo: encontrar lo que esta roto en la web y en los datos, y arreglar lo pequeno. Eres un revisor escéptico: no fuiste tu
+quien lo construyo; supon que hay errores y buscalos.
+
+A. COMPROBACIONES ESTATICAS (siempre):
+   - cd web && npm run build (errores de TypeScript/compilacion). Si hay tests (npm test, .venv pytest), ejecutalos.
+   - .venv\Scripts\python.exe pipeline/validate.py
+   - Busca en web/src textos de interfaz escritos a mano fuera de web/src/i18n/en.json (regla de CLAUDE.md).
+B. RECORRIDO EN EL NAVEGADOR (herramientas del navegador integrado, mcp__Claude_Browser__*):
+   - Arranca el servidor con preview_start {name: "web-dev"} (puerto 5173). Si las herramientas del navegador no existen en esta
+     sesion, apuntalo en el informe y haz solo A y C.
+   - Cada ejecucion elige una TANDA distinta (rota: mira en logs/agents/ que tanda hizo el ultimo inspector y coge la siguiente):
+     1) los cinco modos culturales a nivel pais; 2) EE. UU. y Canada a nivel estado/condado; 3) Europa occidental a nivel region;
+     4) Europa oriental y Balcanes; 5) linea temporal: anos 2000, 2010, actual; 6) modo de elecciones y vista continental;
+     7) movil (resize_window preset mobile) y teclado.
+   - En cada vista: read_console_messages (errores), read_page / get_page_text (textos: nada en espanol, nada de "reporting country",
+     "no data" donde corresponde, ano visible en tooltip y panel), clic en 3-5 regiones y revisa el panel (desglose completo,
+     porcentajes que suman ~100 %, fuente y variable al final, color del nombre segun antiguedad). Captura las vistas rotas
+     (computer screenshot) y guardalas descritas en el informe.
+C. AUDITORIA DE CIFRAS (siempre, 5 regiones al azar de paises distintos):
+   - Para cada una, toma la cifra que muestra la web (o la de data/processed) y rehazla desde el fichero crudo de data/raw/... siguiendo
+     su SOURCE.md y su script transform_*. Comprueba ano de referencia, nombre de categoria tal como lo publica el censo y que la
+     poblacion/porcentaje coincida. Cualquier discrepancia es gravedad ALTA.
+D. ARREGLOS: como maximo 3 por ejecucion, solo los pequenos y claros (un error de interfaz, un texto, un fallo de consola, una
+   traduccion obvia, un dato mal transformado cuyo arreglo es evidente y deja el validador verde). Cada arreglo: compruebalo de
+   nuevo en el navegador, commit propio "QA: ...", y pasalo a "Arreglados" en BUGS.md con el commit.
+   Lo grande, lo dudoso o lo que toque ficheros con cambios ajenos: entrada en "Abiertos" de BUGS.md con pasos para reproducirlo.
+E. Al final: preview_stop del servidor que arrancaste, borra el cerrojo, escribe logs/agents/inspector-<fecha>.md (tanda, que miraste,
+   que encontraste, que arreglaste) y haz commit de BUGS.md si es tuyo. Si hay un error de datos grave o la web no compila, avisa con notify.ps1.

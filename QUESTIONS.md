@@ -1523,7 +1523,50 @@ Criterios del agente (revisables, no bloquean): votos en el extranjero fuera (si
 
 **Pendiente (no bloquea)**:
 - **Q164.1 Reino Unido**: EU-NED da el Reino Unido por regiones NUTS 2 de 2016 (= ITL 2, 41 regiones) y el mapa solo tiene geometría ITL 1 y de autoridades locales. Opciones: **A**) añadir la geometría oficial ITL 2 (ONS, enero de 2021) como nivel nuevo del Reino Unido; **B**) esperar a los resultados oficiales por circunscripción (Electoral Commission / House of Commons Library), que además traen 2024, que EU-NED no tiene. Recomendación: **B** (más nuevo y oficial) y A solo si B se retrasa.
+  - **Añadido 2026-12-10**: el fichero oficial 2024 de la House of Commons Library (`electionresults.parliament.uk`, Open Parliament Licence) ya está localizado: votos por candidato en las 650 circunscripciones, con su nación y región inglesa, y el total oficial de votos válidos (28.809.340, que coincide exactamente con la suma de candidatos). El mapa no tiene geometría de circunscripciones 2024 ni una unidad «Reino Unido entero» (el nivel más alto es el de las 4 naciones). Opciones: **B1**) sumar las circunscripciones por nación (4 naciones) y por región ITL 1 (las circunscripciones encajan exactamente en ellas; suma exacta, sin repartir); **B2**) además añadir la geometría oficial de circunscripciones 2024 (ONS, OGL) como nivel nuevo. Recomendación: **B1** ya y B2 después.
 - **Q164.2 Canarias**: EU-NED da las dos provincias (Las Palmas, Santa Cruz de Tenerife), que no son unidades NUTS 2024 (las NUTS 3 de 2024 son islas). Opciones: **A**) sumar las dos provincias en la NUTS 2 ES70 (agregación: necesita aprobación); **B**) dejar Canarias en gris hasta tener resultados por municipio del Ministerio del Interior. Recomendación: **A** (suma exacta de votos, sin repartir nada).
+
+- **Q164.3 Partidos sucesores sin familia en ParlGov 2024** (no bloquea; 2026-12-10): las fuentes oficiales nuevas traen partidos que ParlGov 2024 aún no clasifica. Caso que ya se ve: **Die Mitte** (Suiza, 14 % en 2023), fusión en 2021 del PDC/CVP (democracia cristiana en ParlGov) y el PBD/BDP (conservador). Con la regla aprobada sale **Unaligned** (gris), como BSW o Volt en Alemania. Opciones: **A**) dejarlo así hasta que ParlGov lo clasifique; **B**) cuando un partido es sucesor directo de uno clasificado (fusión o cambio de nombre documentado por Party Facts u otra fuente académica), usar la familia del predecesor principal (Die Mitte → democracia cristiana, por el CVP). Recomendación: **B**, anotando el caso en `config/election_families.yaml`.
+  - **Añadido 2026-12-10, partidos nuevos sin predecesor**: el caso más visible es **TISZA**, ganador de Hungría 2026 (53 %), que sale Unaligned (gris) en todo el país; igual Motoristé sobě (CZ 6,8 %), Konfederacja (PL 7,2 %), BSW (DE). Opciones: **A**) gris hasta que ParlGov los clasifique; **C**) asignarles familia con otra fuente académica abierta (p. ej. la Chapel Hill Expert Survey 2024, que clasifica TISZA, BSW…), citada en el yaml. Recomendación: **C** si la licencia de CHES lo permite (lo compruebo antes de aplicarlo).
+
+- **Q164.4 Coaliciones de EU-NED sin familia** (no bloquea; 2026-12-10): revisión de todos los partidos de EU-NED >2 % que salían Unaligned. Los mismos partidos con otro nombre (61 casos: Lega, EKRE, Isamaa, KINAL, PTB, Nowa Lewica…) ya están enlazados con `why: link`; los independientes (IE, HR, EE, «divers» de Francia) van como Independents. Quedan **listas conjuntas**, que según la regla aprobada toman la familia del socio principal: ¿apruebas el líder propuesto de cada una? (propuesta comprobada en ParlGov; donde dice «sin propuesta» el líder no está en ParlGov y seguiría Unaligned). También nuevas en fuentes oficiales: **Stačilo!** (Chequia 2025, 4,3 %, lista encabezada por KSČM). Dudas aparte: «Ecologiste» de Francia (bloque «divers» del Ministerio → Independents, o Verts → Green) y «NO ONE» de Bulgaria (opción «no apoyo a nadie», no es un partido → residual). Recomendación: aprobar todos los líderes con propuesta y tratar «NO ONE» como residual.
+  - HU 2014 «Osszefogas» 26.2 % (líder propuesto: MSZP → Social democracy)
+  - RO 2012 «Alianta Romania Dreapta» 16.3 % (líder propuesto: PD-L → Liberal)
+  - CZ 2021 «Pirati a Starostove» 15.6 % (líder propuesto: STAN → Liberal)
+  - PL 2023 «TRZECIA DROGA» 14.5 % (líder propuesto: sin propuesta)
+  - ES 2023 «SUMAR» 12.5 % (líder propuesto: sin propuesta)
+  - HU 2018 «MSZP-PARBESZED» 12.4 % (líder propuesto: MSZP → Social democracy)
+  - HR 2020 «DPMS-LED COALITION» 10.9 % (líder propuesto: DP → Right-wing)
+  - BG 2017 «OBEDINENI PATRIOTI» 9.1 % (líder propuesto: VMRO → Conservative (sin verificar))
+  - LT 2008 «Koalicija Darbo partija + Jaunimas» 9.0 % (líder propuesto: DP → Liberal)
+  - SK 2023 «OLANO A PRIATELIA: OLANO, NEKA, NOVA, SLOBODNI A ZODPOVEDNI, PACIVALE » 9.0 % (líder propuesto: OLaNO → Conservative)
+  - PL 2015 «ZJEDNOCZONA LEWICA» 7.6 % (líder propuesto: SLD → Social democracy)
+  - BG 2014 «PATRIOTICHEN FRONT» 7.4 % (líder propuesto: NFSB → Right-wing (sin verificar))
+  - PL 2023 «KONFEDERACJA WOLNOSC I NIEPODLEGLOSC» 7.1 % (líder propuesto: KORWIN / Nowa Nadzieja → Conservative)
+  - FR 2012 «Front de Gauche» 7.0 % (líder propuesto: PCF → Communist/Socialist)
+  - SK 2020 «Spolu - obcianska demokracia» 6.9 % (líder propuesto: PS → Liberal)
+  - LT 2016 «ANTI-CORRUPTION COALITION OF KRISTUPAS KRIVICKAS AND NAGLIS PUTEIKIS» 6.4 % (líder propuesto: LCP → Right-wing)
+  - GR 2015 «PASOK.DIMAR» 6.3 % (líder propuesto: PASOK → Social democracy)
+  - HR 2016 «FOR PRIME MINISTER» 4.1 % (líder propuesto: MB365 → Social democracy)
+  - HR 2020 «PAMETNO-IP-FOKUS» 4.0 % (líder propuesto: Pametno → Liberal)
+  - HR 2016 «THE ONLY OPTION» 4.0 % (líder propuesto: ZiZi → Right-wing)
+  - SK 2020 «MKO» 3.9 % (líder propuesto: SMK-MKP → Conservative)
+  - IT 2022 «ALLEANZA VERDI E SINISTRA» 3.6 % (líder propuesto: Europa Verde (FdV lineage) → Green/Ecologist)
+  - SI 2022 «POVEŽIMO SLOVENIJO (KONKRETNO, ZELENI, SLS, NLS, NS)» 3.4 % (líder propuesto: Konkretno (SMC lineage) → Social democracy (sin verificar))
+  - BG 2013 «DEMOKRATI ZA SILNA BALGARIA-BALGARSKI DEMOKRATICHESKI FORUM» 2.9 % (líder propuesto: DSB → Conservative)
+  - HR 2011 «BUZ-PGS-HRS» 2.9 % (líder propuesto: PGS → Special issue)
+  - HR 2011 «HSP AS-HCSP» 2.8 % (líder propuesto: HSP AS → Right-wing)
+  - CZ 2021 «Trikolora Svobodni Soukromnici» 2.8 % (líder propuesto: Tri → Right-wing)
+  - IT 2006 «Rosa nel Pugno» 2.6 % (líder propuesto: SDI → Social democracy)
+  - BG 2017 «NOVA REPUBLIKA» 2.4 % (líder propuesto: DSB → Conservative)
+  - FR 2007 «MAJORITE PRESIDENTIELLE» 2.4 % (líder propuesto: NC → Liberal)
+  - HR 2016 «ZIVI ZID-PH-AM» 2.3 % (líder propuesto: ZiZi → Right-wing)
+  - IT 2013 «Rivoluzione Civile» 2.2 % (líder propuesto: PRC → Communist/Socialist)
+  - LT 2024 «Taikos koalicija (Darbo partija, Lietuvos krikščioniškosios demokratij» 2.2 % (líder propuesto: DP → Liberal)
+  - HU 2006 «MIEP-Jobbik a Harmadik Ut partszovetseg» 2.2 % (líder propuesto: MIEP → Right-wing)
+  - HR 2020 «RESTART-REFORMISTI» 2.2 % (líder propuesto: SDP → Social democracy)
+  - IT 2001 «Il Girasole» 2.2 % (líder propuesto: FdV → Green/Ecologist)
+  - HR 2016 «PAMETNO-ZA GRAD» 2.0 % (líder propuesto: Pametno → Liberal)
 
 ## Q165 — Forma de gobierno: fuente y territorios · RESPONDIDA · 2026-12-09
 Decisiones del usuario (2026-12-09):

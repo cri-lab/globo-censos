@@ -528,6 +528,23 @@
    "русский": "Russian"
   }
  },
+ "belgie/ibz_chamber": {
+  "national_election": {
+   "CD&V": "Christian Democratic and Flemish",
+   "ECOLO": "Ecolo (Green, Fr)",
+   "GROEN": "Groen (Green, Fl)",
+   "LUTTE OUVRIERE": "Lutte Ouvrière",
+   "MR": "Reformist Movement",
+   "N-VA": "New Flemish Alliance",
+   "PS": "Socialist Party (Fr)",
+   "PTB": "Workers' Party of Belgium",
+   "PVDA": "Workers' Party of Belgium",
+   "Parti.j BLANCO": "Partij BLANCO",
+   "VLAAMS BELANG": "Flemish Interest",
+   "Vooruit": "Vooruit (Forward)",
+   "open vld": "Open VLD"
+  }
+ },
  "belgique/statbel_origin": {
   "citizenship": {
    "Belge ayant une origine étrangère": "Belgian of foreign origin",
@@ -1757,6 +1774,18 @@
    "Český": "Czech"
   }
  },
+ "cesko/volby_ps": {
+  "national_election": {
+   "\"Rebelové web: re3elove.cz\"": "\"Rebelové web: re3elove.cz\"",
+   "ANO 2011": "Action of Dissatisfied Citizens",
+   "PŘÍSAHA občanské hnutí": "Oath",
+   "SPOLU (ODS, KDU-ČSL, TOP 09)": "Together",
+   "STAROSTOVÉ A NEZÁVISLÍ": "Mayors and Independents -- Your Option",
+   "Svoboda a přímá demokracie (SPD)": "Freedom and Direct Democracy",
+   "Urza.cz: Nechceme vaše hlasy": "Urza.cz: Nechceme vaše hlasy",
+   "Česká pirátská strana": "Czech Pirate Party"
+  }
+ },
  "crna_gora/monstat_census1991_timeline": {
   "ethnicity": {
    "Albanci": "Albanians",
@@ -2232,6 +2261,22 @@
   "national_church_membership": {
    "Ikke medlem af Folkekirken": "Not member of National Church",
    "Medlem af Folkekirken": "Member of National Church"
+  }
+ },
+ "danmark/dst_folketing": {
+  "national_election": {
+   "A. Socialdemokratiet": "A. The Social Democratic Party",
+   "B. Radikale Venstre": "B. The Danish Social-Liberal Party",
+   "C. Det Konservative Folkeparti": "C. The Conservative Peoples Party",
+   "F. SF - Socialistisk Folkeparti": "F. The Socialist Peoples Party",
+   "H. Borgernes Parti - Lars Boje Mathiesen": "H. The Citizens Party - Lars Boje Mathiesen",
+   "Kandidater uden for partierne i alt": "Independent candidates",
+   "M. Moderaterne": "M. The Moderats",
+   "O. Dansk Folkeparti": "O. The Danish Peoples Party",
+   "V. Venstre, Danmarks Liberale Parti": "V. Venstre, Denmarks Liberal Party",
+   "Å. Alternativet": "Å. The Alternative",
+   "Æ. Danmarksdemokraterne - Inger Støjberg": "Æ. The Danish Democrats - Inger Støjberg",
+   "Ø. Enhedslisten - De Rød-Grønne": "Ø. The Red-Green Alliance"
   }
  },
  "deutschland/bundeswahlleiterin_btw": {
@@ -10230,6 +10275,15 @@
    "Vallási közösséghez, felekezethez nem tartozó": "Not belong to any church, denomination"
   }
  },
+ "magyarorszag/nvi_ogy": {
+  "national_election": {
+   "DK": "Democratic Coalition",
+   "FIDESZ-KDNP": "ALLIANCE OF HUNGARIAN SOLIDARITY",
+   "MKKP": "HUNGARIAN TWO-TAILED DOG PARTY",
+   "MNOÖ": "NATIONAL SELF-GOVERNMENT OF GERMANS",
+   "Mi Hazánk": "OUR HOMELAND MOVEMENT"
+  }
+ },
  "moldova/bns_census1989_timeline": {
   "ethnicity": {
    "Alte naţionalităţi": "Other nationalities",
@@ -10789,6 +10843,20 @@
    "Zuid-Afrika": "South Africa"
   }
  },
+ "nederland/kiesraad_tk": {
+  "national_election": {
+   "CDA": "CHRISTIAN DEMOCRATIC APPEAL",
+   "ChristenUnie": "Christian Union",
+   "D66": "DEMOCRATS 66",
+   "DENK": "THINK",
+   "Forum voor Democratie": "Forum for Democracy",
+   "PVV (Partij voor de Vrijheid)": "Party for Freedom",
+   "Partij voor de Dieren": "PARTY FOR THE ANIMALS",
+   "SP (Socialistische Partij)": "Socialist Party",
+   "Staatkundig Gereformeerde Partij (SGP)": "Reformed Political Party",
+   "VVD": "PEOPLE'S PARTY FOR FREEDOM AND DEMOCRACY"
+  }
+ },
  "norge/ssb_church_members": {
   "national_church_membership": {
    "Medlemmer og tilhørige i Dnk": "Members of the Church of Norway"
@@ -10797,6 +10865,40 @@
  "norge/ssb_church_members1999_timeline": {
   "national_church_membership": {
    "Medlemmer i Den norske kyrkja": "Members of the Church of Norway"
+  }
+ },
+ "norge/ssb_storting": {
+  "national_election": {
+   "Arbeiderpartiet": "Labour Party",
+   "Demokratene i Norge": "Democratic Party of Norway",
+   "Ensomhetspartiet": "The Loneliness Party",
+   "Fred og Rettferdighet (FOR)": "Peace and Justice",
+   "Fremskrittspartiet": "Progress Party",
+   "Generasjonspartiet": "Generation Party",
+   "Høyre": "Conservative Party",
+   "Industri- og Næringspartiet": "Industrial-, commerce & business Party",
+   "Konservativt": "Conservative",
+   "Kristelig Folkeparti": "Christian Democratic Party",
+   "Miljøpartiet de Grønne": "Green Party",
+   "Norges Kommunistiske Parti": "Communist Party of Norway",
+   "Partiet DNI": "The DNI Party",
+   "Pensjonistpartiet": "The Pensioners' Party",
+   "Redd Ullevål sykehus": "Save Ullevål Hospital",
+   "Rødt": "Red Party",
+   "Senterpartiet": "Centre Party",
+   "Sosialistisk Venstreparti": "Socialist Left Party",
+   "Velferd og innovasjonspartiet": "The Welfare and Innovation Party",
+   "Venstre": "Liberal Party"
+  }
+ },
+ "oesterreich/bmi_nrw": {
+  "national_election": {
+   "FPÖ": "Freedom Party of Austria",
+   "GRÜNE": "The Greens - The Green Alternative",
+   "KPÖ": "Communist Party of Austria",
+   "NEOS": "NEOS - The New Austria",
+   "SPÖ": "Social Democratic Party of Austria",
+   "ÖVP": "Austrian People's Party"
   }
  },
  "osterreich/statistik_austria_bevstand": {
@@ -12319,6 +12421,18 @@
    "Świadkowie Jehowy": "Jehovah's Witnesses",
    "Światowy Uniwersytet Duchowy Brahma Kumaris": "Brahma Kumaris World Spiritual University",
    "Świecki Ruch Misyjny \"Epifania\"": "\"Epiphany\" Laymen's Home Missionary Movement"
+  }
+ },
+ "polska/pkw_sejm": {
+  "national_election": {
+   "KOALICYJNY KOMITET WYBORCZY KOALICJA OBYWATELSKA PO .N IPL ZIELONI": "CIVIC COALITION",
+   "KOALICYJNY KOMITET WYBORCZY TRZECIA DROGA POLSKA 2050 SZYMONA HOŁOWNI - POLSKIE STRONNICTWO LUDOWE": "THIRD WAY",
+   "KOMITET WYBORCZY BEZPARTYJNI SAMORZĄDOWCY": "NONPARTISAN LOCAL GOVERNMENT ACTIVISTS",
+   "KOMITET WYBORCZY KONFEDERACJA WOLNOŚĆ I NIEPODLEGŁOŚĆ": "CONFEDERATION LIBERTY AND INDEPENDENCE",
+   "KOMITET WYBORCZY NOWA LEWICA": "NEW LEFT",
+   "KOMITET WYBORCZY POLSKA JEST JEDNA": "POLAND IS ONE",
+   "KOMITET WYBORCZY PRAWO I SPRAWIEDLIWOŚĆ": "LAW AND JUSTICE",
+   "KOMITET WYBORCZY WYBORCÓW MNIEJSZOŚĆ NIEMIECKA": "GERMAN MINORITY"
   }
  },
  "polska/udsc_statuses": {
@@ -14000,6 +14114,13 @@
    "Sammarinesi": "Sammarinese"
   }
  },
+ "schweiz/bfs_nrw": {
+  "national_election": {
+   "GRÜNE": "GREENS",
+   "Mitte": "Centre",
+   "Übrige": "Others"
+  }
+ },
  "severna_makedonija/makstat_census1994_timeline": {
   "ethnicity": {
    "Австријци": "Austrian",
@@ -14952,6 +15073,45 @@
    "Хришћанска, остале хришћанске": "Christian, Other Christian",
    "Хришћанска, православна": "Christian, Orthodox",
    "Хришћанска, протестантска": "Christian, Protestant"
+  }
+ },
+ "suomi/statfi_evaa": {
+  "national_election": {
+   "KD": "Christian Democrats in Finland",
+   "KESK": "Centre Party of Finland",
+   "KOK": "National Coalition Party",
+   "PS": "Finns Party",
+   "RKP": "Swedish People's Party of Finland",
+   "SDP": "The Finnish Social Democratic Party",
+   "VAS": "The Left Alliance",
+   "VIHR": "The Greens",
+   "VL": "Vapauden liitto"
+  }
+ },
+ "suomi/statfi_evaa_timeline": {
+  "national_election": {
+   "KD": "Christian Democrats in Finland",
+   "KESK": "Centre Party of Finland",
+   "KOK": "National Coalition Party",
+   "PS": "Finns Party",
+   "RKP": "Swedish People's Party of Finland",
+   "SDP": "The Finnish Social Democratic Party",
+   "SEP (1999)": "Finnish Pensioners Party",
+   "VAS": "The Left Alliance",
+   "VIHR": "The Greens"
+  }
+ },
+ "sverige/scb_riksdag": {
+  "national_election": {
+   "Centerpartiet": "The Centre Party",
+   "Kristdemokraterna": "The Christian Democratic Party",
+   "Liberalerna": "The Liberal Party",
+   "Miljöpartiet": "The Green Party",
+   "Moderaterna": "The Moderate Party",
+   "Socialdemokraterna": "The Social Democratic Party",
+   "Sverigedemokraterna": "The Sweden Democrats",
+   "Vänsterpartiet": "The Left Party",
+   "övriga partier": "Other Parties"
   }
  },
  "switzerland/bfs_structural_survey": {

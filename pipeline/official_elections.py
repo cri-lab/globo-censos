@@ -24,8 +24,12 @@ EUNED = schema.RAW_DIR / "europa" / "euned_national" / "eu_ned_national_nuts2024
 LAYER, VARIABLE = "politics", "national_election"
 
 
+# Letters without a Unicode decomposition, written without them in EU-NED ("Hoyre", "Rodt")
+FOLD = str.maketrans({"ø": "o", "æ": "ae", "œ": "oe", "ß": "ss", "đ": "d", "ł": "l", "ı": "i", "þ": "th", "ð": "d"})
+
+
 def norm(name: str) -> str:
-    s = unicodedata.normalize("NFKD", str(name)).casefold()
+    s = unicodedata.normalize("NFKD", str(name).casefold().translate(FOLD))
     return re.sub(r"[^a-z0-9]", "", "".join(c for c in s if not unicodedata.combining(c)))
 
 
@@ -34,7 +38,10 @@ def _euned() -> pd.DataFrame:
     e = pd.read_csv(EUNED, low_memory=False, usecols=["country_code", "year", "party_abbreviation", "party_english",
                                                        "party_native", "partyfacts_id"])
     e["y"] = e["year"].astype(str).str[:4].astype(int)
-    return e.sort_values("y", ascending=False).drop_duplicates(["country_code", "party_abbreviation"])
+    # Newest row of each party, preferring rows with a Party Facts id (EU-NED leaves it empty in some years)
+    e["linked"] = e["partyfacts_id"].notna()
+    return (e.sort_values(["linked", "y"], ascending=False)
+            .drop_duplicates(["country_code", "party_abbreviation"]))
 
 
 @lru_cache(maxsize=1)
@@ -80,13 +87,27 @@ def with_gaps(data: pd.DataFrame, bv: str = "NUTS2024") -> pd.DataFrame:
         have = set(data.loc[data["level"] == level, "region_id"])
         gaps += [[rid, level, year] for rid in sorted(cat[level] - have)]
     gap = pd.DataFrame(gaps, columns=["region_id", "level", "year"]).assign(
-        category=schema.NO_DATA_CATEGORY, value=None, share=None)
-    return pd.concat([data, gap], ignore_index=True)
+        category=schema.NO_DATA_CATEGORY, value=float("nan"), share=float("nan"))
+    return pd.concat([data, gap], ignore_index=True).assign(boundary_version=bv)
+
+
+def with_gaps_per_year(data: pd.DataFrame, bv: str = "NUTS2024") -> pd.DataFrame:
+    """Timeline files: `no data` for every other region of each level used, in every year (each year covers the
+    whole geometry)."""
+    cat = national_catalog(bv)
+    gaps = []
+    for (level, year), g in data.groupby(["level", "year"]):
+        gaps += [[rid, level, year] for rid in sorted(cat[level] - set(g["region_id"]))]
+    gap = pd.DataFrame(gaps, columns=["region_id", "level", "year"]).assign(
+        category=schema.NO_DATA_CATEGORY, value=float("nan"), share=float("nan"))
+    return pd.concat([data, gap], ignore_index=True).assign(boundary_version=bv)
 
 
 def write(df: pd.DataFrame, out: Path, source_id: str, labels: dict[str, str], fams: dict[str, dict[str, str]],
           bv: str = "NUTS2024") -> None:
-    df = df.assign(boundary_version=bv, layer=LAYER, variable=VARIABLE, source_id=source_id)
+    if "boundary_version" not in df:
+        df = df.assign(boundary_version=bv)
+    df = df.assign(layer=LAYER, variable=VARIABLE, source_id=source_id)
     df = schema.coerce(df[schema.COLUMNS].sort_values(["region_id", "year", "category"]))
     df.to_csv(out, index=False)
     cats = sorted(c for c in df["category"].unique() if c != schema.NO_DATA_CATEGORY)
