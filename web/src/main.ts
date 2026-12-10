@@ -13,7 +13,7 @@ import { SHORTCUT_HELP, isTyping, shortcutFor, steppedYear, type ShortcutAction 
 import { compositionSegments, formatShare, panelModel, sharesOfPopulation, yearTrack, type PanelModel } from "./panel";
 import { sourceKind, tooltipModel, type TooltipRow } from "./tooltip";
 import { dataConfig, devAgeUnitsUrl, devGeojsonUrl, devModeUrl, devPropsUrl, devSearchUrl, devTilesUrl } from "./data-urls";
-import { fold, parseIndex, search, type IndexedRow } from "./search";
+import { fold, parseIndex, search, variants as queryVariants, type IndexedRow } from "./search";
 import { readState, writeState, type ViewState } from "./urlstate";
 import { CLASSIFICATION_KEYS, MODE_GROUPS, MODE_KINDS, groupOfKind, paintFor, parsePayload, type MapMode } from "./modes";
 import { candidateKeys, kindKeys } from "./unified";
@@ -1249,7 +1249,11 @@ function buildSearch(): HTMLElement {
     const rows = (await Promise.all(SEARCH_FILES.map(loadSearchIndex))).flat();
     if (mySeq !== seq) return;
     const groups = searchGroups(groupIndex(), q, 4, [currentKind, ...MODE_KINDS]).map((group) => ({ group }));
-    results = [...groups, ...search(rows, q, 8 - Math.min(groups.length, 3), (r) => layerOfRow(r) !== null).map((place) => ({ place }))];
+    const places = search(rows, q, 8 - Math.min(groups.length, 3), (r) => layerOfRow(r) !== null).map((place) => ({ place }));
+    // A place named exactly as typed ("Bavaria", "Germany") comes before the groups, which otherwise lead the list.
+    const typed = queryVariants(fold(q.split(",")[0]));
+    const exact = (o: { place: IndexedRow }): boolean => typed.includes(o.place.folded) || typed.includes(o.place.foldedOther);
+    results = [...places.filter(exact), ...groups, ...places.filter((o) => !exact(o))];
     render(q);
   };
   input.addEventListener("input", () => void run());

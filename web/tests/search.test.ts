@@ -56,7 +56,7 @@ test("whole words come before word starts", () => {
     [3, "Clujeni", "", "", 0, 0, 1, 1],
   ]));
   assert.deepEqual(search(r, "münchen").map((x) => x.i), [1, 0]);
-  assert.deepEqual(search(r, "cluj").map((x) => x.i), [3, 2]);
+  assert.deepEqual(search(r, "cluj").map((x) => x.i), [2, 3]);
 });
 
 test("text after a comma narrows by context", () => {
@@ -70,4 +70,28 @@ test("limit, preferred rows, empty query and duplicates", () => {
   assert.deepEqual(search(rows, "  ,x"), []);
   const twice = [...rows, ...parseIndex("g", index([[9, "Munich", "München", "Upper Bavaria, Germany", 0, 0, 1, 1]]))];
   assert.equal(search(twice, "munich").length, 1);
+});
+
+test("abbreviations, short leading words and U.S. county suffixes", () => {
+  const r = parseIndex("u", index([
+    [0, "England", "", "United Kingdom", -6, 50, 2, 56],
+    [1, "Kent", "", "United Kingdom", 0, 51, 1.5, 51.5],
+    [2, "Ukk", "", "Veszprém County, Hungary", 17, 47, 17.1, 47.1],
+    [3, "Saint Petersburg", "", "Russia", 29, 59, 31, 61],
+    [4, "Cook", "", "Illinois, United States", -88, 41, -87, 42],
+    [5, "United States", "", "", -125, 25, -66, 49],
+  ]));
+  assert.deepEqual(search(r, "uk").map((x) => x.i), [0, 1, 2]);
+  assert.deepEqual(search(r, "United Kingdom").map((x) => x.i), [0, 1]);
+  assert.deepEqual(search(r, "St Petersburg").map((x) => x.i), [3]);
+  assert.deepEqual(search(r, "Cook County").map((x) => x.i), [4]);
+  assert.deepEqual(search(r, "USA").map((x) => x.i)[0], 5);
+});
+
+test("of two equal names the clearly larger unit comes first", () => {
+  const r = parseIndex("t", index([
+    [0, "Texas", "", "Missouri, United States", -92, 37, -91.5, 37.5],
+    [1, "Texas", "", "United States", -106, 26, -93, 36],
+  ]));
+  assert.deepEqual(search(r, "texas").map((x) => x.i), [1, 0]);
 });
