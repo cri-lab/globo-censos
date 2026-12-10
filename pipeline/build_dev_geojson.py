@@ -859,6 +859,28 @@ LAKES_TOLERANCE = 0.002
 LAKES_MIN_PART_AREA = 1e-5
 
 
+# Smallest enclosed water body taken from the gaps between countries, in square degrees (the Caspian is about 40).
+INLAND_SEA_MIN_AREA = 0.5
+
+
+def inland_seas() -> list[dict]:
+    """Water enclosed by land that no lake file holds (the Caspian Sea): the holes of the union of every Natural Earth
+    country. Without them the web only had the elevation tiles there, which disagree from tile to tile and drew the
+    sea in blocks (user report 2026-12-10). Geometry only, no figures."""
+    import geopandas as gpd
+    from shapely.geometry import Polygon
+
+    land = gpd.read_file(NATURAL_EARTH_ZIP).geometry.make_valid().union_all()
+    parts = getattr(land, "geoms", [land])
+    seas = []
+    for part in parts:
+        for ring in getattr(part, "interiors", []):
+            hole = Polygon(ring)
+            if hole.area >= INLAND_SEA_MIN_AREA:
+                seas.append({"type": "Feature", "geometry": hole.__geo_interface__, "properties": {"name": ""}})
+    return seas
+
+
 def build_lakes() -> Path:
     """Natural Earth lakes (target `world_lakes`), drawn as water above the regions: statistical units include
     inland water (pipeline/download_natural_earth_lakes.py). Geometry only, no figures."""
@@ -874,6 +896,7 @@ def build_lakes() -> Path:
                 "geometry": row.geometry.__geo_interface__,
                 "properties": {"name": getattr(row, "name", None) or ""},
             })
+    features += inland_seas()
     simplify_features(features, LAKES_TOLERANCE, LAKES_MIN_PART_AREA)
     features = [f for f in features if f["geometry"] and f["geometry"].get("coordinates")]
     for f in features:

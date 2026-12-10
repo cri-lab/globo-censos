@@ -41,6 +41,22 @@ export const BASEMAP = {
   urban: { color: "#0b1118", opacity: [[8, 0.05], [11, 0.12], [14, 0.16]] as [number, number][] },
   /** Open sea over the relief (the elevation tiles also shade the sea floor): the map's water colour (main.ts). */
   sea: "#1d3f62",
+  /**
+   * Sea depth (user request 2026-12-10: "the ocean is too empty and dull"): the elevation tiles' sea floor
+   * (ETOPO1 and others) coloured from light shelf water to the dark abyss, drawn under the land. Metres -> colour.
+   */
+  depth: [
+    [-8000, "#0c2138"], [-5000, "#122c49"], [-3500, "#17365a"], [-2000, "#1d3f62"],
+    // Flat from -150 m up: the elevation tiles are noisy near sea level (shallow inland seas such as the northern
+    // Caspian came out in visible blocks, user report 2026-12-10); the coastal glow gives the light edge instead.
+    [-1000, "#22486e"], [-400, "#28537c"], [-150, "#2e5e8b"], [0, "#2e5e8b"],
+  ] as [number, string][],
+  /** Soft light band of water along every coast (world outline drawn wide and blurred under the land, main.ts). */
+  coastGlow: {
+    color: "#7fb4e0",
+    opacity: 0.5,
+    width: [[0, 6], [3, 12], [6, 20], [8, 24]] as [number, number][],
+  },
   water: "#28537c",
   river: "#2f5f8d",
   road: "rgba(12, 17, 24, 0.27)",
@@ -52,7 +68,7 @@ const VECTOR = "basemap";
 const DEM = "basemap-dem";
 /** First basemap layer: every region fill and hatch goes below it (main.ts addRegionLayers). */
 export const RELIEF_LAYER = "basemap-relief";
-const UNDER = [RELIEF_LAYER, "basemap-sea", "basemap-urban"];
+const UNDER = ["basemap-depth", "basemap-coast-glow", RELIEF_LAYER, "basemap-urban"];
 const OVER = ["basemap-water", "basemap-rivers", "basemap-roads"];
 const LABELS = ["basemap-seas", "basemap-countries", "basemap-city-dots", "basemap-places"];
 export const BASEMAP_LAYERS = [...UNDER, ...OVER, ...LABELS];
@@ -87,6 +103,20 @@ function addSources(map: MapLibreMap): void {
   });
 }
 
+export const DEPTH_LAYER = "basemap-depth";
+/** Sea depth colours: the lowest basemap layer, right above the background and below every land fill. */
+export function addBasemapDepth(map: MapLibreMap, before?: string): void {
+  addSources(map);
+  map.addLayer({
+    id: DEPTH_LAYER,
+    type: "color-relief",
+    source: DEM,
+    paint: {
+      "color-relief-color": ["interpolate", ["linear"], ["elevation"], ...BASEMAP.depth.flat()] as unknown as ExpressionSpecification,
+    },
+  }, before);
+}
+
 /** Relief and built-up areas: call before the region layers' anchor (lakes) exists, right above the world layers. */
 export function addBasemapUnder(map: MapLibreMap, before?: string): void {
   addSources(map);
@@ -103,15 +133,6 @@ export function addBasemapUnder(map: MapLibreMap, before?: string): void {
       "hillshade-accent-color": r.accent,
       "hillshade-illumination-anchor": "map",
     },
-  }, before);
-  map.addLayer({
-    id: "basemap-sea",
-    type: "fill",
-    source: VECTOR,
-    "source-layer": "water",
-    minzoom: 3,
-    filter: ["==", ["get", "class"], "ocean"],
-    paint: { "fill-color": BASEMAP.sea },
   }, before);
   map.addLayer({
     id: "basemap-urban",
@@ -273,7 +294,7 @@ export function addBasemapLabels(map: MapLibreMap): void {
 /** Basemap layers by the switch that shows them in the settings window (user decision 2026-12-07). */
 export const BASEMAP_GROUPS = {
   terrain: [RELIEF_LAYER, "basemap-urban"],
-  water: ["basemap-sea", "basemap-water", "basemap-rivers", "basemap-seas"],
+  water: ["basemap-depth", "basemap-coast-glow", "basemap-water", "basemap-rivers", "basemap-seas"],
   roads: ["basemap-roads"],
   places: ["basemap-countries", "basemap-city-dots", "basemap-places"],
 } as const;

@@ -46,7 +46,7 @@ import { OUTLINE_MINZOOM, SELECTED_OUTLINE, countryBorderPaint, regionOutlinePai
 import sourcesData from "./generated/sources.json" with { type: "json" };
 import { sourceAnchor, type SourcesFile } from "./sources-model";
 import { nativeSpec, restLabel, wholePopulationPayload } from "./nonnative";
-import { BASEMAP, BASEMAP_GROUPS, RELIEF_LAYER, addBasemapLabels, addBasemapOver, addBasemapUnder, setBasemapGroupVisible, type BasemapGroup } from "./basemap";
+import { BASEMAP, BASEMAP_GROUPS, RELIEF_LAYER, addBasemapDepth, addBasemapLabels, addBasemapOver, addBasemapUnder, setBasemapGroupVisible, type BasemapGroup } from "./basemap";
 import { LEGEND_SAMPLE, NATION_FAMILY_LABEL, colorFor, homeNationColor, nationName, nationsWithColors } from "./palette";
 import {
   NODATA_BASE_COLOR,
@@ -2687,6 +2687,26 @@ map.on("load", async () => {
   // World background: "no data" for covered countries without a data layer, "not covered" elsewhere.
   map.addSource(WORLD_SOURCE, { type: "geojson", data: devGeojsonUrl(WORLD_FILE, DATA) });
   const covered: ExpressionSpecification = ["==", ["get", "coverage"], "no_data"];
+  // Sea depth and a soft glow along the coasts, under every land fill (user request 2026-12-10, basemap.ts).
+  // The glow is the world outline drawn wide and blurred: the land covers its inner half and the shared land borders.
+  addBasemapDepth(map);
+  const glow = BASEMAP.coastGlow;
+  const glowWidth = ["interpolate", ["exponential", 1.4], ["zoom"], ...glow.width.flat()] as unknown as ExpressionSpecification;
+  map.addLayer({
+    id: "basemap-coast-glow",
+    type: "line",
+    source: WORLD_SOURCE,
+    // Gone past zoom 8: the 1:10m world outline no longer matches the detailed coasts there, and the wide blurred line
+    // over every coast is the costliest part of the sea to draw.
+    maxzoom: 8,
+    layout: { "line-join": "round" },
+    paint: {
+      "line-color": glow.color,
+      "line-opacity": ["interpolate", ["linear"], ["zoom"], 6.5, glow.opacity, 8, 0] as unknown as ExpressionSpecification,
+      "line-width": glowWidth,
+      "line-blur": glowWidth,
+    },
+  });
   map.addLayer({
     id: "world-fill",
     type: "fill",
