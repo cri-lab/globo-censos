@@ -16,6 +16,9 @@ interface ModePalette {
   /** Colour of a "home" category (a country's own name, e.g. "Estonia") where it is a foreign country. */
   abroad_colors?: Record<string, string>;
   abroad_family?: Record<string, string>;
+  /** Election mode: party names used by another family in some countries ({country code: {party: colour}}). */
+  by_country?: Record<string, Record<string, string>>;
+  by_country_family?: Record<string, Record<string, string>>;
 }
 
 interface Palette {
@@ -66,7 +69,8 @@ export function colorFor(modeKey: string | undefined, category: string, sourceId
     const home = homeNationColor(sourceId, regionId);
     if (home) return home;
   }
-  return m?.colors[category] ?? provisionalColor(category);
+  const local = regionId ? m?.by_country?.[regionId.slice(0, 2)]?.[category] : undefined;
+  return local ?? m?.colors[category] ?? provisionalColor(category);
 }
 
 /** Nation colour of the country a source (and, for multi-country sources, a region code) belongs to. */

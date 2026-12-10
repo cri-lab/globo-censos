@@ -183,7 +183,12 @@ def write(df: pd.DataFrame, labels: dict[str, str], out: Path, source_id: str,
 
 def build() -> tuple[pd.DataFrame, pd.DataFrame, dict[str, str], dict[str, dict[str, str]]]:
     e = load()
-    labels = dict(zip(e["category"], e["english"]))
+    # English name: the most frequent one EU-NED gives the party, never its "Other" (Denmark 2022 labels two parties so)
+    eng = e[(e["english"] != "Other") | (e["category"] == "OTHER")]
+    labels = (eng.groupby(["category", "english"]).size().reset_index(name="n")
+              .sort_values(["category", "n", "english"], ascending=[True, False, True])
+              .drop_duplicates("category").set_index("category")["english"].to_dict())
+    labels.update({c: c for c in set(e["category"]) - set(labels)})
     labels[UNATTRIBUTED_CATEGORY] = UNATTRIBUTED_CATEGORY
     data = breakdown(e)
     newest = data.groupby("region_id")["year"].transform("max")

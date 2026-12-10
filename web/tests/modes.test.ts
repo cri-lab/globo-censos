@@ -40,9 +40,10 @@ test("hierarchical census labels show only their last part, unless it is ambiguo
   assert.equal(shortLabel("Italian", sibs), "Italian");
 });
 
-test("mode groups: People holds the five census kinds, Politics the form of government", () => {
+test("mode groups: People holds the five census kinds, Politics the form of government and elections", () => {
   assert.deepEqual(MODE_GROUPS.map((g) => g.id), ["people", "politics"]);
-  assert.deepEqual(MODE_GROUPS[0].kinds, MODE_KINDS.filter((k) => k !== "government"));
+  assert.deepEqual(MODE_GROUPS[0].kinds, MODE_KINDS.filter((k) => k !== "government" && k !== "election"));
+  assert.equal(groupOfKind("election").id, "politics");
   assert.equal(groupOfKind("religion").id, "people");
   assert.equal(groupOfKind("government").id, "politics");
 });

@@ -8,9 +8,9 @@ import { classifyRegion, type ModePayload } from "./styling.ts";
 import { colorFor, residualFor } from "./palette.ts";
 import { NODATA_BASE_COLOR, NODATA_PATTERN_ID, patternId } from "./hatch.ts";
 
-export type ModeKind = "birthplace" | "ethnicity" | "nationality" | "language" | "religion" | "government";
+export type ModeKind = "birthplace" | "ethnicity" | "nationality" | "language" | "religion" | "government" | "election";
 
-export const MODE_KINDS: ModeKind[] = ["birthplace", "ethnicity", "nationality", "language", "religion", "government"];
+export const MODE_KINDS: ModeKind[] = ["birthplace", "ethnicity", "nationality", "language", "religion", "government", "election"];
 /** The census modes (group "People"). */
 export const PEOPLE_KINDS: ModeKind[] = ["birthplace", "ethnicity", "nationality", "language", "religion"];
 
@@ -26,7 +26,7 @@ export interface ModeGroup {
 }
 export const MODE_GROUPS: ModeGroup[] = [
   { id: "people", kinds: PEOPLE_KINDS },
-  { id: "politics", kinds: ["government"] },
+  { id: "politics", kinds: ["government", "election"] },
 ];
 
 /**
@@ -105,6 +105,7 @@ export const EUROPE_MODES: MapMode[] = [
   { key: "religion__national_church_membership", kind: "religion", label: "mode.eu.nat.national_church_membership", variableLabel: "variable.eu.nat.national_church_membership" },
   { key: "politics__regime_type", kind: "government", label: "mode.regime_type", variableLabel: "variable.regime_type" },
   { key: "politics__regimes_of_the_world", kind: "government", label: "mode.regimes_of_the_world", variableLabel: "variable.regimes_of_the_world" },
+  { key: "politics__national_election", kind: "election", label: "mode.national_election", variableLabel: "variable.national_election" },
 ];
 
 /** Canada (Census 2021, Census Profile by census division). */

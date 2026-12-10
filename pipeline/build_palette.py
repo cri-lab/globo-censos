@@ -157,6 +157,27 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
     rules = [(re.compile(p.removeprefix(ORIGINAL), re.I), t, p.startswith(ORIGINAL))
              for p, t in flatten(mode.get("rules", []), pairs=True)]
     search = mode.get("match", "full") == "search"
+    # Election mode (Q164): the family of each party comes from the transform's .families.json sidecars
+    # ({country: {party: ParlGov family}}). A party name used by different families in different countries
+    # ("Socialistische Partij" in Belgium and the Netherlands) takes its most common family here and the others in
+    # `by_country` ({country code: {party: colour}}), which the web reads with the region code.
+    party_fam, party_other = {}, []
+    if "party_families" in mode:
+        pf = mode["party_families"]
+        seen: dict[str, dict[str, str]] = {}
+        for name in pf["files"]:
+            for country, parties in json.loads((schema.PROCESSED_DIR / name).read_text(encoding="utf-8")).items():
+                for cat, fam in parties.items():
+                    if fam not in pf["map"]:
+                        continue   # "Other": EU-NED's small-party group, residual
+                    seen.setdefault(cat, {})[country] = pf["map"][fam]
+        for cat, by in seen.items():
+            counts: dict[str, int] = {}
+            for f in by.values():
+                counts[f] = counts.get(f, 0) + 1
+            main = sorted(counts, key=lambda f: (-counts[f], f))[0]
+            party_fam[cat] = main
+            party_other += [(cat, c, f) for c, f in by.items() if f != main]
 
     def hit(rx: re.Pattern, names: tuple[str, ...], use_search: bool) -> bool:
         return any((rx.search(n) if use_search else rx.fullmatch(n)) for n in names if n)
@@ -176,7 +197,8 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
             by_nation[cat] = nid
             continue
         names = (en or cat,)
-        matched = [t for rx, t, orig in rules if hit(rx, (cat,) if orig else names, search)]
+        matched = ([party_fam[cat]] if cat in party_fam else
+                   [t for rx, t, orig in rules if hit(rx, (cat,) if orig else names, search)])
         target = matched[0] if matched else mode.get("default")
         if target is None:
             errors.append(f"{key}: no rule for category {cat!r}")
@@ -225,6 +247,12 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
         colors[c] = cfg["nations"][nid]["color"].lower()
         family[c] = NATION
     out = {"colors": colors, "family": family, "residual": residual}
+    if party_other:
+        out["by_country"] = {}
+        out["by_country_family"] = {}
+        for cat, country, fam in party_other:
+            out["by_country"].setdefault(country, {})[cat] = families[fam]["color"].lower()
+            out["by_country_family"].setdefault(country, {})[cat] = fam
     cont_cfg = cfg.get("_continents")
     if cont_cfg and CONTINENTAL_RX.search(variable):
         # Continent of each category for the continental view; categories without one are not listed.

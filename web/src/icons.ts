@@ -38,6 +38,12 @@ export const ICONS = {
     ["path", "M7 11v7M10.3 11v7M13.7 11v7M17 11v7"],
     ["path", "M3.5 20.5h17"],
   ],
+  // Elections: a ballot going into a ballot box.
+  election: [
+    ["path", "M9 3.5h6v7H9z"],
+    ["path", "M4.5 10.5h15v9h-15z"],
+    ["path", "M8 14h8"],
+  ],
   legend: [
     ["path", "M4 6h3M4 12h3M4 18h3"],
     ["path", "M10 6h10M10 12h10M10 18h10"],

@@ -122,5 +122,10 @@
       "politics__regimes_of_the_world",
       "politics__regime_type"
     ]
+  },
+  "election": {
+    "europe": [
+      "politics__national_election"
+    ]
   }
 }

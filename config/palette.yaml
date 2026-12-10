@@ -127,6 +127,19 @@ families:
   rel_sikh: {color: "#3c2a80", label: "Sikh"}
   rel_believer: {color: "#a88fc4", label: "Believers without a denomination"}
   rel_none: {color: "#a3998a", label: "No religion, atheist, agnostic"}
+  # Party families of the election mode (Q164; ParlGov family names; colours: design decision 2026-12-10, the
+  # usual colours of each family in European election maps, kept apart on the dark map)
+  party_social_democracy: {color: "#e0453a", label: "Social democracy"}
+  party_communist_socialist: {color: "#9e1b2c", label: "Communist / socialist"}
+  party_green: {color: "#3fae49", label: "Green / ecologist"}
+  party_liberal: {color: "#f2c230", label: "Liberal"}
+  party_christian_democracy: {color: "#f08a24", label: "Christian democracy"}
+  party_conservative: {color: "#2f6fd0", label: "Conservative"}
+  party_right_wing: {color: "#5b3b8c", label: "Right-wing (radical and far right)"}
+  party_agrarian: {color: "#93b83a", label: "Agrarian"}
+  party_special_issue: {color: "#2bb3b1", label: "Special issue (regionalist, single-issue)"}
+  party_unaligned: {color: "#9aa3ad", label: "Unaligned (no family in ParlGov)"}
+  party_independents: {color: "#c8c1b4", label: "Independents"}
 
 # NATIONS (2026-11-29, user request: "copy the color palette from EU4... for the US light blue, Canada light red,
 # Spain yellow, Portugal blue, England red, Scotland yellow, Ireland green, Germany gray... with all the map modes",
@@ -1314,3 +1327,24 @@ modes:
       - ["original:Electoral democracy", "#6fb0d8"]
       - ["original:Electoral autocracy", "#ee8a1f"]
       - ["original:Closed autocracy", "#8c1d1d"]
+
+  politics__national_election:   # EU-NED national parliamentary elections (Q164): each party in its ParlGov family (data/processed/*.families.json, built from config/election_families.yaml), shades within a family
+    sources: [europa/euned_national]
+    nations: false
+    hue_spread: 0            # parties keep their family's hue (a PP never turns teal); lightness tells them apart
+    lightness_spread: 0.22
+    party_families:
+      files: [europa_euned_national.families.json, europa_euned_national_timeline.families.json]
+      map:
+        "Social democracy": party_social_democracy
+        "Communist/Socialist": party_communist_socialist
+        "Green/Ecologist": party_green
+        "Liberal": party_liberal
+        "Christian democracy": party_christian_democracy
+        "Conservative": party_conservative
+        "Right-wing": party_right_wing
+        "Agrarian": party_agrarian
+        "Special issue": party_special_issue
+        "Unaligned": party_unaligned
+        "Independents": party_independents
+    residual: ["OTHER", "Valid votes not attributed to a party"]
