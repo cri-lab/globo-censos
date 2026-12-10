@@ -9,6 +9,7 @@ import { Protocol } from "pmtiles";
 import "./style.css";
 import { t, tMaybe, type MessageKey } from "./i18n";
 import { DEFAULT_THRESHOLD, type ModePayload } from "./styling";
+import { SHORTCUT_HELP, isTyping, shortcutFor, steppedYear, type ShortcutAction } from "./shortcuts";
 import { compositionSegments, formatShare, panelModel, sharesOfPopulation, yearTrack, type PanelModel } from "./panel";
 import { sourceKind, tooltipModel, type TooltipRow } from "./tooltip";
 import { dataConfig, devGeojsonUrl, devModeUrl, devPropsUrl, devSearchUrl, devTilesUrl } from "./data-urls";
@@ -164,6 +165,7 @@ function closeDetail(): void {
 }
 document.addEventListener("keydown", (e) => {
   if (e.key !== "Escape") return;
+  if (helpDialog?.open) return;
   if (sheetState !== "closed") closeDetail();
   else if (openKind) setFlyout(null);
   else if (legendPinned) setLegendHighlight(null);
@@ -1634,7 +1636,9 @@ function buildModeRail(): void {
     b.classList.toggle("active", kind === currentKind);
     b.setAttribute("aria-current", String(kind === currentKind));
     if ((MODES_BY_KIND.get(kind) ?? []).length === 0) b.classList.add("empty");
-    b.title = t("controls.rail.more").replace("{kind}", t(`kind.${kind}`));
+    const n = activeGroup.kinds.indexOf(kind) + 1;
+    b.title = `${t("controls.rail.more").replace("{kind}", t(`kind.${kind}`))} (${n})`;
+    if (n <= 9) b.setAttribute("aria-keyshortcuts", String(n));
     b.append(icon(kind as IconName, 22), el("span", t(`kind.${kind}`), "rail-label"));
     b.addEventListener("click", () => {
       // Paradox style: the icon switches the map mode at once, to its general view (user review 2026-12-03: no
@@ -1667,6 +1671,7 @@ const settingsPanel = el("div", undefined, "corner-panel glass settings");
 const hatchLegendBox = el("div", undefined, "hatch-legend");
 let legendBtn: HTMLButtonElement;
 let settingsBtn: HTMLButtonElement;
+let homeBtn: HTMLButtonElement;
 function setLegendOpen(open: boolean): void {
   legendCard.classList.toggle("collapsed", !open);
   legendPanel.hidden = !open;
@@ -1737,6 +1742,11 @@ function buildLegendCard(): void {
   buildThresholdControl(settingsPanel);
   settingsPanel.append(hatchLegendBox);
   buildBasemapControl(settingsPanel);
+  const keysBtn = el("button", undefined, "shortcuts-link");
+  keysBtn.type = "button";
+  keysBtn.append(el("span", t("shortcuts.heading")), el("kbd", "?"));
+  keysBtn.addEventListener("click", showShortcutHelp);
+  settingsPanel.append(keysBtn);
   panels.append(legendPanel, settingsPanel);
   const buttons = el("div", undefined, "corner-buttons");
   legendBtn = cornerButton("legend", t("legend.heading"));
@@ -1752,7 +1762,7 @@ function buildLegendCard(): void {
     if (cardsOverlap()) setFlyout(null);
   });
   // Back to the default view (user request 2026-12-09): the covered area, north up, flat.
-  const homeBtn = cornerButton("home", t("view.reset"));
+  homeBtn = cornerButton("home", t("view.reset"));
   homeBtn.addEventListener("click", () => frameDefaultView(true));
   buttons.append(legendBtn, settingsBtn, homeBtn);
   legendCard.append(panels, buttons);
@@ -2108,6 +2118,108 @@ function renderHatchLegend(): void {
   }
   hatchLegendBox.append(ramp);
 }
+
+/**
+ * Keyboard shortcuts (shortcuts.ts, user request 2026-12-10): number keys pick the modes of the current group as the
+ * rail lists them, letters open the timeline, legend, settings, search and this help window.
+ */
+let helpDialog: HTMLDialogElement | null = null;
+function showShortcutHelp(): void {
+  if (!helpDialog) {
+    const d = document.createElement("dialog");
+    d.className = "shortcut-help glass";
+    d.setAttribute("aria-labelledby", "shortcut-help-title");
+    const head = el("div", undefined, "shortcut-help-head");
+    const title = el("h2", t("shortcuts.heading"));
+    title.id = "shortcut-help-title";
+    const close = iconButton("close", t("panel.close"), "icon-btn");
+    close.addEventListener("click", () => d.close());
+    head.append(title, close);
+    const list = el("dl");
+    for (const [keys, text] of SHORTCUT_HELP) {
+      const dt = el("dt");
+      keys.forEach((k, i) => {
+        if (i) dt.append(" ");
+        dt.append(k === "…" ? el("span", "…", "kbd-sep") : el("kbd", k));
+      });
+      list.append(dt, el("dd", t(text as MessageKey)));
+    }
+    d.append(head, list);
+    // A click on the backdrop (outside the window's box) closes it.
+    d.addEventListener("click", (e) => {
+      const r = d.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close();
+    });
+    document.body.append(d);
+    helpDialog = d;
+  }
+  if (helpDialog.open) helpDialog.close();
+  else helpDialog.showModal();
+}
+
+function runShortcut(a: ShortcutAction): boolean {
+  switch (a.type) {
+    case "mode": {
+      const kind = groupOfKind(currentKind).kinds[a.index];
+      if (!kind) return false;
+      if (kind !== currentKind || focus) {
+        focus = null;
+        selectVariant(kind, null);
+        setFlyout(null);
+      }
+      return true;
+    }
+    case "group": {
+      const i = MODE_GROUPS.findIndex((g) => g.id === railGroup);
+      for (let k = 1; k < MODE_GROUPS.length; k++) {
+        const g = MODE_GROUPS[(i + k) % MODE_GROUPS.length];
+        if (!g.kinds.length) continue;
+        setFlyout(null);
+        selectVariant(g.kinds[0], null);
+        return true;
+      }
+      return false;
+    }
+    case "year": {
+      // The slider's range is worked out only while the timeline is open: open it first (at the newest year).
+      const from = timelineOpen ? asOf : null;
+      if (!timelineOpen) {
+        setTimelineOpen(true);
+        updateTimeline();
+      }
+      if (timelineRange && timelineRange.min < timelineRange.max) setAsOf(steppedYear(from, a.step, timelineRange));
+      return true;
+    }
+    case "timeline":
+      setTimelineOpen(!timelineOpen);
+      return true;
+    case "legend":
+      legendBtn?.click();
+      return true;
+    case "settings":
+      settingsBtn?.click();
+      return true;
+    case "home":
+      homeBtn?.click();
+      return true;
+    case "search": {
+      const input = document.querySelector<HTMLInputElement>("#topbar .search-field input");
+      if (!input) return false;
+      input.focus();
+      input.select();
+      return true;
+    }
+    case "help":
+      showShortcutHelp();
+      return true;
+  }
+}
+document.addEventListener("keydown", (e) => {
+  if (e.defaultPrevented || e.repeat && !(e.key === "," || e.key === "." || e.key === "[" || e.key === "]")) return;
+  if (helpDialog?.open && e.key !== "?") return;
+  const action = shortcutFor(e, isTyping(e.target as HTMLElement | null));
+  if (action && runShortcut(action)) e.preventDefault();
+});
 
 /** Region panel: slides in from the right; on small screens a bottom sheet with a drag handle. */
 function buildDetailHandle(): HTMLButtonElement {
