@@ -40,9 +40,9 @@ import { dataGroup, resolveKeys } from "./unified";
 import { continentalAppliesTo, homeContinentOf, isContinental, regroup, setContinental } from "./regroup";
 import { START_YEAR, STALE_YEARS, ageLevel, coverageByYear, currentAllowed, drawableAt, payloadAsOf, regionYears, classPeriods, sliderRange, type CoverageYear } from "./timeline";
 import { pickNewestLevels } from "./newest";
-import { EMPTY_PAINT, PayloadCache, decodeHistory, decodeMode, type EncodedHistory, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
 import { ageMarks, unitKey, type AgeUnitsFile } from "./agemarks";
 import { AgeMarkLayers } from "./agemarks-map";
+import { EMPTY_PAINT, PayloadCache, decodeHistory, decodeMode, type EncodedHistory, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
 import { detectSoftwareRendering } from "./gpu";
 import { OUTLINE_MINZOOM, SELECTED_OUTLINE, countryBorderPaint, regionOutlinePaint, worldOutlinePaint } from "./outline";
 import sourcesData from "./generated/sources.json" with { type: "json" };
@@ -670,8 +670,8 @@ function repaint(): void {
       `(resolve ${(t1 - t0).toFixed(0)}, paint ${tPaint.toFixed(0)}, apply ${(total - (t1 - t0) - tPaint).toFixed(0)})`);
   }
   updateYears();
-}
   updateAgeMarks();
+}
 
 /** F1 (Q58.2): span of the reference years drawn in the current mode and level, in the top bar and legend. */
 const yearsLabel = el("span", "", "current-years");
@@ -1039,8 +1039,8 @@ async function loadLevel(level: WorldLevel): Promise<void> {
   for (const d of drawn) syncLayer(d, paintLayer(d));
   updateYears(); // the span of years drawn belongs to the new level
   updateTimeline();
-  if (PERF) {
   updateAgeMarks();
+  if (PERF) {
     map.once("idle", () =>
       console.info(`[perf] level ${level.id}: data ${(t1 - t0).toFixed(0)} ms, drawn ${(performance.now() - t0).toFixed(0)} ms`),
     );
@@ -1745,8 +1745,8 @@ function buildLegendCard(): void {
   buildContinentalControl(settingsPanel);
   buildThresholdControl(settingsPanel);
   settingsPanel.append(hatchLegendBox);
-  buildBasemapControl(settingsPanel);
   buildAgeMarksControl(settingsPanel);
+  buildBasemapControl(settingsPanel);
   const keysBtn = el("button", undefined, "shortcuts-link");
   keysBtn.type = "button";
   keysBtn.append(el("span", t("shortcuts.heading")), el("kbd", "?"));
@@ -1848,7 +1848,6 @@ function buildBasemapControl(parent: HTMLElement): void {
   }
 }
 
-// Continental view (user decision 2026-12-07, Q144; regroup.ts), remembered per viewer when the browser allows it.
 // Data-age marks (user request 2026-12-10, agemarks.ts): outline and year badge of every country with old figures in
 // the current mode, on unless the viewer turns them off in the settings (remembered when the browser allows it).
 const AGE_MARKS_KEY = "orbis.agemarks";
@@ -1922,6 +1921,7 @@ function buildAgeMarksControl(parent: HTMLElement): void {
   parent.append(label);
 }
 
+// Continental view (user decision 2026-12-07, Q144; regroup.ts), remembered per viewer when the browser allows it.
 const CONTINENTAL_KEY = "orbis.continental";
 try {
   setContinental(localStorage.getItem(CONTINENTAL_KEY) === "on");
@@ -2811,6 +2811,7 @@ map.on("load", async () => {
   map.addLayer({ id: "borders-core", type: "line", source: BORDERS_SOURCE, layout: { "line-join": "round", "line-cap": "round" },
     paint: countryBorderPaint("core") as never });
   addBasemapLabels(map);
+  void loadAgeMarks();
   applyBasemap();
   // Credits stay folded into the (i) button until the viewer opens them: MapLibre unfolds them on every new
   // source credit (the basemap's arrive while it loads), so the open state is ours (`attrib-open`, style.css).
@@ -2821,7 +2822,6 @@ map.on("load", async () => {
     if (hit) showDetail(hit.props, hit.layer, hit.id);
   });
   const hover = new Popup({ closeButton: false, closeOnClick: false, className: "region-tooltip", maxWidth: "320px" });
-  void loadAgeMarks();
   // Performance: rebuild the tooltip only when the hovered region or the mode changes; otherwise just move it.
   // Its four lines are built once and only their text changes (no new DOM per region).
   let hoverKey = "";
