@@ -14,11 +14,16 @@ English names (`name_en`): sub-national regions use the Wikidata labels by NUTS 
 (pipeline/download_wikidata_nuts.py); country-level (NUTS0) rows use the EU short country names of the
 EU Vocabularies authority table / Interinstitutional Style Guide (pipeline/download_euvoc_countries.py,
 pipeline/country_names.py), e.g. "Czechia", "Bosnia and Herzegovina", "Kosovo".
+A region whose official name is not in the Latin alphabet and that has no Wikidata label (the Greek NUTS 3
+regions, Cyprus at NUTS 3) takes the English name of its parent when it has the same official name (CY000 ->
+CY00 -> "Cyprus"), else GISCO's own Latin-script name (`NAME_LATN`, e.g. "Thessaloniki"): the map is published in
+English and shows no Greek or Cyrillic region names.
 """
 from __future__ import annotations
 
 import csv
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -39,6 +44,19 @@ def load_english_labels() -> dict[str, str]:
     for b in json.loads(LABELS_PATH.read_text(encoding="utf-8"))["results"]["bindings"]:
         labels.setdefault(b["code"]["value"], b["label"]["value"])
     return labels
+
+
+NON_LATIN = re.compile(r"[\u0370-\u03FF\u0400-\u052F\u0530-\u058F\u10A0-\u10FF]")
+
+
+def latin_fallback(region_id: str, name: str, latin: str, official: dict[str, str], english: dict[str, str]) -> str:
+    """English name of a region with a non-Latin official name and no label of its own (see the docstring)."""
+    parent = region_id[:-1]
+    while len(parent) >= 2:
+        if official.get(parent, "").strip() == name.strip() and english.get(parent):
+            return english[parent]
+        parent = parent[:-1]
+    return " ".join((latin or "").split())
 
 
 def _round(coords, nd: int):
@@ -77,6 +95,10 @@ def main(argv: list[str]) -> int:
     raw = json.loads(RAW_PATH.read_text(encoding="utf-8"))
     labels = load_english_labels()
     country_names = load_country_names()
+    official = {f["properties"]["NUTS_ID"]: f["properties"].get("NUTS_NAME") or f["properties"].get("NAME_LATN") or ""
+                for f in raw["features"]}
+    english = dict(labels)
+    english.update({k: v for k, v in country_names.items() if k in official})
     out_features = []
     catalog_rows = []
     for f in raw["features"]:
@@ -89,6 +111,8 @@ def main(argv: list[str]) -> int:
         en = labels.get(region_id, "")
         if level == "NUTS0" and region_id in country_names:
             en = country_names[region_id]  # EU short country name overrides Wikidata at country level
+        if not en and NON_LATIN.search(name or ""):
+            en = latin_fallback(region_id, name, p.get("NAME_LATN"), official, english)
         name_en = en if en and en != name else ""  # only when it differs from the official name
         out_features.append({
             "type": "Feature",

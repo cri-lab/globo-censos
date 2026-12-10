@@ -918,10 +918,10 @@ armenia/armstat_ilcs2024:
     status: ok
 balgariya/nsi_census1992_timeline:
   religion:
-  - en: Армено-грегорианско
+  - en: Armenian Apostolic
     original: Армено-грегорианско
     status: ok
-  - en: Друго и непоказано
+  - en: Other and not stated
     original: Друго и непоказано
     status: ok
   - en: Eastern Orthodox
@@ -936,7 +936,7 @@ balgariya/nsi_census1992_timeline:
   - en: Protestant
     original: Протестантско
     status: ok
-  - en: Юдейско
+  - en: Jewish
     original: Юдейско
     status: ok
 balgariya/nsi_census2001_timeline:
@@ -74190,7 +74190,7 @@ russia/rosstat_vpn2010_timeline:
     status: ok
   - en: Pamiris
     original: Памирцы
-    status: needs_review
+    status: ok
   - en: Persians
     original: Персы
     status: ok
@@ -74238,7 +74238,7 @@ russia/rosstat_vpn2010_timeline:
     status: ok
   - en: Taz
     original: Тазы
-    status: needs_review
+    status: ok
   - en: Talysh
     original: Талыши
     status: ok
@@ -74253,7 +74253,7 @@ russia/rosstat_vpn2010_timeline:
     status: ok
   - en: Tofalars (Tofa)
     original: Тофалары (тофа)
-    status: needs_review
+    status: ok
   - en: Tuvans
     original: Тувинцы
     status: ok
@@ -74283,7 +74283,7 @@ russia/rosstat_vpn2010_timeline:
     status: ok
   - en: Uilta (Oroks)
     original: Уйльта (ороки)
-    status: needs_review
+    status: ok
   - en: Other answers about nationality (not listed above)
     original: Указавшие другие ответы о национальной принадлежности (не перечисленные выше)
     status: ok
@@ -74307,7 +74307,7 @@ russia/rosstat_vpn2010_timeline:
     status: ok
   - en: Hemshin
     original: Хемшилы
-    status: needs_review
+    status: ok
   - en: Croats
     original: Хорваты
     status: ok
@@ -74316,10 +74316,10 @@ russia/rosstat_vpn2010_timeline:
     status: ok
   - en: Roma
     original: Цыгане
-    status: needs_review
+    status: ok
   - en: Central Asian Roma
     original: Цыгане среднеазиатские
-    status: needs_review
+    status: ok
   - en: Circassians
     original: Черкесы
     status: ok
@@ -74355,13 +74355,13 @@ russia/rosstat_vpn2010_timeline:
     status: ok
   - en: Evens (Lamuts)
     original: Эвены (ламуты)
-    status: needs_review
+    status: ok
   - en: Enets
     original: Энцы
     status: ok
-  - en: Eskimos (Yupik)
+  - en: Yupik
     original: Эскимосы
-    status: needs_review
+    status: ok
   - en: Estonians
     original: Эстонцы
     status: ok
@@ -74425,7 +74425,7 @@ russia/rosstat_vpn2010_timeline:
     status: ok
   - en: Jewish (language)
     original: еврейский
-    status: needs_review
+    status: ok
   - en: Hebrew
     original: иврит
     status: ok
@@ -74568,7 +74568,7 @@ russia/rosstat_vpn2020:
   citizenship_country:
   - en: Abkhazia
     original: Абхазия
-    status: needs_review
+    status: ok
   - en: Azerbaijan
     original: Азербайджан
     status: ok
@@ -74697,7 +74697,7 @@ russia/rosstat_vpn2020:
     status: ok
   - en: Palestine (State of)
     original: Палестина (Государство)
-    status: needs_review
+    status: ok
   - en: Poland
     original: Польша
     status: ok
@@ -74748,7 +74748,7 @@ russia/rosstat_vpn2020:
     status: ok
   - en: South Ossetia
     original: Южная Осетия
-    status: needs_review
+    status: ok
   - en: Citizens of Russia
     original: граждане России
     status: ok
@@ -75019,7 +75019,7 @@ russia/rosstat_vpn2020:
     status: ok
   - en: Pamiris
     original: Памирцы
-    status: needs_review
+    status: ok
   - en: Persians
     original: Персы
     status: ok
@@ -75067,7 +75067,7 @@ russia/rosstat_vpn2020:
     status: ok
   - en: Taz
     original: Тазы
-    status: needs_review
+    status: ok
   - en: Talysh
     original: Талыши
     status: ok
@@ -75136,7 +75136,7 @@ russia/rosstat_vpn2020:
     status: ok
   - en: Hemshin
     original: Хемшилы
-    status: needs_review
+    status: ok
   - en: Croats
     original: Хорваты
     status: ok
@@ -75145,10 +75145,10 @@ russia/rosstat_vpn2020:
     status: ok
   - en: Roma
     original: Цыгане
-    status: needs_review
+    status: ok
   - en: Central Asian Roma
     original: Цыгане среднеазиатские
-    status: needs_review
+    status: ok
   - en: Circassians
     original: Черкесы
     status: ok
@@ -75188,9 +75188,9 @@ russia/rosstat_vpn2020:
   - en: Enets
     original: Энцы
     status: ok
-  - en: Eskimos (Yupik)
+  - en: Yupik
     original: Эскимосы
-    status: needs_review
+    status: ok
   - en: Estonians
     original: Эстонцы
     status: ok
@@ -75221,7 +75221,7 @@ russia/rosstat_vpn2020:
     status: ok
   - en: Adyg
     original: Адыгский
-    status: needs_review
+    status: ok
   - en: Azerbaijani
     original: Азербайджанский
     status: ok
@@ -75287,7 +75287,7 @@ russia/rosstat_vpn2020:
     status: ok
   - en: Bulgar
     original: Булгарский
-    status: needs_review
+    status: ok
   - en: Buryat
     original: Бурятский
     status: ok
@@ -75326,7 +75326,7 @@ russia/rosstat_vpn2020:
     status: ok
   - en: Dagestani
     original: Дагестанский
-    status: needs_review
+    status: ok
   - en: Dargwa
     original: Даргинский
     status: ok
@@ -75344,7 +75344,7 @@ russia/rosstat_vpn2020:
     status: ok
   - en: Jewish
     original: Еврейский
-    status: needs_review
+    status: ok
   - en: Hebrew
     original: Иврит
     status: ok
@@ -75608,7 +75608,7 @@ russia/rosstat_vpn2020:
     status: ok
   - en: Turkic
     original: Тюркский
-    status: needs_review
+    status: ok
   - en: Udi
     original: Удинский
     status: ok
@@ -75702,9 +75702,9 @@ russia/rosstat_vpn2020:
   - en: Erzya
     original: Эрзя-мордовский
     status: ok
-  - en: Eskimo (Yupik)
+  - en: Yupik
     original: Эскимосский
-    status: needs_review
+    status: ok
   - en: Estonian
     original: Эстонский
     status: ok
@@ -75740,9 +75740,9 @@ russia/rosstat_vpn2020:
     status: ok
 russia/rosstat_vpn2020_birthplace:
   country_of_birth:
-  - en: Абхазия
+  - en: Abkhazia
     original: Абхазия
-    status: needs_review
+    status: ok
   - en: Austria
     original: Австрия
     status: ok
@@ -75878,9 +75878,9 @@ russia/rosstat_vpn2020_birthplace:
   - en: Estonia
     original: Эстония
     status: ok
-  - en: Южная Осетия
+  - en: South Ossetia
     original: Южная Осетия
-    status: needs_review
+    status: ok
   - en: Other countries
     original: другие страны мира
     status: ok

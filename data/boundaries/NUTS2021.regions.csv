@@ -130,7 +130,7 @@ NUTS2021,NUTS1,RS1,Србија - север,Serbia-North
 NUTS2021,NUTS1,UKN,Northern Ireland,
 NUTS2021,NUTS2,AL01,Veri,North Albania
 NUTS2021,NUTS2,BE23,Prov. Oost-Vlaanderen,East Flanders
-NUTS2021,NUTS2,BG41,Югозападен,
+NUTS2021,NUTS2,BG41,Югозападен,Yugozapaden
 NUTS2021,NUTS2,CZ06,Jihovýchod,
 NUTS2021,NUTS2,CH07,Ticino,Canton of Ticino
 NUTS2021,NUTS2,ES53,Illes Balears,Balearic Islands
@@ -724,9 +724,9 @@ NUTS2021,NUTS2,UKJ2,"Surrey, East and West Sussex",
 NUTS2021,NUTS3,DE939,Stade,Stade District
 NUTS2021,NUTS3,ES513,Lleida,Province of Lleida
 NUTS2021,NUTS3,DE133,Emmendingen,
-NUTS2021,NUTS3,EL623,"Ιθάκη, Κεφαλληνία",
-NUTS2021,NUTS3,EL624,Λευκάδα,
-NUTS2021,NUTS3,EL521,Ημαθία,
+NUTS2021,NUTS3,EL623,"Ιθάκη, Κεφαλληνία","Ithaki, Kefallinia"
+NUTS2021,NUTS3,EL624,Λευκάδα,Lefkada
+NUTS2021,NUTS3,EL521,Ημαθία,Imathia
 NUTS2021,NUTS3,ES425,Toledo,Toledo Province
 NUTS2021,NUTS3,DEF07,Nordfriesland,Nordfriesland district
 NUTS2021,NUTS3,DEG0F,Ilm-Kreis,
@@ -747,12 +747,12 @@ NUTS2021,NUTS3,DEA54,"Hamm, Kreisfreie Stadt",Hamm
 NUTS2021,NUTS3,DEA55,"Herne, Kreisfreie Stadt",Herne
 NUTS2021,NUTS3,DE731,"Kassel, Kreisfreie Stadt",Kassel
 NUTS2021,NUTS3,CZ031,Jihočeský kraj,South Bohemian Region
-NUTS2021,NUTS3,EL613,"Μαγνησία, Σποράδες",
+NUTS2021,NUTS3,EL613,"Μαγνησία, Σποράδες","Magnisia, Sporades"
 NUTS2021,NUTS3,ES241,Huesca,Huesca Province
 NUTS2021,NUTS3,DE141,Reutlingen,
-NUTS2021,NUTS3,EL431,Ηράκλειο,
-NUTS2021,NUTS3,EL542,Θεσπρωτία,
-NUTS2021,NUTS3,EL543,Ιωάννινα,
+NUTS2021,NUTS3,EL431,Ηράκλειο,Irakleio
+NUTS2021,NUTS3,EL542,Θεσπρωτία,Thesprotia
+NUTS2021,NUTS3,EL543,Ιωάννινα,Ioannina
 NUTS2021,NUTS3,CZ053,Pardubický kraj,Pardubice Region
 NUTS2021,NUTS3,DE94H,Wittmund,
 NUTS2021,NUTS3,DEA11,"Düsseldorf, Kreisfreie Stadt",Düsseldorf
@@ -767,14 +767,14 @@ NUTS2021,NUTS3,FI1C2,Kanta-Häme,
 NUTS2021,NUTS3,FI1C3,Päijät-Häme,
 NUTS2021,NUTS3,FR105,Hauts-de-Seine,
 NUTS2021,NUTS3,FR102,Seine-et-Marne,
-NUTS2021,NUTS3,EL307,"Πειραιάς, Νήσοι",
+NUTS2021,NUTS3,EL307,"Πειραιάς, Νήσοι","Peiraias, Nisoi"
 NUTS2021,NUTS3,DE721,"Gießen, Landkreis",Gießen District
 NUTS2021,NUTS3,DE722,Lahn-Dill-Kreis,
 NUTS2021,NUTS3,DE723,Limburg-Weilburg,Limburg-Weilburg District
 NUTS2021,NUTS3,DE724,Marburg-Biedenkopf,
-NUTS2021,NUTS3,EL434,Χανιά,
-NUTS2021,NUTS3,EL511,Έβρος,
-NUTS2021,NUTS3,EL512,Ξάνθη,
+NUTS2021,NUTS3,EL434,Χανιά,Chania
+NUTS2021,NUTS3,EL511,Έβρος,Evros
+NUTS2021,NUTS3,EL512,Ξάνθη,Xanthi
 NUTS2021,NUTS3,CZ080,Moravskoslezský kraj,Moravian-Silesian Region
 NUTS2021,NUTS3,DE112,Böblingen,Böblingen district
 NUTS2021,NUTS3,DEA12,"Duisburg, Kreisfreie Stadt",Duisburg
@@ -798,19 +798,19 @@ NUTS2021,NUTS3,DEA18,"Remscheid, Kreisfreie Stadt",Remscheid
 NUTS2021,NUTS3,DEA19,"Solingen, Kreisfreie Stadt",Solingen
 NUTS2021,NUTS3,DEB25,Trier-Saarburg,
 NUTS2021,NUTS3,FRB06,Loiret,
-NUTS2021,NUTS3,EL622,Κέρκυρα,
+NUTS2021,NUTS3,EL622,Κέρκυρα,Kerkyra
 NUTS2021,NUTS3,DE142,"Tübingen, Landkreis",Tübingen District
 NUTS2021,NUTS3,DE143,Zollernalbkreis,
 NUTS2021,NUTS3,CH064,Obwalden,Canton of Obwalden
 NUTS2021,NUTS3,CH065,Nidwalden,Canton of Nidwalden
 NUTS2021,NUTS3,CH066,Zug,Canton of Zug
-NUTS2021,NUTS3,EL523,Κιλκίς,
-NUTS2021,NUTS3,EL524,Πέλλα,
-NUTS2021,NUTS3,EL525,Πιερία,
-NUTS2021,NUTS3,EL526,Σέρρες,
-NUTS2021,NUTS3,EL432,Λασίθι,
-NUTS2021,NUTS3,EL652,Κορινθία,
-NUTS2021,NUTS3,EL433,Ρέθυμνο,
+NUTS2021,NUTS3,EL523,Κιλκίς,Kilkis
+NUTS2021,NUTS3,EL524,Πέλλα,Pella
+NUTS2021,NUTS3,EL525,Πιερία,Pieria
+NUTS2021,NUTS3,EL526,Σέρρες,Serres
+NUTS2021,NUTS3,EL432,Λασίθι,Lasithi
+NUTS2021,NUTS3,EL652,Κορινθία,Korinthia
+NUTS2021,NUTS3,EL433,Ρέθυμνο,Rethymni
 NUTS2021,NUTS3,ES120,Asturias,Province of Asturias
 NUTS2021,NUTS3,DE22C,Dingolfing-Landau,
 NUTS2021,NUTS3,DE231,"Amberg, Kreisfreie Stadt",Amberg
@@ -830,7 +830,7 @@ NUTS2021,NUTS3,DK022,Vest- og Sydsjælland,
 NUTS2021,NUTS3,DEB22,Bernkastel-Wittlich,
 NUTS2021,NUTS3,DEB23,Eifelkreis Bitburg-Prüm,
 NUTS2021,NUTS3,CZ071,Olomoucký kraj,Olomouc Region
-NUTS2021,NUTS3,EL651,"Αργολίδα, Αρκαδία",
+NUTS2021,NUTS3,EL651,"Αργολίδα, Αρκαδία","Argolida, Arkadia"
 NUTS2021,NUTS3,DEE0B,Saalekreis,
 NUTS2021,NUTS3,DEB33,"Landau in der Pfalz, Kreisfreie Stadt",Landau in der Pfalz
 NUTS2021,NUTS3,DEB34,"Ludwigshafen am Rhein, Kreisfreie Stadt",Ludwigshafen
@@ -846,9 +846,9 @@ NUTS2021,NUTS3,DEA35,Coesfeld,
 NUTS2021,NUTS3,DEA36,Recklinghausen,Recklinghausen District
 NUTS2021,NUTS3,DEA37,Steinfurt,Steinfurt District
 NUTS2021,NUTS3,DE40C,Oder-Spree,Oder-Spree District
-NUTS2021,NUTS3,EL642,Εύβοια,
+NUTS2021,NUTS3,EL642,Εύβοια,Evvoia
 NUTS2021,NUTS3,BG415,Кюстендил,Kyustendil Province
-NUTS2021,NUTS3,CY000,Κύπρος,
+NUTS2021,NUTS3,CY000,Κύπρος,Cyprus
 NUTS2021,NUTS3,DEG0D,Sömmerda,
 NUTS2021,NUTS3,DEG0E,Hildburghausen,
 NUTS2021,NUTS3,DE716,Darmstadt-Dieburg,
@@ -865,21 +865,21 @@ NUTS2021,NUTS3,DEE0E,Wittenberg,Wittenberg District
 NUTS2021,NUTS3,DEF01,"Flensburg, Kreisfreie Stadt",Flensburg
 NUTS2021,NUTS3,DEF02,"Kiel, Kreisfreie Stadt",Kiel
 NUTS2021,NUTS3,DEF03,"Lübeck, Kreisfreie Stadt",Lübeck
-NUTS2021,NUTS3,EL653,"Λακωνία, Μεσσηνία",
-NUTS2021,NUTS3,EL645,Φωκίδα,
+NUTS2021,NUTS3,EL653,"Λακωνία, Μεσσηνία","Lakonia, Messinia"
+NUTS2021,NUTS3,EL645,Φωκίδα,Fokida
 NUTS2021,NUTS3,DK032,Sydjylland,Southern Jutland
-NUTS2021,NUTS3,EL527,Χαλκιδική,
-NUTS2021,NUTS3,EL531,"Γρεβενά, Κοζάνη",
+NUTS2021,NUTS3,EL527,Χαλκιδική,Chalkidiki
+NUTS2021,NUTS3,EL531,"Γρεβενά, Κοζάνη","Grevena, Kozani"
 NUTS2021,NUTS3,DEG0I,Saalfeld-Rudolstadt,
-NUTS2021,NUTS3,EL612,Λάρισα,
-NUTS2021,NUTS3,EL621,Ζάκυνθος,
+NUTS2021,NUTS3,EL612,Λάρισα,Larisa
+NUTS2021,NUTS3,EL621,Ζάκυνθος,Zakynthos
 NUTS2021,NUTS3,DEB17,Mayen-Koblenz,
 NUTS2021,NUTS3,DEB18,Neuwied,
 NUTS2021,NUTS3,DEB1A,Rhein-Lahn-Kreis,
 NUTS2021,NUTS3,DE276,"Augsburg, Landkreis",Augsburg District
 NUTS2021,NUTS3,DE277,Dillingen a.d. Donau,Dillingen on the Danube District
 NUTS2021,NUTS3,DE40B,Oberspreewald-Lausitz,Oberspreewald-Lausitz District
-NUTS2021,NUTS3,EL533,Φλώρινα,
+NUTS2021,NUTS3,EL533,Φλώρινα,Florina
 NUTS2021,NUTS3,FRC12,Nièvre,
 NUTS2021,NUTS3,DE71A,Main-Taunus-Kreis,
 NUTS2021,NUTS3,CH012,Valais,Canton of Valais
@@ -902,16 +902,16 @@ NUTS2021,NUTS3,CH062,Uri,Canton of Uri
 NUTS2021,NUTS3,BG413,Благоевград,Blagoevgrad Province
 NUTS2021,NUTS3,BG414,Перник,Pernik Province
 NUTS2021,NUTS3,ES707,La Palma,
-NUTS2021,NUTS3,EL522,Θεσσαλονίκη,
-NUTS2021,NUTS3,EL631,Αιτωλοακαρνανία,
+NUTS2021,NUTS3,EL522,Θεσσαλονίκη,Thessaloniki
+NUTS2021,NUTS3,EL631,Αιτωλοακαρνανία,Aitoloakarnania
 NUTS2021,NUTS3,ES412,Burgos,Province of Burgos
 NUTS2021,NUTS3,DE80O,Ludwigslust-Parchim,Ludwigslust-Parchim District
 NUTS2021,NUTS3,BG421,Пловдив,Plovdiv Province
 NUTS2021,NUTS3,CH033,Aargau,Canton of Aargau
 NUTS2021,NUTS3,FI196,Satakunta,
 NUTS2021,NUTS3,DE256,"Ansbach, Landkreis",Ansbach District
-NUTS2021,NUTS3,EL611,"Καρδίτσα, Τρίκαλα",
-NUTS2021,NUTS3,EL411,"Λέσβος, Λήμνος",
+NUTS2021,NUTS3,EL611,"Καρδίτσα, Τρίκαλα","Karditsa, Trikala"
+NUTS2021,NUTS3,EL411,"Λέσβος, Λήμνος","Lesvos, Limnos"
 NUTS2021,NUTS3,DE278,Günzburg,
 NUTS2021,NUTS3,DE916,Goslar,Goslar district
 NUTS2021,NUTS3,DE917,Helmstedt,Helmstedt District
@@ -935,7 +935,7 @@ NUTS2021,NUTS3,DE241,"Bamberg, Kreisfreie Stadt",Bamberg
 NUTS2021,NUTS3,DEA22,"Bonn, Kreisfreie Stadt",Bonn
 NUTS2021,NUTS3,CZ064,Jihomoravský kraj,South Moravian Region
 NUTS2021,NUTS3,ES114,Pontevedra,Pontevedra Province
-NUTS2021,NUTS3,EL532,Καστοριά,
+NUTS2021,NUTS3,EL532,Καστοριά,Kastoria
 NUTS2021,NUTS3,DEA28,Euskirchen,
 NUTS2021,NUTS3,DEA29,Heinsberg,
 NUTS2021,NUTS3,CH011,Vaud,Canton of Vaud
@@ -943,8 +943,8 @@ NUTS2021,NUTS3,ES708,Lanzarote,
 NUTS2021,NUTS3,DE114,Göppingen,Göppingen District
 NUTS2021,NUTS3,DE115,Ludwigsburg,Ludwigsburg District
 NUTS2021,NUTS3,DE116,Rems-Murr-Kreis,Rems-Murr
-NUTS2021,NUTS3,EL632,Αχαΐα,
-NUTS2021,NUTS3,EL633,Ηλεία,
+NUTS2021,NUTS3,EL632,Αχαΐα,Achaia
+NUTS2021,NUTS3,EL633,Ηλεία,Ileia
 NUTS2021,NUTS3,ES113,Ourense,
 NUTS2021,NUTS3,CZ032,Plzeňský kraj,Plzeň Region
 NUTS2021,NUTS3,ES419,Zamora,Zamora Province
@@ -990,16 +990,16 @@ NUTS2021,NUTS3,ES112,Lugo,Lugo Province
 NUTS2021,NUTS3,DEF0D,Segeberg,Segeberg District
 NUTS2021,NUTS3,DEF0E,Steinburg,
 NUTS2021,NUTS3,DEF0F,Stormarn,Stormarn District
-NUTS2021,NUTS3,EL303,Κεντρικός Τομέας Αθηνών,
+NUTS2021,NUTS3,EL303,Κεντρικός Τομέας Αθηνών,Kentrikos Tomeas Athinon
 NUTS2021,NUTS3,DE80M,Nordwestmecklenburg,Nordwestmecklenburg District
 NUTS2021,NUTS3,DEB12,Ahrweiler,Ahrweiler District
 NUTS2021,NUTS3,DEC05,Saarpfalz-Kreis,
 NUTS2021,NUTS3,DEE06,Jerichower Land,
 NUTS2021,NUTS3,DE40F,Prignitz,Prignitz District
 NUTS2021,NUTS3,HU110,Budapest,
-NUTS2021,NUTS3,EL515,"Θάσος, Καβάλα",
-NUTS2021,NUTS3,EL641,Βοιωτία,
-NUTS2021,NUTS3,EL643,Ευρυτανία,
+NUTS2021,NUTS3,EL515,"Θάσος, Καβάλα","Thasos, Kavala"
+NUTS2021,NUTS3,EL641,Βοιωτία,Voiotia
+NUTS2021,NUTS3,EL643,Ευρυτανία,Evrytania
 NUTS2021,NUTS3,DED44,Vogtlandkreis,
 NUTS2021,NUTS3,DED45,Zwickau,Zwickau District
 NUTS2021,NUTS3,DED51,"Leipzig, Kreisfreie Stadt",Leipzig
@@ -1010,7 +1010,7 @@ NUTS2021,NUTS3,DEA1F,Wesel,
 NUTS2021,NUTS3,HR022,Virovitičko-podravska županija,
 NUTS2021,NUTS3,HR023,Požeško-slavonska županija,
 NUTS2021,NUTS3,DE40D,Ostprignitz-Ruppin,Ostprignitz-Ruppin District
-NUTS2021,NUTS3,EL644,Φθιώτιδα,
+NUTS2021,NUTS3,EL644,Φθιώτιδα,Fthiotida
 NUTS2021,NUTS3,DEG0J,Saale-Holzland-Kreis,
 NUTS2021,NUTS3,DEG0K,Saale-Orla-Kreis,
 NUTS2021,NUTS3,ES243,Zaragoza,Zaragoza Province
@@ -1020,7 +1020,7 @@ NUTS2021,NUTS3,DEB3J,Mainz-Bingen,Mainz-Bingen district
 NUTS2021,NUTS3,DE401,"Brandenburg an der Havel, Kreisfreie Stadt",Brandenburg an der Havel
 NUTS2021,NUTS3,DE40E,Potsdam-Mittelmark,Potsdam-Mittelmark District
 NUTS2021,NUTS3,DE40G,Spree-Neiße,Spree-Neiße District
-NUTS2021,NUTS3,EL541,"Άρτα, Πρέβεζα",
+NUTS2021,NUTS3,EL541,"Άρτα, Πρέβεζα","Arta, Preveza"
 NUTS2021,NUTS3,DK013,Nordsjælland,North Zealand
 NUTS2021,NUTS3,DK014,Bornholm,
 NUTS2021,NUTS3,DK021,Østsjælland,East Zealand
@@ -1134,9 +1134,9 @@ NUTS2021,NUTS3,NL422,Midden-Limburg,
 NUTS2021,NUTS3,DE403,"Frankfurt (Oder), Kreisfreie Stadt",Frankfurt (Oder)
 NUTS2021,NUTS3,DE404,"Potsdam, Kreisfreie Stadt",Potsdam
 NUTS2021,NUTS3,DE405,Barnim,Barnim District
-NUTS2021,NUTS3,EL513,Ροδόπη,
+NUTS2021,NUTS3,EL513,Ροδόπη,Rodopi
 NUTS2021,NUTS3,HR034,Šibensko-kninska županija,
-NUTS2021,NUTS3,EL514,Δράμα,
+NUTS2021,NUTS3,EL514,Δράμα,Drama
 NUTS2021,NUTS3,DK011,Byen København,
 NUTS2021,NUTS3,DK012,Københavns omegn,
 NUTS2021,NUTS3,DE40H,Teltow-Fläming,Teltow-Fläming District
@@ -1149,18 +1149,18 @@ NUTS2021,NUTS3,ES615,Huelva,Province of Huelva
 NUTS2021,NUTS3,DE11D,Ostalbkreis,
 NUTS2021,NUTS3,DE121,"Baden-Baden, Stadtkreis",Baden-Baden
 NUTS2021,NUTS3,FI195,Pohjanmaa,
-NUTS2021,NUTS3,EL301,Βόρειος Τομέας Αθηνών,
-NUTS2021,NUTS3,EL302,Δυτικός Τομέας Αθηνών,
+NUTS2021,NUTS3,EL301,Βόρειος Τομέας Αθηνών,Voreios Tomeas Athinon
+NUTS2021,NUTS3,EL302,Δυτικός Τομέας Αθηνών,Dytikos Tomeas Athinon
 NUTS2021,NUTS3,DE734,"Kassel, Landkreis",Landkreis Kassel
 NUTS2021,NUTS3,DK041,Vestjylland,
 NUTS2021,NUTS3,DEF0B,Rendsburg-Eckernförde,
-NUTS2021,NUTS3,EL304,Νότιος Τομέας Αθηνών,
+NUTS2021,NUTS3,EL304,Νότιος Τομέας Αθηνών,Notios Tomeas Athinon
 NUTS2021,NUTS3,CZ072,Zlínský kraj,Zlín Region
 NUTS2021,NUTS3,DE117,"Heilbronn, Stadtkreis",Heilbronn
 NUTS2021,NUTS3,DE118,"Heilbronn, Landkreis",Heilbronn District
 NUTS2021,NUTS3,DE122,"Karlsruhe, Stadtkreis",Karlsruhe
 NUTS2021,NUTS3,DE123,"Karlsruhe, Landkreis",Landkreis Karlsruhe
-NUTS2021,NUTS3,EL413,Χίος,
+NUTS2021,NUTS3,EL413,Χίος,Chios
 NUTS2021,NUTS3,DE735,Schwalm-Eder-Kreis,
 NUTS2021,NUTS3,DE736,Waldeck-Frankenberg,Waldeck-Frankenberg District
 NUTS2021,NUTS3,ES418,Valladolid,Valladolid Province
@@ -1179,10 +1179,10 @@ NUTS2021,NUTS3,DEB21,"Trier, Kreisfreie Stadt",Trier
 NUTS2021,NUTS3,HR063,Koprivničko-križevačka županija,
 NUTS2021,NUTS3,HR061,Međimurska županija,
 NUTS2021,NUTS3,HR021,Bjelovarsko-bilogorska županija,Bjelovar-Bilogora County
-NUTS2021,NUTS3,EL305,Ανατολική Αττική,
-NUTS2021,NUTS3,EL306,Δυτική Αττική,
-NUTS2021,NUTS3,EL412,"Ικαρία, Σάμος",
-NUTS2021,NUTS3,EL421,"Κάλυμνος, Κάρπαθος – Ηρωική Νήσος Κάσος, Κως, Ρόδος",
+NUTS2021,NUTS3,EL305,Ανατολική Αττική,Anatoliki Attiki
+NUTS2021,NUTS3,EL306,Δυτική Αττική,Dytiki Attiki
+NUTS2021,NUTS3,EL412,"Ικαρία, Σάμος","Ikaria, Samos"
+NUTS2021,NUTS3,EL421,"Κάλυμνος, Κάρπαθος – Ηρωική Νήσος Κάσος, Κως, Ρόδος","Kalymnos, Karpathos, Kasos, Kos, Rodos"
 NUTS2021,NUTS3,EE00A,Kirde-Eesti,
 NUTS2021,NUTS3,ES414,Palencia,Palencia Province
 NUTS2021,NUTS3,DK031,Fyn,Funen
@@ -1196,7 +1196,7 @@ NUTS2021,NUTS3,DE26C,"Würzburg, Landkreis",Würzburg
 NUTS2021,NUTS3,DE271,"Augsburg, Kreisfreie Stadt",Augsburg
 NUTS2021,NUTS3,DE272,"Kaufbeuren, Kreisfreie Stadt",Kaufbeuren
 NUTS2021,NUTS3,DE273,"Kempten (Allgäu), Kreisfreie Stadt",Kempten
-NUTS2021,NUTS3,EL422,"Άνδρος, Θήρα, Κέα, Μήλος, Μύκονος, Νάξος, Πάρος, Σύρος, Τήνος",
+NUTS2021,NUTS3,EL422,"Άνδρος, Θήρα, Κέα, Μήλος, Μύκονος, Νάξος, Πάρος, Σύρος, Τήνος","Andros, Thira, Kea, Milos, Mykonos, Naxos, Paros, Syros, Tinos"
 NUTS2021,NUTS3,ES130,Cantabria,Cantabria Province
 NUTS2021,NUTS3,DED41,"Chemnitz, Kreisfreie Stadt",Chemnitz
 NUTS2021,NUTS3,NO082,Viken,
