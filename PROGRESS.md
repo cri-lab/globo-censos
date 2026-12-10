@@ -2685,3 +2685,6 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Regiones: Wikidata no tiene etiqueta inglesa de las 52 regiones NUTS 3 de Grecia, CY000 ni BG41 (NUTS 2021). `pipeline/transform_boundaries_gisco.py` usa ahora el nombre del padre si coincide (CY000 → «Cyprus») y si no el nombre latino oficial de GISCO (`NAME_LATN`: «Thessaloniki», «Irakleio»…). Catálogos NUTS 2021/2024 regenerados (solo cambia `name_en`).
 - Nuevo `tests/test_latin_display.py`: falla si alguna categoría o región visible sale en griego, cirílico, armenio o georgiano. Dos aldeas chipriotas del norte (LAU, población 0, no se dibujan) sin nombre latino publicado, exentas.
 - Quedan en cirílico/griego solo unas citas entre comillas dentro de notas de fuentes (página de fuentes), a propósito.
+
+### 2026-12-10 — sesión interactiva: cuarto nivel de antigüedad (≥10 años)
+- Petición del usuario: datos de 10 años o más en **morado intenso** (`#a21cff`), en el encabezado del tooltip/panel y en el contorno del mapa (`web/src/timeline.json` `age_levels`, textos `age.level10` en `en.json`). Tests web verdes; comprobado en el navegador que un dato de 2011 visto desde 2026 sale morado.

@@ -18,7 +18,7 @@ Estilo de mapa tipo gran estrategia: cada región con el color de su categoría 
 ## Agrupaciones de visualización aprobadas (decisión del usuario 2026-12-07, Q144)
 - **Nacidos en el propio país**: en los modos de lugar de nacimiento, todas las categorías de nacidos dentro del país que informa (mismo municipio, otra región, «Reporting country», «Native»…) se muestran como **una sola categoría con el nombre del país** («Greece 97 %»), en mapa, tooltip y panel; nunca «reporting country». Lista por fuente en `config/natives.yaml` (`merge: false` para excluir). Los datos procesados siguen como los publica el censo.
 - **Vista continental** (interruptor): en país de nacimiento y nacionalidad, cada país se funde en su continente: European (incluido el propio país), American, African, Asian, Oceanian. Armenia y Georgia = Europa; Turquía, Azerbaiyán y Kazajistán = Asia; Egipto = África.
-- **Antigüedad**: sin atenuar colores; el nombre del lugar (tooltip y título del panel) en amarillo ≥2 años, naranja ≥3, rojo ≥5 respecto al año actual o al de la línea temporal. Tooltip: 5 categorías mayores + «Other».
+- **Antigüedad**: sin atenuar colores; el nombre del lugar (tooltip y título del panel) en amarillo ≥2 años, naranja ≥3, rojo ≥5, morado intenso ≥10 (también contorno en el mapa, petición del usuario 2026-12-10) respecto al año actual o al de la línea temporal. Tooltip: 5 categorías mayores + «Other».
 
 ## Idioma de publicación (decisión del usuario, 2026-11-17) — obligatorio
 El mapa se publica **en inglés**. Aplica a todas las sesiones, también a las nocturnas:

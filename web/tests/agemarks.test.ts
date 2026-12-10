@@ -30,7 +30,7 @@ test("only countries whose oldest drawn figures are 2+ years old are marked, in 
   assert.deepEqual([...marks.keys()].sort(), ["BE", "FR", "UA", "uk:S"]);
   assert.equal(marks.get("FR")!.level.years, 3);
   assert.equal(marks.get("uk:S")!.level.years, 2);
-  assert.equal(marks.get("UA")!.level.years, 5);
+  assert.equal(marks.get("UA")!.level.years, 10);
   assert.equal(marks.get("BE")!.level.years, 5);
 });
 

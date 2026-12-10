@@ -2,7 +2,7 @@
  * Data-age marks on the map (user request 2026-12-10: countries with old data visible without hovering). Pure module.
  *
  * Every country whose figures drawn in the current map mode are at least `min_years` old (timeline.json
- * `age_marks`) gets an outline in its age colour (the same yellow, orange and red as the tooltip heading, timeline.ts
+ * `age_marks`) gets an outline in its age colour (the same yellow, orange, red and purple (10+ years) as the tooltip heading, timeline.ts
  * AGE_LEVELS); the year itself stays in the tooltip and panel (no badge on the map, user review 2026-12-10). The fills
  * and stripes are untouched (no fading, user decision 2026-12-07). Ages follow the timeline year as the name colours
  * do (reference = timeline year, else this year).

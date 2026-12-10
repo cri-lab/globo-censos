@@ -17,7 +17,9 @@ test("data age colours: yellow from 2 years, orange from 3, red from 5 (France 2
   assert.equal(ageLevel(2024, 2026)?.years, 2);
   assert.equal(ageLevel(2023, 2026)?.years, 3);
   assert.equal(ageLevel(2021, 2026)?.years, 5);
-  assert.equal(ageLevel(2011, 2026)?.years, 5);
+  assert.equal(ageLevel(2017, 2026)?.years, 5);
+  assert.equal(ageLevel(2016, 2026)?.years, 10);
+  assert.equal(ageLevel(2011, 2026)?.years, 10);
   assert.equal(ageLevel(null, 2026), null);
 });
 

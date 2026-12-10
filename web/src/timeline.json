@@ -4,6 +4,11 @@
   "stale_years": 10,
   "age_levels": [
     {
+      "years": 10,
+      "color": "#a21cff",
+      "label": "age.level10"
+    },
+    {
       "years": 5,
       "color": "#ff5a4f",
       "label": "age.level5"
@@ -25,7 +30,7 @@
     }
   ],
   "tooltip_top": 5,
-  "_age_marks": "Data-age marks on the map (user request 2026-12-10, agemarks.ts): every country whose drawn figures are at least min_years old gets a plain outline (no casing) in its age_levels colour, a little wider than the country borders (outline.ts) so it covers them; no year badge (user review 2026-12-10). Design values, easy to change; a settings switch turns the marks off.",
+  "_age_marks": "Data-age marks on the map (user request 2026-12-10, agemarks.ts): every country whose drawn figures are at least min_years old gets a plain outline (no casing) in its age_levels colour (strong purple from 10 years, user request 2026-12-10), a little wider than the country borders (outline.ts) so it covers them; no year badge (user review 2026-12-10). Design values, easy to change; a settings switch turns the marks off.",
   "age_marks": {
     "min_years": 2,
     "outline_width": [[2, 2], [5, 3], [8, 4]]
