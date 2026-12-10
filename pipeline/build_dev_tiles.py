@@ -2,7 +2,7 @@ r"""Development GeoJSON -> vector tiles (PMTiles) + region properties, for a fas
 
 Reads   web/public/dev/<file>.geojson   (pipeline/build_dev_geojson.py)
 Writes  web/public/dev/<file>.search.json  place-search index (build_search_index.py)
-        web/public/dev/age_units.json     country outlines and badge points of the data-age marks, rebuilt when a
+        web/public/dev/age_units.json     country outlines of the data-age marks, rebuilt when a
                                           country-level file is (build_age_units.py)
         web/public/dev/<file>.pmtiles     geometry only; feature id = index of the feature in the GeoJSON
         web/public/dev/<file>.props.json  everything else, without geometry: version info, mode list and the

@@ -181,7 +181,7 @@
   "continental.help": "Country of birth and nationality: every country is grouped into its continent (European, American, African, Asian, Oceanian), the country itself included. Groups the census publishes without a country or continent stay as they are.",
   "agemarks.heading": "Data age",
   "agemarks.switch": "Outline old data",
-  "agemarks.help": "Countries whose figures in this map mode are 2 or more years old get an outline and a badge with their year: yellow from 2 years, orange from 3, red from 5. With the timeline open, ages count from the timeline year.",
+  "agemarks.help": "Countries whose figures in this map mode are 2 or more years old get a coloured outline: yellow from 2 years, orange from 3, red from 5. With the timeline open, ages count from the timeline year.",
   "basemap.heading": "Map layers",
   "basemap.terrain": "Terrain",
   "basemap.water": "Water",

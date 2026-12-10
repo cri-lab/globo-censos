@@ -3,8 +3,9 @@
  *
  * Every country whose figures drawn in the current map mode are at least `min_years` old (timeline.json
  * `age_marks`) gets an outline in its age colour (the same yellow, orange and red as the tooltip heading, timeline.ts
- * AGE_LEVELS) and a badge with the year inside it. The fills and stripes are untouched (no fading, user decision
- * 2026-12-07). Ages follow the timeline year as the name colours do (reference = timeline year, else this year).
+ * AGE_LEVELS); the year itself stays in the tooltip and panel (no badge on the map, user review 2026-12-10). The fills
+ * and stripes are untouched (no fading, user decision 2026-12-07). Ages follow the timeline year as the name colours
+ * do (reference = timeline year, else this year).
  *
  * Countries are the units of web/public/dev/age_units.json (pipeline/build_age_units.py), keyed as `unitKey` keys
  * the drawn regions, whatever the level: a NUTS 3 region of Germany, a U.S. county or a UK local authority count
@@ -16,11 +17,8 @@ import { AGE_LEVELS, ageLevel, type AgeLevel } from "./timeline.ts";
 export interface AgeMarksConfig {
   /** Smallest data age (years) that is marked. */
   min_years: number;
-  /** The badges fade out between these zooms (finer levels have their own years in the tooltip). */
-  badge_fade_zoom: [number, number];
+  /** [zoom, width px] stops of the outline. */
   outline_width: [number, number][];
-  badge_border_color: string;
-  badge_text_color: string;
 }
 export const AGE_MARKS: AgeMarksConfig = config.age_marks as AgeMarksConfig;
 
@@ -29,8 +27,6 @@ export interface AgeUnit {
   key: string;
   /** [file stem, feature index] of the outlined country-level features. */
   members: [string, number][];
-  /** [lon, lat] of the badge. */
-  point: [number, number];
 }
 export interface AgeUnitsFile {
   v: number;
@@ -55,8 +51,6 @@ export function unitKey(area: string, props: Record<string, unknown>): string | 
 }
 
 export interface AgeMark {
-  /** Badge text: the year, or the span when the drawn regions of the country differ ("2021–2022"). */
-  text: string;
   /** Age level of the oldest drawn figures. */
   level: AgeLevel;
 }
@@ -70,15 +64,11 @@ export function ageMarks(years: Map<string, Iterable<number>>, ref: number, minY
   const out = new Map<string, AgeMark>();
   for (const [key, ys] of years) {
     let min = Infinity;
-    let max = -Infinity;
-    for (const y of ys) {
-      if (y < min) min = y;
-      if (y > max) max = y;
-    }
+    for (const y of ys) if (y < min) min = y;
     if (!Number.isFinite(min)) continue;
     const level = ageLevel(min, ref, levels);
     if (!level || level.years < minYears || ref - min < minYears) continue;
-    out.set(key, { text: min === max ? String(min) : `${min}–${max}`, level });
+    out.set(key, { level });
   }
   return out;
 }

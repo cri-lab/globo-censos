@@ -1848,7 +1848,7 @@ function buildBasemapControl(parent: HTMLElement): void {
   }
 }
 
-// Data-age marks (user request 2026-12-10, agemarks.ts): outline and year badge of every country with old figures in
+// Data-age marks (user request 2026-12-10, agemarks.ts): coloured outline of every country with old figures in
 // the current mode, on unless the viewer turns them off in the settings (remembered when the browser allows it).
 const AGE_MARKS_KEY = "orbis.agemarks";
 let ageMarksOn = ((): boolean => {
@@ -1858,7 +1858,7 @@ let ageMarksOn = ((): boolean => {
     return true;
   }
 })();
-const ageLayers = new AgeMarkLayers(map, TILE_LAYER, (file) => devTilesUrl(file, DATA, location.origin), BASEMAP.fontBold);
+const ageLayers = new AgeMarkLayers(map, TILE_LAYER, (file) => devTilesUrl(file, DATA, location.origin));
 
 async function loadAgeMarks(): Promise<void> {
   try {
@@ -1873,7 +1873,7 @@ async function loadAgeMarks(): Promise<void> {
 
 /**
  * Reference years drawn per country unit: in each area only the topmost layer drawing that country counts (Europe's
- * municipalities cover NUTS 3 where they have figures), so the badge gives the year the viewer actually sees.
+ * municipalities cover NUTS 3 where they have figures), so the outline follows the year the viewer actually sees.
  */
 function drawnYearsByUnit(): Map<string, number[]> {
   const out = new Map<string, number[]>();
