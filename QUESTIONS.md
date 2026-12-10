@@ -1506,12 +1506,24 @@ Además, el IGE publica la **Enquisa estrutural a fogares 2023** (Galicia y sus 
 
 **Respuesta del usuario (2026-12-09)**: Ucrania — mostrar los lugares de nacimiento del censo 2001 (en todo el mapa, no solo la línea temporal; nacionalidad, idioma y ciudadanía siguen ocultas por Q77). Resto — **no**: siguen grises hasta su primer dato oficial (nueva búsqueda del 2026-12-09: Bielorrusia 1999 solo en microdatos IPUMS; Rusia 2002 sin tomo de lugar de nacimiento; Serbia 2002, Macedonia del Norte 2002, Bosnia 1991 solo residencia anterior o escaneos; Albania 2001 no tabulado; Montenegro 1991 y Kosovo sin tabla).
 
-## Q164 — Modo de elecciones: qué elecciones, colores y fuentes · EN DISCUSIÓN (no implementar) · 2026-12-09
+## Q164 — Modo de elecciones: qué elecciones, colores y fuentes · DATOS EN MARCHA (web aún no) · 2026-12-09
 Contexto: el usuario pidió (2026-12-07, retomado el 2026-12-09) un modo de mapa de elecciones de los últimos ~20 años que se actualice solo. Decisiones del usuario (2026-12-09):
 1. **Elecciones**: legislativas nacionales (cámara baja / parlamento) en todos los países; en EE. UU., Cámara de Representantes y presidenciales como variante.
 2. **Colores**: por **familia del partido más votado** (socialdemócratas, conservadores, liberales, verdes, extrema derecha…), tomada de una clasificación académica publicada (p. ej. ParlGov), no inventada; rayado con la segunda familia como en los demás modos.
 3. **Fuentes en Europa**: primero **EU-NED** (conjunto académico, NUTS 2/3), citado; después, país por país, los ficheros de cada comisión electoral a medida que crezca la actualización automática.
 **No implementar todavía** (usuario 2026-12-09): antes de añadir nada a la web hay que discutirlo; por ahora solo investigación de fuentes.
+
+**Decisiones del usuario (2026-12-10)**:
+4. **Coaliciones y listas sin familia en ParlGov**: la **familia del partido que las lidera**, con la lista caso por caso aprobada en el chat: `config/election_families.yaml` (también los partidos que ParlGov tiene pero Party Facts no enlaza, y las clases sin familia: «Unaligned» para el M5S —«no family» en ParlGov—, partidos nuevos aún sin clasificar —APS, Nemuno Aušra, NSC— y listas locales; «Independents» para candidatos independientes y «divers droite»; «Other» para el grupo «OTHER» de EU-NED).
+5. **Empezar con los datos** (EU-NED → formato común, validado), sin tocar la web hasta enseñar una propuesta.
+
+**Hecho (2026-12-10)**: `europa/euned_national` (+ `_timeline`): EU-NED v2.0 (CC0), legislativas por región NUTS 2024 tal como se publican, desde la última elección hasta 2000 de cada país; familias desde ParlGov 2024 vía Party Facts 2023 (ambos CC0, Dataverse) en `*.families.json` (por país). Ya visto: Suiza llega solo a 2019 y Noruega a 2017 en EU-NED v2.0 (sin 2023 ni 2021/2025).
+
+Criterios del agente (revisables, no bloquean): votos en el extranjero fuera (sin región); dos elecciones en un año (Bulgaria 2021 y 2024, Grecia 2023) → la última del año; votos válidos no atribuidos a partido (votos en blanco en España, votos a candidato en Italia 2018/2022) como fila propia «Valid votes not attributed to a party»; el «OTHER» de EU-NED duplicado en una región se suma (es una sola categoría); Turquía solo la Tracia (Estambul solo como provincia entera → gris); «divers droite» como Independents también en 1997–2017 («OTHER RIGHT»), igual que «DVD» 2022–2024; PRL-FDF 1995/1999 → PRL (los dos socios son liberales).
+
+**Pendiente (no bloquea)**:
+- **Q164.1 Reino Unido**: EU-NED da el Reino Unido por regiones NUTS 2 de 2016 (= ITL 2, 41 regiones) y el mapa solo tiene geometría ITL 1 y de autoridades locales. Opciones: **A**) añadir la geometría oficial ITL 2 (ONS, enero de 2021) como nivel nuevo del Reino Unido; **B**) esperar a los resultados oficiales por circunscripción (Electoral Commission / House of Commons Library), que además traen 2024, que EU-NED no tiene. Recomendación: **B** (más nuevo y oficial) y A solo si B se retrasa.
+- **Q164.2 Canarias**: EU-NED da las dos provincias (Las Palmas, Santa Cruz de Tenerife), que no son unidades NUTS 2024 (las NUTS 3 de 2024 son islas). Opciones: **A**) sumar las dos provincias en la NUTS 2 ES70 (agregación: necesita aprobación); **B**) dejar Canarias en gris hasta tener resultados por municipio del Ministerio del Interior. Recomendación: **A** (suma exacta de votos, sin repartir nada).
 
 ## Q165 — Forma de gobierno: fuente y territorios · RESPONDIDA · 2026-12-09
 Decisiones del usuario (2026-12-09):

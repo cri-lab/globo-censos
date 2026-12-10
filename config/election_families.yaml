@@ -1,0 +1,110 @@
+# Party families of the election mode (QUESTIONS.md Q164). Display only: the processed data keep every party as
+# EU-NED publishes it; this file decides only the colour family of each party.
+#
+# How a party gets its family (pipeline/election_families.py):
+#   1. an entry below for (country, EU-NED party_abbreviation), optionally limited to some election years;
+#   2. otherwise its Party Facts id -> ParlGov party (Party Facts 2023, dataset "parlgov") -> ParlGov family_name;
+#   3. otherwise no family ("Unaligned").
+# ParlGov families "no family" and "to be coded" also count as "Unaligned".
+#
+# Entries (user decision 2026-12-10, list approved in chat):
+#   parlgov: <ParlGov party_id>  - the party itself when Party Facts does not link it (why: link), or the party
+#                                  leading a coalition or joint list (why: leader ...)
+#   class: Unaligned | Independents | Other
+#                                - no family: new parties not yet coded by ParlGov, the Five Star Movement ("no
+#                                  family" in ParlGov), unclear joint lists, local lists ParlGov does not have;
+#                                  Independents: independent candidates or "miscellaneous" blocs; Other: EU-NED's
+#                                  own group of small parties.
+#   family: <ParlGov family>     - a family given directly (regionalist lists ParlGov classes as Special issue).
+
+classes: [Unaligned, Independents, Other]
+
+parties:
+  # --- Parties ParlGov has but Party Facts 2023 does not link from EU-NED ---
+  - {country: BE, abbr: "VLAAMS BELANG", parlgov: 993, why: link}
+  - {country: BE, abbr: "CD&V", parlgov: 723, why: link}
+  - {country: BG, abbr: "DB", parlgov: 57, why: link}
+  - {country: CH, abbr: "FDP", parlgov: 26, why: link}
+  - {country: DE, abbr: "DIE LINKE", parlgov: 791, why: link}
+  - {country: DE, abbr: "PDS", parlgov: 791, why: link}
+  - {country: DK, abbr: "SD", parlgov: 1629, why: link}
+  - {country: ES, abbr: "PP", parlgov: 645, why: link}
+  - {country: ES, abbr: "PSOE", parlgov: 902, why: link}
+  - {country: ES, abbr: "EAJ-PNV", parlgov: 1361, why: link}
+  - {country: ES, abbr: "NA+", parlgov: 2723, why: link}
+  - {country: FI, abbr: "PS", parlgov: 200, why: link}
+  - {country: FI, abbr: "RKP", parlgov: 585, why: link}
+  - {country: FR, abbr: "LR", parlgov: 658, why: link}
+  - {country: FR, abbr: "MDM", parlgov: 509, why: link}
+  - {country: IT, abbr: "IL POPOLO DELLA LIBERTA'", parlgov: 596, why: link}
+  - {country: IT, abbr: "FORZA ITALIA", parlgov: 596, why: link}
+  - {country: IT, abbr: "FDI", parlgov: 2154, why: link}
+  - {country: IT, abbr: "PD", parlgov: 382, why: link}
+  - {country: IT, abbr: "SVP", parlgov: 1030, why: link}
+  - {country: LT, abbr: "WORKING FOR LITHUANIA", parlgov: 581, why: link}
+  - {country: LV, abbr: "JV", parlgov: 1666, why: link}
+  - {country: LV, abbr: "POLITISKA PARTIJA KPV LV", parlgov: 2715, why: link}
+  - {country: LV, abbr: "SASKANA SOCIALDEMOKRATISKA PARTIJA", parlgov: 1100, why: link}
+  - {country: LV, abbr: "JAUNA KONSERVATIVA PARTIJA", parlgov: 2717, why: link}
+  - {country: TR, abbr: "YEŞILLER VE SOL GELECEK PARTISI", parlgov: 2895, why: link}
+  - {country: BE, abbr: "PSC", parlgov: 1192, why: link}
+  - {country: FR, abbr: "RPR", parlgov: 138, why: link}
+  - {country: IT, abbr: "PDS", parlgov: 809, why: "link (PDS, renamed DS in 1998: one ParlGov party)"}
+
+  # --- Coalitions and joint lists: the family of the leading party ---
+  - {country: BE, abbr: "SP.A-SPIRIT", parlgov: 1113, why: "leader sp.a (ParlGov codes the cartel itself)"}
+  - {country: BE, abbr: "PRL-FDF", parlgov: 454, why: "leader PRL (both partners Liberal)"}
+  - {country: BG, abbr: "PP-DB", parlgov: 2847, why: leader PP}
+  - {country: CZ, abbr: "SPL", parlgov: 829, why: leader ODS}
+  - {country: ES, abbr: "PODEMOS-IU-EQUO", parlgov: 2376, why: leader Podemos}
+  - {country: ES, abbr: "ERC-CATSI", parlgov: 757, why: leader ERC}
+  - {country: ES, abbr: "DL", parlgov: 2605, why: leader CDC}
+  - {country: FR, abbr: "ENS", parlgov: 2643, why: leader Renaissance}
+  - {country: FR, abbr: "NUP", parlgov: 2644, why: leader LFI}
+  - {country: FR, abbr: "UG", parlgov: 2644, why: leader LFI}
+  - {country: FR, abbr: "UXD", parlgov: 270, why: leader RN}
+  - {country: HR, abbr: "KUKURIKU", parlgov: 1493, why: leader SDP}
+  - {country: HR, abbr: "CROATIA IS GROWING", parlgov: 1493, why: leader SDP}
+  - {country: HR, abbr: "PEOPLE'S COALITION", parlgov: 1493, why: leader SDP}
+  - {country: HR, abbr: "RESTART", parlgov: 1493, why: leader SDP}
+  - {country: HR, abbr: "SOCIJALDEMOKRATSKA PARTIJA HRVATSKE - SDP, CENTAR, HRVATSKA SELJAČKA STRANKA - HSS, \"DALIJA OREŠKOVIĆ I LJUDI S IMENOM I PREZIMENOM\" - \"DO I SIP\", NARODNA STRANKA - REFORMISTI - REFORMISTI, GRAĐANSKO-LIBERALNI SAVEZ - GLAS", parlgov: 1493, why: leader SDP (Rivers of Justice 2024)}
+  - {country: HR, abbr: "SOCIJALDEMOKRATSKA PARTIJA HRVATSKE - SDP, CENTAR, HRVATSKA SELJAČKA STRANKA - HSS, \"DALIJA OREŠKOVIĆ I LJUDI S IMENOM I PREZIMENOM\" - \"DO I SIP\", GRAĐANSKO-LIBERALNI SAVEZ - GLAS", parlgov: 1493, why: leader SDP (Rivers of Justice 2024)}
+  - {country: HR, abbr: "PATRIOTIC", parlgov: 276, why: leader HDZ}
+  - {country: HR, abbr: "HDZ-HDS", parlgov: 276, why: leader HDZ}
+  - {country: HR, abbr: "EVEN STRONGER ISTRIA", parlgov: 1627, why: leader IDS}
+  - {country: HR, abbr: "GREEN-LEFT", parlgov: 2810, why: leader Možemo}
+  - {country: HU, abbr: "DK-JOBBIK-MM-MSZP-LMP-PARBESZED", parlgov: 1970, why: "leader DK (most seats of the joint list)"}
+  - {country: IT, abbr: "SVP - PATT", parlgov: 1030, why: leader SVP}
+  - {country: IT, abbr: "VALLEE D'AOSTE", parlgov: 974, why: leader Union Valdôtaine}
+  - {country: LT, abbr: "A. BRAZAUSKAS SOCIALDEMOCRATIC COALITION", parlgov: 1277, why: leader LSDP}
+  - {country: NL, abbr: "GL-PVDA", parlgov: 742, why: "leader PvdA (Timmermans)"}
+  - {country: PL, abbr: "SLD-UP", parlgov: 629, why: leader SLD}
+  - {country: PL, abbr: "KO", parlgov: 512, why: leader PO}
+  - {country: PT, abbr: "PPD/PSD.CDS-PP", parlgov: 1273, why: leader PSD}
+  - {country: RO, abbr: "USL", parlgov: 1120, why: leader PSD}
+  - {country: RO, abbr: "PSD+PUR", parlgov: 1120, why: leader PSD}
+  - {country: RO, abbr: "PSD-PC", parlgov: 1120, why: leader PSD}
+  - {country: RO, abbr: "PNL-PD", parlgov: 1015, why: leader PNL}
+  - {country: RO, abbr: "USR PLUS", parlgov: 2646, why: leader USR}
+
+  # --- Regionalist and local lists ---
+  - {country: FR, abbr: "REG", family: "Special issue", why: regionalists (as ParlGov classes SVP or ERC)}
+  - {country: FI, abbr: "FÅ", parlgov: 66, why: Åland list}
+
+  # --- No family (Unaligned), independents and EU-NED's small-party group ---
+  - {country: IT, abbr: "MOVIMENTO 5 STELLE", class: Unaligned, why: "no family in ParlGov"}
+  - {country: IT, abbr: "MOVIMENTO 5 STELLE BEPPEGRILLO.IT", class: Unaligned, why: "no family in ParlGov"}
+  - {country: IT, abbr: "M5S", class: Unaligned, why: "no family in ParlGov"}
+  - {country: BG, abbr: "APS", class: Unaligned, why: new party (2024), not in ParlGov 2024}
+  - {country: LT, abbr: "POLITINĖ PARTIJA „NEMUNO AUŠRA“", class: Unaligned, why: new party (2024), not in ParlGov 2024}
+  - {country: NL, abbr: "NSC", class: Unaligned, why: new party (2023), not in ParlGov 2024}
+  - {country: LV, abbr: "APVIENOTAIS SARAKSTS - LATVIJAS ZALA PARTIJA/ LATVIJAS REGIONU APVIENIBA/ LIEPAJAS PARTIJA", class: Unaligned, why: joint list without a clear leader}
+  - {country: IT, abbr: "AUT.LIB. DEMOCRATIE", class: Unaligned, why: local list not in ParlGov}
+  - {country: IT, abbr: "VALLÉE D’AOSTE – AUTONOMIE PROGRÈS FÉDÉRALISME", class: Unaligned, why: local list not in ParlGov}
+  - {country: IT, abbr: "SCN", class: Unaligned, why: local list not in ParlGov}
+  - {country: ES, abbr: "¡TERUEL EXISTE!", class: Unaligned, why: local list not in ParlGov}
+  - {country: HR, abbr: "NPS", class: Unaligned, why: local list not in ParlGov}
+  - {country: HR, abbr: "THE RIGHT TO OUR OWN", class: Unaligned, why: list not identified in ParlGov}
+  - {country: TR, abbr: "INDEPENDENT", class: Independents, why: independent candidates}
+  - {country: FR, abbr: "DVD", class: Independents, why: "miscellaneous right (divers droite), not a party"}
+  - {country: FR, abbr: "OTHER RIGHT", class: Independents, why: "same bloc as DVD (divers droite) in 1997-2017"}
