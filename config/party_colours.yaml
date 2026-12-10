@@ -1,0 +1,25 @@
+# Colours of single parties of the election mode, over Wikidata's (pipeline/party_colours.py).
+# country (first two letters of the region codes; Greece EL) -> {party name as published, or its EU-NED
+# abbreviation: "#rrggbb" or a Wikidata item of data/raw/world/wikidata_party_colours/<ISO>.csv}.
+# Design choices (QUESTIONS.md Q8): change freely.
+parties:
+  DE:
+    # User request 2026-12-10: the CSU in black like the CDU (Wikidata gives its Bavarian blue, too close to the AfD)
+    CSU: "#000000"
+    Christlich Soziale Union: "#000000"
+    Christlich-Soziale Union in Bayern e.V.: "#000000"
+  CH:
+    Mitte: Q100934025                       # Die Mitte (EU-NED "Mitte")
+    CSP: Q667725                            # Christian Social Party
+    GLP: "#a6cf42"                          # Green Liberals: no colour in Wikidata; their lime green
+    Grunliberale Partei der Schweiz: "#a6cf42"
+  ES:
+    SUMAR: Q112098527
+  FR:
+    ENS: Q109929254                         # Ensemble (2022, 2024)
+    UG: Q126487286                          # "Union de la gauche" 2024 = Nouveau Front populaire
+    Parti des Radicaux de gauche: Q427965
+  FI:
+    LIIKE: Q52157683                        # Liike Nyt
+  SE:
+    Vansterpartiet / Sveriges Komunistiska Parti: Q110837   # former name of the Left Party

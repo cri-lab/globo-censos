@@ -161,10 +161,9 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
     # ({country: {party: ParlGov family}}). A party name used by different families in different countries
     # ("Socialistische Partij" in Belgium and the Netherlands) takes its most common family here and the others in
     # `by_country` ({country code: {party: colour}}), which the web reads with the region code.
-    party_fam, party_other = {}, []
+    party_fam, party_other, seen = {}, [], {}
     if "party_families" in mode:
         pf = mode["party_families"]
-        seen: dict[str, dict[str, str]] = {}
         # Sidecars of every source of the mode (and its _timeline edition): <source_id with "/" as "_">.families.json
         names = [f"{sid.replace('/', '_')}{suffix}.families.json" for sid in mode["sources"] for suffix in ("", "_timeline")]
         for name in [n for n in names if (schema.PROCESSED_DIR / n).is_file()]:
@@ -250,11 +249,32 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
         family[c] = NATION
     out = {"colors": colors, "family": family, "residual": residual}
     if party_other:
-        out["by_country"] = {}
         out["by_country_family"] = {}
         for cat, country, fam in party_other:
-            out["by_country"].setdefault(country, {})[cat] = families[fam]["color"].lower()
             out["by_country_family"].setdefault(country, {})[cat] = fam
+    if seen:
+        # Each party in the colour it is known by (user request 2026-12-10; pipeline/party_colours.py), else its
+        # family shade. A name shared by parties of several countries ("Venstre", "PS") takes the colour of most
+        # of them; the others go to `by_country`.
+        import party_colours
+        by_country: dict[str, dict[str, str]] = {}
+        for cat, by in seen.items():
+            if cat not in colors:
+                continue
+            own = {}
+            for country, fam in by.items():
+                found = party_colours.colour(country, cat)
+                own[country] = found[0] if found else (colors[cat] if fam == party_fam[cat] else families[fam]["color"].lower())
+            counts: dict[str, int] = {}
+            for c in own.values():
+                counts[c] = counts.get(c, 0) + 1
+            main = sorted(counts, key=lambda c: (-counts[c], c))[0]
+            colors[cat] = main
+            for country, c in own.items():
+                if c != main:
+                    by_country.setdefault(country, {})[cat] = c
+        if by_country:
+            out["by_country"] = {k: dict(sorted(v.items())) for k, v in sorted(by_country.items())}
     cont_cfg = cfg.get("_continents")
     if cont_cfg and CONTINENTAL_RX.search(variable):
         # Continent of each category for the continental view; categories without one are not listed.
