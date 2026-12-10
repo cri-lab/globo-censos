@@ -630,3 +630,67 @@ button { font: inherit; color: inherit; }
 
 /* Wide screens: the level buttons never scroll (the control's own width is measured a few pixels short). */
 @media (min-width: 1100px) { #levels { flex-shrink: 0; } }
+
+/*
+ * R9 (UI review 2026-12-10): polish within R8 (flat, solid, no outline) — softer two-layer elevation, eased hover
+ * states, a clearer panel hierarchy; the panel's composition bar and year track; the interactive legend.
+ */
+:root {
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.22), 0 8px 24px rgba(0, 0, 0, 0.24);
+  --surface-hi: #2b323b; /* hover of a solid surface */
+  --track: rgba(255, 255, 255, 0.07);
+}
+.icon-btn, .segmented button, .about-link, .support-link, .corner-btn, .rail-btn, .year-chip, .search-option, .legend-row.interactive {
+  transition: background-color 0.15s, color 0.15s, box-shadow 0.15s, opacity 0.15s;
+}
+.corner-btn:active, .icon-btn:active, .segmented button:active { transform: scale(0.96); }
+#detail { box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2), 0 16px 40px rgba(0, 0, 0, 0.32); }
+.detail-head { padding: 16px 10px 12px 18px; }
+.detail-head h2 { font-size: 20px; letter-spacing: -0.02em; }
+.detail-body { padding: 14px 18px 18px; }
+.fact { padding: 10px 12px; border-radius: 12px; }
+.fact-value { font-size: 19px; }
+#detail td { padding: 4px 6px; }
+#detail td.cat .sw { width: 10px; height: 10px; margin-top: 3px; }
+
+/* Composition bar: the whole breakdown at a glance, each segment in its map colour. */
+.composition {
+  display: flex; height: 12px; margin: 2px 0 14px; border-radius: 999px; overflow: hidden; background: var(--track);
+}
+.composition-seg { flex: 0 0 auto; min-width: 2px; background: var(--c); box-shadow: inset -1px 0 0 rgba(10, 14, 20, 0.55); cursor: default; }
+.composition-seg:hover { filter: brightness(1.18); }
+.composition-small {
+  background: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.32) 0 2px, rgba(255, 255, 255, 0.12) 2px 4px);
+}
+
+/* Year track: the years with figures as dots on one axis, the year drawn now labelled under its dot. */
+.detail-years-track { display: block; margin: 0 0 12px; }
+.year-track { position: relative; height: 38px; margin: 4px 6px 0; }
+.year-track-line {
+  position: absolute; left: 0; right: 0; top: 9px; height: 2px; border-radius: 1px; background: rgba(255, 255, 255, 0.14);
+}
+.year-dot {
+  position: absolute; top: 50%; left: calc(var(--x) * 100%); transform: translate(-50%, -50%);
+  width: 14px; height: 18px; padding: 0; border: 0; background: transparent; cursor: pointer;
+}
+.year-dot::before {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 7px; height: 7px; transform: translate(-50%, -50%);
+  border-radius: 50%; background: var(--text-dim); box-shadow: 0 0 0 2px var(--glass); transition: transform 0.15s var(--ease), background 0.15s;
+}
+.year-dot:hover::before { background: var(--text); transform: translate(-50%, -50%) scale(1.35); }
+.year-dot[aria-pressed="true"]::before { width: 11px; height: 11px; background: var(--accent); box-shadow: 0 0 0 3px rgba(90, 169, 255, 0.28); }
+.year-dot:focus-visible { outline: none; }
+.year-dot:focus-visible::before { outline: 2px solid var(--focus); outline-offset: 2px; }
+.year-track-label {
+  position: absolute; top: 20px; font-size: 11px; color: var(--text-faint); font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.year-track-label.start { left: 0; }
+.year-track-label.end { right: 0; }
+.year-track-label.now { left: calc(var(--x) * 100%); transform: translateX(-50%); color: var(--text); font-weight: 650; }
+
+/* Interactive legend: hover highlights the regions of a colour, a click keeps it. */
+.legend-row.interactive { cursor: pointer; border-radius: 7px; padding: 1px 4px; }
+.legend-row.interactive:hover { background: var(--hover); }
+.legend-row.interactive.lit { background: var(--accent-soft); }
+.legend-row.interactive[aria-pressed="true"] { box-shadow: inset 2px 0 0 var(--accent); }
+.legend-row.interactive:focus-visible { outline: 2px solid var(--focus); outline-offset: 0; }

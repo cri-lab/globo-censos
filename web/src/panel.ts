@@ -110,3 +110,46 @@ function restRow(cats: [string, number, number][], population: number, name: str
 export function sharesOfPopulation(foreignOnly: boolean, population: number | null | undefined): number | null {
   return foreignOnly && typeof population === "number" && population > 0 ? population : null;
 }
+
+/** One segment of the composition bar at the top of the region panel. */
+export interface CompositionSegment {
+  /** Index of the row in `PanelModel.rows` (its label, colour and figures). */
+  row: number;
+  fraction: number;
+}
+
+/**
+ * Composition bar (UI review 2026-12-10): the rows of the breakdown as one stacked bar, largest first, so the reason
+ * for the region's map colours is seen at a glance. Rows below `minShare` are not drawn as segments of their own:
+ * together they are the bar's unlabelled `small` tail (a drawing detail, not a grouping: the table below still lists
+ * every category). Whatever no row covers (a foreign-only table whose remainder has no figure) stays empty track.
+ */
+export function compositionSegments(rows: PanelRow[], minShare = 0.01): { segments: CompositionSegment[]; small: number } {
+  const segments: CompositionSegment[] = [];
+  let small = 0;
+  rows.forEach((r, row) => {
+    const f = Math.max(0, r.fraction);
+    if (!Number.isFinite(f) || f === 0) return;
+    if (f >= minShare) segments.push({ row, fraction: f });
+    else small += f;
+  });
+  segments.sort((a, b) => b.fraction - a.fraction);
+  // Shares that add up to slightly more than 1 (rounding in the source) never push the bar past its end.
+  const total = segments.reduce((s, x) => s + x.fraction, 0) + small;
+  if (total > 1) {
+    for (const s of segments) s.fraction /= total;
+    small /= total;
+  }
+  return { segments, small };
+}
+
+/**
+ * Year track of the region panel: where each year with figures sits (0-1) on an axis from `start` (the timeline's first
+ * year, or an older census) to `end` (the current year, or a newer figure).
+ */
+export function yearTrack(years: number[], start: number, end: number): { min: number; max: number; at: (y: number) => number } {
+  const min = Math.min(start, ...years);
+  const max = Math.max(end, ...years);
+  const span = max - min || 1;
+  return { min, max, at: (y) => (y - min) / span };
+}

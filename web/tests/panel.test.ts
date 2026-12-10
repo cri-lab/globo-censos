@@ -65,3 +65,26 @@ test("in the continental view the uncovered people join their own continent's ro
   assert.deepEqual(m.rows.map((r) => [r.raw, r.value, r.share, r.groupShare]),
     [["__continent__:European", "700", "70.0 %", "—"], ["__continent__:Asian", "300", "30.0 %", "60.0 %"]]);
 });
+
+test("composition bar: largest first, small rows as one tail, nothing past the end", async () => {
+  const { compositionSegments } = await import("../src/panel.ts");
+  const row = (fraction: number) => ({ category: "x", share: "", fraction, value: "" });
+  const { segments, small } = compositionSegments([row(0.2), row(0.7), row(0.004), row(0.006), row(0)]);
+  assert.deepEqual(segments.map((s) => s.row), [1, 0]);
+  assert.ok(Math.abs(small - 0.01) < 1e-9);
+  const over = compositionSegments([row(0.6), row(0.6)]);
+  assert.ok(Math.abs(over.segments.reduce((s, x) => s + x.fraction, 0) + over.small - 1) < 1e-9);
+  // A foreign-only table: the uncovered remainder has no figure and stays empty track.
+  const partial = compositionSegments([row(0), row(0.05), row(0.03)]);
+  assert.ok(partial.segments.reduce((s, x) => s + x.fraction, 0) < 0.1);
+});
+
+test("year track spans the timeline start to today, older or newer years widen it", async () => {
+  const { yearTrack } = await import("../src/panel.ts");
+  const t = yearTrack([2021, 2011, 2001], 2000, 2026);
+  assert.equal(t.min, 2000);
+  assert.equal(t.max, 2026);
+  assert.equal(t.at(2000), 0);
+  assert.equal(t.at(2026), 1);
+  assert.equal(yearTrack([1991, 2011], 2000, 2026).min, 1991);
+});

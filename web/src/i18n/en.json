@@ -122,6 +122,8 @@
   "panel.less": "Show less",
   "panel.filter": "Filter {n} categories",
   "panel.filter_none": "No category matches.",
+  "panel.composition_small": "Smaller groups (each under 1 %), {share} in all; every one is listed below",
+  "legend.pin": "Hover to highlight these regions on the map; click to keep them highlighted",
   "threshold.heading": "Hatching threshold",
   "threshold.help": "A region is hatched with its second-largest category once everyone outside the largest one reaches this share; the hatching grows stronger as that share grows.",
   "legend.heading": "Legend",
