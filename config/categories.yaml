@@ -30056,6 +30056,59 @@ ellada/elstat_census2011_timeline:
   - en: Abroad (foreign country)
     original: Χώρα εξωτερικού
     status: ok
+eslovenia/dvk_dz:
+  national_election:
+  - en: DEMOKRATI. ANŽETA LOGARJA
+    original: DEMOKRATI. ANŽETA LOGARJA
+    status: ok
+  - en: DRŽAVLJANSKO GIBANJE RESNI.CA
+    original: DRŽAVLJANSKO GIBANJE RESNI.CA
+    status: ok
+  - en: Freedom Movement
+    original: GIBANJE SVOBODA
+    status: ok
+  - en: GLAS UPOKOJENCEV PAVLA RUPARJA
+    original: GLAS UPOKOJENCEV PAVLA RUPARJA
+    status: ok
+  - en: KARL ERJAVEC STRANKA ZAUPANJE
+    original: KARL ERJAVEC STRANKA ZAUPANJE
+    status: ok
+  - en: KOALICIJA ALTERNATIVA ZA SLOVENIJO (STRANKA NIČ OD TEGA IN STRANKA ZA ZDRAVO DRUŽBO)
+    original: KOALICIJA ALTERNATIVA ZA SLOVENIJO (STRANKA NIČ OD TEGA IN STRANKA ZA ZDRAVO DRUŽBO)
+    status: ok
+  - en: LEVICA IN VESNA
+    original: LEVICA IN VESNA
+    status: ok
+  - en: MI, SOCIALISTI!
+    original: MI, SOCIALISTI!
+    status: ok
+  - en: NOVA SLOVENIJA, SLOVENSKA LJUDSKA STRANKA, FOKUS MARKA LOTRIČA
+    original: NOVA SLOVENIJA, SLOVENSKA LJUDSKA STRANKA, FOKUS MARKA LOTRIČA
+    status: ok
+  - en: Slovenian Pirate Party
+    original: PIRATSKA STRANKA SLOVENIJE
+    status: ok
+  - en: PREROD - STRANKA VLADIMIRJA PREBILIČA
+    original: PREROD - STRANKA VLADIMIRJA PREBILIČA
+    status: ok
+  - en: REŠITEV - STRANKA UPOKOJENCEV VELENJE, SLOVENIJA
+    original: REŠITEV - STRANKA UPOKOJENCEV VELENJE, SLOVENIJA
+    status: ok
+  - en: SLOGA
+    original: SLOGA
+    status: ok
+  - en: Slovenian Democratic Party
+    original: SLOVENSKA DEMOKRATSKA STRANKA - SDS
+    status: ok
+  - en: Slovene National Party
+    original: SLOVENSKA NACIONALNA STRANKA - SNS
+    status: ok
+  - en: Social Democrats
+    original: SOCIALNI DEMOKRATI
+    status: ok
+  - en: ZELENI SLOVENIJE + SG STRANKA GENERACIJ
+    original: ZELENI SLOVENIJE + SG STRANKA GENERACIJ
+    status: ok
 eslovenia/surs_birth_regions_timeline:
   country_of_birth:
   - en: Bosnia and Herzegovina
@@ -49304,6 +49357,74 @@ france/insee_rp_timeline:
     status: ok
   - en: United States
     original: États-Unis d'Amérique
+    status: ok
+france/interieur_legislatives:
+  national_election:
+  - en: COM
+    original: COM
+    status: ok
+  - en: other
+    original: DIV
+    status: ok
+  - en: DSV
+    original: DSV
+    status: ok
+  - en: DVC
+    original: DVC
+    status: ok
+  - en: other right
+    original: DVD
+    status: ok
+  - en: Other-Left
+    original: DVG
+    status: ok
+  - en: Ecology Today
+    original: ECO
+    status: ok
+  - en: ENS
+    original: ENS
+    status: ok
+  - en: other far-right
+    original: EXD
+    status: ok
+  - en: other far-left
+    original: EXG
+    status: ok
+  - en: Unbowed France
+    original: FI
+    status: ok
+  - en: HOR
+    original: HOR
+    status: ok
+  - en: The Republicans
+    original: LR
+    status: ok
+  - en: Left Radicals
+    original: RDG
+    status: ok
+  - en: Reconquest
+    original: REC
+    status: ok
+  - en: REG
+    original: REG
+    status: ok
+  - en: National Rally
+    original: RN
+    status: ok
+  - en: Socialist Party
+    original: SOC
+    status: ok
+  - en: Union of Democrats and Independents
+    original: UDI
+    status: ok
+  - en: UG
+    original: UG
+    status: ok
+  - en: UXD
+    original: UXD
+    status: ok
+  - en: Europe Ecology - The Greens
+    original: VEC
     status: ok
 georgia/geostat_census1989_timeline:
   ethnicity:
@@ -76230,6 +76351,83 @@ severna_makedonija/makstat_census2021:
     status: ok
   - en: Christians
     original: Христијани
+    status: ok
+slovensko/statistics_nrsr:
+  national_election:
+  - en: Democrats
+    original: Demokrati
+    status: ok
+  - en: Voice – Social Democracy
+    original: HLAS - sociálna demokracia
+    status: ok
+  - en: KARMA
+    original: KARMA
+    status: ok
+  - en: Communist Party of Slovakia
+    original: Komunistická strana Slovenska
+    status: ok
+  - en: People’s Party – Our Slovakia
+    original: Kotlebovci - Ľudová strana Naše Slovensko
+    status: ok
+  - en: Christian Democratic Movement
+    original: Kresťanskodemokratické hnutie
+    status: ok
+  - en: Maďarské fórum, Občianski demokrati Slovenska, Za regióny, Rómska koalícia, Demokratická strana
+    original: Maďarské fórum, Občianski demokrati Slovenska, Za regióny, Rómska koalícia, Demokratická strana
+    status: ok
+  - en: Modrí, Most - Híd
+    original: Modrí, Most - Híd
+    status: ok
+  - en: MySlovensko
+    original: MySlovensko
+    status: ok
+  - en: 'OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ'
+    original: 'OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ'
+    status: ok
+  - en: PRINCÍP
+    original: PRINCÍP
+    status: ok
+  - en: Pirátska strana - Slovensko
+    original: Pirátska strana - Slovensko
+    status: ok
+  - en: Progressive Slovakia
+    original: Progresívne Slovensko
+    status: ok
+  - en: Republic
+    original: REPUBLIKA
+    status: ok
+  - en: SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana
+    original: SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana
+    status: ok
+  - en: We Are Family
+    original: SME RODINA
+    status: ok
+  - en: Direction – Social Democracy
+    original: SMER - sociálna demokracia
+    status: ok
+  - en: SPOLOČNE OBČANIA SLOVENSKA
+    original: SPOLOČNE OBČANIA SLOVENSKA
+    status: ok
+  - en: SPRAVODLIVOSŤ
+    original: SPRAVODLIVOSŤ
+    status: ok
+  - en: SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA
+    original: SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA
+    status: ok
+  - en: SZÖVETSÉG - Magyarok. Nemzetiségek. Regiók. | ALIANCIA - Maďari. Národnosti. Regióny
+    original: SZÖVETSÉG - Magyarok. Nemzetiségek. Regiók. | ALIANCIA - Maďari. Národnosti. Regióny
+    status: ok
+  - en: Freedom and Solidarity
+    original: Sloboda a Solidarita
+    status: ok
+  - en: Slovak National Party
+    original: Slovenská národná strana
+    status: ok
+  - en: Slovenské Hnutie Obrody
+    original: Slovenské Hnutie Obrody
+    status: ok
+  - en: Vlastenecký blok
+    original: Vlastenecký blok
     status: ok
 slovensko/susr_census2021:
   ethnicity:

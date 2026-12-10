@@ -4834,6 +4834,15 @@
    "Χώρα εξωτερικού": "Abroad (foreign country)"
   }
  },
+ "eslovenia/dvk_dz": {
+  "national_election": {
+   "GIBANJE SVOBODA": "Freedom Movement",
+   "PIRATSKA STRANKA SLOVENIJE": "Slovenian Pirate Party",
+   "SLOVENSKA DEMOKRATSKA STRANKA - SDS": "Slovenian Democratic Party",
+   "SLOVENSKA NACIONALNA STRANKA - SNS": "Slovene National Party",
+   "SOCIALNI DEMOKRATI": "Social Democrats"
+  }
+ },
  "eslovenia/surs_birth_regions_timeline": {
   "country_of_birth": {
    "Bosna in Hercegovina": "Bosnia and Herzegovina",
@@ -7893,6 +7902,24 @@
    "Turquie": "Türkiye",
    "Viêt-Nam": "Viet Nam",
    "États-Unis d'Amérique": "United States"
+  }
+ },
+ "france/interieur_legislatives": {
+  "national_election": {
+   "DIV": "other",
+   "DVD": "other right",
+   "DVG": "Other-Left",
+   "ECO": "Ecology Today",
+   "EXD": "other far-right",
+   "EXG": "other far-left",
+   "FI": "Unbowed France",
+   "LR": "The Republicans",
+   "RDG": "Left Radicals",
+   "REC": "Reconquest",
+   "RN": "National Rally",
+   "SOC": "Socialist Party",
+   "UDI": "Union of Democrats and Independents",
+   "VEC": "Europe Ecology - The Greens"
   }
  },
  "georgia/geostat_census1989_timeline": {
@@ -14278,6 +14305,22 @@
    "Православни": "Orthodox",
    "Протестанти": "Protestants",
    "Христијани": "Christians"
+  }
+ },
+ "slovensko/statistics_nrsr": {
+  "national_election": {
+   "Demokrati": "Democrats",
+   "HLAS - sociálna demokracia": "Voice – Social Democracy",
+   "Komunistická strana Slovenska": "Communist Party of Slovakia",
+   "Kotlebovci - Ľudová strana Naše Slovensko": "People’s Party – Our Slovakia",
+   "Kresťanskodemokratické hnutie": "Christian Democratic Movement",
+   "OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ": "OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ",
+   "Progresívne Slovensko": "Progressive Slovakia",
+   "REPUBLIKA": "Republic",
+   "SME RODINA": "We Are Family",
+   "SMER - sociálna demokracia": "Direction – Social Democracy",
+   "Sloboda a Solidarita": "Freedom and Solidarity",
+   "Slovenská národná strana": "Slovak National Party"
   }
  },
  "slovensko/susr_census2021": {

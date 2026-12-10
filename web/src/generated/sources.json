@@ -1904,6 +1904,27 @@
    ]
   },
   {
+   "source_id": "eslovenia/dvk_dz",
+   "title": "National Assembly election 2026 — official result (State Election Commission of Slovenia)",
+   "reference": "election of 22 March 2026.",
+   "downloaded": "2026-12-10",
+   "licence": "none stated; shown with citation (\"Državna volilna komisija\"); the file is not versioned.",
+   "url": "https://volitve.dvk-rs.si/dz2026/",
+   "raw_versioned": false,
+   "variables": [
+    "politics/national_election"
+   ],
+   "levels": [
+    "NUTS0"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "eslovenia/surs_birth_regions_timeline",
    "title": "SURS — population by country of birth and statistical region, 2011-2021 (SiStat 05E4021S)",
    "downloaded": "2026-12-07",
@@ -2810,6 +2831,30 @@
     "2008",
     "2013",
     "2018"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "france/interieur_legislatives",
+   "title": "Legislative election 2024, first round — official results by commune (Ministère de l'Intérieur)",
+   "reference": "first round of 30 June 2024.",
+   "downloaded": "2026-12-10",
+   "licence": "Licence Ouverte / Open Licence 2.0 (Etalab), as stated on the dataset page; source \"Ministère de l'Intérieur et des Outre-mer\". The CSV is not versioned because of its size.",
+   "url": "https://www.data.gouv.fr/datasets/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-1er-tour",
+   "raw_versioned": false,
+   "variables": [
+    "politics/national_election"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS3"
+   ],
+   "years": [
+    "2024"
    ],
    "boundary_versions": [
     "LAU2024",
@@ -5668,6 +5713,30 @@
    ]
   },
   {
+   "source_id": "slovensko/statistics_nrsr",
+   "title": "National Council election 2023 — official results (Statistical Office of the Slovak Republic)",
+   "reference": "election of 30 September 2023.",
+   "downloaded": "2026-12-10",
+   "licence": "none stated on the election site; shown with citation (\"Štatistický úrad Slovenskej republiky, volby.statistics.sk\"); the CSVs are not versioned.",
+   "url": "https://volby.statistics.sk/nrsr/nrsr2023/sk/subory_na_stiahnutie.html",
+   "raw_versioned": false,
+   "variables": [
+    "politics/national_election"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0",
+    "NUTS3"
+   ],
+   "years": [
+    "2023"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "slovensko/susr_census2021",
    "title": "ŠÚ SR — Population and Housing Census 2021 (SODB 2021): ethnicity, second ethnicity, mother tongue, religious belief (Statistical Office of the Slovak Republic)",
    "downloaded": "2026-11-19, 2026-11-21 (per file below)",
@@ -7566,6 +7635,14 @@
    "raw_versioned": true
   },
   {
+   "source_id": "world/ches_2024",
+   "title": "Chapel Hill Expert Survey 2024 (reference file for the election mode)",
+   "downloaded": "2026-12-10",
+   "licence": "none stated on the site (only a request to cite). Used with citation; the files are not versioned (regenerate them with the script).",
+   "url": "https://www.chesdata.eu/ches-europe",
+   "raw_versioned": false
+  },
+  {
    "source_id": "world/natural_earth_admin0",
    "title": "Natural Earth — Admin 0 countries (1:10m)",
    "downloaded": "2026-11-22",
@@ -7586,6 +7663,14 @@
    "title": "Party families: ParlGov 2024 and Party Facts 2023 (reference files for the election mode)",
    "downloaded": "2026-12-10",
    "licence": "CC0 1.0 (both Dataverse records). view_party.tab and codebook.md are versioned; external-parties.csv (~9 MB) is not (regenerate with the download script).",
+   "raw_versioned": true
+  },
+  {
+   "source_id": "world/wikidata_party_colours",
+   "title": "Party colours from Wikidata (reference file for the election mode)",
+   "downloaded": "2026-12-10",
+   "licence": "CC0 1.0 (Wikidata structured data).",
+   "url": "https://query.wikidata.org/sparql",
    "raw_versioned": true
   }
  ]
