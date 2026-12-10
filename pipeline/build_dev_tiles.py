@@ -2,6 +2,8 @@ r"""Development GeoJSON -> vector tiles (PMTiles) + region properties, for a fas
 
 Reads   web/public/dev/<file>.geojson   (pipeline/build_dev_geojson.py)
 Writes  web/public/dev/<file>.search.json  place-search index (build_search_index.py)
+        web/public/dev/age_units.json     country outlines and badge points of the data-age marks, rebuilt when a
+                                          country-level file is (build_age_units.py)
         web/public/dev/<file>.pmtiles     geometry only; feature id = index of the feature in the GeoJSON
         web/public/dev/<file>.props.json  everything else, without geometry: version info, mode list and the
                                           properties of every feature (columnar), same index as the tile ids
@@ -25,6 +27,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_age_units  # noqa: E402
 import build_search_index  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -128,6 +131,8 @@ def main(argv: list[str]) -> int:
     stems = argv or sorted(p.stem for p in DEV.glob("*.geojson") if p.stem not in SKIP)
     for stem in stems:
         build(stem)
+    if set(stems) & build_age_units.SOURCES:
+        build_age_units.main()
     return 0
 
 

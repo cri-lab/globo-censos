@@ -12,7 +12,7 @@ import { DEFAULT_THRESHOLD, type ModePayload } from "./styling";
 import { SHORTCUT_HELP, isTyping, shortcutFor, steppedYear, type ShortcutAction } from "./shortcuts";
 import { compositionSegments, formatShare, panelModel, sharesOfPopulation, yearTrack, type PanelModel } from "./panel";
 import { sourceKind, tooltipModel, type TooltipRow } from "./tooltip";
-import { dataConfig, devGeojsonUrl, devModeUrl, devPropsUrl, devSearchUrl, devTilesUrl } from "./data-urls";
+import { dataConfig, devAgeUnitsUrl, devGeojsonUrl, devModeUrl, devPropsUrl, devSearchUrl, devTilesUrl } from "./data-urls";
 import { fold, parseIndex, search, type IndexedRow } from "./search";
 import { readState, writeState, type ViewState } from "./urlstate";
 import { CLASSIFICATION_KEYS, MODE_GROUPS, MODE_KINDS, groupOfKind, paintFor, parsePayload, type MapMode } from "./modes";
@@ -41,6 +41,8 @@ import { continentalAppliesTo, homeContinentOf, isContinental, regroup, setConti
 import { START_YEAR, STALE_YEARS, ageLevel, coverageByYear, currentAllowed, drawableAt, payloadAsOf, regionYears, classPeriods, sliderRange, type CoverageYear } from "./timeline";
 import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeHistory, decodeMode, type EncodedHistory, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
+import { ageMarks, unitKey, type AgeUnitsFile } from "./agemarks";
+import { AgeMarkLayers } from "./agemarks-map";
 import { detectSoftwareRendering } from "./gpu";
 import { OUTLINE_MINZOOM, SELECTED_OUTLINE, countryBorderPaint, regionOutlinePaint, worldOutlinePaint } from "./outline";
 import sourcesData from "./generated/sources.json" with { type: "json" };
@@ -669,6 +671,7 @@ function repaint(): void {
   }
   updateYears();
 }
+  updateAgeMarks();
 
 /** F1 (Q58.2): span of the reference years drawn in the current mode and level, in the top bar and legend. */
 const yearsLabel = el("span", "", "current-years");
@@ -1037,6 +1040,7 @@ async function loadLevel(level: WorldLevel): Promise<void> {
   updateYears(); // the span of years drawn belongs to the new level
   updateTimeline();
   if (PERF) {
+  updateAgeMarks();
     map.once("idle", () =>
       console.info(`[perf] level ${level.id}: data ${(t1 - t0).toFixed(0)} ms, drawn ${(performance.now() - t0).toFixed(0)} ms`),
     );
@@ -1742,6 +1746,7 @@ function buildLegendCard(): void {
   buildThresholdControl(settingsPanel);
   settingsPanel.append(hatchLegendBox);
   buildBasemapControl(settingsPanel);
+  buildAgeMarksControl(settingsPanel);
   const keysBtn = el("button", undefined, "shortcuts-link");
   keysBtn.type = "button";
   keysBtn.append(el("span", t("shortcuts.heading")), el("kbd", "?"));
@@ -1844,6 +1849,79 @@ function buildBasemapControl(parent: HTMLElement): void {
 }
 
 // Continental view (user decision 2026-12-07, Q144; regroup.ts), remembered per viewer when the browser allows it.
+// Data-age marks (user request 2026-12-10, agemarks.ts): outline and year badge of every country with old figures in
+// the current mode, on unless the viewer turns them off in the settings (remembered when the browser allows it).
+const AGE_MARKS_KEY = "orbis.agemarks";
+let ageMarksOn = ((): boolean => {
+  try {
+    return localStorage.getItem(AGE_MARKS_KEY) !== "off";
+  } catch {
+    return true;
+  }
+})();
+const ageLayers = new AgeMarkLayers(map, TILE_LAYER, (file) => devTilesUrl(file, DATA, location.origin), BASEMAP.fontBold);
+
+async function loadAgeMarks(): Promise<void> {
+  try {
+    const file = (await (await fetch(devAgeUnitsUrl(DATA))).json()) as AgeUnitsFile;
+    // Above the country borders, below the reference map's labels (sea names are the first of them).
+    ageLayers.add(file.units, "basemap-seas");
+  } catch {
+    return; // no age_units.json (pipeline/build_age_units.py not run): the map works without the marks
+  }
+  updateAgeMarks();
+}
+
+/**
+ * Reference years drawn per country unit: in each area only the topmost layer drawing that country counts (Europe's
+ * municipalities cover NUTS 3 where they have figures), so the badge gives the year the viewer actually sees.
+ */
+function drawnYearsByUnit(): Map<string, number[]> {
+  const out = new Map<string, number[]>();
+  const owner = new Map<string, DrawnLayer>();
+  for (const d of [...drawn].reverse()) {
+    if (!d.onMap || !d.years) continue;
+    const payloads = d.data.split.payloads;
+    d.years.forEach((y, i) => {
+      if (y === null || d.keys[i] === null) return;
+      const k = unitKey(d.spec.area, payloads[i]);
+      if (!k) return;
+      const o = owner.get(k);
+      if (o && o !== d) return;
+      owner.set(k, d);
+      let ys = out.get(k);
+      if (!ys) out.set(k, (ys = []));
+      ys.push(y);
+    });
+  }
+  return out;
+}
+
+function updateAgeMarks(): void {
+  if (!ageLayers.ready) return;
+  ageLayers.update(ageMarksOn ? ageMarks(drawnYearsByUnit(), ageRef()) : new Map());
+}
+
+function buildAgeMarksControl(parent: HTMLElement): void {
+  parent.append(el("h3", t("agemarks.heading")));
+  const label = el("label", undefined, "switch small");
+  const box = el("input");
+  box.type = "checkbox";
+  box.checked = ageMarksOn;
+  box.addEventListener("change", () => {
+    ageMarksOn = box.checked;
+    try {
+      localStorage.setItem(AGE_MARKS_KEY, box.checked ? "on" : "off");
+    } catch {
+      /* private window: the choice lasts for this visit */
+    }
+    updateAgeMarks();
+  });
+  label.append(box, el("span", undefined, "switch-track"), el("span", t("agemarks.switch")));
+  label.title = t("agemarks.help");
+  parent.append(label);
+}
+
 const CONTINENTAL_KEY = "orbis.continental";
 try {
   setContinental(localStorage.getItem(CONTINENTAL_KEY) === "on");
@@ -2743,6 +2821,7 @@ map.on("load", async () => {
     if (hit) showDetail(hit.props, hit.layer, hit.id);
   });
   const hover = new Popup({ closeButton: false, closeOnClick: false, className: "region-tooltip", maxWidth: "320px" });
+  void loadAgeMarks();
   // Performance: rebuild the tooltip only when the hovered region or the mode changes; otherwise just move it.
   // Its four lines are built once and only their text changes (no new DOM per region).
   let hoverKey = "";

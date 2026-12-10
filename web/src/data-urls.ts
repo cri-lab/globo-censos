@@ -79,3 +79,8 @@ export function devSearchUrl(file: string, cfg: DataConfig): string {
 export function devTilesUrl(file: string, cfg: DataConfig, origin: string): string {
   return `pmtiles://${origin}${cfg.appBase}dev/${file}.pmtiles`;
 }
+
+/** Country units of the data-age marks (pipeline/build_age_units.py): outlined features and badge points. */
+export function devAgeUnitsUrl(cfg: DataConfig): string {
+  return `${cfg.appBase}dev/age_units.json`;
+}
