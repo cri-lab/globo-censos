@@ -34,6 +34,8 @@
   "note.euned_national": "Votes cast for each party in national parliamentary elections (lower house or single chamber), by region, as compiled from the national electoral authorities by EU-NED v2.0 (Schraff, Vergioglou and Demirci; ETH Zurich; Harvard Dataverse, CC0). Shares are of the valid votes; votes cast abroad are not included. Parties under 1 % nationally and in every region are grouped as OTHER by EU-NED. Where a country held two elections in one year, the later one is shown. Colours: the party family of ParlGov (2024 release), linked through Party Facts; coalitions and joint lists take the family of their leading party; parties ParlGov does not classify are Unaligned.",
   "sourcekind.europa/euned_national": "national parliamentary election, {year}",
   "sourcekind.europa/euned_national_timeline": "national parliamentary election, {year}",
+  "note.bundeswahlleiterin_btw": "Official final result of the Bundestag election (Die Bundeswahlleiterin, open data, dl-de/by-2-0): second votes (party lists) for the whole country and each Land. Germans abroad vote by post in their home constituency, so their votes are included.",
+  "sourcekind.deutschland/bundeswahlleiterin_btw": "Bundestag election (official result), {year}",
   "kind.none": "No official data",
   "mode.us.birthplace": "Foreign-born by country of birth",
   "mode.us.nativity_place_of_birth": "Country of birth (whole population)",

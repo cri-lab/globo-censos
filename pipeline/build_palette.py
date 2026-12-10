@@ -165,7 +165,9 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
     if "party_families" in mode:
         pf = mode["party_families"]
         seen: dict[str, dict[str, str]] = {}
-        for name in pf["files"]:
+        # Sidecars of every source of the mode (and its _timeline edition): <source_id with "/" as "_">.families.json
+        names = [f"{sid.replace('/', '_')}{suffix}.families.json" for sid in mode["sources"] for suffix in ("", "_timeline")]
+        for name in [n for n in names if (schema.PROCESSED_DIR / n).is_file()]:
             for country, parties in json.loads((schema.PROCESSED_DIR / name).read_text(encoding="utf-8")).items():
                 for cat, fam in parties.items():
                     if fam not in pf["map"]:
