@@ -43,3 +43,14 @@ dl.gaps dd { margin: 0; }
 @media (min-width: 1200px) {
   .wip-badge { position: fixed; top: 24px; right: 12px; }
 }
+
+/* Donation section (web/src/support.json). */
+.support { margin-top: 18px; padding: 12px 14px; background: #12263a; border: 1px solid #33485c; border-radius: 6px; }
+.support h2 { margin-top: 0; border: 0; padding: 0; font-size: 16px; }
+.support-button {
+  display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px;
+  background: #2b4a69; color: #e6edf3; text-decoration: none; font-weight: 600; font-size: 14px;
+}
+.support-button.placeholder { outline: 1px dashed rgba(255, 212, 121, 0.6); outline-offset: -1px; }
+.support-button:hover { background: #355a7f; }
+.support-button:hover .icon { color: #ff8a8a; }

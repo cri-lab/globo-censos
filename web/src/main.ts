@@ -62,6 +62,7 @@ import {
 import { THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP, clampThreshold, formatPercent, hatchSteps } from "./legend";
 import { icon, type IconName } from "./icons";
 import { groupByKind, sheetAfterDrag, type SheetState } from "./ui";
+import { supportLink } from "./support";
 import { formatYearSpan, yearSpan } from "./years";
 import { formatCount, populationFor, populationOf, populationShort, populationWhen } from "./population";
 import type { ModeKind } from "./modes";
@@ -1422,6 +1423,8 @@ function buildTopBar(): void {
   about.href = "./sources.html";
   about.append(icon("info", 18), el("span", t("nav.sources")));
   topBar.append(brand, levels, help, buildSearch(), about);
+  const support = supportLink(); // only when web/src/support.json has a donation page
+  if (support) topBar.append(support);
 }
 
 /** When the level buttons scroll sideways (narrow top bar), keep the selected one in view. */

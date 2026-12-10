@@ -66,6 +66,7 @@ export const ICONS = {
     ["path", "M6.5 9.5V19.5h11V9.5"],
     ["path", "M10 19.5v-5h4v5"],
   ],
+  heart: [["path", "M12 19.1s-7.5-4.6-7.5-10a4.2 4.2 0 0 1 7.5-2.6 4.2 4.2 0 0 1 7.5 2.6c0 5.4-7.5 10-7.5 10z"]],
 } satisfies Record<string, Shape[]>;
 
 export type IconName = keyof typeof ICONS;

@@ -8,6 +8,7 @@ import { fill, linkify, sourceAnchor, sourceLink, variableLabel, type SourceEntr
 import freshnessData from "./generated/freshness.json" with { type: "json" };
 import { MODE_KINDS } from "./modes";
 import { countryName, freshnessCell, type FreshnessFile } from "./freshness";
+import { supportSection } from "./support";
 
 const sources = sourcesData as SourcesFile;
 document.title = `${t("about.title")} · ${t("app.title")}`;
@@ -166,3 +167,5 @@ main.append(
   sourceList("sources-h", "about.sources.heading", "about.sources.help", sources.data_sources),
   sourceList("reference-h", "about.reference.heading", "about.reference.help", sources.reference_sources),
 );
+const support = supportSection(); // only when web/src/support.json has a donation page
+if (support) header.after(support); // right under the introduction, before the methodology

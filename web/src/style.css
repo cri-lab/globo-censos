@@ -105,6 +105,20 @@ button { font: inherit; color: inherit; }
   padding: 6px 12px; border-radius: 999px; color: var(--text-dim); text-decoration: none;
 }
 .about-link:hover { color: var(--text); background: var(--hover); }
+/* Donation link (web/src/support.json): as quiet as the sources link; the heart takes a warm tint on hover. */
+.support-link {
+  display: inline-flex; align-items: center; gap: 6px; flex: none; height: 36px;
+  padding: 6px 12px; border-radius: 999px; color: var(--text-dim); text-decoration: none;
+  background: var(--glass); box-shadow: var(--shadow);
+}
+.support-link:hover { color: var(--text); background: #2b323b; }
+.support-link:hover .icon { color: #ff8a8a; }
+.support-link.placeholder { outline: 1px dashed rgba(255, 212, 121, 0.6); outline-offset: -1px; }
+.support-link:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+/* Icon only: a 36 px circle with the heart in its exact centre. */
+@media (max-width: 1280px) { .support-link span { display: none; } .support-link { width: 36px; padding: 0; justify-content: center; } }
+#topbar.folded .support-link { width: 36px; padding: 0; justify-content: center; }
+#topbar.folded .support-link span { display: none; }
 
 /* Work-in-progress notice: corner badge on wide screens, compact tag beside the title otherwise. */
 #wip-badge, .wip-tag {
