@@ -29,12 +29,13 @@ export const OUTLINE_MINZOOM: Record<string, number> = { LAU: 5 }; // 6 until 20
 
 /**
  * Country borders above every level and mode (user request 2026-11-29: "I must still see the border between France and
- * Spain and Andorra clearly" in the municipalities level): a dark casing with a light core, readable on any fill colour,
- * from Austria's white to Germany's grey. [zoom, width px] stops.
+ * Spain and Andorra clearly" in the municipalities level): a light line, a little wider than the region outlines.
+ * The dark casing on both sides is off (user review 2026-12-10: "remove the black lines in the white borders"); its
+ * layer stays with zero width, so turning it back on is a change of these values only. [zoom, width px] stops.
  */
 export const COUNTRY_BORDER = {
-  casing: { color: "#0b1118", opacity: 0.6, stops: [[2, 1.6], [5, 2.6], [8, 3.6]] as [number, number][] },
-  core: { color: "#f6f0e1", opacity: 0.9, stops: [[2, 0.6], [5, 1.1], [8, 1.7]] as [number, number][] },
+  casing: { color: "#0b1118", opacity: 0, stops: [[2, 0], [8, 0]] as [number, number][] },
+  core: { color: "#f6f0e1", opacity: 0.9, stops: [[2, 0.9], [5, 1.4], [8, 2.1]] as [number, number][] },
 };
 
 function widthStops(stops: [number, number][]): ExpressionSpecification {

@@ -25,7 +25,7 @@ function pillImage(color: string): { data: ImageData; options: Record<string, un
   ctx.fillStyle = color;
   ctx.fill();
   ctx.lineWidth = lw;
-  ctx.strokeStyle = AGE_MARKS.casing_color;
+  ctx.strokeStyle = AGE_MARKS.badge_border_color;
   ctx.stroke();
   return {
     data: ctx.getImageData(0, 0, w, h),
@@ -65,21 +65,18 @@ export class AgeMarkLayers {
     this.files = [...new Set(units.flatMap((u) => u.members.map((m) => m[0])))];
     const map = this.map;
     const at = before && map.getLayer(before) ? before : undefined;
-    const stops = (extra: number) => AGE_MARKS.outline_width.flatMap(([z, w]) => [z, w + extra]);
+    // One plain line in the age colour, no dark casing (user review 2026-12-10); wide enough to cover the country
+    // border's own casing and core underneath (outline.ts COUNTRY_BORDER), so no dark edge shows beside it.
+    const stops = AGE_MARKS.outline_width.flatMap(([z, w]) => [z, w]);
     const aged: ExpressionSpecification = ["boolean", ["feature-state", "aged"], false];
     for (const file of this.files) {
       const id = this.sourceId(file);
       map.addSource(id, { type: "vector", url: this.tilesUrl(file) });
       const common = { type: "line" as const, source: id, "source-layer": this.tileLayer,
         layout: { "line-join": "round" as const, "line-cap": "round" as const } };
-      map.addLayer({ ...common, id: `${id}-casing`, paint: {
-        "line-color": AGE_MARKS.casing_color,
-        "line-width": ["interpolate", ["linear"], ["zoom"], ...stops(2.5)] as ExpressionSpecification,
-        "line-opacity": ["case", aged, 1, 0],
-      } }, at);
       map.addLayer({ ...common, id: `${id}-line`, paint: {
         "line-color": ["to-color", ["coalesce", ["feature-state", "color"], "rgba(0,0,0,0)"]],
-        "line-width": ["interpolate", ["linear"], ["zoom"], ...stops(0)] as ExpressionSpecification,
+        "line-width": ["interpolate", ["linear"], ["zoom"], ...stops] as ExpressionSpecification,
         "line-opacity": ["case", aged, 1, 0],
       } }, at);
     }

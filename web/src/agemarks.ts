@@ -19,7 +19,7 @@ export interface AgeMarksConfig {
   /** The badges fade out between these zooms (finer levels have their own years in the tooltip). */
   badge_fade_zoom: [number, number];
   outline_width: [number, number][];
-  casing_color: string;
+  badge_border_color: string;
   badge_text_color: string;
 }
 export const AGE_MARKS: AgeMarksConfig = config.age_marks as AgeMarksConfig;
