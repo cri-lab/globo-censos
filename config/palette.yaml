@@ -1305,3 +1305,12 @@ modes:
       - ["original:Military rule", "#556b2f"]
       - ["original:Monarchic oligarchy|Other oligarchy", "#8a6a4a"]
       - ["original:Occupation, civil war or otherwise unclear", "#9a9a9a"]
+
+  politics__regimes_of_the_world:   # V-Dem v16 Regimes of the World (user request 2026-12-10): an ordinal scale, democracies in blues, autocracies in orange and dark red (same hues as the regime-type mode)
+    sources: [world/vdem_regimes]
+    nations: false
+    rules:
+      - ["original:Liberal democracy", "#2f6db5"]
+      - ["original:Electoral democracy", "#6fb0d8"]
+      - ["original:Electoral autocracy", "#ee8a1f"]
+      - ["original:Closed autocracy", "#8c1d1d"]

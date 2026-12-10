@@ -30133,6 +30133,16 @@
    "family": {},
    "residual": []
   },
+  "politics__regimes_of_the_world": {
+   "colors": {
+    "Closed autocracy": "#8c1d1d",
+    "Electoral autocracy": "#ee8a1f",
+    "Electoral democracy": "#6fb0d8",
+    "Liberal democracy": "#2f6db5"
+   },
+   "family": {},
+   "residual": []
+  },
   "religion__national_church_membership": {
    "colors": {
     "Folkekirkemedlemmer": "#2f5fbf",

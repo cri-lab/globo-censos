@@ -41,6 +41,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   // Hidden from the map (config/hidden_sources.yaml, Q77) except the places of birth (user decision 2026-12-09).
   { source: "ukraine/ukrstat_census2001", variable: "place_of_birth", note: "note.ukrstat2001_birth" },
   { source: "world/prw_regimes", note: "note.prw_regimes" },
+  { source: "world/vdem_regimes", note: "note.vdem_regimes" },
   { source: "italia/istat_lingue2024", note: "note.istat_lingue2024" },
   { source: "world/undyb_language", note: "note.undyb_language" },
   { source: "latvija/csp_pia77", note: "note.csp_pia77" },

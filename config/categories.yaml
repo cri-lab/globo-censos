@@ -85646,3 +85646,31 @@ world/undyb_language:
   - en: Other
     original: Other
     status: ok
+world/vdem_regimes:
+  regimes_of_the_world:
+  - en: Electoral democracy
+    original: Electoral democracy
+    status: ok
+  - en: Closed autocracy
+    original: Closed autocracy
+    status: ok
+  - en: Electoral autocracy
+    original: Electoral autocracy
+    status: ok
+  - en: Liberal democracy
+    original: Liberal democracy
+    status: ok
+world/vdem_regimes_timeline:
+  regimes_of_the_world:
+  - en: Electoral democracy
+    original: Electoral democracy
+    status: ok
+  - en: Liberal democracy
+    original: Liberal democracy
+    status: ok
+  - en: Closed autocracy
+    original: Closed autocracy
+    status: ok
+  - en: Electoral autocracy
+    original: Electoral autocracy
+    status: ok

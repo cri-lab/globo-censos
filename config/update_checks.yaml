@@ -705,3 +705,5 @@ sources:
       note: new yearly sheet of origin by municipality (re-run download_statbel_origin.py + transform)
   world/prw_regimes:   # Political Regimes of the World (Dataverse series of Anckar & Fredriksson): a v4.0 would be a new dataset in the series
     - {kind: json, url: "https://dataverse.harvard.edu/api/search?q=%22Political%20Regimes%20of%20the%20World%22&type=dataset&sort=date&order=desc&per_page=1", fields: ["data.items.0.global_id"], note: new release of Political Regimes of the World (update the DOI and file ids in download_prw_regimes.py, re-run download + transform)}
+  world/vdem_regimes:   # V-Dem dataset (new version every March) in the official vdemdata package: a new commit touching data/vdem.RData
+    - {kind: json, url: "https://api.github.com/repos/vdeminstitute/vdemdata/commits?path=data/vdem.RData&per_page=1", fields: ["0.sha"], note: new V-Dem release in vdemdata (update COMMIT and VERSION in download_vdem_regimes.py, re-run download + transform)}

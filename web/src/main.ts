@@ -1248,7 +1248,6 @@ function buildSearch(): HTMLElement {
     if (input.value.trim()) void run();
   });
   input.addEventListener("blur", close);
-  input.addEventListener("keydown", (e) => {
   // With the top bar folded the open box is wide and shrinks on blur: a press on another top-bar control (Sources &
   // methodology, Detail) would blur it, the control would slide away under the pointer and the click be lost (user
   // report 2026-12-10). The press keeps the focus here, so nothing moves; the box closes once the click is done.
@@ -1258,6 +1257,7 @@ function buildSearch(): HTMLElement {
     e.preventDefault();
     document.addEventListener("click", () => input.blur(), { once: true });
   });
+  input.addEventListener("keydown", (e) => {
     if (e.key === "ArrowDown" || e.key === "ArrowUp") {
       e.preventDefault();
       if (list.hidden) return void run();

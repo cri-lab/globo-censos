@@ -107,15 +107,19 @@
   },
   "government": {
     "europe": [
+      "politics__regimes_of_the_world",
       "politics__regime_type"
     ],
     "uk": [
+      "politics__regimes_of_the_world",
       "politics__regime_type"
     ],
     "canada": [
+      "politics__regimes_of_the_world",
       "politics__regime_type"
     ],
     "us": [
+      "politics__regimes_of_the_world",
       "politics__regime_type"
     ]
   }

@@ -1537,7 +1537,7 @@ Criterios del agente (revisables, no bloquean): Serbia y Montenegro 2000–2005 
 
 **Respuesta (usuario, 2026-12-10)**: acepta todas las recomendaciones → Italia sigue con la lengua materna por defecto; Islandia, Andorra, Portugal y Jersey: **B** (gris).
 
-## Q167 — Forma de gobierno: ¿añadir una clasificación con datos de 2025? · PENDIENTE (no bloquea) · 2026-12-10
+## Q167 — Forma de gobierno: ¿añadir una clasificación con datos de 2025? · RESPONDIDA · 2026-12-10
 
 **Contexto**: el usuario duda de que Serbia siga siendo «personalist rule» en 2026. Comprobado: Political Regimes of the World v3.0 (Anckar & Fredriksson, Dataverse, publicada el 2025-05-16) es la edición más reciente y su último año es 2024. Serbia: semipresidencialismo 2000–2002, parlamentarismo 2003–2019, «personalist rule» 2020–2024. No hay v4 en Dataverse (comprobado el 2026-12-10), así que no hay dato 2025/2026 de esta clasificación y no se cambia a mano (regla 1). El año 2024 ya se ve en el panel y el nombre sale en amarillo por antigüedad.
 
@@ -1549,3 +1549,5 @@ Hay otra fuente más nueva: **V-Dem v16** (marzo de 2026, cubre **2025**, CC BY-
 - **C**: añadir V-Dem 2025 como variante **principal** por ser la más nueva (Q58), con PRW como variante.
 
 **Recomendación**: **C**. Es la más fiel a la prioridad del dato más reciente; PRW quedaría a un clic con su tipología más rica. Si el usuario prefiere la tipología de PRW por defecto, entonces B.
+
+**Respuesta del usuario (2026-12-10)**: «Yes, add V-Dem». Aplicado como **C** (la recomendación, por Q58): V-Dem v16 `v2x_regime` es la variable principal del modo (2025) y PRW queda como variante; Andorra, Liechtenstein, Mónaco y San Marino, que V-Dem no cubre, siguen mostrando PRW. Descarga sin formulario desde el paquete oficial `vdemdata` del V-Dem Institute (GitHub, commit fijado de la «v16 release»); `vdem.RData` (~34 MB) no se versiona. Si se prefiere PRW por defecto (B), basta invertir el orden en `web/src/unified-modes.json`.

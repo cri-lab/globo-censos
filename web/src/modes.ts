@@ -33,7 +33,7 @@ export const MODE_GROUPS: ModeGroup[] = [
  * Modes whose data are one class per region (a national attribute, value 1 and share 1), not a breakdown of counts:
  * panel and tooltip show the class alone, without share or count columns.
  */
-export const CLASSIFICATION_KEYS: ReadonlySet<string> = new Set(["politics__regime_type"]);
+export const CLASSIFICATION_KEYS: ReadonlySet<string> = new Set(["politics__regime_type", "politics__regimes_of_the_world"]);
 
 /** The group a mode kind belongs to (the first group when none lists it). */
 export function groupOfKind(kind: ModeKind, groups: ModeGroup[] = MODE_GROUPS): ModeGroup {
@@ -62,6 +62,7 @@ export const US_MODES: MapMode[] = [
   { key: "language__language_at_home", kind: "language", label: "mode.us.language", variableLabel: "variable.C16001" },
   { key: "religion__religious_adherents", kind: "religion", label: "mode.us.religion", variableLabel: "variable.usrc2020" },   // notes per source (source-notes.ts): 2020 and 2000 differ
   { key: "politics__regime_type", kind: "government", label: "mode.regime_type", variableLabel: "variable.regime_type" },
+  { key: "politics__regimes_of_the_world", kind: "government", label: "mode.regimes_of_the_world", variableLabel: "variable.regimes_of_the_world" },
 ];
 
 /**
@@ -103,6 +104,7 @@ export const EUROPE_MODES: MapMode[] = [
   { key: "religion__religion", kind: "religion", label: "mode.eu.nat.religion", variableLabel: "variable.eu.nat.religion" },
   { key: "religion__national_church_membership", kind: "religion", label: "mode.eu.nat.national_church_membership", variableLabel: "variable.eu.nat.national_church_membership" },
   { key: "politics__regime_type", kind: "government", label: "mode.regime_type", variableLabel: "variable.regime_type" },
+  { key: "politics__regimes_of_the_world", kind: "government", label: "mode.regimes_of_the_world", variableLabel: "variable.regimes_of_the_world" },
 ];
 
 /** Canada (Census 2021, Census Profile by census division). */
@@ -115,6 +117,7 @@ export const CANADA_MODES: MapMode[] = [
   { key: "language__mother_tongue", kind: "language", label: "mode.ca.mother_tongue", variableLabel: "variable.ca.mother_tongue" },
   { key: "religion__religion", kind: "religion", label: "mode.ca.religion", variableLabel: "variable.ca.religion" },
   { key: "politics__regime_type", kind: "government", label: "mode.regime_type", variableLabel: "variable.regime_type" },
+  { key: "politics__regimes_of_the_world", kind: "government", label: "mode.regimes_of_the_world", variableLabel: "variable.regimes_of_the_world" },
 ];
 
 /** United Kingdom (Census 2021: ONS England & Wales, NISRA Northern Ireland; Scotland pending, Q30). */
@@ -131,6 +134,7 @@ export const UK_MODES: MapMode[] = [
   { key: "language__welsh_speaking_ability", kind: "language", label: "mode.uk.welsh_speaking_ability", variableLabel: "variable.uk.welsh_speaking_ability", note: "note.statswales_aps_welsh" },
   { key: "religion__religion", kind: "religion", label: "mode.uk.religion", variableLabel: "variable.uk.religion" },
   { key: "politics__regime_type", kind: "government", label: "mode.regime_type", variableLabel: "variable.regime_type" },
+  { key: "politics__regimes_of_the_world", kind: "government", label: "mode.regimes_of_the_world", variableLabel: "variable.regimes_of_the_world" },
 ];
 
 export interface PaintProps {
