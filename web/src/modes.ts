@@ -4,7 +4,7 @@
  * Modes are grouped under the five base kinds only for display.
  */
 import type { MessageKey } from "./i18n";
-import { classifyRegion, type ModePayload } from "./styling.ts";
+import { classifyRegion, electionHatch, type ModePayload } from "./styling.ts";
 import { colorFor, residualFor } from "./palette.ts";
 import { NODATA_BASE_COLOR, NODATA_PATTERN_ID, patternId } from "./hatch.ts";
 
@@ -171,6 +171,11 @@ export function paintFor(raw: unknown, threshold: number, modeKey?: string, regi
     return { fill: color(style.primary), pattern: "", hatchOpacity: 0, hatchColor: "", hatchLevel: 0 };
   }
   const hatchColor = color(style.hatch.category);
+  if (modeKey && EUROPE_MODES.find((m) => m.key === modeKey)?.kind === "election") {
+    const h = electionHatch(style.hatch.share, style.primaryShare);
+    if (!h) return { fill: color(style.primary), pattern: "", hatchOpacity: 0, hatchColor: "", hatchLevel: 0 };
+    return { fill: color(style.primary), pattern: patternId(hatchColor, h.level), hatchOpacity: h.opacity, hatchColor, hatchLevel: h.level };
+  }
   return {
     fill: color(style.primary),
     pattern: patternId(hatchColor, style.hatch.level),

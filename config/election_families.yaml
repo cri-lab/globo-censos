@@ -196,6 +196,27 @@ parties:
   - {country: IS, abbr: "Miðflokkurinn", parlgov: 2655, why: link}
   - {country: IS, abbr: "Sósíalistaflokkur Íslands", parlgov: 2852, why: link}
   - {country: IS, abbr: "Aðrir og utan flokka", class: Other, why: published group of other and non-party lists}
+  # --- Parties ParlGov 2024 does not classify yet: family from the Chapel Hill Expert Survey 2024 (party_id), mapped
+  # to ParlGov's families in pipeline/election_families.py (Q164.3 option C, approved by the user 2026-12-10).
+  # Coalitions are left for Q164.4. CHES "no family" (M5S, Nemuno Aušra, Píratar...) stays Unaligned.
+  - {country: HU, abbr: TISZA, ches: 2318, why: CHES 2024 Tisza}
+  - {country: DE, abbr: BSW, ches: 313, why: CHES 2024 BSW}
+  - {country: CZ, abbr: "Motoristé sobě", ches: 2118, why: CHES 2024 MOTO}
+  - {country: PL, abbr: KONF, ches: 2619, why: CHES 2024 Konfederacja}
+  - {country: CH, abbr: Mitte, ches: 3604, why: "CHES 2024 DM/LC/AdC (Die Mitte, 2021 merger of CVP and BDP)"}
+  - {country: CH, abbr: DM, ches: 3604, why: CHES 2024 DM/LC/AdC}
+  - {country: ES, abbr: "JXCAT - JUNTS", ches: 550, why: CHES 2024 Junts}
+  - {country: ES, abbr: ERC, ches: 511, why: CHES 2024 ERC}
+  - {country: ES, abbr: U.P.N., ches: 553, why: CHES 2024 UPN}
+  - {country: SK, abbr: HLAS-SD, ches: 2823, why: CHES 2024 Hlas}
+  - {country: SK, abbr: REPUBLIKA, ches: 2824, why: CHES 2024 Republika}
+  - {country: RO, abbr: "PARTIDUL S.O.S. ROMANIA", ches: 2716, why: CHES 2024 SOS RO}
+  - {country: RO, abbr: "PARTIDUL OAMENILOR TINERI", ches: 2717, why: CHES 2024 POT}
+  - {country: NO, abbr: RODT, ches: 3509, why: CHES 2024 R}
+  - {country: BG, abbr: APS, ches: 2004, why: "CHES 2024 APS (DPS-Dogan)"}
+  - {country: BG, abbr: VELICHIE, ches: 2024, why: CHES 2024 Velichie}
+  - {country: BG, abbr: MECH, ches: 2023, why: CHES 2024 MECh}
+  - {country: LT, abbr: DSVL, ches: 2526, why: CHES 2024 DSVL}
 
 # Official national sources (pipeline/official_elections.py): an official party name -> the EU-NED abbreviation of the
 # same party in that country, where the names differ beyond case, spaces and punctuation. Links only: the family is

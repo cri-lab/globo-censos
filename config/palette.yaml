@@ -1333,6 +1333,10 @@ modes:
     nations: false
     hue_spread: 0            # parties keep their family's hue (a PP never turns teal); lightness tells them apart
     lightness_spread: 0.22
+    # Party colours (Wikidata, config/party_colours.yaml) are toned down so the map is calm to look at (user request
+    # 2026-12-10: "very strong, almost hypnotic"): saturation x `saturation`, lightness moved `towards` that value by
+    # `amount`. The hue stays, so each party is still recognisable.
+    party_soften: {saturation: 0.62, towards: 0.6, amount: 0.35}
     party_families:
       map:
         "Social democracy": party_social_democracy

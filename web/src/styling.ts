@@ -52,6 +52,23 @@ export function hatchOpacity(intensity: number): number {
   return HATCH_MIN_OPACITY + (1 - HATCH_MIN_OPACITY) * intensity;
 }
 
+/**
+ * Election mode (user request 2026-12-10: the party map was "very strong, almost hypnotic"). Votes are fragmented,
+ * so almost every region has over half its votes outside the winner and the census rule hatched it at full
+ * strength everywhere. Here the stripes show how close the race is instead: the runner-up's votes as a share of the
+ * winner's. No stripes under `from`; then 1..`maxLevel`, thicker as the race tightens, at `opacity`.
+ */
+export const ELECTION_HATCH = { from: 0.5, maxLevel: 3, opacity: 0.55 };
+
+/** Density 1..maxLevel and opacity of an election hatch, or null for no hatch. */
+export function electionHatch(runnerUpShare: number, winnerShare: number): { level: number; opacity: number } | null {
+  const ratio = winnerShare > 0 ? runnerUpShare / winnerShare : 0;
+  if (ratio < ELECTION_HATCH.from) return null;
+  const t = (ratio - ELECTION_HATCH.from) / (1 - ELECTION_HATCH.from);
+  const level = Math.min(ELECTION_HATCH.maxLevel, 1 + Math.floor(t * ELECTION_HATCH.maxLevel));
+  return { level, opacity: ELECTION_HATCH.opacity };
+}
+
 export type RegionStyle =
   | { kind: "nodata" }
   | { kind: "fill"; primary: string; primaryShare: number; hatch: Hatch | null };

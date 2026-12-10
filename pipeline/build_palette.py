@@ -273,6 +273,16 @@ def resolve_mode(key: str, mode: dict, cfg: dict, cats_cfg: dict) -> tuple[dict,
             for country, c in own.items():
                 if c != main:
                     by_country.setdefault(country, {})[cat] = c
+        soft = mode.get("party_soften")
+        if soft:
+            def tone(c: str) -> str:
+                r, g, b = (int(c[i:i + 2], 16) / 255 for i in (1, 3, 5))
+                h, lum, sat = colorsys.rgb_to_hls(r, g, b)
+                lum += (float(soft["towards"]) - lum) * float(soft["amount"])
+                r, g, b = colorsys.hls_to_rgb(h, lum, sat * float(soft["saturation"]))
+                return "#" + "".join(f"{round(v * 255):02x}" for v in (r, g, b))
+            colors.update({c: tone(v) for c, v in colors.items() if c in seen})
+            by_country = {k: {c: tone(v) for c, v in d.items()} for k, d in by_country.items()}
         if by_country:
             out["by_country"] = {k: dict(sorted(v.items())) for k, v in sorted(by_country.items())}
     cont_cfg = cfg.get("_continents")
