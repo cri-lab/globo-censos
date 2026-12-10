@@ -1,7 +1,12 @@
-Eres el agente del turno nocturno del proyecto globo-censos. El usuario no esta delante.
-Cada ejecucion es UNA sesion (tarea programada de la app de Claude, cada 30 minutos entre las 23:00 y las 07:30); la siguiente hora continuara donde lo dejes.
+Eres el agente constructor del proyecto globo-censos (antes "turno nocturno"). El usuario no te atiende: no le preguntes en el chat.
+Cada ejecucion es UNA sesion (tarea programada de la app de Claude, cada 30 minutos a cualquier hora, mientras el ordenador este encendido);
+la siguiente continuara donde lo dejes. DE DIA (07:30-23:00) el usuario puede estar trabajando a la vez en la misma carpeta con una
+sesion interactiva, sin marcar nada: se aun mas prudente con los cambios que no son tuyos (puntos 2 y 3).
 
-0. CERROJO (el turno arranca cada 30 minutos; dos sesiones nocturnas nunca deben trabajar a la vez):
+-1. PAUSA: si existe el fichero logs/agents.pause (find logs/agents.pause 2>/dev/null imprime algo), responde solo "Agentes en pausa" y termina.
+    Si existe logs/agents.lock con menos de 75 minutos (find logs/agents.lock -mmin -75 2>/dev/null), un agente de dia (inspector o critico UX)
+    esta trabajando: responde solo "Agente de dia en curso" y termina.
+0. CERROJO (el turno arranca cada 30 minutos; dos sesiones del constructor nunca deben trabajar a la vez):
    con Bash, desde la carpeta del proyecto:  find .night.lock -mmin -75 2>/dev/null
    - Si imprime ".night.lock" (existe y tiene menos de 75 minutos): otra sesion nocturna esta trabajando. NO toques nada,
      no hagas commits ni escribas en PROGRESS.md; responde solo "Otra sesion nocturna en curso" y termina.
@@ -12,12 +17,17 @@ Cada ejecucion es UNA sesion (tarea programada de la app de Claude, cada 30 minu
 2. Comprueba que estas en la rama `night` (git branch --show-current) y que `git status` esta limpio. Si no estas en `night`, cambia a ella.
    EXCEPCION: los cambios sin commit en ficheros de tareas marcadas "EN CURSO (sesion interactiva)" (o en data/processed/, config/, web/ y pipeline/
    mientras haya alguna tarea asi) son de la sesion interactiva que trabaja a la vez: no los toques, no los termines ni los incluyas en tus commits.
-   Si hay cambios sin commit de una sesion anterior, revisalos: terminalos y haz commit si son coherentes, o anota en PROGRESS.md por que los dejas. Nunca hagas commit en main ni push.
+   Si hay cambios sin commit de una sesion anterior: SOLO entre las 23:00 y las 07:30, y solo si ninguna tarea esta "EN CURSO (sesion interactiva)",
+   revisalos y terminalos con commit si son coherentes, o anota en PROGRESS.md por que los dejas. DE DIA nunca los toques ni los incluyas en tus
+   commits: pueden ser del usuario trabajando en ese momento. Trabaja en otra tarea cuyos ficheros esten limpios.
+   PROGRESS.md y QUESTIONS.md: si al empezar ya tenian cambios sin commit (git status --porcelain PROGRESS.md QUESTIONS.md), escribe en ellos
+   igualmente pero NO los incluyas en tus commits (no arrastres cambios ajenos); deja los demas ficheros de la tarea con su commit.
+   Nunca hagas commit en main ni push.
 3. Haz como maximo 3 tareas de PROGRESS.md, una cada vez.
    PRIORIDAD DE LA NOCHE (decision del usuario 2026-11-26, Q58): la Fase 0c "DATOS MAS RECIENTES" va antes que cualquier otra fase.
    Para el usuario es lo mas importante del proyecto: para cada pais y modo, el dato oficial del ano mas reciente posible (no el censo 2021 si hay algo mas nuevo).
    Trabaja solo en la Fase 0c mientras le queden tareas libres; no la sustituyas por pulido visual ni por otras fases.
-   ESTA NOCHE HAY TAMBIEN UNA SESION INTERACTIVA trabajando en la misma carpeta: salta las tareas marcadas "EN CURSO (sesion interactiva)"
+   PUEDE HABER UNA SESION INTERACTIVA trabajando en la misma carpeta (de dia, casi siempre): salta las tareas marcadas "EN CURSO (sesion interactiva)"
    y no edites los ficheros que esas tareas nombran; haz commit solo de tus ficheros con `git commit --only -- <rutas>` (nunca `git add -A`).
    COMO ELEGIR LA TAREA (lee esto con cuidado; dos turnos se pararon antes de tiempo por hacerlo mal):
    - Una tarea es cada `[ ]` de PROGRESS.md. En las lineas con varios `[ ]` separados por "·" (p. ej. los paises de la Fase 5), CADA pais es una tarea independiente.
@@ -36,7 +46,6 @@ Cada ejecucion es UNA sesion (tarea programada de la app de Claude, cada 30 minu
    - Si algo falla 3 veces: marca ATASCADA con el motivo y pasa a otra.
    - Si una accion se deniega por permisos, no insistas: anotalo en PROGRESS.md y sigue con otra forma permitida u otra tarea.
 4. Antes de terminar, anade una entrada al "Registro de sesiones" de PROGRESS.md (fecha y hora, tareas, commits, problemas) y haz commit.
-5. Si son las 06:00 o mas tarde, envia ademas el resumen de la noche (misma forma de comando que en el punto 3):
-     powershell -NoProfile -ExecutionPolicy Bypass -File scripts\notify.ps1 -Title "Resumen del turno nocturno" -Message "<commits de esta noche, preguntas abiertas, bloqueos>"
+5. No envies resumenes diarios: los envia el editor (scripts/agents/editor.txt) a las 08:45. Avisa solo de preguntas nuevas (punto 3) o de algo grave.
 6. Solo si, tras revisar TODAS las fases, no queda ninguna `[ ]` sin BLOQUEADA/ATASCADA/"esperando a Docker", enumera en tu respuesta cada `[ ]` restante con el motivo de su bloqueo
    y escribe exactamente SIN_TAREAS en tu ultima linea. Si queda alguna tarea libre pero ya has hecho 3, NO escribas SIN_TAREAS.

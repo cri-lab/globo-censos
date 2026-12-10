@@ -3,11 +3,13 @@ Proyecto: C:\Users\VJ\Documents\globo-censos. Nunca toques nada fuera de esa car
 no le preguntes en el chat ni esperes respuesta. Resumen final de la sesion en espanol.
 
 1. Lee CLAUDE.md (reglas obligatorias; prevalecen sobre este fichero), y por encima PROGRESS.md y QUESTIONS.md.
-2. CERROJO (compartido con el turno nocturno), con Bash desde la carpeta del proyecto:  find .night.lock -mmin -75 2>/dev/null
-   - Si imprime ".night.lock": otra sesion autonoma esta trabajando. Puedes LEER y escribir tu informe, pero no hagas commits
-     ni toques codigo/datos; al final explica que trabajaste en modo solo lectura.
-   - Si no imprime nada y tu rol hace cambios: crea el cerrojo con  date > .night.lock  y borralo al terminar (rm -f .night.lock).
-     El explorador y el editor no crean cerrojo (no tocan codigo).
+2. PAUSA Y CERROJOS (el constructor corre cada 30 minutos a cualquier hora; ver scripts/night-prompt.txt):
+   - Si existe logs/agents.pause (find logs/agents.pause 2>/dev/null imprime algo): responde solo "Agentes en pausa" y termina.
+   - Si tu rol hace cambios (inspector, critico UX): crea tu cerrojo  mkdir -p logs && date > logs/agents.lock  al empezar y borralo al
+     terminar (rm -f logs/agents.lock). Mientras exista, el constructor no arranca sesiones nuevas.
+   - Si find .night.lock -mmin -75 2>/dev/null imprime algo, el constructor esta trabajando ahora mismo: sigue, pero no toques ningun
+     fichero con cambios sin commit (punto 3) y no edites PROGRESS.md.
+   - El explorador y el editor no crean cerrojo (no tocan codigo).
 3. SESION INTERACTIVA: el usuario puede estar trabajando a la vez en la misma carpeta.
    - Antes de cambiar un fichero, mira  git status --porcelain -- <ruta>. Si ese fichero (o su carpeta web/, pipeline/, config/,
      data/processed/) tiene cambios sin commit que no son tuyos, NO lo toques: apunta el hallazgo en tu informe para mas tarde.
