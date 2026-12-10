@@ -49814,6 +49814,28 @@ isle_of_man/census2021:
   - en: No Religion
     original: No Religion
     status: ok
+italia/astat_sgz2011_timeline:
+  language_group_declaration:
+  - en: German
+    original: Deutsch
+    status: ok
+  - en: Italian
+    original: Italienisch
+    status: ok
+  - en: Ladin
+    original: Ladinisch
+    status: ok
+italia/astat_sgz2024:
+  language_group_declaration:
+  - en: German
+    original: Deutsch
+    status: ok
+  - en: Italian
+    original: Italienisch
+    status: ok
+  - en: Ladin
+    original: Ladinisch
+    status: ok
 italia/istat_census2001_timeline:
   foreign_citizenship_country:
   - en: Stateless
@@ -52914,6 +52936,17 @@ latvija/csp_census_timeline:
     status: ok
   - en: Romanies
     original: čigāni (romi)
+    status: ok
+latvija/csp_pia77:
+  language_at_home:
+  - en: Latvian
+    original: Latvian
+    status: ok
+  - en: Other
+    original: Other
+    status: ok
+  - en: Russian
+    original: Russian
     status: ok
 latvija/csp_register:
   citizenship:

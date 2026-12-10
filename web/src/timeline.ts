@@ -155,3 +155,31 @@ export function payloadAsOf<P extends { year?: unknown; nodata?: unknown }>(curr
   return best ?? later ?? current;
 }
 
+
+/** One stretch of consecutive years with the same class (classification modes, e.g. the form of government). */
+export interface ClassPeriod {
+  from: number;
+  to: number;
+  category: string;
+}
+
+/**
+ * Classification modes (CLASSIFICATION_KEYS) have one class per year: the panel lists the periods of each class
+ * instead of every year (user report 2026-12-10: "2000, 2001, ... 2024" for an unchanged regime said nothing).
+ * A gap in the years or a change of class starts a new period; periods newest first.
+ */
+export function classPeriods(payloads: ({ year?: unknown; nodata?: unknown; cats?: [string, ...unknown[]][] } | null | undefined)[]): ClassPeriod[] {
+  const byYear = new Map<number, string>();
+  for (const p of payloads) {
+    if (!p || p.nodata || typeof p.year !== "number" || !p.cats?.length) continue;
+    if (!byYear.has(p.year)) byYear.set(p.year, p.cats[0][0]);
+  }
+  const out: ClassPeriod[] = [];
+  for (const y of [...byYear.keys()].sort((a, b) => a - b)) {
+    const cat = byYear.get(y)!;
+    const last = out[out.length - 1];
+    if (last && last.category === cat && last.to === y - 1) last.to = y;
+    else out.push({ from: y, to: y, category: cat });
+  }
+  return out.reverse();
+}

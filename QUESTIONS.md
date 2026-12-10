@@ -1317,7 +1317,7 @@ Opciones:
 - **B)** No usarla: Irlanda sigue en gris rayado en Idioma.
 **Recomendación**: A — es dato oficial del censo más reciente y el panel deja claro que solo cuenta a los hablantes de otras lenguas.
 
-## Q149 — Tirol del Sur (Bolzano), modo Idioma: declaración de pertenencia a grupo lingüístico 2024 y 2011 por municipio (ASTAT) (no bloquea) · ABIERTA · 2026-12-07
+## Q149 — Tirol del Sur (Bolzano), modo Idioma: declaración de pertenencia a grupo lingüístico 2024 y 2011 por municipio (ASTAT) (no bloquea) · RESPONDIDA · 2026-12-07
 **Contexto**: Italia no tiene nada en el modo Idioma. La provincia de Bolzano hace por ley (art. 89 del Estatuto de autonomía) una **declaración de pertenencia a uno de los tres grupos lingüísticos** (alemán, italiano, ladino). La última es de 2024: residentes con ciudadanía italiana a 30-9-2023, 450 373 declaraciones válidas; provincia: alemán 68,61 %, italiano 26,98 %, ladino 4,41 %. El ASTAT (astat info 56/2024, PDF) da los **116 municipios** en porcentaje con dos decimales, junto con 2011. Los recuentos absolutos solo vienen para la provincia. Uso permitido citando la fuente.
 **Limitaciones**: no es la lengua materna ni la hablada en casa, sino un grupo declarado con efectos legales (cuotas de empleo público). Deja fuera a los extranjeros (≈10 % de los residentes). A nivel municipal solo hay porcentajes, sin cifras.
 **Opciones**:
@@ -1325,14 +1325,16 @@ Opciones:
 - **B)** Solo la provincia, con recuentos.
 - **C)** No usarlo.
 **Recomendación**: A — es el único dato oficial de lengua en Italia y es muy reciente; el panel explica qué mide.
+**Respuesta (usuario, 2026-12-10)**: acepta la recomendación → **A**.
 
-## Q150 — Letonia, modo Idioma: lengua materna y lengua hablada en casa 2022 por región estadística (encuesta de educación de adultos, CSP PIA77) (no bloquea) · ABIERTA · 2026-12-07
+## Q150 — Letonia, modo Idioma: lengua materna y lengua hablada en casa 2022 por región estadística (encuesta de educación de adultos, CSP PIA77) (no bloquea) · RESPONDIDA · 2026-12-07
 **Contexto**: el modo Idioma de Letonia se queda en el censo 2011 (TSG11-07), un dato de hace 15 años (nombre en rojo). El censo 2021 se hizo con registros y no tiene lengua: el CSP dice que no hay datos administrativos de lengua materna ni de la lengua hablada en casa. Lo único oficial más nuevo es la tabla **PIA77** del portal del CSP (https://data.stat.gov.lv/api/v1/en/OSP_OD/apsekojumi/pieaug_izgl/PIA77.px): «Mother tongue and language used at home by region in 2022». Viene de la **encuesta de educación de adultos 2022** y cubre a la población de **18–69 años**. Da **solo porcentajes**, sin recuentos, para Latvian (con «..Latgalian» como subpartida), Belarusian, Russian, Ukrainian y Other. Están Letonia y las 6 regiones estadísticas (LV006 Riga, LV007 Pierīga, LV008 Vidzeme, LV003 Kurzeme, LV009 Zemgale, LV005 Latgale), que son los NUTS 3 que ya usamos. País: casa 62,0 % letón, 34,6 % ruso.
 **Precedente**: en Q138 aceptaste el Microcenso austriaco por muestreo como dato actual de religión cuando el último censo era de 2001.
 **Opciones**:
 - **A)** Variantes «Language used at home (survey, aged 18–69)» (principal, como el censo 2011) y «Mother tongue (survey, aged 18–69)» en el país y en NUTS 3, marcadas como encuesta, solo con porcentajes y con el panel diciendo que la cifra no se publica. Latgalian se muestra como subpartida de Latvian, sin sumarse dos veces. El censo 2011 pasa a la línea temporal.
 - **B)** Dejar el censo 2011 como dato actual.
 **Recomendación**: A — es el dato oficial más reciente (Q58) y sigue el precedente de Q138.
+**Respuesta (usuario, 2026-12-10)**: acepta la recomendación → **A**.
 
 ## Q151 — España, modo Idioma: fuentes autonómicas (País Vasco con el censo de Eustat; Cataluña con la EULP de Idescat) (no bloquea) · ABIERTA · 2026-12-07
 **Contexto**: España está en gris en el modo Idioma porque el INE no pregunta la lengua. Algunos institutos autonómicos de estadística sí lo hacen:
@@ -1518,7 +1520,7 @@ Decisiones del usuario (2026-12-09):
 
 Criterios del agente (revisables, no bloquean): Serbia y Montenegro 2000–2005 = «Yugoslavia, Fed. Rep.» del conjunto; Kosovo sin dato hasta 2008; las unidades que el mapa ya dibuja aparte por estar fuera del control del gobierno (Abjasia, Osetia del Sur, Transnistria, Bender) quedan sin dato; Crimea y Sebastopol llevan el valor de Ucrania (forman parte de sus óblasts en el mapa); Turquía solo en la Tracia (NUTS 3 TR211–TR213).
 
-## Q166 — Modo Idioma 2026 en Europa occidental, Escandinavia y Grecia: qué hay y qué no (no bloquea) · ABIERTA · 2026-12-09
+## Q166 — Modo Idioma 2026 en Europa occidental, Escandinavia y Grecia: qué hay y qué no (no bloquea) · RESPONDIDA · 2026-12-09
 **Contexto** (petición del usuario del 2026-12-09: cubrir el idioma en el resto de Europa occidental, Escandinavia y Grecia). He buscado fuente oficial país por país y también fuentes comunes (Eurostat, ONU, UNECE).
 
 **Añadido esta noche (criterio del agente, fácil de quitar):**
@@ -1533,4 +1535,17 @@ Criterios del agente (revisables, no bloquean): Serbia y Montenegro 2000–2005 
 
 **Sin ninguna fuente oficial** (quedan en gris rayado): **Francia** (el censo no pregunta; la Enquête Familles 2025 del INSEE trae «langues parlées avec les proches», con resultados previstos para finales de 2026–2027: lo vigilo), **Grecia** (los censos 2011 y 2021 no preguntan la lengua), **Bélgica** (sin pregunta desde 1961), **Noruega**, **Suecia**, **Dinamarca**, **Países Bajos**, **Mónaco** (censos 2016 y 2023 sin lengua), **San Marino**, **Guernsey** (solo hablantes de guernesiais en 2001) y **Groenlandia**. Eurostat no tiene ninguna tabla de lengua materna (la encuesta de adultos solo publica lenguas extranjeras) y el Eurobarómetro 540 es un sondeo de opinión, no estadística oficial.
 
-Respuesta:
+**Respuesta (usuario, 2026-12-10)**: acepta todas las recomendaciones → Italia sigue con la lengua materna por defecto; Islandia, Andorra, Portugal y Jersey: **B** (gris).
+
+## Q167 — Forma de gobierno: ¿añadir una clasificación con datos de 2025? · PENDIENTE (no bloquea) · 2026-12-10
+
+**Contexto**: el usuario duda de que Serbia siga siendo «personalist rule» en 2026. Comprobado: Political Regimes of the World v3.0 (Anckar & Fredriksson, Dataverse, publicada el 2025-05-16) es la edición más reciente y su último año es 2024. Serbia: semipresidencialismo 2000–2002, parlamentarismo 2003–2019, «personalist rule» 2020–2024. No hay v4 en Dataverse (comprobado el 2026-12-10), así que no hay dato 2025/2026 de esta clasificación y no se cambia a mano (regla 1). El año 2024 ya se ve en el panel y el nombre sale en amarillo por antigüedad.
+
+Hay otra fuente más nueva: **V-Dem v16** (marzo de 2026, cubre **2025**, CC BY-SA 4.0, DOI 10.23696/vdemds26). Su variable «Regimes of the World» (`v2x_regime`) usa otras 4 clases: autocracia cerrada, autocracia electoral, democracia electoral y democracia liberal. No distingue parlamentarismo de presidencialismo ni monarquía de república.
+
+**Opciones**:
+- **A**: seguir solo con PRW 2024.
+- **B**: añadir V-Dem RoW 2025 como **variante** dentro del modo Forma de gobierno (selector de variantes) y dejar PRW como principal.
+- **C**: añadir V-Dem 2025 como variante **principal** por ser la más nueva (Q58), con PRW como variante.
+
+**Recomendación**: **C**. Es la más fiel a la prioridad del dato más reciente; PRW quedaría a un clic con su tipología más rica. Si el usuario prefiere la tipología de PRW por defecto, entonces B.

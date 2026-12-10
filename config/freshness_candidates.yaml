@@ -571,7 +571,7 @@ candidates:
     source: "INS, 2011 census final results volume II (recensamantromania.ro/wp-content/uploads/2021/11/vol2_t*.xls): historical tables by county like vol2_t1 (ethnicity 1930-2011, already used for 1992/2002); mother tongue and religion series not checked yet"
     url: https://www.recensamantromania.ro/wp-content/uploads/2021/11/vol2_t1.xls
     status: todo
-    searched: "2026-12-08: timeline gap of 2000 (religion and language start in 2011). INS resets connections from this machine; the Internet Archive CDX answered 429 twice, so the list of archived vol2 tables is still unknown. Retry later (one request, no workaround). 2026-12-08 afternoon: CDX 429 again; INS sites still reset the connection; birthplace and citizenship 1992 not in vol2_t1 either"
+    searched: "2026-12-08: timeline gap of 2000 (religion and language start in 2011). INS resets connections from this machine; the Internet Archive CDX answered 429 twice, so the list of archived vol2 tables is still unknown. Retry later (one request, no workaround). 2026-12-08 afternoon: CDX 429 again; INS sites still reset the connection; birthplace and citizenship 1992 not in vol2_t1 either. 2026-12-10: recensamantromania.ro and insse.ro still fail the TLS handshake (curl 35); not circumvented"
   - country: GI
     modes: [birthplace, nationality, religion]
     source: "Census of Gibraltar 1991 report (gibraltar.gov.gi/new/sites/default/files/Census_of_Gibraltar_1991.pdf, tables 2-4)"
@@ -1109,4 +1109,4 @@ candidates:
     modes: [birthplace, ethnicity, nationality, language]
     source: "ACS 5-year 2020-2024 stays the newest for counties under 65,000"
     status: none-newer
-    searched: "2026-12-08: www2.census.gov acs/summary_file/2025/table-based-SF/data/ lists only 1YRData/; api.census.gov/data/2025/acs/acs5 returns 404; release schedule shows 5-year products as TBD"
+    searched: "2026-12-08: www2.census.gov acs/summary_file/2025/table-based-SF/data/ lists only 1YRData/; api.census.gov/data/2025/acs/acs5 returns 404; release schedule shows 5-year products as TBD. 2026-12-10: api.census.gov/data/2025/acs/acs5 still 404; trade press (Novoco, 4 Dec 2026) reports the 2021-2025 5-year release for January 2027"

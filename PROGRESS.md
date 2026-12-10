@@ -2604,3 +2604,64 @@ otify.ps1` ahí). El prompt ahora da la forma exacta para cada herramienta. (No 
 - Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sin definir (Alemania, Q75); `data/raw/faroe/hagstova_register_timeline/` sigue sin existir (Q133).
 - **Sin commit**: PROGRESS.md lleva cambios sin commit de la sesión interactiva; esta entrada entrará en el próximo commit de PROGRESS.md.
 - Estado: **no queda ninguna `[ ]` libre** (Despliegue BLOQUEADA (usuario); Andorra geometría ATASCADA; Bielorrusia ciudadanía ATASCADA; Feroe espera ficheros del usuario; Alemania espera `ZENSUS_TOKEN`).
+- Commits: 089eb4e (forma de gobierno), 6812757 (idioma Italia + Malta), tooltip de modos de clasificación sin «100 %» ni encabezado. Comprobado en el navegador: Italia (89,2 % italiano), Malta (70,9 % maltés), tooltip «Parliamentary republic», Tracia turca a nivel región («Personalist rule»; a nivel país sin cubrir, igual que en los demás modos).
+- **Fin del bucle: nada libre.** Lo que queda depende de respuestas: Q149 (Tirol del Sur), Q150 (Letonia), Q166 (Islandia, Andorra, Portugal, Jersey), Q164 (elecciones, en discusión).
+
+### 2026-12-10 00:35 → 00:40 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md sin respuestas nuevas por aplicar (Q162 y Q166 ABIERTAS, no bloquean; Q164 en discusión, no implementar).
+- **Sesión interactiva activa** (ficheros sin commit modificados entre las 23:34 y las 00:28: `web/src/support.*`, `web/src/main.ts`, `pipeline/*nso_malta_census_timeline.py`, `data/raw/malta/nso_census_timeline/`, PROGRESS.md): no se tocan ni se incluyen en commits.
+- Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `ZENSUS_TOKEN` sin definir (Alemania, Q75); `data/raw/faroe/hagstova_register_timeline/` sigue sin existir (Q133).
+- **Sin commit**: PROGRESS.md lleva cambios sin commit de la sesión interactiva; esta entrada entrará en el próximo commit de PROGRESS.md.
+- Estado: **no queda ninguna `[ ]` libre** (Despliegue BLOQUEADA (usuario); Andorra geometría ATASCADA).
+
+### 2026-12-10 01:05 → 01:08 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md sin respuestas nuevas por aplicar. Sesión interactiva con ficheros sin commit (`web/src/support.*`, `web/src/main.ts`, `pipeline/*malta*`, `data/raw/malta/`, PROGRESS.md): no se tocan.
+- Reintento: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**.
+- **Sin commit** (PROGRESS.md lleva cambios de la sesión interactiva). Estado: **no queda ninguna `[ ]` libre** (Despliegue BLOQUEADA (usuario); Andorra geometría ATASCADA).
+
+### 2026-12-10 01:35 → 01:38 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md sin cambios desde las 23:44 (nada nuevo por aplicar). Sesión interactiva con ficheros sin commit (`web/src/support.*`, `web/src/main.ts`, `pipeline/*malta*`, `pipeline/download_hagstova_register_timeline.py`, `data/raw/malta/`, PROGRESS.md): no se tocan.
+- Reintento: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**.
+- **Sin commit** (PROGRESS.md lleva cambios de la sesión interactiva). Estado: **no queda ninguna `[ ]` libre** (Despliegue BLOQUEADA (usuario); Andorra geometría ATASCADA).
+
+### 2026-12-10 02:05 → 02:08 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md modificado a las 01:58 por la sesión interactiva: Q149, Q150 y Q166 pasan a RESPONDIDA (respuestas del usuario del 2026-12-10). **No se aplican aquí**: la sesión interactiva ya las está aplicando (Letonia PIA77: `pipeline/*csp_latvia_pia77.py`, `data/raw/latvija/csp_pia77/`, `data/processed/latvija_csp_pia77.*` modificados a las 02:00); tocarlos chocaría con ella.
+- Otros ficheros sin commit de la sesión interactiva (`web/src/support.*`, `web/src/main.ts`, `pipeline/*malta*`, `data/raw/malta/`, `config/palette.yaml`, `pipeline/validate.py`, PROGRESS.md): no se tocan.
+- Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `data/raw/faroe/hagstova_register_timeline/` sigue sin existir (Q133).
+- **Sin commit** (PROGRESS.md lleva cambios de la sesión interactiva). Estado: ninguna `[ ]` libre para el turno (Feroe espera ficheros del usuario; condados ingleses/concelhos aplazados a sesión atendida; Despliegue BLOQUEADA; Andorra geometría ATASCADA).
+
+### 2026-12-10 → sesión interactiva: respuestas Q149/Q150/Q166 y avisos del usuario
+- **Q150 = A, Letonia**: CSP PIA77 (encuesta de educación de adultos 2022, 18–69 años, solo %) → `language_at_home` en LV, LV00 y en los NUTS 3 que no cambiaron en 2024 (Latgale LV005, Zemgale LV009); Riga/Pierīga/Vidzeme/Kurzeme se redibujaron en 2024 → `no data` (nunca se reparte). La **lengua materna no se usa**: admite varias respuestas y suma 103–112 %. «..Latgalian» es subpartida de Latvian: fuera para no contar dos veces. El censo 2011 pasa a la línea temporal.
+- **Q149 = A, Tirol del Sur**: ASTAT astat info 56/2024 → nueva variante del modo Idioma «Declared language group» (`language_group_declaration`): 116 municipios (LAU, solo %), provincia ITH10/ITH1 con los recuentos de la Tab. 1; 2011 a la línea temporal (`italia/astat_sgz2011_timeline`). Crudos sin versionar (condiciones de reutilización no confirmadas).
+- **Q166**: Italia sigue con lengua materna por defecto; Islandia, Andorra, Portugal, Jersey en gris.
+- **Ucrania y Andorra como un solo país en la vista de países** (aviso del usuario): nuevas geometrías UAADM2017 y ADADM2007 (unión de óblasts/parroquias, `transform_boundaries_country_units.py`) con su línea nacional: censo 2001 de Ucrania (tabla «Ukraine» publicada), registro de Andorra 2025 (suma de las 7 parroquias, comprobada contra el total publicado de Andorra) y la forma de gobierno (PRW, ya no por óblast/parroquia).
+- **Forma de gobierno, panel**: en vez de «Years with figures 2000…2024», «History» con los periodos de cada régimen («2000–2024 Presidential republic»); cada periodo lleva a su último año.
+- **Buscador y «Sources & methodology»** con la barra plegada: pulsar otro control de la barra ya no encoge el buscador bajo el puntero (se cierra al terminar el clic).
+- Forma de gobierno: «Personalist rule» en naranja (#ee8a1f, petición del usuario: no rojo) y «Multi-party authoritarian rule» en ocre (#c9a227) para distinguirlas (`config/palette.yaml`).
+- Serbia «personalist rule»: comprobado que PRW v3.0 (2025-05-16) es la última edición y acaba en 2024 (Serbia así desde 2020); no hay v4. V-Dem v16 (2026, cubre 2025) → **Q167** (no bloquea).
+- Texto de ayuda de Detail actualizado: Ucrania y Andorra enteras a nivel de país.
+
+### 2026-12-10 02:35 → 02:40 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md sin cambios desde las 01:58 (Q149/Q150/Q166 RESPONDIDAS, ya en manos de la sesión interactiva). Sesión interactiva activa (PROGRESS.md 02:16, `web/src/main.ts` 02:09, Letonia/Tirol del Sur/Malta, geometrías UAADM2017/ADADM2007…): no se tocan ni se incluyen en commits.
+- Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `data/raw/faroe/hagstova_register_timeline/` sigue sin existir (Q133).
+- **Sin commit** (PROGRESS.md lleva cambios de la sesión interactiva). Estado: ninguna `[ ]` libre para el turno (Despliegue BLOQUEADA; Andorra geometría ATASCADA; Feroe espera ficheros del usuario).
+
+### 2026-12-10 03:05 → 03:08 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md sin cambios desde las 01:58 (Q149/Q150/Q166 RESPONDIDAS, en manos de la sesión interactiva). Ficheros sin commit de la sesión interactiva (57: Letonia, Tirol del Sur, Malta, UAADM2017/ADADM2007, `web/src/*`, `pipeline/validate.py`, PROGRESS.md…): no se tocan ni se incluyen en commits.
+- Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `data/raw/faroe/hagstova_register_timeline/` sigue sin existir (Q133); `ZENSUS_TOKEN` sin definir (Q75).
+- **Sin commit** (PROGRESS.md lleva cambios de la sesión interactiva). Estado: ninguna `[ ]` libre para el turno (Despliegue BLOQUEADA; Andorra geometría ATASCADA; Feroe espera ficheros del usuario; los `[~]` sin subtareas libres).
+
+### 2026-12-10 03:35 → 03:40 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md sin cambios desde las 01:58 (Q149/Q150/Q166 RESPONDIDAS, en manos de la sesión interactiva; último fichero suyo tocado a las 02:45). Sus ficheros sin commit (Letonia, Tirol del Sur, Malta, UAADM2017/ADADM2007, `web/src/*`, `pipeline/validate.py`, PROGRESS.md…): no se tocan ni se incluyen en commits.
+- Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `data/raw/faroe/hagstova_register_timeline/` sigue sin existir (Q133).
+- **Sin commit** (PROGRESS.md lleva cambios de la sesión interactiva). Estado: ninguna `[ ]` libre (Despliegue BLOQUEADA; Andorra geometría ATASCADA; Feroe espera ficheros del usuario).
+
+### 2026-12-10 04:05 → 04:08 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md sin cambios desde las 01:58 (Q149/Q150/Q166 RESPONDIDAS, en manos de la sesión interactiva). Sus ficheros sin commit (Letonia, Tirol del Sur, Malta, UAADM2017/ADADM2007, `web/src/*`, `pipeline/validate.py`, PROGRESS.md…; ninguno tocado después de las 03:35 salvo el registro): no se tocan ni se incluyen en commits.
+- Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `data/raw/faroe/hagstova_register_timeline/` sigue sin existir (Q133).
+- **Sin commit** (PROGRESS.md lleva cambios de la sesión interactiva). Estado: ninguna `[ ]` libre (Despliegue BLOQUEADA; Andorra geometría ATASCADA; Feroe espera ficheros del usuario).
+
+### 2026-12-10 04:35 → 04:38 — turno nocturno (tarea programada) · 0 tareas
+- QUESTIONS.md modificado a las 04:24 por la sesión interactiva: solo añade **Q167** (forma de gobierno, V-Dem 2025; PENDIENTE, no bloquea). Nada RESPONDIDO nuevo por aplicar. Sesión interactiva activa (`config/palette.yaml` 04:22, `web/public/dev/` recién regenerado; Letonia, Tirol del Sur, Malta, UAADM2017/ADADM2007, `web/src/*`, `pipeline/validate.py`, PROGRESS.md…): no se tocan ni se incluyen en commits.
+- Reintentos: Andorra `www.ideandorra.ad/geoserver/ows` sigue en **503**; `data/raw/faroe/hagstova_register_timeline/` sigue sin existir (Q133).
+- **Sin commit** (PROGRESS.md lleva cambios de la sesión interactiva). Estado: ninguna `[ ]` libre (Despliegue BLOQUEADA; Andorra geometría ATASCADA; Feroe espera ficheros del usuario).

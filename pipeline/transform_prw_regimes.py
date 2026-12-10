@@ -8,11 +8,11 @@ country's category with value 1 and share 1 (a national attribute, not a count: 
 
 Geometry (the units the map draws for each country at country level):
 - NUTS 2024 NUTS 0 for the countries in it; Turkey only through its Thracian NUTS 3 regions (TR211-TR213, the part of
-  Turkey the map covers); Ukraine through its oblasts (UAOBL2017), as NUTS 0 `UA` is not drawn;
+  Turkey the map covers); Ukraine and Andorra as one unit each (UAADM2017, ADADM2007: user request 2026-12-10), as NUTS 0 `UA` is not drawn;
 - Armenia, Belarus, Georgia, Moldova and Russia as one unit each (their *ADM* NUTS 0 catalogs); the units drawn apart
   from Georgia and Moldova (Abkhazia, South Ossetia, Transnistria, Bender), outside the government's control and
   apart in the census figures too, get `no data`;
-- Andorra's parishes, Monaco and San Marino as one unit; the United Kingdom's four nations (UKCTRY2023); the United
+- Monaco and San Marino as one unit; the United Kingdom's four nations (UKCTRY2023); the United
   States (CB2024 nation) and Canada (CA2021 country).
 - Greenland, the Faroe Islands, Jersey, Guernsey, the Isle of Man and Gibraltar are not in the dataset (not
   independent): no rows, drawn grey (user decision 2026-12-09).
@@ -61,7 +61,7 @@ LABELS_EN = {
 
 # Dataset abbreviation -> (map area, boundary_version, level, region_ids).
 UNITS = {
-    "AND": [("europe", "ADPAR2007", "parish", None)], "ALB": [("europe", "NUTS2024", "NUTS0", ["AL"])],
+    "AND": [("europe", "ADADM2007", "NUTS0", ["AD"])], "ALB": [("europe", "NUTS2024", "NUTS0", ["AL"])],
     "ARM": [("europe", "AMADM2024", "NUTS0", ["AM"])], "AUT": [("europe", "NUTS2024", "NUTS0", ["AT"])],
     "BIH": [("europe", "NUTS2024", "NUTS0", ["BA"])], "BEL": [("europe", "NUTS2024", "NUTS0", ["BE"])],
     "BGR": [("europe", "NUTS2024", "NUTS0", ["BG"])], "BLR": [("europe", "BYADM2019", "NUTS0", ["BY"])],
@@ -84,7 +84,7 @@ UNITS = {
     "SMR": [("europe", "SMADM2017", "country", ["SM"])], "SRB": [("europe", "NUTS2024", "NUTS0", ["RS"])],
     "SVN": [("europe", "NUTS2024", "NUTS0", ["SI"])], "SVK": [("europe", "NUTS2024", "NUTS0", ["SK"])],
     "SWD": [("europe", "NUTS2024", "NUTS0", ["SE"])], "TUR": [("europe", "NUTS2024", "NUTS3", ["TR211", "TR212", "TR213"])],
-    "UKR": [("europe", "UAOBL2017", "oblast", None)],
+    "UKR": [("europe", "UAADM2017", "NUTS0", ["UA"])],
     "GBR": [("uk", "UKCTRY2023", "nation", None)],
     "CAN": [("canada", "CA2021", "country", ["01"])],
     "USA": [("us", "CB2024", "nation", ["US"])],

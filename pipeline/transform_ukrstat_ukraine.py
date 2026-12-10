@@ -2,7 +2,8 @@
 common format, by first-level unit (24 oblasts, the Autonomous Republic of Crimea, Kyiv city, Sevastopol).
 
 Files: see data/raw/ukraine/ukrstat_census2001/SOURCE.md (paged HTML, 25 nationalities per page, one set of
-pages per territory code `k_t`; 00 = Ukraine, used only as a check).
+pages per territory code `k_t`; 00 = Ukraine: a check of the 27 units and, since 2026-12-10, the line of
+Ukraine as one unit, UAADM2017 at the Countries level).
 
 Each table row is a nationality with five figures (permanent population, both sexes, total population):
   total | mother tongue: language of their nationality | Ukrainian | Russian | other language
@@ -66,6 +67,7 @@ RAW = schema.RAW_DIR / "ukraine" / "ukrstat_census2001"
 OUT = schema.PROCESSED_DIR / "ukraine_ukrstat_census2001.csv"
 BOUNDARY_VERSION = "UAOBL2017"
 LEVEL = "oblast"
+COUNTRY_VERSION, COUNTRY_LEVEL, COUNTRY_ID = "UAADM2017", "NUTS0", "UA"  # Ukraine as one unit
 YEAR = 2001
 # Ukrstat territory code (k_t) -> ISO 3166-2 (geoBoundaries shapeISO).
 TERRITORY_ISO = {
@@ -259,10 +261,10 @@ def mother_tongue(rows: dict[str, list[int | None]]) -> list[tuple[str, int]]:
 
 
 def frame(rid: str, layer: str, variable: str, items: list[tuple[str, int]], total: int,
-          exact: bool = True) -> list[dict]:
+          exact: bool = True, level: str = LEVEL, bv: str = BOUNDARY_VERSION) -> list[dict]:
     if exact and sum(v for _, v in items) != total:
         raise ValueError(f"{rid} {variable}: items do not add up to the total")
-    return [{"region_id": rid, "level": LEVEL, "boundary_version": BOUNDARY_VERSION, "year": YEAR,
+    return [{"region_id": rid, "level": level, "boundary_version": bv, "year": YEAR,
              "layer": layer, "variable": variable, "category": cat, "value": float(v),
              "share": v / total, "source_id": SOURCE_ID} for cat, v in items if v > 0]
 
@@ -311,6 +313,15 @@ def main() -> int:
     if cz_sums["@total"] != cz_total_ua or any(cz_sums.get(c, 0) != dict(cz_ukraine)[c] for c in published):
         raise ValueError("citizenship: the 27 territories do not add up to the Ukraine table")
     print("citizenship: published rows exceed the total in", cz_over)
+    # Ukraine as one unit (UAADM2017, the Countries level; user request 2026-12-10): the Ukraine table as published.
+    out += frame(COUNTRY_ID, "culture", "place_of_birth", bp_ukraine, bp_total, level=COUNTRY_LEVEL, bv=COUNTRY_VERSION)
+    out += frame(COUNTRY_ID, "culture", "citizenship_country", cz_ukraine, cz_total_ua, exact=False,
+                 level=COUNTRY_LEVEL, bv=COUNTRY_VERSION)
+    ua_total = ukraine[TOTAL_ROW][0]
+    out += frame(COUNTRY_ID, "culture", "ethnicity", [(label, v[0]) for label, v in ukraine.items() if label != TOTAL_ROW],
+                 ua_total, level=COUNTRY_LEVEL, bv=COUNTRY_VERSION)
+    out += frame(COUNTRY_ID, "language", "mother_tongue", mother_tongue(ukraine), ua_total, level=COUNTRY_LEVEL,
+                 bv=COUNTRY_VERSION)
     df = pd.DataFrame(out, columns=schema.COLUMNS)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT, index=False)

@@ -1,11 +1,5 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
-AD-02,parish,ADPAR2007,2024,politics,regime_type,"Parliamentarism, hybrid",1.0,1.0,world/prw_regimes
-AD-03,parish,ADPAR2007,2024,politics,regime_type,"Parliamentarism, hybrid",1.0,1.0,world/prw_regimes
-AD-04,parish,ADPAR2007,2024,politics,regime_type,"Parliamentarism, hybrid",1.0,1.0,world/prw_regimes
-AD-05,parish,ADPAR2007,2024,politics,regime_type,"Parliamentarism, hybrid",1.0,1.0,world/prw_regimes
-AD-06,parish,ADPAR2007,2024,politics,regime_type,"Parliamentarism, hybrid",1.0,1.0,world/prw_regimes
-AD-07,parish,ADPAR2007,2024,politics,regime_type,"Parliamentarism, hybrid",1.0,1.0,world/prw_regimes
-AD-08,parish,ADPAR2007,2024,politics,regime_type,"Parliamentarism, hybrid",1.0,1.0,world/prw_regimes
+AD,NUTS0,ADADM2007,2024,politics,regime_type,"Parliamentarism, hybrid",1.0,1.0,world/prw_regimes
 AL,NUTS0,NUTS2024,2024,politics,regime_type,"Parliamentarism, republic",1.0,1.0,world/prw_regimes
 AM,NUTS0,AMADM2024,2024,politics,regime_type,Parliamentarism,1.0,1.0,world/prw_regimes
 AT,NUTS0,NUTS2024,2024,politics,regime_type,"Parliamentarism, republic",1.0,1.0,world/prw_regimes
@@ -53,33 +47,7 @@ SE,NUTS0,NUTS2024,2024,politics,regime_type,"Parliamentarism, monarchy",1.0,1.0,
 TR211,NUTS3,NUTS2024,2024,politics,regime_type,Personalist rule,1.0,1.0,world/prw_regimes
 TR212,NUTS3,NUTS2024,2024,politics,regime_type,Personalist rule,1.0,1.0,world/prw_regimes
 TR213,NUTS3,NUTS2024,2024,politics,regime_type,Personalist rule,1.0,1.0,world/prw_regimes
-UA-05,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-07,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-09,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-12,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-14,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-18,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-21,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-23,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-26,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-30,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-32,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-35,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-40,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-43,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-46,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-48,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-51,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-53,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-56,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-59,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-61,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-63,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-65,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-68,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-71,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-74,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
-UA-77,oblast,UAOBL2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
+UA,NUTS0,UAADM2017,2024,politics,regime_type,"Semi-presidentialism, republic",1.0,1.0,world/prw_regimes
 TR,NUTS0,NUTS2024,2024,politics,regime_type,no data,,,world/prw_regimes
 UA,NUTS0,NUTS2024,2024,politics,regime_type,no data,,,world/prw_regimes
 GE12,NUTS0,GEADM2024,2024,politics,regime_type,no data,,,world/prw_regimes

@@ -21,7 +21,8 @@ import schema  # noqa: E402
 
 
 SHARE_ONLY_SOURCES = {"uk/nomis_aps_nm17", "nederland/cbs_religion2025",
-                      "italia/istat_lingue2024"}  # ISTAT 2024: the unpublished non-response remainder has no count
+                      "italia/istat_lingue2024", "latvija/csp_pia77",
+                      "italia/astat_sgz2024", "italia/astat_sgz2011_timeline"}  # ISTAT 2024: the unpublished non-response remainder has no count
 
 
 # Sources of older years for the timeline (QUESTIONS.md Q84): source_id "<country>/<source>_timeline", one file with

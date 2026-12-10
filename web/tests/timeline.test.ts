@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { ageLevel, coverageByYear, currentAllowed, regionYears, sliderRange, validAt } from "../src/timeline.ts";
+import { ageLevel, classPeriods, coverageByYear, currentAllowed, regionYears, sliderRange, validAt } from "../src/timeline.ts";
 import { resolveKeys } from "../src/unified.ts";
 
 test("figures count from their reference year on; today's view counts everything", () => {
@@ -142,4 +142,19 @@ test("today's view hides figures older than 2001; the timeline shows them", () =
   assert.equal(currentAllowed(null, null), true);
   assert.equal(currentAllowed(1991, 2000), true);
   assert.equal(currentAllowed(2000, 2010), true);
+});
+
+test("classPeriods: one period per unchanged class, newest first; gaps and changes split", () => {
+  const p = (year: number, cat: string) => ({ year, source_id: "s", cats: [[cat, 1, 1]] as [string, number, number][] });
+  const periods = classPeriods([
+    p(2024, "Personalist rule"), p(2016, "Personalist rule"), p(2017, "Personalist rule"),
+    p(2015, "Parliamentary republic"), p(2014, "Parliamentary republic"), p(2010, "Parliamentary republic"),
+    { year: 2011, source_id: "s", nodata: true }, null,
+  ]);
+  assert.deepEqual(periods, [
+    { from: 2024, to: 2024, category: "Personalist rule" },
+    { from: 2016, to: 2017, category: "Personalist rule" },
+    { from: 2014, to: 2015, category: "Parliamentary republic" },
+    { from: 2010, to: 2010, category: "Parliamentary republic" },
+  ]);
 });

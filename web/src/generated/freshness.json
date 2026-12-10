@@ -7,7 +7,7 @@
      "kind": "population statistics",
      "variable": "country_of_birth",
      "source_id": "andorra/estadistica_poblacio",
-     "levels": "parish (7)"
+     "levels": "NUTS0 (1), parish (7)"
     }
    ],
    "nationality": [
@@ -16,7 +16,7 @@
      "kind": "population statistics",
      "variable": "citizenship_country",
      "source_id": "andorra/estadistica_poblacio",
-     "levels": "parish (7)"
+     "levels": "NUTS0 (1), parish (7)"
     }
    ],
    "government": [
@@ -25,14 +25,14 @@
      "kind": "academic classification",
      "variable": "regime_type",
      "source_id": "world/prw_regimes",
-     "levels": "parish (7)"
+     "levels": "NUTS0 (1)"
     },
     {
      "years": "2000–2023",
      "kind": "academic classification",
      "variable": "regime_type",
      "source_id": "world/prw_regimes_timeline",
-     "levels": "parish (7)"
+     "levels": "NUTS0 (1)"
     }
    ]
   },
@@ -4316,7 +4316,7 @@
      "kind": "census",
      "variable": "place_of_birth",
      "source_id": "ukraine/ukrstat_census2001",
-     "levels": "oblast (27)"
+     "levels": "NUTS0 (1), oblast (27)"
     }
    ],
    "government": [
@@ -4325,14 +4325,14 @@
      "kind": "academic classification",
      "variable": "regime_type",
      "source_id": "world/prw_regimes",
-     "levels": "oblast (27)"
+     "levels": "NUTS0 (1)"
     },
     {
      "years": "2000–2023",
      "kind": "academic classification",
      "variable": "regime_type",
      "source_id": "world/prw_regimes_timeline",
-     "levels": "oblast (27)"
+     "levels": "NUTS0 (1)"
     }
    ]
   },

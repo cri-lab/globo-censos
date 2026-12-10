@@ -658,7 +658,7 @@ modes:
 
   language__language_at_home:   # ACS C16001: one colour per published group (Q8); Belstat 2019 (Belarus); 2021 Isle of Man Census
     # 2026-11-29: + Poland, Latvia, Hungary, Albania, North Macedonia, Slovenia and ACS 1-year (were missing: random colours)
-    sources: [eeuu/census_decennial, belarus/belstat_census2009, uk/nrs_census2011, polska/gus_census2002, polska/gus_census2011, belarus/belstat_census2019, eeuu/acs5_2024, eeuu/acs1_2025, isle_of_man/census2021, deutschland/destatis_mz2025, polska/gus_census2021, latvija/csp_census2011, magyarorszag/ksh_census2022, albania/instat_census2023, severna_makedonija/makstat_census2021, eslovenia/surs_census2002, liechtenstein/statistik_census2020, italia/istat_lingue2024]
+    sources: [eeuu/census_decennial, belarus/belstat_census2009, uk/nrs_census2011, polska/gus_census2002, polska/gus_census2011, belarus/belstat_census2019, eeuu/acs5_2024, eeuu/acs1_2025, isle_of_man/census2021, deutschland/destatis_mz2025, polska/gus_census2021, latvija/csp_census2011, latvija/csp_pia77, magyarorszag/ksh_census2022, albania/instat_census2023, severna_makedonija/makstat_census2021, eslovenia/surs_census2002, liechtenstein/statistik_census2020, italia/istat_lingue2024]
     residual: ["Other and unspecified languages", "Not published .*", "Other", "Data unavailable", "Another language.*",
                "Not established", "Not available", "Prefer.*", "Did not .*", "No answer.*", "Other languages?", "Several languages",
                ".*[Aa]nother language.*", ".*other language.*", "Not stated", "Other language", "Not stated .100 % minus the published shares."]
@@ -861,6 +861,13 @@ modes:
 
   language__registered_language:   # Finland (population register)
     sources: [suomi/statfi_vaerak]
+    match: search
+    residual: *ethno_residual
+    rules: *ethno_rules
+    default: eth_other
+
+  language__language_group_declaration:   # South Tyrol language-group census (ASTAT, Q149): same rules as languages
+    sources: [italia/astat_sgz2024, italia/astat_sgz2011_timeline]
     match: search
     residual: *ethno_residual
     rules: *ethno_rules
@@ -1280,7 +1287,7 @@ modes:
       - *eurostat_rules
     default: world_other
 
-  politics__regime_type:   # Political Regimes of the World v3.0 (Q165): democratic forms in blues and greens, autocracies in reds and browns
+  politics__regime_type:   # Political Regimes of the World v3.0 (Q165): democratic forms in blues and greens, autocracies in oranges, ochres and browns (personalist rule orange: user 2026-12-10)
     sources: [world/prw_regimes]
     nations: false
     rules:
@@ -1291,10 +1298,10 @@ modes:
       - ["original:Semi-presidentialism, republic", "#2a9d8f"]
       - ["original:Presidentialism, republic", "#8ab83a"]
       - ["original:Semi-monarchy, monarchy", "#b07ac9"]
-      - ["original:Personalist rule", "#b8322b"]
+      - ["original:Personalist rule", "#ee8a1f"]
       - ["original:Absolute monarchy", "#6b3d1f"]
       - ["original:Single-party rule", "#8c1d1d"]
-      - ["original:Multi-party authoritarian rule", "#d0663a"]
+      - ["original:Multi-party authoritarian rule", "#c9a227"]
       - ["original:Military rule", "#556b2f"]
       - ["original:Monarchic oligarchy|Other oligarchy", "#8a6a4a"]
       - ["original:Occupation, civil war or otherwise unclear", "#9a9a9a"]

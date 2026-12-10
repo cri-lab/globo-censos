@@ -47,10 +47,14 @@ def test_changes_over_time(df):
 
 
 def test_every_unit_of_a_country_and_gaps(df):
-    ua = df[(df["boundary_version"] == "UAOBL2017") & (df["year"] == 2024)]
-    assert len(ua) == 27 and ua["category"].nunique() == 1
+    # Ukraine and Andorra as one unit each at the Countries level (user request 2026-12-10), not their oblasts/parishes.
+    for bv, rid in (("UAADM2017", "UA"), ("ADADM2007", "AD")):
+        one = df[(df["boundary_version"] == bv) & (df["year"] == 2024)]
+        assert list(one["region_id"]) == [rid] and one["category"].iloc[0] != schema.NO_DATA_CATEGORY
+    assert not df["boundary_version"].isin(["UAOBL2017", "ADPAR2007"]).any()
     assert cat(df, "europe", "MD-SN", 2024) == schema.NO_DATA_CATEGORY   # Transnistria
     assert cat(df, "europe", "XK", 2005) == schema.NO_DATA_CATEGORY
-    assert cat(df, "europe", "UA", 2024) == schema.NO_DATA_CATEGORY      # NUTS 0 Ukraine is not drawn
+    nuts_ua = df[(df["boundary_version"] == "NUTS2024") & (df["region_id"] == "UA") & (df["year"] == 2024)]
+    assert list(nuts_ua["category"]) == [schema.NO_DATA_CATEGORY]      # NUTS 0 Ukraine is not drawn
     nd = df["category"] == schema.NO_DATA_CATEGORY
     assert df.loc[nd, ["value", "share"]].isna().all().all() and (df.loc[~nd, "share"] == 1).all()

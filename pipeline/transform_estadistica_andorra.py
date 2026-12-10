@@ -19,6 +19,9 @@ series (same series code) goes to the sidecar .labels_en.json. Series labels hav
 "<TABLE>. <CATEGORY>. <PARISH>" (1094) or "<TABLE>. <PARISH>. <CATEGORY>" (1137); the parish is matched to the
 ADPAR2007 catalog ignoring case and accents.
 
+Andorra as one unit (ADADM2007, user request 2026-12-10): the sum of the seven parishes per category, checked
+against the published Andorra total (division 798).
+
 Writes data/processed/andorra_estadistica_register.csv and .labels_en.json.
 """
 from __future__ import annotations
@@ -37,6 +40,7 @@ RAW = schema.RAW_DIR / "andorra" / "estadistica_poblacio"
 OUT = schema.PROCESSED_DIR / "andorra_estadistica_register.csv"
 LABELS_OUT = schema.PROCESSED_DIR / "andorra_estadistica_register.labels_en.json"
 SOURCE_ID = "andorra/estadistica_poblacio"
+COUNTRY_VERSION, COUNTRY_LEVEL, COUNTRY_ID = "ADADM2007", "NUTS0", "AD"  # Andorra as one unit
 LAYER = "culture"
 # division -> (variable, position of the parish in "<CATEGORY>. <PARISH>" (-1) or "<PARISH>. <CATEGORY>" (0))
 TABLES = {1094: ("citizenship_country", -1), 1137: ("country_of_birth", 0)}
@@ -129,6 +133,18 @@ def transform() -> tuple[pd.DataFrame, dict, int]:
             rows += [dict(region_id=rid, level=LEVEL, boundary_version=BOUNDARY_VERSION, year=int(year),
                           layer=LAYER, variable=variable, category=cat, value=v, share=v / total,
                           source_id=SOURCE_ID) for cat, v in items.items() if v > 0]
+        # Andorra as one unit (ADADM2007, the Countries level; user request 2026-12-10). The tables publish no
+        # national line by category, so it is the sum of the seven parishes, which must equal the published Andorra
+        # total of division 798 (an exact partition of the register; nothing estimated or re-split).
+        national: dict[str, float] = {}
+        for items in cells.values():
+            for cat, v in items.items():
+                national[cat] = national.get(cat, 0) + v
+        if sum(national.values()) != country:
+            raise ValueError(f"{div}: parishes add up to {sum(national.values())}, Andorra total {country}")
+        rows += [dict(region_id=COUNTRY_ID, level=COUNTRY_LEVEL, boundary_version=COUNTRY_VERSION, year=int(year),
+                      layer=LAYER, variable=variable, category=cat, value=v, share=v / country,
+                      source_id=SOURCE_ID) for cat, v in national.items() if v > 0]
         missing = {c for items in cells.values() for c in items} - set(labels.get(variable, {}))
         if missing:
             raise ValueError(f"{div}: no English label for {sorted(missing)}")

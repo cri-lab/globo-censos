@@ -25305,6 +25305,7 @@
     "Kurdisch": "#a8743a",
     "Kurdyjski": "#a8743a",
     "Laotian": "#e8a812",
+    "Latvian": "#9b3b4a",
     "Latviešu": "#9b3b4a",
     "Lengyelül beszél családi, baráti közösségben": "#d1425f",
     "Liechtensteiner Dialekt": "#56657a",
@@ -25870,6 +25871,7 @@
     "Kurdisch": "eth_iranian",
     "Kurdyjski": "eth_iranian",
     "Laotian": "eth_east_asian",
+    "Latvian": "nation",
     "Latviešu": "nation",
     "Lengyelül beszél családi, baráti közösségben": "nation",
     "Lietuviešu": "nation",
@@ -26384,6 +26386,19 @@
     "Други неспомнати јазици",
     "Непознато"
    ]
+  },
+  "language__language_group_declaration": {
+   "colors": {
+    "Deutsch": "#56657a",
+    "Italienisch": "#4ea34e",
+    "Ladinisch": "#e07a22"
+   },
+   "family": {
+    "Deutsch": "nation",
+    "Italienisch": "nation",
+    "Ladinisch": "eth_romance"
+   },
+   "residual": []
   },
   "language__language_usually_spoken": {
    "colors": {
@@ -30110,7 +30125,7 @@
     "Parliamentarism, hybrid": "#5f8fa8",
     "Parliamentarism, monarchy": "#7b5fb3",
     "Parliamentarism, republic": "#3f7fbf",
-    "Personalist rule": "#b8322b",
+    "Personalist rule": "#ee8a1f",
     "Presidentialism, republic": "#8ab83a",
     "Semi-monarchy, monarchy": "#b07ac9",
     "Semi-presidentialism, republic": "#2a9d8f"

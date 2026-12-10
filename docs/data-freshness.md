@@ -19,10 +19,10 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 
 | Country | Mode | Role | Variable | Year | Kind of source | Levels (regions) | Source |
 |---|---|---|---|---|---|---|---|
-| AD | Country of birth | **main** | `country_of_birth` | 2025 | population statistics | parish (7) | `andorra/estadistica_poblacio` |
-| AD | Nationality | **main** | `citizenship_country` | 2025 | population statistics | parish (7) | `andorra/estadistica_poblacio` |
-| AD | Form of government | **main** | `regime_type` | 2024 | academic classification | parish (7) | `world/prw_regimes` |
-| AD | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | parish (7) | `world/prw_regimes_timeline` |
+| AD | Country of birth | **main** | `country_of_birth` | 2025 | population statistics | NUTS0 (1), parish (7) | `andorra/estadistica_poblacio` |
+| AD | Nationality | **main** | `citizenship_country` | 2025 | population statistics | NUTS0 (1), parish (7) | `andorra/estadistica_poblacio` |
+| AD | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| AD | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | AL | Country of birth | **main** | `country_of_birth` | 2011 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2011_timeline` |
 | AL | Country of birth | **main** | `country_of_birth` | 2023 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2023` |
 | AL | Ethnicity | **main** | `ethnicity` | 2011 | census | NUTS0 (1), NUTS3 (12) | `albania/instat_census2011_timeline` |
@@ -441,6 +441,8 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | IT | Nationality | *variant* | `citizenship` | 1991 | census | NUTS2 (19) | `italia/istat_seriestoriche_timeline` |
 | IT | Language | **main** | `mother_tongue` | 2024 | sample survey (ISTAT) | NUTS0 (1), NUTS2 (21) | `italia/istat_lingue2024` |
 | IT | Language | *variant* | `language_at_home` | 2024 | sample survey (ISTAT) | NUTS0 (1), NUTS2 (21) | `italia/istat_lingue2024` |
+| IT | Language | *variant* | `language_group_declaration` | 2011 | census  (language-group declaration) | LAU (116), NUTS2 (1), NUTS3 (1) | `italia/astat_sgz2011_timeline` |
+| IT | Language | *variant* | `language_group_declaration` | 2024 | language-group census | LAU (116), NUTS2 (1), NUTS3 (1) | `italia/astat_sgz2024` |
 | IT | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
 | IT | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | JE | Country of birth | **main** | `country_of_birth` | 2021 | census | country (1) | `jersey/statsjersey_census2021_report` |
@@ -514,6 +516,7 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | LV | Nationality | *variant* | `citizenship` | 2000 | census, 31 Mar | NUTS0 (1), NUTS2 (1) | `latvija/csp_y2000_timeline` |
 | LV | Language | **main** | `mother_tongue` | 2000 | census, 31 Mar | LAU (7), NUTS0 (1), NUTS2 (1) | `latvija/csp_y2000_timeline` |
 | LV | Language | *variant* | `language_at_home` | 2011 | census | NUTS0 (1), NUTS2 (1) | `latvija/csp_census2011` |
+| LV | Language | *variant* | `language_at_home` | 2022 | sample survey (CSP) | NUTS0 (1), NUTS2 (1), NUTS3 (2) | `latvija/csp_pia77` |
 | LV | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
 | LV | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | MC | Nationality | **main** | `citizenship_country` | 2000 | census | country (1) | `monaco/census2000_timeline` |
@@ -747,9 +750,9 @@ Rule (QUESTIONS.md Q58): for every country and map mode, the official figure of 
 | TR | Country of birth | **main** | `place_of_birth` | 2025 | address-based population register | NUTS3 (3) | `turkey/tuik_adnks_t4` |
 | TR | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS3 (3) | `world/prw_regimes` |
 | TR | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS3 (3) | `world/prw_regimes_timeline` |
-| UA | Country of birth | **main** | `place_of_birth` | 2001 | census | oblast (27) | `ukraine/ukrstat_census2001` |
-| UA | Form of government | **main** | `regime_type` | 2024 | academic classification | oblast (27) | `world/prw_regimes` |
-| UA | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | oblast (27) | `world/prw_regimes_timeline` |
+| UA | Country of birth | **main** | `place_of_birth` | 2001 | census | NUTS0 (1), oblast (27) | `ukraine/ukrstat_census2001` |
+| UA | Form of government | **main** | `regime_type` | 2024 | academic classification | NUTS0 (1) | `world/prw_regimes` |
+| UA | Form of government | **main** | `regime_type` | 2000–2023 | academic classification | NUTS0 (1) | `world/prw_regimes_timeline` |
 | UK | Country of birth | **main** | `country_of_birth` | 1991 | census | ITL1 (1), nation (1) | `uk/nisra_census1991_timeline` |
 | UK | Country of birth | **main** | `country_of_birth` | 2001 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2001_timeline` |
 | UK | Country of birth | **main** | `country_of_birth` | 2011 | census | ITL1 (1), local_authority (11), nation (1) | `uk/nisra_census2011_timeline` |

@@ -37,7 +37,7 @@ import { notesFor } from "./source-notes";
 import { versionFor } from "./versions";
 import { dataGroup, resolveKeys } from "./unified";
 import { continentalAppliesTo, homeContinentOf, isContinental, regroup, setContinental } from "./regroup";
-import { STALE_YEARS, ageLevel, coverageByYear, currentAllowed, drawableAt, payloadAsOf, regionYears, sliderRange, type CoverageYear } from "./timeline";
+import { STALE_YEARS, ageLevel, coverageByYear, currentAllowed, drawableAt, payloadAsOf, regionYears, classPeriods, sliderRange, type CoverageYear } from "./timeline";
 import { pickNewestLevels } from "./newest";
 import { EMPTY_PAINT, PayloadCache, decodeHistory, decodeMode, type EncodedHistory, propsFromColumns, stateChanges, tileLayerExpressions, type EncodedMode, type FeaturePaint, type PropsFile } from "./devdata";
 import { detectSoftwareRendering } from "./gpu";
@@ -1248,6 +1248,15 @@ function buildSearch(): HTMLElement {
   });
   input.addEventListener("blur", close);
   input.addEventListener("keydown", (e) => {
+  // With the top bar folded the open box is wide and shrinks on blur: a press on another top-bar control (Sources &
+  // methodology, Detail) would blur it, the control would slide away under the pointer and the click be lost (user
+  // report 2026-12-10). The press keeps the focus here, so nothing moves; the box closes once the click is done.
+  document.addEventListener("mousedown", (e) => {
+    const target = e.target as Element | null;
+    if (document.activeElement !== input || !target || wrap.contains(target) || !topBar.contains(target)) return;
+    e.preventDefault();
+    document.addEventListener("click", () => input.blur(), { once: true });
+  });
     if (e.key === "ArrowDown" || e.key === "ArrowUp") {
       e.preventDefault();
       if (list.hidden) return void run();
@@ -2295,16 +2304,30 @@ function regionYearsRow(props: Record<string, unknown>, layer: DrawnLayer, shown
   const same = props.region_id == null ? [payloads.indexOf(props)]
     : payloads.flatMap((p, k) => (p.region_id === props.region_id ? [k] : []));
   const keys = kindKeys(currentKind, layer.spec.area);
-  const years = regionYears(same.flatMap((i) => keys.flatMap((k) => (i >= 0
-    ? [layer.data.cache.get(i, k, payloads[i][k]), ...(layer.data.history.get(k)?.[i] ?? [])] : []))));
+  const all = same.flatMap((i) => keys.flatMap((k) => (i >= 0
+    ? [layer.data.cache.get(i, k, payloads[i][k]), ...(layer.data.history.get(k)?.[i] ?? [])] : [])));
+  const years = regionYears(all);
   if (years.length < 2) return null;
   const row = el("div", undefined, "detail-years");
-  row.append(el("span", t("timeline.region_years"), "fact-label"));
-  for (const y of [...years].reverse()) {
-    const b = el("button", String(y), "year-chip");
+  // Classification modes (form of government): the periods of each class, not every year (user report 2026-12-10).
+  const classKey = keys.find((k) => CLASSIFICATION_KEYS.has(k));
+  const periods = classKey ? classPeriods(all) : [];
+  row.append(el("span", t(periods.length ? "timeline.region_periods" : "timeline.region_years"), "fact-label"));
+  const sourceId = all.find((p) => p && !p.nodata)?.source_id ?? null;
+  const chips: { y: number; text: string; pressed: boolean; title: string }[] = periods.length
+    ? periods.map((p) => ({
+      y: p.to,
+      text: `${p.from === p.to ? p.from : `${p.from}–${p.to}`} ${categoryLabel(sourceId, modeVariable(classKey!), p.category)}`,
+      pressed: shown !== null && shown >= p.from && shown <= p.to,
+      title: t("timeline.goto").replace("{year}", String(p.to)),
+    }))
+    : years.map((y) => ({ y, text: String(y), pressed: y === shown, title: t("timeline.goto").replace("{year}", String(y)) }));
+  for (const c of periods.length ? chips : [...chips].reverse()) {
+    const y = c.y;
+    const b = el("button", c.text, periods.length ? "year-chip period-chip" : "year-chip");
     b.type = "button";
-    b.setAttribute("aria-pressed", String(y === shown));
-    b.title = t("timeline.goto").replace("{year}", String(y));
+    b.setAttribute("aria-pressed", String(c.pressed));
+    b.title = c.title;
     b.addEventListener("click", () => {
       // The region's newest year is today's view: its age is counted from the current year.
       if (y === years[0]) {
