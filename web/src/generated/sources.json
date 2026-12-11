@@ -5539,6 +5539,29 @@
    ]
   },
   {
+   "source_id": "portugal/sgmai_ar2025",
+   "title": "Assembly of the Republic election 2025 — results (Portugal, Ministry of Internal Administration)",
+   "reference": "election of 18 May 2025.",
+   "downloaded": "2026-12-11",
+   "licence": "none stated on the results site. Shown with citation (\"SGMAI, eleicoes.mai.gov.pt\"); the files are not versioned.",
+   "url": "https://www.eleicoes.mai.gov.pt/legislativas2025/",
+   "raw_versioned": false,
+   "variables": [
+    "politics/national_election"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0"
+   ],
+   "years": [
+    "2025"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "romania/ins_census1992_timeline",
    "title": "INS — Population and Housing Census 1992: ethnicity by county (timeline)",
    "downloaded": "2026-12-02 (the workbook); 1992 rows first read on 2026-12-03.",

@@ -1329,7 +1329,7 @@ modes:
       - ["original:Closed autocracy", "#8c1d1d"]
 
   politics__national_election:   # EU-NED national parliamentary elections (Q164): each party in its ParlGov family (data/processed/*.families.json, built from config/election_families.yaml), shades within a family
-    sources: [europa/euned_national, deutschland/bundeswahlleiterin_btw, schweiz/bfs_nrw, norge/ssb_storting, sverige/scb_riksdag, danmark/dst_folketing, cesko/volby_ps, suomi/statfi_evaa, magyarorszag/nvi_ogy, nederland/kiesraad_tk, oesterreich/bmi_nrw, polska/pkw_sejm, island/hagstofa_althingi, belgie/ibz_chamber, slovensko/statistics_nrsr, france/interieur_legislatives, eslovenia/dvk_dz, uk/hocl_ge2024, italia/eligendo_camera, balgariya/cik_ns, latvija/cvk_saeima, cyprus/moi_parliament]
+    sources: [europa/euned_national, deutschland/bundeswahlleiterin_btw, schweiz/bfs_nrw, norge/ssb_storting, sverige/scb_riksdag, danmark/dst_folketing, cesko/volby_ps, suomi/statfi_evaa, magyarorszag/nvi_ogy, nederland/kiesraad_tk, oesterreich/bmi_nrw, polska/pkw_sejm, island/hagstofa_althingi, belgie/ibz_chamber, slovensko/statistics_nrsr, france/interieur_legislatives, eslovenia/dvk_dz, uk/hocl_ge2024, italia/eligendo_camera, balgariya/cik_ns, latvija/cvk_saeima, cyprus/moi_parliament, portugal/sgmai_ar2025]
     nations: false
     hue_spread: 0            # parties keep their family's hue (a PP never turns teal); lightness tells them apart
     lightness_spread: 0.22
