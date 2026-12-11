@@ -1,0 +1,15 @@
+# Territory notes for Hungary (pipeline/build_territory_notes.py, user decision 2026-12-10, hybrid rule).
+# Balatonvilágos (KSH 03559) moved from Veszprém to Somogy after the 2011 census; it holds about 0.3 % of either
+# county (measured in transform_ksh_hungary_census2001_2011_timeline.py / transform_ksh_hungary_census1990_timeline.py).
+- source: magyarorszag/ksh_census1990_timeline
+  regions: [HU213, HU232]
+  from: 1990
+  to: 1990
+  change: >-
+    Balatonvilágos belonged to Veszprém county, not Somogy
+- source: magyarorszag/ksh_census2001_2011_timeline
+  regions: [HU21, HU213, HU23, HU232]
+  from: 2001
+  to: 2011
+  change: >-
+    Balatonvilágos belonged to Veszprém county (Central Transdanubia), not Somogy (Southern Transdanubia)

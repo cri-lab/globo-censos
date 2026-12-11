@@ -13,8 +13,9 @@ is empty (share-only source, like the ONS APS), share = percentage / 100; the sh
 
 Geography, each figure where CBS publishes it, nothing spread: Nederland -> NL (NUTS0), the 12 provinces (rows
 "Totaal") -> NUTS2 by name, the COROP rows -> NUTS3 by name (NUTS 2024 names, the apostrophe of 's-Gravenhage
-lost in the workbook). COROP regions without a row (fewer than 300 observations) stay 'no data'; a province's
-figure is never copied to a COROP region, even where the two are the same area (Flevoland, Utrecht).
+lost in the workbook). COROP regions without a row (fewer than 300 observations) stay 'no data'; where a
+province is a single COROP region (same area: Flevoland, Utrecht) the province's figure is that region's (user
+decision 2026-12-10, nothing is split).
 """
 from __future__ import annotations
 
@@ -89,6 +90,13 @@ def transform() -> tuple[pd.DataFrame, dict]:
     df = pd.DataFrame(rows, columns=schema.COLUMNS)
     if df.duplicated(["region_id", "category"]).any():
         raise ValueError("a region appears twice")
+    # A province that is a single COROP region (same area: one NUTS 3 child in the catalogue) gives that region its
+    # figure when CBS publishes no COROP row for it (user decision 2026-12-10: cover the whole country; nothing split).
+    n3 = reg[reg["level"] == "NUTS3"]["region_id"]
+    for n2 in reg[reg["level"] == "NUTS2"]["region_id"]:
+        kids = [r for r in n3 if r.startswith(n2)]
+        if len(kids) == 1 and kids[0] not in set(df["region_id"]) and n2 in set(df["region_id"]):
+            df = pd.concat([df, df[df["region_id"] == n2].assign(region_id=kids[0], level="NUTS3")], ignore_index=True)
     gaps = []
     for level in ("NUTS0", "NUTS2", "NUTS3"):
         for rid in pd.read_csv(schema.BOUNDARIES_DIR / f"{VERSION}.regions.csv", dtype=str).query("level == @level")["region_id"]:

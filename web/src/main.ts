@@ -32,9 +32,10 @@ import {
   type WorldLevel,
   type WorldMode,
 } from "./world";
-import { allShortLabels, categoryLabel, modeVariable, sourceHasLabel } from "./categories";
-import { FOCUS_ZERO, buildGroups, focusColor, groupShare, searchGroups, type GroupEntry } from "./groups";
+import { categoryLabel, modeVariable } from "./categories";
+import { FOCUS_ZERO, focusColor, groupPublishedBy, groupShare, loadGroupIndex, searchGroups, type GroupEntry } from "./groups";
 import { notesFor } from "./source-notes";
+import { territoryChange } from "./territory-notes.ts";
 import { versionFor } from "./versions";
 import { dataGroup, resolveKeys } from "./unified";
 import { continentalAppliesTo, homeContinentOf, isContinental, regroup, setContinental } from "./regroup";
@@ -217,12 +218,9 @@ const map = new MapLibreMap({
   container: "map", style, center: startView.center, zoom: startView.zoom, minZoom: 0,
   attributionControl: { compact: true }, // the basemap credits (basemap.ts) stay one click away
   hash: "map", // position in the address bar (urlstate.ts keeps the other view parameters beside it)
-  // A flat north-up Mercator map like Zoom Earth: no tilt or rotation (a right/ctrl drag used to tilt it and distort
-  // the countries; user request 2026-12-09).
-  dragRotate: false, pitchWithRotate: false, touchPitch: false, maxPitch: 0,
+  // Right/ctrl drag tilts and rotates the map (MapLibre defaults, kept on by user request 2026-12-10); the Home
+  // button (frameDefaultView) brings it back flat and north up.
 });
-map.touchZoomRotate.disableRotation();
-map.keyboard.disableRotation();
 
 // Default framing: the covered area clear of the top bar and the mode rail (their sizes before they are built:
 // style.css); small screens use their fixed start view.
@@ -530,18 +528,23 @@ function resolveAll(): void {
 
 /**
  * The first-level regions drawn under every Detail option (GeoLevel `always`: Russian subjects, Belarus oblasts...)
- * are not drawn where another layer of the same area draws their country as a whole with figures in this mode (user
- * request 2026-12-07: at the Countries level Russia is one country, not its subjects). Where the country unit has no
- * figures for the mode or year, its regions stay.
+ * are never drawn where another layer of the same area has a unit for their whole country (user requests 2026-12-07
+ * and 2026-12-10: at the Countries level Russia, Belarus and Ukraine are one country each, never their subjects or
+ * oblasts, in every mode). Where that country unit has no figures for the mode or year it is drawn as "no data".
  */
 function hideCoveredAlways(): void {
   for (const d of drawn) {
     if (!d.spec.level.always) continue;
+    const own = new Set(countriesOf(d.data).filter((c): c is string => !!c));
     const whole = new Set<string>();
+    const fallback = candidateKeys(currentKind, d.spec.area, currentVariant())[0] ?? null;
     for (const o of drawn) {
       if (o === d || o.spec.area !== d.spec.area || o.spec.level.always) continue;
       countriesOf(o.data).forEach((c, i) => {
-        if (c && o.keys[i] !== null && (o.years?.[i] ?? null) !== null) whole.add(c);
+        if (!c || !own.has(c)) return;
+        whole.add(c);
+        // A country unit without figures for the mode (no payload: left undrawn by resolveKeys) shows as "no data".
+        if (o.keys[i] === null && fallback !== null) o.keys[i] = fallback;
       });
     }
     if (!whole.size) continue;
@@ -586,7 +589,7 @@ function hideEmptyUpperLayers(): void {
  * Group view (groups.ts): after a group is picked in the search box, each region is painted by that group's share in
  * the current mode instead of by its majority. Cleared by picking a mode or variant, or the legend's button.
  */
-let focus: { kind: ModeKind; label: string; color: string; max: number } | null = null;
+let focus: { kind: ModeKind; label: string; group: GroupEntry; color: string; max: number } | null = null;
 /** Per layer and feature: the group's share and colour (undefined = not drawn or no data; null = not published). */
 let focusShares: ({ share: number; color: string } | null | undefined)[][] = [];
 
@@ -605,7 +608,7 @@ function computeFocus(): void {
       if (!p || p.nodata || !p.cats) return undefined;
       const variable = modeVariable(key);
       const g = groupShare(p.cats as [string, number, number | null][], (c) => categoryLabel(p.source_id, variable, c), f.label,
-        sourceHasLabel(p.source_id, variable, f.label));
+        groupPublishedBy(f.group, p.source_id, variable));
       if (!g) return null;
       const c = g.category ? colorFor(key, g.category, p.source_id, regionIdOf(payloads[i])) : "";
       if (g.share > max) max = g.share;
@@ -629,7 +632,11 @@ function paintLayer(d: DrawnLayer): FeaturePaint[] {
   }
   const { payloads } = d.data.split;
   const payloadOf = (key: string, i: number) => payloadAt(d.data, i, key);
+  // An area with no variable at all in this mode (the United States and Canada in Elections) is "no data", not left
+  // transparent over the sea colour (user report 2026-12-10). Painted once, on the area's first drawn layer.
+  const areaWithout = kindKeys(currentKind, d.spec.area).length === 0 && drawn.find((o) => o.spec.area === d.spec.area) === d;
   return d.keys.map((key, i) => {
+    if (key === null && areaWithout) return { fill: NODATA_BASE_COLOR, pattern: NODATA_PATTERN_ID, hatchOpacity: 1, v: 1 };
     if (key === null) return { ...EMPTY_PAINT };
     if (d.future?.[i]) return { fill: NODATA_BASE_COLOR, pattern: NODATA_PATTERN_ID, hatchOpacity: 1, v: 1 };
     // Whole population (user decision 2026-11-29): foreign-only tables ranked over the region's total population.
@@ -1113,21 +1120,6 @@ function goToRegion(r: IndexedRow): void {
   map.fitBounds([[w, s], [e, n]], { padding: pad, maxZoom: layer ? 10 : 8, duration: REDUCED_MOTION.matches ? 0 : 1200 });
 }
 
-/** Groups to look up (groups.ts), built on first use from the category names of every source. */
-let GROUPS: GroupEntry[] | null = null;
-function groupIndex(): GroupEntry[] {
-  if (!GROUPS) {
-    const kinds = new Map<string, Set<string>>();
-    for (const m of MODES) {
-      const v = modeVariable(m.key);
-      if (!kinds.has(v)) kinds.set(v, new Set());
-      kinds.get(v)!.add(m.kind);
-    }
-    GROUPS = buildGroups(allShortLabels(), (v) => [...(kinds.get(v) ?? [])]);
-  }
-  return GROUPS;
-}
-
 /**
  * Show a group's share in its mode. The main variable of each area is kept when it publishes the group; otherwise the
  * variant that does is picked (Italian: the U.S. ancestry table, not its race table), other areas keep their main one.
@@ -1145,7 +1137,7 @@ function pickGroup(g: GroupEntry): void {
     }
   }
   variants[kind] = variant;
-  focus = { kind, label: g.label, color: "", max: 0 };
+  focus = { kind, label: g.label, group: g, color: "", max: 0 };
   selectKind(kind);
 }
 
@@ -1246,9 +1238,9 @@ function buildSearch(): HTMLElement {
       render("");
       return;
     }
-    const rows = (await Promise.all(SEARCH_FILES.map(loadSearchIndex))).flat();
+    const [rows, groupList] = await Promise.all([Promise.all(SEARCH_FILES.map(loadSearchIndex)).then((r) => r.flat()), loadGroupIndex()]);
     if (mySeq !== seq) return;
-    const groups = searchGroups(groupIndex(), q, 4, [currentKind, ...MODE_KINDS]).map((group) => ({ group }));
+    const groups = searchGroups(groupList, q, 4, [currentKind, ...MODE_KINDS]).map((group) => ({ group }));
     const places = search(rows, q, 8 - Math.min(groups.length, 3), (r) => layerOfRow(r) !== null).map((place) => ({ place }));
     // A place named exactly as typed ("Bavaria", "Germany") comes before the groups, which otherwise lead the list.
     const typed = queryVariants(fold(q.split(",")[0]));
@@ -1259,6 +1251,7 @@ function buildSearch(): HTMLElement {
   input.addEventListener("input", () => void run());
   input.addEventListener("focus", () => {
     for (const f of SEARCH_FILES) void loadSearchIndex(f); // ready by the first letter
+    void loadGroupIndex();
     if (input.value.trim()) void run();
   });
   input.addEventListener("blur", close);
@@ -2444,7 +2437,7 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
       : colorFor(key, r.raw ?? "", model.sourceId ?? undefined, regionIdForBar)));
     if (bar) scroll.append(bar);
   }
-  const yearsRow = regionYearsRow(props, layer, model.year);
+  const yearsRow = regionYearsRow(props, layer, model.year, key);
   if (yearsRow) scroll.append(yearsRow);
   // The region's older years live in the mode's history file, otherwise fetched only once the timeline opens: fetch
   // it now so the year list is complete from the first click (user report 2026-12-07), then redraw the panel.
@@ -2473,6 +2466,15 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
   } else {
     if (later) {
       scroll.append(el("p", t("timeline.after_panel").replace("{year}", String(asOf)).replace("{real}", String(model.year)), "note"));
+    }
+    // Figures on today's region whose territory then differed slightly (user decision 2026-12-10).
+    const change = territoryChange(model.sourceId, String(props.region_id ?? ""), model.year);
+    if (change) {
+      scroll.append(el("p", t("panel.territory").replace("{year}", String(model.year)).replace("{change}", change), "note"));
+    }
+    // A historic unit: the region as the source published it, no longer one of today's regions.
+    if (props.historic === true && model.year !== null) {
+      scroll.append(el("p", t("panel.historic_unit").replace("{year}", String(model.year)), "note"));
     }
     // One line here; the full explanation goes first in "About this data".
     if (model.ofPopulation) {
@@ -2564,7 +2566,7 @@ function showDetail(props: Record<string, unknown>, layer: DrawnLayer, id: numbe
  * Timeline (Q84): the years with figures for this region in the current mode (every variable it may draw), as
  * buttons that move the timeline there; the year drawn now is marked. Absent when the region has a single year.
  */
-function regionYearsRow(props: Record<string, unknown>, layer: DrawnLayer, shown: number | null): HTMLElement | null {
+function regionYearsRow(props: Record<string, unknown>, layer: DrawnLayer, shown: number | null, shownKey: string): HTMLElement | null {
   // The same region in every boundary version of the level (NUTS 2021 for the Eurostat census, NUTS 2024 national).
   const { payloads } = layer.data.split;
   const same = props.region_id == null ? [payloads.indexOf(props)]
@@ -2576,32 +2578,40 @@ function regionYearsRow(props: Record<string, unknown>, layer: DrawnLayer, shown
   if (years.length < 2) return null;
   const row = el("div", undefined, "detail-years");
   // Classification modes (form of government): the periods of each class, not every year (user report 2026-12-10).
-  const classKey = keys.find((k) => CLASSIFICATION_KEYS.has(k));
-  const periods = classKey ? classPeriods(all) : [];
+  // Only the variable on screen: another classification of the same mode (a variant) has its own periods.
+  const classKey = CLASSIFICATION_KEYS.has(shownKey) ? shownKey : undefined;
+  const periods = classKey ? classPeriods(same.flatMap((i) => (i >= 0
+    ? [layer.data.cache.get(i, classKey, payloads[i][classKey]), ...(layer.data.history.get(classKey)?.[i] ?? [])] : []))) : [];
   row.append(el("span", t(periods.length ? "timeline.region_periods" : "timeline.region_years"), "fact-label"));
   const sourceId = all.find((p) => p && !p.nodata)?.source_id ?? null;
-  const chips: { y: number; text: string; pressed: boolean; title: string }[] = periods.length
-    ? periods.map((p) => ({
-      y: p.to,
-      text: `${p.from === p.to ? p.from : `${p.from}–${p.to}`} ${categoryLabel(sourceId, modeVariable(classKey!), p.category)}`,
-      pressed: shown !== null && shown >= p.from && shown <= p.to,
-      title: t("timeline.goto").replace("{year}", String(p.to)),
-    }))
-    : years.map((y) => ({ y, text: String(y), pressed: y === shown, title: t("timeline.goto").replace("{year}", String(y)) }));
+  const chips = years.map((y) => ({ y, title: t("timeline.goto").replace("{year}", String(y)) }));
+  row.classList.add("detail-years-track");
   if (!periods.length) {
-    row.classList.add("detail-years-track");
     row.append(yearTrackElement(years, shown, chips));
     return row;
   }
-  for (const c of chips) {
-    const y = c.y;
-    const b = el("button", c.text, periods.length ? "year-chip period-chip" : "year-chip");
-    b.type = "button";
-    b.setAttribute("aria-pressed", String(c.pressed));
-    b.title = c.title;
-    b.addEventListener("click", () => goToRegionYear(y, years[0]));
-    row.append(b);
+  // Classification modes: the same year track, its line coloured by the class of each period (map colours), so a
+  // change of regime shows as a change of colour; under it, the periods with their class (user request 2026-12-10).
+  const regionId = typeof props.region_id === "string" ? props.region_id : undefined;
+  const bands = periods.map((p) => ({
+    ...p,
+    label: categoryLabel(sourceId, modeVariable(classKey!), p.category),
+    color: colorFor(classKey!, p.category, sourceId ?? undefined, regionId),
+  }));
+  row.append(yearTrackElement(years, shown, chips, bands));
+  const list = el("div", undefined, "period-list");
+  for (const b of bands) {
+    const item = el("button", undefined, "period-item");
+    item.type = "button";
+    item.style.setProperty("--c", b.color);
+    item.setAttribute("aria-pressed", String(shown !== null && shown >= b.from && shown <= b.to));
+    item.title = t("timeline.goto").replace("{year}", String(b.to));
+    item.append(el("span", undefined, "sw"), el("span", b.from === b.to ? String(b.from) : `${b.from}–${b.to}`, "period-years"),
+      el("span", b.label, "period-name"));
+    item.addEventListener("click", () => goToRegionYear(b.to, years[0]));
+    list.append(item);
   }
+  row.append(list);
   return row;
 }
 
@@ -2625,11 +2635,27 @@ function goToRegionYear(y: number, newest: number): void {
  * breakdown down): from the timeline's first year to today, the year drawn now labelled and highlighted. Every dot
  * stays a button with its year as name, so keyboard and screen readers reach each one as before.
  */
-function yearTrackElement(years: number[], shown: number | null, chips: { y: number; title: string }[]): HTMLElement {
+function yearTrackElement(years: number[], shown: number | null, chips: { y: number; title: string }[],
+  bands: { from: number; to: number; label: string; color: string }[] = []): HTMLElement {
   const track = yearTrack(years, START_YEAR, new Date().getFullYear());
   const wrap = el("div", undefined, "year-track");
   const line = el("div", undefined, "year-track-line");
   wrap.append(line);
+  // Coloured periods (classification modes): each band from its first year to the next period's first year (or
+  // its own last year), with a tick where a new period starts.
+  if (bands.length) {
+    wrap.classList.add("banded");
+    const sorted = [...bands].sort((a, b) => a.from - b.from);
+    sorted.forEach((b, k) => {
+      const end = sorted[k + 1]?.from ?? b.to;
+      const band = el("span", undefined, k > 0 ? "year-band change" : "year-band");
+      band.style.setProperty("--x", String(track.at(b.from)));
+      band.style.setProperty("--w", String(Math.max(track.at(end) - track.at(b.from), 0.012)));
+      band.style.setProperty("--c", b.color);
+      band.title = `${b.from === b.to ? b.from : `${b.from}–${b.to}`} · ${b.label}`;
+      line.append(band);
+    });
+  }
   const label = (y: number, cls: string): HTMLElement => {
     const s = el("span", String(y), `year-track-label ${cls}`);
     s.style.setProperty("--x", String(track.at(y)));
@@ -2648,8 +2674,21 @@ function yearTrackElement(years: number[], shown: number | null, chips: { y: num
   }
   // The year drawn now is labelled under its dot; an end label it would overlap is left out.
   const now = shown !== null && years.includes(shown) ? track.at(shown) : null;
+  // Coloured periods: the first year of each change is labelled under its tick, unless a label would overlap.
+  const taken = [now].filter((x): x is number => x !== null);
+  const free = (x: number) => taken.every((o) => Math.abs(o - x) > 0.13);
+  if ((now === null || now > 0.14)) taken.push(0);
+  if ((now === null || now < 0.86)) taken.push(1);
+  const changes = [...bands].sort((a, b) => a.from - b.from).slice(1).map((b) => b.from)
+    .filter((y) => y !== shown).filter((y) => {
+      const x = track.at(y);
+      if (!free(x)) return false;
+      taken.push(x);
+      return true;
+    });
   if (now === null || now > 0.14) wrap.append(label(track.min, "start"));
   if (now === null || now < 0.86) wrap.append(label(track.max, "end"));
+  for (const y of changes) wrap.append(label(y, "change"));
   if (now !== null) wrap.append(label(shown!, "now"));
   return wrap;
 }

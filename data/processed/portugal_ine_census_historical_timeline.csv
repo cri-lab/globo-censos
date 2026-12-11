@@ -1,4 +1,8 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+PT-HIST-1,NUTS2,PTHIST,1991,religion,religion,Outras religiões,18315.0,0.001953407055473774,portugal/ine_census_historical_timeline
+PT-HIST-1,NUTS2,PTHIST,1991,religion,religion,Outras cristãs,128392.0,0.013693794084978913,portugal/ine_census_historical_timeline
+PT-HIST-1,NUTS2,PTHIST,1991,religion,religion,Sem religião,3051319.0,0.32544188168720617,portugal/ine_census_historical_timeline
+PT-HIST-1,NUTS2,PTHIST,1991,religion,religion,Católica,6177900.0,0.6589109171723412,portugal/ine_census_historical_timeline
 PT_01,NUTS3,PTDIS2024,1991,religion,religion,Outras religiões,692.0,0.001057675406754144,portugal/ine_census_historical_timeline
 PT_01,NUTS3,PTDIS2024,1991,religion,religion,Outras cristãs,7110.0,0.010867156274598213,portugal/ine_census_historical_timeline
 PT_01,NUTS3,PTDIS2024,1991,religion,religion,Sem religião,180395.0,0.27572161127371936,portugal/ine_census_historical_timeline
@@ -460,3 +464,6 @@ RO12,NUTS2,NUTS2024,1991,religion,religion,no data,,,portugal/ine_census_histori
 RS22,NUTS2,NUTS2024,1991,religion,religion,no data,,,portugal/ine_census_historical_timeline
 RO21,NUTS2,NUTS2024,1991,religion,religion,no data,,,portugal/ine_census_historical_timeline
 XK00,NUTS2,NUTS2024,1991,religion,religion,no data,,,portugal/ine_census_historical_timeline
+PT-HIST-16,NUTS2,PTHIST,1991,religion,religion,no data,,,portugal/ine_census_historical_timeline
+PT-HIST-17,NUTS2,PTHIST,1991,religion,religion,no data,,,portugal/ine_census_historical_timeline
+PT-HIST-18,NUTS2,PTHIST,1991,religion,religion,no data,,,portugal/ine_census_historical_timeline

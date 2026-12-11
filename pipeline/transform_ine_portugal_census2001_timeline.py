@@ -24,8 +24,15 @@ region (municipality -> 2024 NUTS III through the parishes of LAU 2024, as trans
           all tables: Algarve PT150, Açores PT200, Madeira PT300 (NUTS II = NUTS III). The other NUTS III were
           redrawn in 2013/2024 -> 'no data'.
   NUTS 2: Norte PT11, Algarve PT15, Açores PT20, Madeira PT30; religion also Grande Lisboa PT1A and Península de
-          Setúbal PT1B (NUTS II since 2024, each one NUTS III). Centro, Oeste e Vale do Tejo and Alentejo were
-          redrawn -> 'no data' (2002 Lisboa = PT1A + PT1B is not a 2024 region).
+          Setúbal PT1B (NUTS II since 2024, each one NUTS III).
+  Historic units (user decision 2026-12-10, "either it covers the whole country or nothing"): every other 2002
+  region (old NUTS II Centro, Lisboa, Alentejo; the redrawn NUTS III subregions) goes, as published, on its historic
+  unit PT-HIST-<INE code> (boundary version PTHIST, config/historic_units/pt.yaml, written by
+  transform_boundaries_portugal_nuts2002.py from the same INE classification: the union of today's NUTS 3 regions or
+  LAU 2024 parishes covering exactly its municipalities). The NUTS 2024 regions they cover get 'no data'; the web
+  draws the unit instead. Units of a PTHIST level a variable uses but has no figure for get 'no data'.
+  Citizenship and country of birth are published by NUTS II only (tables 6.06 / 6.07), so their NUTS 3 level has
+  only the regions where NUTS II = NUTS III (Algarve, Açores, Madeira).
   NUTS 0: Portugal (national volume).
 The municipalities of each 2002 NUTS III are read from INE's classification and checked against the municipality
 rows printed under that region in table 6.06.1 of the 2001 regional volumes (same names, same count). Every other
@@ -56,6 +63,7 @@ OUT = schema.PROCESSED_DIR / "portugal_ine_census2001_timeline.parquet"
 LABELS_OUT = schema.PROCESSED_DIR / "portugal_ine_census2001_timeline.labels_en.json"
 YEAR = 2001
 BOUNDARY = "NUTS2024"
+HIST = "PTHIST"   # historic units of the 2002 regions (config/historic_units/pt.yaml)
 NATIONAL = "portugal_06_populacao.xls"
 REGIONAL = ["norte.xls", "centro.xls", "lisboa.xls", "alentejo.xls", "algarve.xls", "acores.xls", "madeira.xls"]
 # variable -> (layer, sheet in the regional workbooks, sheet in the national workbook)
@@ -244,10 +252,12 @@ def transform() -> tuple[pd.DataFrame, dict]:
     known = known_english()
     rows, labels = [], {}
 
-    def emit(level: str, rid: str, layer: str, variable: str, cats: dict[str, float]) -> None:
+    hist_cat = pd.read_csv(schema.BOUNDARIES_DIR / f"{HIST}.regions.csv", dtype=str, keep_default_na=False)
+
+    def emit(level: str, rid: str, layer: str, variable: str, cats: dict[str, float], bv: str = BOUNDARY) -> None:
         s = {k: v for k, v in cats.items() if v > 0}
         tot = sum(s.values())
-        rows.extend(dict(region_id=rid, level=level, boundary_version=BOUNDARY, year=YEAR, layer=layer,
+        rows.extend(dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer=layer,
                          variable=variable, category=k, value=float(v), share=v / tot, source_id=SOURCE_ID)
                     for k, v in s.items())
 
@@ -255,12 +265,19 @@ def transform() -> tuple[pd.DataFrame, dict]:
 
     def place(code: str, layer: str, variable: str, cats: dict[str, float]) -> None:
         """Write a 2002 region at every 2024 level whose region covers exactly the same municipalities (e.g. Algarve
-        = NUTS 2 PT15 and NUTS 3 PT150; Grande Lisboa = NUTS 3 PT1A0 and NUTS 2 PT1A)."""
+        = NUTS 2 PT15 and NUTS 3 PT150; Grande Lisboa = NUTS 3 PT1A0 and NUTS 2 PT1A). A region matching no 2024
+        region of its own level goes on its historic unit (PTHIST)."""
+        own = "NUTS2" if len(code) == 2 else "NUTS3"
         for level in ("NUTS2", "NUTS3"):
             rid = match(members[code], m_n3, level)
+            bv = BOUNDARY
+            if rid is None and level == own:
+                rid, bv = f"PT-HIST-{code}", HIST
+                if not ((hist_cat["region_id"] == rid) & (hist_cat["level"] == level)).any():
+                    raise ValueError(f"{code}: no historic unit {rid} at {level} in {HIST}.regions.csv")
             if rid and (variable, rid) not in emitted:
                 emitted.add((variable, rid))
-                emit(level, rid, layer, variable, cats)
+                emit(level, rid, layer, variable, cats, bv)
 
     def leaves(where: str, total: float, cats: dict[str, float]) -> dict[str, float]:
         out = {k: v for k, v in cats.items() if k not in GROUPS}
@@ -319,6 +336,12 @@ def transform() -> tuple[pd.DataFrame, dict]:
             ids = cat.loc[(cat["boundary_version"] == bv) & (cat["level"] == level), "region_id"]
             rows += [dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer=layer, variable=variable,
                           category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
+                     for rid in ids if (variable, level, rid) not in have]
+        for level in sorted({r["level"] for r in rows if r["variable"] == variable and r["boundary_version"] == HIST}):
+            ids = hist_cat.loc[hist_cat["level"] == level, "region_id"]
+            rows += [dict(region_id=rid, level=level, boundary_version=HIST, year=YEAR, layer=layer,
+                          variable=variable, category=schema.NO_DATA_CATEGORY, value=None, share=None,
+                          source_id=SOURCE_ID)
                      for rid in ids if (variable, level, rid) not in have]
     return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), labels
 

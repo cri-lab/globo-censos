@@ -61,6 +61,7 @@ Texto para la sesión nueva. **Léelo entero antes de tocar nada.** No se versio
 6. Regenera, en este orden, con `.venv\Scripts\python.exe pipeline/<script>.py`:
    - `build_categories`
    - `build_category_labels`
+   - `build_category_groups` (nombres universales para mapa, panel y búsqueda de grupos; `--check-years` comprueba en los procesados que dos grafías unidas nunca coinciden en el mismo año)
    - `build_palette` (genera también `web/src/natives.json` y `palette.json`)
    - `build_sources_page`
    - Revisa los avisos «no rule for category» y añade reglas en palette.yaml.

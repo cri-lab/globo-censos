@@ -20,8 +20,12 @@ is kept only when it is today's region: its whole population on 1 January (05C20
 the sum of the population on 1 January (05C4004S) of today's municipalities of that NUTS 3 unit (LAU 2024 -> NUTS
 2024). Mirna (2012) and Ankaran (2015) were split from Trebnje and Koper, in the same NUTS 3 unit (checked), so the
 municipalities of any year fall entirely in one unit. A cohesion region (NUTS 2) is kept when all its NUTS 3 units
-are. Every year from 2015 must pass for every region (checked); in 2011 the regions changed in 2015 are 'no data'.
-Every other region of the catalogue at the levels used: explicit 'no data'.
+are. Every year from 2015 must pass for every region (checked). A region of an earlier year that is not today's
+goes on its historic unit (SIHIST, the statistical and cohesion regions before 2015: pipeline/historic_members_si.py,
+user decision 2026-12-10) when its published total equals the population on 1 January (05C4004S) of that unit's
+municipalities; before 2015 every region must be either today's or its historic unit (checked), so the whole country
+is covered every year. Every other region of the catalogue at the levels used (NUTS 2024 and SIHIST): explicit
+'no data'.
 """
 from __future__ import annotations
 
@@ -33,6 +37,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import historic_members_si as hist  # noqa: E402
 
 SOURCE_ID = "eslovenia/surs_foreigners_timeline"
 RAW = schema.RAW_DIR / "eslovenia" / "surs_foreigners_timeline"
@@ -130,11 +135,50 @@ def exact_regions(year: int, nuts: pd.DataFrame) -> set[str]:
     return exact
 
 
+def region_population(year: int, nuts: pd.DataFrame) -> dict[str, int]:
+    """{NUTS 2024 NUTS 3 id matched by name: population on 1 January of SURS's statistical region of that year}."""
+    regions = population("05C2002S", year, "STATISTIČNA REGIJA")
+    d = read("05C2002S", year, "sl")["dimension"]["STATISTIČNA REGIJA"]["category"]["label"]
+    cat = nuts[(nuts["level"] == "NUTS3") & nuts["region_id"].str.startswith("SI")]
+    by_name = dict(zip(cat["name"], cat["region_id"]))
+    return {by_name[ALIASES.get(n, n)]: regions[c] for c, n in d.items() if c != COUNTRY}
+
+
+def cohesion_units(regions: dict[str, dict], series: dict, series_hist: dict, nuts: pd.DataFrame,
+                   hist_cat: pd.DataFrame, year: int) -> dict[str, dict]:
+    """Cohesion regions of a year before 2015 -> their historic units (same published name), each checked to be,
+    group by group, the sum of the statistical regions of that year inside it (today's regions and historic units,
+    placed by the NUTS 2010 codes of their municipalities, pipeline/historic_members_si.py)."""
+    names = dict(zip(nuts["region_id"], nuts["name"]))
+    by_name = dict(zip(hist_cat.loc[hist_cat["level"] == "NUTS2", "name"], hist_cat.loc[hist_cat["level"] == "NUTS2", "region_id"]))
+    old = hist.old_regions()
+    old2 = dict(zip(old["lau_id"], old["nuts3_2010"].str[:4]))
+    lau = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.nuts2024.csv", dtype=str)
+    lau = lau[lau["lau_id"].str.startswith("SI_")]
+    members = {u: {f"SI_{c}" for c in m} for u, m in hist.unit_members().items()}
+    members.update({n3: set(g) for n3, g in lau.groupby("nuts3")["lau_id"]})
+    out = {}
+    for rid, values in regions.items():
+        unit = by_name[names[rid]]
+        code = unit.removeprefix("SI-HIST-")
+        inside = [r for r in [*series["NUTS3"], *series_hist["NUTS3"]]
+                  if {old2[m] for m in members[r] if m in old2} == {code}]
+        for g, v in values.items():
+            s3 = sum(series["NUTS3"].get(r, series_hist["NUTS3"].get(r, {})).get(g, 0) for r in inside)
+            if s3 != v:
+                raise ValueError(f"{year} {rid}: group {g} is {v}, its statistical regions add up to {s3}")
+        out[unit] = values
+    return out
+
+
 def transform() -> tuple[pd.DataFrame, dict]:
     nuts = pd.read_csv(schema.BOUNDARIES_DIR / (VERSION + ".regions.csv"), dtype=str, keep_default_na=False)
     rows, groups_seen = [], {}
+    hist_cat = pd.read_csv(schema.BOUNDARIES_DIR / f"{hist.VERSION}.regions.csv", dtype=str)
+    pending_nuts2: dict[int, dict] = {}
     for year in years():
         series, country_totals = {"NUTS0": {}, "NUTS2": {}, "NUTS3": {}}, {}
+        series_hist: dict[str, dict] = {"NUTS2": {}, "NUTS3": {}}
         for table, (_, level) in TABLES.items():
             regions, groups, values = cube(table, year)
             for code, names in groups.items():
@@ -167,6 +211,20 @@ def transform() -> tuple[pd.DataFrame, dict]:
                 n3 = nuts[(nuts["level"] == "NUTS3") & nuts["region_id"].str.startswith("SI")]["region_id"]
                 exact = {r for r in mapped if set(n3[n3.str.startswith(r)]) <= exact}
             series[level] = {r: s for r, s in mapped.items() if r in exact}
+            others = [r for r in mapped if r not in exact]
+            if others and year >= REGIONS_FROM:
+                raise ValueError(f"{table} {year}: regions differ from today's: {others}")
+            if others and level == "NUTS3":
+                # whole population of the region (05C2002S) against the population of each unit's municipalities
+                pop = region_population(year, nuts)
+                found = hist.match({r: pop[r] for r in others}, population("05C4004S", year, "OBČINE"))
+                if set(found) != set(others):
+                    raise ValueError(f"{year}: regions neither today's nor historic: {sorted(set(others) - set(found))}")
+                series_hist[level].update({u: mapped[r] for r, u in found.items()})
+            elif others:
+                pending_nuts2[year] = {r: mapped[r] for r in others}
+        if year in pending_nuts2:
+            series_hist["NUTS2"] = cohesion_units(pending_nuts2[year], series, series_hist, nuts, hist_cat, year)
         if len({tuple(sorted(t.items())) for t in country_totals.values()}) != 1:
             raise ValueError(f"{year}: the two tables give different totals for Slovenia")
         for level, regions in series.items():
@@ -178,6 +236,16 @@ def transform() -> tuple[pd.DataFrame, dict]:
             rows += [dict(region_id=rid, level=level, boundary_version=VERSION, year=year, layer=LAYER,
                           variable=VARIABLE, category=schema.NO_DATA_CATEGORY, value=None, share=None,
                           source_id=SOURCE_ID) for rid in nuts.loc[nuts["level"] == level, "region_id"]
+                     if rid not in regions]
+        for level, regions in series_hist.items():
+            for rid, s in regions.items():
+                total = sum(s.values())
+                rows += [dict(region_id=rid, level=level, boundary_version=hist.VERSION, year=year, layer=LAYER,
+                              variable=VARIABLE, category=groups_seen[g][0], value=float(v), share=v / total,
+                              source_id=SOURCE_ID) for g, v in s.items() if v > 0]
+            rows += [dict(region_id=rid, level=level, boundary_version=hist.VERSION, year=year, layer=LAYER,
+                          variable=VARIABLE, category=schema.NO_DATA_CATEGORY, value=None, share=None,
+                          source_id=SOURCE_ID) for rid in hist_cat.loc[hist_cat["level"] == level, "region_id"]
                      if rid not in regions]
     labels = {VARIABLE: {sl: en for code, (sl, en) in groups_seen.items() if code != TOTAL_GROUP}}
     return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), labels

@@ -19,7 +19,13 @@ Region mapping (Q12 = B for religion and language, A for ethnicity):
   region is made of the same 2002 municipalities as today, so the regional figure is exactly the sum
   of those municipalities (option B; the municipal tables themselves cannot be summed because most
   municipalities have confidential cells).
-- religion, mother_tongue, language_at_home: only exact regions; the others get 'no data'.
+- religion, mother_tongue, language_at_home: exact regions on their NUTS3 code; each other region goes on its
+  historic unit (SIHIST, statistical regions before 2015: pipeline/historic_members_si.py, user decision
+  2026-12-10) when its 2002 population equals the 2002 population (0558601S) of that unit's municipalities (every
+  region must be one or the other, checked); the NUTS 2024 regions they cover get 'no data'. Savinjska and Zasavska
+  differ from their units by 7 inhabitants each (0.003 % and 0.015 %: a settlement moved between two municipalities
+  in 2006), measured with SURS's own figures (05W2207S regional totals against 0558601S, the 2002 census recalculated
+  to the municipalities of 2007); below 1 %, so they go on their units with a territory note (SMALL_CHANGE).
 - ethnicity: all 12 regions, as a mode marked "2002 statistical regions" (option A; the panel note
   says which regions differ from today's boundaries).
 Cells flagged 'z' (confidential) are never filled: the published items are kept and the explicit residual
@@ -58,6 +64,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import historic_members_si as hist  # noqa: E402
 
 SOURCE_ID = "eslovenia/surs_census2002"
 RAW = schema.RAW_DIR / "eslovenia" / "surs_census2002"
@@ -77,6 +84,9 @@ COUNTRY_CODE = "01"  # 'SLOVENIJA' row of the regional tables
 RENAMED = {"Spodnjeposavska": "Posavska", "Notranjsko-kraška": "Primorsko-notranjska"}
 # Municipalities created after 1 January 2007: code -> code of the 2007 municipality split.
 LATER_SPLITS = {"212": "130", "213": "050"}  # Mirna <- Trebnje (2012), Ankaran <- Koper (2015)
+# Largest share of a 2002 region's people that may differ from its historic unit (2006 boundary changes between
+# municipalities; hybrid rule of 2026-12-10: below 1 % -> drawn on the unit with a territory note).
+SMALL_CHANGE = 0.01
 # Municipal tables (2002 municipalities): table -> (layer, variable, total/subtotal codes). The first
 # category code of each table is its published total.
 MUNI_TABLES = {
@@ -154,8 +164,9 @@ def check_later_splits(nuts3: dict) -> None:
             raise ValueError(f"{child} and its parent {parent} are in different NUTS3 regions")
 
 
-def region_map() -> tuple[dict, set]:
-    """{2002 region code: NUTS3 id} and the set of exact region codes (see module docstring)."""
+def region_map() -> tuple[dict, set, dict]:
+    """{2002 region code: NUTS3 id}, the set of exact region codes and {other region code: historic unit id}
+    (see module docstring)."""
     nuts3 = lau_nuts3()
     check_later_splits(nuts3)
     codes = nuts3_codes()
@@ -179,7 +190,19 @@ def region_map() -> tuple[dict, set]:
             exact.add(c)
     if sum(current.values()) != cell(totals, {REGION_DIM: COUNTRY_CODE})[0]:
         raise ValueError("recalculated municipalities do not add up to Slovenia")
-    return mapping, exact
+    munis = {code: cell(rec, {"OBČINA": code})[0] for code in rec["dimension"]["OBČINA"]["category"]["index"]
+             if code != "000"}
+    others = {c: cell(totals, {REGION_DIM: c})[0] for c in mapping if c not in exact}
+    historic = hist.match(others, munis, tolerance=SMALL_CHANGE)
+    if set(historic) != set(others):
+        raise ValueError(f"2002 regions neither today's nor historic: {sorted(set(others) - set(historic))}")
+    units = hist.unit_members()
+    for c, u in historic.items():
+        diff = others[c] - sum(munis.get(m, 0) for m in units[u])
+        if diff:
+            print(f"  2002 region {c} on {u}: {diff:+d} inhabitants against its 2007 municipalities "
+                  f"({abs(diff) / others[c]:.3%}; territory note in config/territory_notes/si.yaml)")
+    return mapping, exact, historic
 
 
 RESIDUAL = "__not_published__"
@@ -323,7 +346,7 @@ def partition(d: dict, dims: dict, cat_dim: str, cats: list, total_code: str,
 
 
 def transform() -> tuple[pd.DataFrame, dict, dict]:
-    mapping, exact = region_map()
+    mapping, exact, historic = region_map()
     residuals: dict[str, list[str]] = {}
     rows: list[dict] = []
     labels: dict = {}
@@ -338,9 +361,13 @@ def transform() -> tuple[pd.DataFrame, dict, dict]:
             labels.setdefault(variable, {})[sl[c]] = EN_FIXES.get(norm(en[c]), norm(en[c]))
         skipped = []
         for rc in [COUNTRY_CODE] + sorted(mapping):
-            if rc != COUNTRY_CODE and not all_regions and rc not in exact:
-                continue
-            rid, level = ("SI", "NUTS0") if rc == COUNTRY_CODE else (mapping[rc], "NUTS3")
+            bv = VERSION
+            if rc == COUNTRY_CODE:
+                rid, level = "SI", "NUTS0"
+            elif all_regions or rc in exact:
+                rid, level = mapping[rc], "NUTS3"
+            else:
+                rid, level, bv = historic[rc], "NUTS3", hist.VERSION
             total, _ = cell(d, {REGION_DIM: rc})
             vals, confidential = {}, False
             for c in cats:
@@ -362,7 +389,7 @@ def transform() -> tuple[pd.DataFrame, dict, dict]:
                 raise ValueError(f"{table} {rid}: partition {sum(vals.values())} != total {total}")
             for c, v in vals.items():
                 if v:
-                    rows.append(dict(region_id=rid, level=level, boundary_version=VERSION, year=YEAR,
+                    rows.append(dict(region_id=rid, level=level, boundary_version=bv, year=YEAR,
                                      layer=layer, variable=variable,
                                      category=schema.NOT_PUBLISHED_CONFIDENTIAL if c == RESIDUAL else sl[c],
                                      value=v, share=v / total, source_id=SOURCE_ID))
@@ -378,6 +405,12 @@ def transform() -> tuple[pd.DataFrame, dict, dict]:
                     gaps.append(dict(region_id=rid, level=level, boundary_version=VERSION, year=YEAR,
                                      layer=layer, variable=variable, category=schema.NO_DATA_CATEGORY,
                                      value=None, share=None, source_id=SOURCE_ID))
+        for rid in pd.read_csv(schema.BOUNDARIES_DIR / f"{hist.VERSION}.regions.csv", dtype=str).query(
+                "level == 'NUTS3'")["region_id"]:
+            if (variable, rid) not in have:
+                gaps.append(dict(region_id=rid, level="NUTS3", boundary_version=hist.VERSION, year=YEAR,
+                                 layer=layer, variable=variable, category=schema.NO_DATA_CATEGORY,
+                                 value=None, share=None, source_id=SOURCE_ID))
     lau_rows = muni_rows(labels, report)
     df = schema.coerce(pd.DataFrame(rows + gaps + lau_rows, columns=schema.COLUMNS))
     return df, labels, report

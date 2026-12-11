@@ -18,14 +18,19 @@ Levels (nothing is split or estimated):
   NUTS0  the published "Deutschland" row (it includes members of the armed forces, police and foreign service
          working abroad and their families, who are in no Land).
   NUTS3  Kreise. Territory of 15 May 2022 (1000A): every Kreis = one NUTS 3 2024 region (through the Eurostat
-         LAU 2024 - NUTS 2024 correspondence, checked 1:1). Territory of 9 May 2011 (1000X): a 2011 Kreis is used
-         only if its key is a Kreis of 2022 and its official population of 9 May 2011 ("Insgesamt", unperturbed)
-         equals exactly the 2011 population of that 2022 Kreis published in 1000A-1018: the Kreise of
-         Mecklenburg-Vorpommern (reform of 4 Sep 2011), Göttingen/Osterode am Harz (2016), the Thuringian Kreise of
-         the 2019 reform and of Eisenach (2021), the Rhineland-Palatinate Kreise with municipality transfers, etc.
-         fail this test and get 'no data' for these two variables.
-  NUTS2  sums of their NUTS 3 regions (for the 2011-territory variables only where every NUTS 3 region of the
-         NUTS 2 region is used).
+         LAU 2024 - NUTS 2024 correspondence, checked 1:1). Territory of 9 May 2011 (1000X): each 2011 Kreis goes
+         where pipeline/build_germany_historic_units.py places the Kreise of 9 May 2011
+         (data/boundaries/sources/de_hist_kreise.csv, user decision 2026-12-10, hybrid rule): on today's NUTS 3
+         region when it holds the same people ('same'), or all but less than 1 % of them ('small', territory note in
+         config/territory_notes/de.yaml; measured with the Gemeindeverzeichnis of 31 Dec 2010 and the populations
+         of the pieces moved published in the Destatis territorial change files); otherwise on a historic unit of
+         version DEHIST (the Kreise of Mecklenburg-Vorpommern before the reform of 4 Sep 2011, Göttingen and
+         Osterode am Harz before 2016, Eisenach and the Wartburgkreis before 2021, the Thuringian Kreise changed by
+         the 2019-2024 municipality mergers, Cochem-Zell / Rhein-Hunsrück-Kreis...). Every DEHIST NUTS 3 unit not
+         used gets 'no data'.
+  NUTS2  sums of their NUTS 3 regions; for the 2011-territory variables, sums of the 2011 Kreise whose people lie
+         mostly in the NUTS 2 region, used when the people living in parts since moved across its boundary are
+         under 1 % (data/boundaries/sources/de_hist_nuts2.csv; territory note when not 0).
   LAU    (1000A variables only) every 2022 municipality whose key still exists in LAU 2024 (8-digit AGS = the
          12-digit regional key without the Verband digits; LAU code DE_<AGS>), as in
          transform_destatis_zensus_religion.py. Municipalities merged since 2022, new merged municipalities and the
@@ -59,7 +64,10 @@ OUT = schema.PROCESSED_DIR / "deutschland_zensus2011_timeline.parquet"   # ~0.5 
 LABELS_OUT = schema.PROCESSED_DIR / "deutschland_zensus2011_timeline.labels_en.json"
 YEAR = 2011
 STAG = "2011-05-09"
-VERSION, LAU_VERSION = "NUTS2024", "LAU2024"
+VERSION, LAU_VERSION, HIST_VERSION = "NUTS2024", "LAU2024", "DEHIST"
+HIST_KREISE = schema.BOUNDARIES_DIR / "sources" / "de_hist_kreise.csv"   # build_germany_historic_units.py
+HIST_NUTS2 = schema.BOUNDARIES_DIR / "sources" / "de_hist_nuts2.csv"
+SMALL = 0.01
 # variable: (layer, table, leaf variable code, regional variables (Kreise[, Gemeinden]), subtotal variable or None)
 VARIABLES = {
     "religion": ("religion", "1000A-1018", "RELZG2", ("GEOLK4", "GEOGM4"), None),
@@ -183,7 +191,12 @@ def transform() -> tuple[pd.DataFrame, dict]:
         raise ValueError(f"Kreise of 2022 vs NUTS 3 2024: {sorted(set(pop22) ^ set(k2n.index))}")
 
     cat = pd.concat([pd.read_csv(schema.BOUNDARIES_DIR / f, dtype=str, keep_default_na=False)
-                     for f in (f"{VERSION}.regions.csv", f"{LAU_VERSION}.regions.csv")])
+                     for f in (f"{VERSION}.regions.csv", f"{LAU_VERSION}.regions.csv", f"{HIST_VERSION}.regions.csv")])
+    hist = pd.read_csv(HIST_KREISE, dtype={"kreis": str})
+    hist = hist[hist["year"] == YEAR].set_index("kreis")
+    hn2 = pd.read_csv(HIST_NUTS2)
+    hn2 = hn2[hn2["year"] == YEAR]
+    n2_ok = set(hn2.loc[hn2["people_off"] < SMALL * hn2["people"], "nuts2"])
     rows, labels, report = [], {}, {}
 
     def emit(level: str, bv: str, layer: str, variable: str, series: dict) -> None:
@@ -196,7 +209,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
                          category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
                     for rid in cat.loc[(cat["boundary_version"] == bv) & (cat["level"] == level), "region_id"]
                     if rid not in series)
-        report.setdefault(variable, {})[level] = len(series)
+        report.setdefault(variable, {})[level if bv != HIST_VERSION else f"{level} {bv}"] = len(series)
 
     for variable, (layer, table, leaf, regvars, subtotal) in VARIABLES.items():
         kreis_rv = regvars[0]
@@ -220,21 +233,36 @@ def transform() -> tuple[pd.DataFrame, dict]:
             if set(kreise) != set(k2n.index):
                 raise ValueError(f"{table}: Kreise {sorted(set(kreise) ^ set(k2n.index))}")
             used = set(kreise)
-        else:   # 2011 territory: same key and the same official 2011 population as the 2022 Kreis
-            used = {key for key, (_, total) in kreise.items() if key in pop22 and total == pop22[key]}
-        n3 = {k2n[key]: kreise[key][0] for key in sorted(used)}
-        dropped = sorted(set(k2n.index) - used)
+        hist_n3: dict = {}
+        if kreis_rv == "GEOLK4":
+            n3 = {k2n[key]: kreise[key][0] for key in sorted(used)}
+            n2_of = {k: k2n[k][:4] for k in used}
+            complete_n2 = {n for n in {k2n[k][:4] for k in used} if set(k2n[k2n.str[:4] == n].index) <= used}
+        else:   # 2011 territory: placed by build_germany_historic_units.py
+            if set(kreise) != set(hist.index):
+                raise ValueError(f"{table}: Kreise of 2011 differ from {HIST_KREISE.name}: "
+                                 f"{sorted(set(kreise) ^ set(hist.index))}")
+            used = set(kreise)
+            n3 = {hist.at[k, "region_id"]: kreise[k][0] for k in sorted(used) if hist.at[k, "kind"] != "hist"}
+            hist_n3 = {hist.at[k, "region_id"]: kreise[k][0] for k in sorted(used) if hist.at[k, "kind"] == "hist"}
+            if len(n3) + len(hist_n3) != len(used):
+                raise ValueError(f"{table}: two 2011 Kreise on one region")
+            n2_of = {k: hist.at[k, "nuts2"] for k in used}
+            complete_n2 = n2_ok
+        dropped = sorted(set(k2n.values) - set(n3))
         n2: dict = {}
-        for rid, vals in n3.items():
-            acc = n2.setdefault(rid[:4], {})
-            for c, v in vals.items():
+        for k in sorted(used):
+            if n2_of[k] not in complete_n2:
+                continue
+            acc = n2.setdefault(n2_of[k], {})
+            for c, v in kreise[k][0].items():
                 acc[c] = acc.get(c, 0.0) + v
-        complete = {n for n in n2 if set(k2n[k2n.str[:4] == n]) <= set(n3)}
-        n2 = {n: v for n, v in n2.items() if n in complete}
 
         emit("NUTS0", VERSION, layer, variable, n0)
         emit("NUTS2", VERSION, layer, variable, n2)
         emit("NUTS3", VERSION, layer, variable, n3)
+        if kreis_rv != "GEOLK4":
+            emit("NUTS3", HIST_VERSION, layer, variable, hist_n3)
         if len(regvars) > 1:
             gem = {key: p[0] for (rv, key), p in parts.items() if rv == regvars[1]}
             lau = {f"DE_{key[:5]}{key[9:12]}": vals for key, vals in gem.items()}

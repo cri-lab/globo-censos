@@ -217,11 +217,24 @@ parties:
   - {country: BG, abbr: VELICHIE, ches: 2024, why: CHES 2024 Velichie}
   - {country: BG, abbr: MECH, ches: 2023, why: CHES 2024 MECh}
   - {country: LT, abbr: DSVL, ches: 2526, why: CHES 2024 DSVL}
+  # --- United Kingdom 2024 (House of Commons Library): candidates without a party, as flagged in the file
+  - {country: GB, abbr: Independent, class: Independents, why: candidates standing as independents}
+  - {country: GB, abbr: Speaker, class: Independents, why: the Commons Speaker (no party)}
 
 # Official national sources (pipeline/official_elections.py): an official party name -> the EU-NED abbreviation of the
 # same party in that country, where the names differ beyond case, spaces and punctuation. Links only: the family is
 # the one EU-NED's party already gets above.
 links:
+  GB:   # House of Commons Library 2024 names -> EU-NED 2019 (same party; Reform UK is the Brexit Party renamed in 2021)
+    Conservative: CONSERVATIVES
+    Liberal Democrat: LIB DEMS
+    Reform UK: BREXIT
+    Green Party: GREENS
+    Plaid Cymru: PLAID
+    Sinn Féin: SF
+    Democratic Unionist Party: DUP
+    Ulster Unionist Party: UUP
+    Social Democratic & Labour Party: SDLP
   CH:
     "GRÜNE": GPS                 # FSO party group "GRÜNE" = Grüne Partei der Schweiz
     "PdA/Sol.": PDA              # FSO group of the Party of Labour and solidaritéS, both Communist/Socialist in ParlGov

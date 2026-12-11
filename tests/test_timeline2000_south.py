@@ -42,7 +42,7 @@ def test_greece_census1991():
     assert set(d["year"]) == {1991}
     counts = d.drop_duplicates(["variable", "level", "region_id"]).groupby(["variable", "level"]).size().to_dict()
     assert counts == {("citizenship_country", "NUTS0"): 1, ("citizenship_group", "NUTS0"): 1,
-                      ("citizenship_group", "NUTS2"): 13, ("citizenship_group", "NUTS3"): 45}
+                      ("citizenship_group", "NUTS2"): 13, ("citizenship_group", "NUTS3"): 46}
     assert _total(d, "EL", "citizenship_country") == _total(d, "EL", "citizenship_group") == 10259900
     assert _value(d, "EL", "citizenship_country", "Ελληνική") == 9989024
     assert _value(d, "EL", "citizenship_country", "Αλβανική (1)") == 20556
@@ -51,7 +51,8 @@ def test_greece_census1991():
     # Attica = Greater Athens + the rest of the nomos; its NUTS 3 regions stay 'no data'
     assert _total(d, "EL30", "citizenship_group") == 3072922 + 450485
     gaps = df[(df["category"] == schema.NO_DATA_CATEGORY) & df["region_id"].str.startswith("EL")]
-    assert set(gaps["region_id"]) == {f"EL30{i}" for i in range(1, 8)}
+    # historic units of other censuses (EL-HIST-*, Q168) carry only the 'no data' mark in 1991
+    assert {r for r in gaps["region_id"] if not r.startswith("EL-HIST-")} == {f"EL30{i}" for i in range(1, 8)}
     # two whole nomoi = one NUTS 3 region (Grevena + Kozani); Mount Athos only in the country figure
     n2 = d[(d["level"] == "NUTS2") & (d["variable"] == "citizenship_group")]["value"].sum()
     assert 10259900 - n2 == 1536

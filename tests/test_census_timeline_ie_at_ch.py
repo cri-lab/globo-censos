@@ -83,7 +83,7 @@ def test_switzerland():
     df, labels = ch.transform()
     d = _data(df, ch.SOURCE_ID, [2000])
     n3 = set(d[d["level"] == "NUTS3"]["region_id"])
-    assert len(n3) == 24 and not {"CH021", "CH022"} & n3          # Bern and Fribourg changed (Clavaleyres, 2022)
+    assert len(n3) == 26 and {"CH021", "CH022"} <= n3            # Bern and Fribourg with a territory note (Clavaleyres, 2022)
     assert d[d["level"] == "NUTS2"]["region_id"].nunique() == 7
     lau = d[d["level"] == "LAU"].groupby("variable")["region_id"].nunique()
     assert lau.nunique() == 1 and 1500 < lau.iloc[0] < 2131               # unchanged communes only

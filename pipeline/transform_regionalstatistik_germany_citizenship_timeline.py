@@ -16,15 +16,25 @@ Geography (each figure where the database publishes it; nothing spread or summed
          of one NUTS 2 2024 unit (LAU 2024 -> NUTS 2024): e.g. 091 Oberbayern = DE21, 146 Dresden = DED2, 120
          Brandenburg = DE40. The former Regierungsbezirke of Saxony (141-143) are not today's NUTS 2 units and are
          not used; the statistical regions 145-147 are.
-  NUTS3  the Kreise / kreisfreie Städte whose 5-digit AGS is a Kreis of LAU 2024 (1:1 with NUTS 3 2024). The
-         database lists both the Kreise of 2000 and today's Kreise recomputed for 2000 (Saxony, Saxony-Anhalt,
-         Region Hannover); only today's are used, and for each Land whose Kreise are all present they add up to the
-         Land (checked). Left 'no data', because the database has no figure for today's territory:
-           - Göttingen (03159; Göttingen + Osterode am Harz merged in 2016) and the StädteRegion Aachen (05334;
-             2009): the database gives only the former parts;
-           - the six Landkreise of Mecklenburg-Vorpommern formed in 2011 (13071-13076): only the Kreise of 2000;
-           - Wartburgkreis (16063): its figure is for the Kreis of 2000, without Eisenach, merged into it in 2021.
-Every other region of the NUTS 2024 catalogue at the three levels gets an explicit 'no data' row.
+  NUTS3  the database lists the Kreise of 31 Dec 2000 and, for Brandenburg, Saxony, Saxony-Anhalt and the Region
+         Hannover, today's Kreise recomputed for 2000 (RECOMPUTED; for each Land whose Kreise are all present they
+         add up to the Land, checked):
+           - recomputed Kreise: on today's NUTS 3 region (5-digit AGS of LAU 2024, 1:1 with NUTS 3 2024). Saxony's
+             are on the territory of its 2008 reform: where the figure differs by more than 10 people from the
+             people of today's territory on 31 Dec 2000 (data/boundaries/sources/de_hist_today.csv, from the
+             Gemeindeverzeichnis 2000 and the Destatis territorial change files) a territory note gives the
+             difference (config/territory_notes/de_regionalstatistik.yaml; smaller differences also occur for unchanged Kreise between the database and the
+             Gemeindeverzeichnis, e.g. Stuttgart 1 person);
+           - every other Kreis is a Kreis of 31 Dec 2000 (its total is checked against the Gemeindeverzeichnis of
+             31 Dec 2000, up to 5 people): it goes where pipeline/build_germany_historic_units.py places the Kreise
+             of 2000 (data/boundaries/sources/de_hist_kreise.csv, user decision 2026-12-10, hybrid rule): today's
+             NUTS 3 region when it holds the same people, or all but less than 1 % of them (territory note,
+             config/territory_notes/de.yaml), else a historic unit of version DEHIST (the Kreise of
+             Mecklenburg-Vorpommern before 2011, Göttingen and Osterode am Harz, the city and the Kreis of Aachen,
+             Eisenach and the Wartburgkreis, the Thuringian Kreise changed by the 2019-2024 municipality mergers,
+             Cochem-Zell / Rhein-Hunsrück-Kreis). The old city of Aachen has the database code 05334002 (AGS of
+             2000: 05313).
+Every other region of the NUTS 2024 and DEHIST catalogues at the levels used gets an explicit 'no data' row.
 
 Usage:  .venv\Scripts\python.exe pipeline/transform_regionalstatistik_germany_citizenship_timeline.py
 """
@@ -36,6 +46,7 @@ import sys
 from pathlib import Path
 
 import pandas as pd
+import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
@@ -49,8 +60,17 @@ YEAR = 2000
 NUTS = "NUTS2024"
 CATEGORIES = {"german": "deutsch", "foreign": "ausländisch"}
 EN_LABELS = {"deutsch": "German citizenship", "ausländisch": "Foreign citizenship"}
-# Kreise of LAU 2024 whose code is in the table with the figure of a different (older) territory
-STALE_KREISE = {"16063": "Wartburgkreis without Eisenach (merged into it on 1 Jul 2021)"}
+HIST_VERSION = "DEHIST"
+HIST_KREISE = schema.BOUNDARIES_DIR / "sources" / "de_hist_kreise.csv"   # build_germany_historic_units.py
+HIST_TODAY = schema.BOUNDARIES_DIR / "sources" / "de_hist_today.csv"
+NOTES = Path(__file__).resolve().parent.parent / "config" / "territory_notes" / "de_regionalstatistik.yaml"
+RECOMPUTED_NOTES: list[tuple[str, int, int]] = []    # (NUTS 3, published - today's territory, today's territory)
+# Kreise published on today's territory, recomputed for 2000 (= EXCLUDE[2000] of build_germany_historic_units.py)
+# (their Kreise of 2000 in the table are not used)
+RECOMPUTED = ("12", "14", "15", "03201", "03253", "03241")
+DB_CODES = {"05334002": "05313"}      # database code of a Kreis of 2000 -> its AGS of 2000
+GV_TOLERANCE = 5                       # database vs Gemeindeverzeichnis for the same territory (people)
+NOTE_MIN = 10
 
 
 def have_raw() -> bool:
@@ -76,6 +96,7 @@ def kreis_nuts3() -> dict[str, str]:
 
 
 def transform() -> tuple[pd.DataFrame, dict]:
+    RECOMPUTED_NOTES.clear()
     raw = read_raw()
     k3 = kreis_nuts3()
     kreise = raw[raw["level"] == "KREISE"].set_index("code")
@@ -89,34 +110,79 @@ def transform() -> tuple[pd.DataFrame, dict]:
     for n2, prefixes in sorted(n2_prefixes.items()):
         if len(prefixes) == 1 and (p := next(iter(prefixes))) in regbez.index:
             units.append(("NUTS2", n2, regbez.loc[p]))
-    # NUTS 3: today's Kreise present in the table, minus the stale ones
-    present = {k: n3 for k, n3 in k3.items() if k in kreise.index and k not in STALE_KREISE}
     for land, row in laender.iterrows():
         mine = [k for k in k3 if k[:2] == land]
-        if all(k in kreise.index for k in mine) and land != "16" and \
-                kreise.loc[mine, "total"].sum() != row["total"]:
+        if land in ("12", "14", "15") and kreise.loc[mine, "total"].sum() != row["total"]:
             raise ValueError(f"Land {land}: today's Kreise add up to {kreise.loc[mine, 'total'].sum()}, "
                              f"Land {row['total']}")
-    units += [("NUTS3", n3, kreise.loc[k]) for k, n3 in sorted(present.items())]
+    # NUTS 3: recomputed Kreise on today's regions, Kreise of 2000 where build_germany_historic_units.py puts them
+    hist = pd.read_csv(HIST_KREISE, dtype={"kreis": str})
+    hist = hist[hist["year"] == YEAR].set_index("kreis")
+    today = pd.read_csv(HIST_TODAY, dtype={"kreis": str})
+    today = today[today["year"] == YEAR].set_index("kreis")["people"]
+    gv2000 = hist["people"]
+    placed: dict[str, str] = {}
+    hist_units = []
+    for code, r in kreise.iterrows():
+        if code.startswith(RECOMPUTED):
+            if code not in k3:
+                continue        # a Kreis of 2000 of these Länder / of Hannover (replaced by the recomputed ones)
+            units.append(("NUTS3", k3[code], r))
+            placed[k3[code]] = code
+            diff = int(r["total"] - today[code])
+            if abs(diff) > NOTE_MIN:
+                RECOMPUTED_NOTES.append((k3[code], diff, int(today[code])))
+            continue
+        ags = DB_CODES.get(code, code)
+        if ags not in hist.index:
+            raise ValueError(f"{code} {r['name']}: not a Kreis of 31 Dec 2000")
+        if abs(r["total"] - gv2000[ags]) > GV_TOLERANCE:
+            raise ValueError(f"{code} {r['name']}: {r['total']} people, Gemeindeverzeichnis 2000 {gv2000[ags]}")
+        h = hist.loc[ags]
+        if h["kind"] == "hist":
+            hist_units.append(("NUTS3", h["region_id"], r))
+        else:
+            if h["region_id"] in placed:
+                raise ValueError(f"two Kreise on {h['region_id']}")
+            placed[h["region_id"]] = code
+            units.append(("NUTS3", h["region_id"], r))
     rows = []
-    for level, rid, r in units:
+    for level, rid, r in units + hist_units:
         for col, cat in CATEGORIES.items():
-            rows.append(dict(region_id=rid, level=level, boundary_version=NUTS, year=YEAR, layer="culture",
+            rows.append(dict(region_id=rid, level=level, boundary_version=HIST_VERSION if rid.startswith("DE-HIST")
+                             else NUTS, year=YEAR, layer="culture",
                              variable="citizenship", category=cat, value=float(r[col]), share=r[col] / r["total"],
                              source_id=SOURCE_ID))
     have = {(r["level"], r["region_id"]) for r in rows}
-    cat = pd.read_csv(schema.BOUNDARIES_DIR / f"{NUTS}.regions.csv", dtype=str, keep_default_na=False)
-    for level in ("NUTS0", "NUTS2", "NUTS3"):
-        rows += [dict(region_id=rid, level=level, boundary_version=NUTS, year=YEAR, layer="culture",
-                      variable="citizenship", category=schema.NO_DATA_CATEGORY, value=None, share=None,
-                      source_id=SOURCE_ID)
-                 for rid in cat.loc[cat["level"] == level, "region_id"] if (level, rid) not in have]
+    for bv, levels in ((NUTS, ("NUTS0", "NUTS2", "NUTS3")), (HIST_VERSION, ("NUTS3",))):
+        cat = pd.read_csv(schema.BOUNDARIES_DIR / f"{bv}.regions.csv", dtype=str, keep_default_na=False)
+        for level in levels:
+            rows += [dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer="culture",
+                          variable="citizenship", category=schema.NO_DATA_CATEGORY, value=None, share=None,
+                          source_id=SOURCE_ID)
+                     for rid in cat.loc[cat["level"] == level, "region_id"] if (level, rid) not in have]
     df = schema.coerce(pd.DataFrame(rows)[schema.COLUMNS])
     return df, {"citizenship": dict(EN_LABELS)}
 
 
+def write_notes() -> None:
+    """Territory notes of the recomputed Kreise whose figure is not on exactly today's territory."""
+    notes = [dict(source=SOURCE_ID, regions=[rid], **{"from": YEAR, "to": YEAR},
+                  change=f"figure recomputed by the database for an earlier territory of the Kreis, with "
+                         f"{abs(d):,} {'more' if d > 0 else 'fewer'} inhabitants than today's territory had then "
+                         f"({100 * abs(d) / t:.2f} %)")
+             for rid, d, t in sorted(RECOMPUTED_NOTES)]
+    if not notes:                      # none in the 2026-12-06 file
+        NOTES.unlink(missing_ok=True)
+        return
+    NOTES.write_text("# Territory notes of the Regionaldatenbank figures of 31 Dec 2000 (written by\n"
+                     "# pipeline/transform_regionalstatistik_germany_citizenship_timeline.py).\n"
+                     + yaml.safe_dump(notes, allow_unicode=True, sort_keys=False, width=110), encoding="utf-8")
+
+
 def main() -> int:
     df, labels = transform()
+    write_notes()
     df.to_csv(OUT, index=False)
     LABELS_OUT.write_text(json.dumps(labels, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     d = df[df["category"] != schema.NO_DATA_CATEGORY]

@@ -48983,6 +48983,21 @@ france/insee_rp2023:
   - en: Viet Nam
     original: Viet Nam
     status: ok
+france/insee_rp2023_com:
+  citizenship:
+  - en: Foreigner
+    original: Etranger
+    status: ok
+  - en: French
+    original: Français
+    status: ok
+  country_of_birth:
+  - en: Immigrant
+    original: Immigré
+    status: ok
+  - en: Non-immigrant
+    original: Non immigré
+    status: ok
 france/insee_rp_timeline:
   citizenship:
   - en: French
@@ -87409,6 +87424,305 @@ uk/dfe_spc:
     status: ok
   - en: Language unclassified
     original: Language unclassified
+    status: ok
+uk/hocl_ge2024:
+  national_election:
+  - en: Abolish the Welsh Assembly Party
+    original: Abolish the Welsh Assembly Party
+    status: ok
+  - en: Alba Party
+    original: Alba Party
+    status: ok
+  - en: Alliance
+    original: Alliance
+    status: ok
+  - en: Alliance for Democracy and Freedom
+    original: Alliance for Democracy and Freedom
+    status: ok
+  - en: Alliance for Green Socialism
+    original: Alliance for Green Socialism
+    status: ok
+  - en: Animal Welfare Party
+    original: Animal Welfare Party
+    status: ok
+  - en: Aontú
+    original: Aontú
+    status: ok
+  - en: Ashfield Independents
+    original: Ashfield Independents
+    status: ok
+  - en: Blue Revolution
+    original: Blue Revolution
+    status: ok
+  - en: British Democratic Party
+    original: British Democratic Party
+    status: ok
+  - en: British Unionist Party B.U.P.
+    original: British Unionist Party B.U.P.
+    status: ok
+  - en: Chesterfield And North Derbyshire Independents (CANDI)
+    original: Chesterfield And North Derbyshire Independents (CANDI)
+    status: ok
+  - en: Christian Party, Proclaiming Christ's Lordship
+    original: Christian Party, Proclaiming Christ's Lordship
+    status: ok
+  - en: Christian Peoples Alliance
+    original: Christian Peoples Alliance
+    status: ok
+  - en: Climate Party
+    original: Climate Party
+    status: ok
+  - en: Common Good
+    original: Common Good
+    status: ok
+  - en: Communist Future
+    original: Communist Future
+    status: ok
+  - en: Communist League Election Campaign
+    original: Communist League Election Campaign
+    status: ok
+  - en: Communist Party of Britain
+    original: Communist Party of Britain
+    status: ok
+  - en: Confelicity
+    original: Confelicity
+    status: ok
+  - en: Consensus
+    original: Consensus
+    status: ok
+  - en: Conservatives
+    original: Conservative
+    status: ok
+  - en: Count Binface Party
+    original: Count Binface Party
+    status: ok
+  - en: Cross-Community Labour Alternative
+    original: Cross-Community Labour Alternative
+    status: ok
+  - en: Democracy for Chorley
+    original: Democracy for Chorley
+    status: ok
+  - en: Democratic Unionist Party
+    original: Democratic Unionist Party
+    status: ok
+  - en: English Constitution Party
+    original: English Constitution Party
+    status: ok
+  - en: English Democrats
+    original: English Democrats
+    status: ok
+  - en: Fairer Voting Party
+    original: Fairer Voting Party
+    status: ok
+  - en: Freedom Alliance
+    original: Freedom Alliance
+    status: ok
+  - en: Green Party of England and Wales
+    original: Green Party
+    status: ok
+  - en: Green Party Northern Ireland
+    original: Green Party Northern Ireland
+    status: ok
+  - en: Hampshire Independents
+    original: Hampshire Independents
+    status: ok
+  - en: Heritage Party
+    original: Heritage Party
+    status: ok
+  - en: Independence for Scotland Party
+    original: Independence for Scotland Party
+    status: ok
+  - en: Independent
+    original: Independent
+    status: ok
+  - en: Independent Alliance (Kent)
+    original: Independent Alliance (Kent)
+    status: ok
+  - en: Independent Network
+    original: Independent Network
+    status: ok
+  - en: Independent Oxford Alliance
+    original: Independent Oxford Alliance
+    status: ok
+  - en: Independents for Direct Democracy
+    original: Independents for Direct Democracy
+    status: ok
+  - en: Kingston Independent Residents Group
+    original: Kingston Independent Residents Group
+    status: ok
+  - en: Labour
+    original: Labour
+    status: ok
+  - en: Liberal
+    original: Liberal
+    status: ok
+  - en: Liberal Democrats
+    original: Liberal Democrat
+    status: ok
+  - en: Libertarian Party
+    original: Libertarian Party
+    status: ok
+  - en: Lincolnshire Independents Lincolnshire First
+    original: Lincolnshire Independents Lincolnshire First
+    status: ok
+  - en: Liverpool Community Independents
+    original: Liverpool Community Independents
+    status: ok
+  - en: National Health Action Party
+    original: National Health Action Party
+    status: ok
+  - en: New Open Non-Political Organised Leadership
+    original: New Open Non-Political Organised Leadership
+    status: ok
+  - en: Newham Independents Party
+    original: Newham Independents Party
+    status: ok
+  - en: Official Monster Raving Loony Party
+    original: Official Monster Raving Loony Party
+    status: ok
+  - en: One Leicester
+    original: One Leicester
+    status: ok
+  - en: Party of Women
+    original: Party of Women
+    status: ok
+  - en: People Before Profit Alliance
+    original: People Before Profit Alliance
+    status: ok
+  - en: Plaid Cymru
+    original: Plaid Cymru
+    status: ok
+  - en: Portsmouth Independent Party
+    original: Portsmouth Independent Party
+    status: ok
+  - en: Propel
+    original: Propel
+    status: ok
+  - en: Psychedelic Movement
+    original: Psychedelic Movement
+    status: ok
+  - en: Putting Crewe First, Independent Residents Group
+    original: Putting Crewe First, Independent Residents Group
+    status: ok
+  - en: Rebooting Democracy
+    original: Rebooting Democracy
+    status: ok
+  - en: Brexit Party
+    original: Reform UK
+    status: ok
+  - en: Rejoin EU
+    original: Rejoin EU
+    status: ok
+  - en: Save Us Now
+    original: Save Us Now
+    status: ok
+  - en: Scottish Family Party
+    original: Scottish Family Party
+    status: ok
+  - en: Scottish Green Party
+    original: Scottish Green Party
+    status: ok
+  - en: Scottish Libertarian Party
+    original: Scottish Libertarian Party
+    status: ok
+  - en: Scottish National Party
+    original: Scottish National Party
+    status: ok
+  - en: Scottish Socialist Party
+    original: Scottish Socialist Party
+    status: ok
+  - en: Shared Ground
+    original: Shared Ground
+    status: ok
+  - en: Sinn Féin
+    original: Sinn Féin
+    status: ok
+  - en: Social Democratic & Labour Party
+    original: Social Democratic & Labour Party
+    status: ok
+  - en: Social Democratic Party
+    original: Social Democratic Party
+    status: ok
+  - en: Social Justice party
+    original: Social Justice party
+    status: ok
+  - en: Socialist Equality Party
+    original: Socialist Equality Party
+    status: ok
+  - en: Socialist Labour Party
+    original: Socialist Labour Party
+    status: ok
+  - en: South Devon Alliance
+    original: South Devon Alliance
+    status: ok
+  - en: Sovereignty
+    original: Sovereignty
+    status: ok
+  - en: Speaker
+    original: Speaker
+    status: ok
+  - en: Stockport Fights Austerity No To Cuts
+    original: Stockport Fights Austerity No To Cuts
+    status: ok
+  - en: Swale Independents
+    original: Swale Independents
+    status: ok
+  - en: Taking The Initiative Party
+    original: Taking The Initiative Party
+    status: ok
+  - en: The Common People
+    original: The Common People
+    status: ok
+  - en: The Mitre TW9
+    original: The Mitre TW9
+    status: ok
+  - en: The North East Party
+    original: The North East Party
+    status: ok
+  - en: The Peace Party - Non-violence, Justice, Environment
+    original: The Peace Party - Non-violence, Justice, Environment
+    status: ok
+  - en: The Socialist Party of Great Britain
+    original: The Socialist Party of Great Britain
+    status: ok
+  - en: The Yorkshire Party
+    original: The Yorkshire Party
+    status: ok
+  - en: The Yoruba Party in the UK
+    original: The Yoruba Party in the UK
+    status: ok
+  - en: Trade Unionist and Socialist Coalition
+    original: Trade Unionist and Socialist Coalition
+    status: ok
+  - en: Traditional Unionist Voice
+    original: Traditional Unionist Voice
+    status: ok
+  - en: Transform Party
+    original: Transform Party
+    status: ok
+  - en: True & Fair Party
+    original: True & Fair Party
+    status: ok
+  - en: UK Independence Party
+    original: UK Independence Party
+    status: ok
+  - en: UK Voice
+    original: UK Voice
+    status: ok
+  - en: Ulster Unionist Party
+    original: Ulster Unionist Party
+    status: ok
+  - en: Volt United Kingdom
+    original: Volt United Kingdom
+    status: ok
+  - en: Women's Equality Party
+    original: Women's Equality Party
+    status: ok
+  - en: Workers Party of Britain
+    original: Workers Party of Britain
+    status: ok
+  - en: Workers Revolutionary Party
+    original: Workers Revolutionary Party
     status: ok
 uk/nisra_census1991_timeline:
   country_of_birth:

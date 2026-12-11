@@ -35,7 +35,7 @@ test("Eurostat and national country of birth are separate European modes", () =>
 test("mode variable and category display names", () => {
   assert.equal(modeVariable("culture__country_of_birth__national"), "country_of_birth");
   assert.equal(modeVariable("religion__religion"), "religion");
-  assert.equal(categoryLabel("hrvatska/dzs_census2021", "ethnicity", "Hrvati"), "Croats");
+  assert.equal(categoryLabel("hrvatska/dzs_census2021", "ethnicity", "Hrvati"), "Croat"); // universal name of "Croats"
   assert.equal(categoryLabel("hrvatska/dzs_census2021", "ethnicity", "Unlisted"), "Unlisted");
   assert.equal(categoryLabel(null, "ethnicity", "Hrvati"), "Hrvati");
 });
@@ -43,7 +43,7 @@ test("mode variable and category display names", () => {
 test("panel shows display names but keeps order and values", () => {
   const raw = JSON.stringify({ year: 2021, source_id: "hrvatska/dzs_census2021", cats: [["Hrvati", 0.9, 900], ["Srbi", 0.1, 100]] });
   const m = panelModel(raw, (sid, c) => categoryLabel(sid, "ethnicity", c));
-  assert.equal(m.rows[0].category, "Croats");
+  assert.equal(m.rows[0].category, "Croat");
   assert.equal(m.rows[0].value, "900");
   assert.equal(m.rows.length, 2);
 });

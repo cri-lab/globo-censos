@@ -20,9 +20,12 @@ subtotal and total (both imply 369, the sum of the 20 county files). The nationa
 the 20 counties for both years; every published national cell is checked equal to that sum except the rows listed
 in ERRATA, and the national subtotals and totals are checked with the erratum row replaced by its county sum.
 
-Territorial change: Balatonvilágos moved from Veszprém to Somogy after 2011, so Veszprém (HU213), Somogy (HU232)
-and their NUTS 2 regions (HU21, HU23) are 'no data' in both years (CHANGED; checked against the census database totals
-on today's territory when those files are present).
+Territorial change: Balatonvilágos moved from Veszprém to Somogy after 2011. It is a small change (user decision
+2026-12-10, hybrid rule): Veszprém (HU213), Somogy (HU232) and their NUTS 2 regions (HU21, HU23) keep their published
+figures on today's code, with a territory note (config/territory_notes/hu.yaml). Measured with KSH's own figures:
+the census database (magyarorszag/ksh_census2022_timeline, total population on today's division) differs from the
+published county totals of this table exactly by the moved people; that difference must stay below 1 % of every
+affected published region (checked when those files are present: 0.31-0.33 % of Veszprém, 0.34-0.37 % of Somogy).
 
 Geography: index page XX names the territory: 00 "Országos adatok" -> NUTS0 HU; 01-20 "<name> megye" / Budapest
 -> NUTS3 2024 by name (Csongrád megye = Csongrád-Csanád, renamed in 2020, same territory). NUTS 2 2024 = sum of
@@ -61,7 +64,7 @@ ERRATA = {("00", 2001, "Horvátország"): 1246}
 # Counties whose territory changed after a census year: Balatonvilágos (KSH code 03559; 1154 inhabitants in 2001,
 # 1170 in 2011) moved from Veszprém to Somogy after the 2011 census (the census database, on the 2022 division, has
 # it in Somogy for both years: county totals differ by exactly those numbers). Their figures (and those of their
-# NUTS 2 regions) are on the old territory, which has no geometry, so they are 'no data' (never reallocated).
+# NUTS 2 regions) are on the old territory: drawn on today's codes with a territory note (< 1 % of the people, checked).
 CHANGED = {2001: {"HU213", "HU232"}, 2011: {"HU213", "HU232"}}
 
 
@@ -209,15 +212,16 @@ def transform() -> tuple[pd.DataFrame, dict]:
             bad = {r for r in values if sum(values[r][y].values()) != pop.get(r)}
             if bad != changed_regions(y):
                 raise ValueError(f"{y}: totals differ from the census database in {sorted(bad)}")
+            for r in sorted(bad):
+                published = sum(values[r][y].values())
+                moved = abs(published - pop[r]) / published
+                print(f"  {y} {r}: territory differs from today's by {moved:.3%} of its people")
+                if moved >= 0.01:
+                    raise ValueError(f"{y} {r}: territorial change of {moved:.2%} is not small")
     rows = []
     levels = dict(zip(hu["region_id"], hu["level"]))
     for rid, by_year in values.items():
         for y, vals in by_year.items():
-            if rid in changed_regions(y):
-                rows.append(dict(region_id=rid, level=levels[rid], boundary_version=BV, year=y, layer=LAYER,
-                                 variable=VARIABLE, category=schema.NO_DATA_CATEGORY, value=None, share=None,
-                                 source_id=SOURCE_ID))
-                continue
             tot = sum(vals.values())
             rows += [dict(region_id=rid, level=levels[rid], boundary_version=BV, year=y, layer=LAYER,
                           variable=VARIABLE, category=k, value=v, share=v / tot, source_id=SOURCE_ID)

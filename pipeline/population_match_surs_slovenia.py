@@ -11,6 +11,9 @@ Slovenia = NUTS 0 (published total) and statistical regions = NUTS 3 (published,
 timeline transform; only the regions the timeline keeps, i.e. today's regions). Cohesion regions (NUTS 2, from
 2015): exact sum of the published population of their NUTS 3 statistical regions (05C2002S has no cohesion
 regions); the NUTS 3 regions are checked to add up to Slovenia.
+Historic units (SIHIST, regions before 2015, pipeline/historic_members_si.py): the population on 1 January of the
+unit's municipalities (05C4004S, same download); for a statistical region it must equal the published population
+of one region of that year (checked: that is how the timeline placed its figures on the unit).
 """
 from __future__ import annotations
 
@@ -21,6 +24,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import historic_members_si as hist  # noqa: E402
 from transform_surs_slovenia_timeline import ALIASES, COUNTRY, OUT as TIMELINE, VERSION, population, read  # noqa: E402
 
 SOURCE_ID = "eslovenia/surs_population"
@@ -47,8 +51,18 @@ def main() -> int:
         for code, name in labels.items():
             if code != COUNTRY:
                 rec[by_name[ALIASES.get(name, name)]] = pops[code]
+        units = hist.unit_members()
+        munis = population("05C4004S", int(year), "OBČINE")
         for level, ids in have.items():
             for rid in ids:
+                if rid in units:
+                    value = sum(munis.get(c, 0) for c in units[rid])
+                    if level == "NUTS3" and value not in pops.values():
+                        raise SystemExit(f"{year} {rid}: no published region with its population")
+                    rows.append({"region_id": rid, "level": level, "boundary_version": hist.VERSION,
+                                 "year": int(year), "population": int(value), "source_id": SOURCE_ID,
+                                 "for_source": FOR_SOURCE})
+                    continue
                 if level == "NUTS2":
                     parts = [k for k in rec if len(k) == 5 and k.startswith(rid)]
                     if not parts:

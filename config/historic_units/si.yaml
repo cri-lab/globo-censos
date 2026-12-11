@@ -1,0 +1,36 @@
+# Historic units of Slovenia (pipeline/build_historic_units.py, user decision 2026-12-10).
+# Members: data/boundaries/sources/si_hist_lau2024.csv, written by pipeline/historic_members_si.py.
+version: SIHIST
+country: SI
+definition: >-
+  Statistical and cohesion regions of Slovenia before the change of 1 January 2015 (municipalities moved between
+  Osrednjeslovenska and Zasavska, Zasavska and Savinjska/Posavska...). Membership from Eurostat's correspondence of
+  the 2011 census LAU units to NUTS 2010 (data/raw/europa/eurostat_lau_census2011/EU-28_2011_Census.xlsx, sheet SI),
+  drawn with the LAU 2024 polygons of the same municipalities; each unit is confirmed by SURS: its published
+  regional total equals the population of its municipalities on the same date (checked in the transforms). Names
+  as published by SURS for those years.
+units:
+  - id: SI-HIST-SI01
+    level: NUTS2
+    name: Vzhodna Slovenija
+    lau2024_csv: data/boundaries/sources/si_hist_lau2024.csv
+  - id: SI-HIST-SI02
+    level: NUTS2
+    name: Zahodna Slovenija
+    lau2024_csv: data/boundaries/sources/si_hist_lau2024.csv
+  - id: SI-HIST-SI014
+    level: NUTS3
+    name: Savinjska
+    lau2024_csv: data/boundaries/sources/si_hist_lau2024.csv
+  - id: SI-HIST-SI015
+    level: NUTS3
+    name: Zasavska
+    lau2024_csv: data/boundaries/sources/si_hist_lau2024.csv
+  - id: SI-HIST-SI016
+    level: NUTS3
+    name: Spodnjeposavska
+    lau2024_csv: data/boundaries/sources/si_hist_lau2024.csv
+  - id: SI-HIST-SI021
+    level: NUTS3
+    name: Osrednjeslovenska
+    lau2024_csv: data/boundaries/sources/si_hist_lau2024.csv

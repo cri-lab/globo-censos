@@ -7782,6 +7782,16 @@
    "Turquie": "Türkiye"
   }
  },
+ "france/insee_rp2023_com": {
+  "citizenship": {
+   "Etranger": "Foreigner",
+   "Français": "French"
+  },
+  "country_of_birth": {
+   "Immigré": "Immigrant",
+   "Non immigré": "Non-immigrant"
+  }
+ },
  "france/insee_rp_timeline": {
   "citizenship": {
    "Français": "French",
@@ -15307,6 +15317,14 @@
    "Zeugen Jehovas": "Jehovah's Witnesses",
    "Übrige Kirchen und Religionsgemeinschaften": "Other churches and religious communities",
    "Übrige protestantische Kirchen und Gemeinschaften": "Other Protestant churches and communities"
+  }
+ },
+ "uk/hocl_ge2024": {
+  "national_election": {
+   "Conservative": "Conservatives",
+   "Green Party": "Green Party of England and Wales",
+   "Liberal Democrat": "Liberal Democrats",
+   "Reform UK": "Brexit Party"
   }
  },
  "uk/nisra_census2011_timeline": {

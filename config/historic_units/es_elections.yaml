@@ -1,0 +1,15 @@
+# Election-mode units of Spain that EU-NED publishes at another NUTS level (pipeline/build_historic_units.py,
+# user decision 2026-12-10, hybrid rule). Kept apart from es.yaml (other sources of Spain) to avoid edit conflicts.
+version: ESELHIST
+country: ES
+definition: >-
+  EU-NED v2.0 (data/raw/europa/euned_national, eu_ned_national_nuts2024.tab) publishes the Balearic Islands (ES53) at NUTS 2 for every election
+  (regionname "ILLES BALEARS") while the rest of the country is published at NUTS 3. The figure is drawn at the NUTS 3 level
+  over the whole NUTS 2 region, which is the exact union of its NUTS 2024 NUTS 3 regions ES531, ES532, ES533
+  (data/boundaries/NUTS2024.regions.csv, GISCO: NUTS 3 codes nest in their NUTS 2 code). Nothing is split.
+units:
+  - id: ES-ELHIST-ES53
+    level: NUTS3
+    name: Illes Balears
+    name_en: Balearic Islands
+    nuts2024: [ES531, ES532, ES533]

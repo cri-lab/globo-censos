@@ -63,7 +63,7 @@ def test_transform_levels_and_partitions():
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     for var in ("ethnicity", "language_at_home", "religion"):
         v = d[d["variable"] == var]
-        assert v.groupby("level")["region_id"].nunique().to_dict() == {"NUTS0": 1, "NUTS2": 15, "NUTS3": 73, "LAU": 2477}  # NUTS3 = sum of gminas (Q51)
+        assert v.groupby("level")["region_id"].nunique().to_dict() == {"NUTS0": 1, "NUTS2": 16, "NUTS3": 73, "LAU": 2477}  # NUTS3 = sum of gminas (Q51)
         assert ((v.groupby("region_id")["share"].sum() - 1).abs() < 1e-9).all()
         assert not set(v["region_id"]) & {"PL91", "PL92"}    # Mazowieckie spans two NUTS2 regions
     eth = d[d["variable"] == "ethnicity"].set_index(["region_id", "category"])["value"]

@@ -19,9 +19,14 @@ municipality and county codes; checked against the 2000 and 2001 cubes, whose co
 municipalities exactly where Heby sits):
   - 1 January 2003: Knivsta (0330) split from Uppsala (0380). In 2000 and 2001 Knivsta is empty and Uppsala includes it: both
     municipalities are 'no data' (never split, their sum shown on neither).
-  - 1 January 2007: Heby (0331, whole municipality) moved from Västmanland county (19) to Uppsala county (03). In 2000 and 2001
+  - 1 January 2007: Heby (0331, whole municipality) moved from Västmanland county (19) to Uppsala county (03). Up to 2005
     Heby is published under 0331 but counted in county 19: both counties (SE121, SE125) are 'no data'; Heby itself and
-    the NUTS 2 region Östra Mellansverige (SE12, which holds both counties) keep their figures.
+    the NUTS 2 region Östra Mellansverige (SE12, which holds both counties) keep their figures. Heby holds 4.5 % of the
+    people of the old Uppsala county and 5.2 % of the old Västmanland county (2005, SCB totals of the same cube,
+    printed by pipeline/historic_members_se.py), a real redraw: the two counties as published go on the historic
+    units SE-HIST-03 and SE-HIST-19 (SEHIST, NUTS 3; config/historic_units/se.yaml, user decision 2026-12-10), whose
+    LAU 2024 membership historic_members_se.py derives from the same cubes. In the other years both units are 'no data'
+    (each year of the timeline covers every unit of the versions it uses).
 Every county kept must equal the sum of its municipalities (checked).
 """
 from __future__ import annotations
@@ -45,6 +50,7 @@ LABELS_OUT = schema.PROCESSED_DIR / "sverige_scb_timeline.labels_en.json"
 LAYER = "culture"
 # (first year in the new division = 1 January D, municipalities 'no data' before it, counties 'no data' before it)
 BOUNDARY_CHANGES = [(2003, {"0330", "0380"}, set()), (2007, set(), {"03", "19"})]
+HIST_VERSION = "SEHIST"     # counties in an older division: unit SE-HIST-<county code> (config/historic_units/se.yaml)
 
 
 def gaps(year: int) -> tuple[set[str], set[str]]:
@@ -85,6 +91,7 @@ def regions(wide: pd.DataFrame, lau: pd.DataFrame, year: int) -> list[tuple[str,
     n2 = n3.groupby(n3.index.str[:4]).sum()
     return [("NUTS0", "NUTS2024", {"SE": n3.sum()}), ("NUTS2", "NUTS2024", dict(n2.iterrows())),
             ("NUTS3", "NUTS2024", {county_nuts3[c]: wide.loc[c] for c in counties if c not in gap_counties}),
+            ("NUTS3", HIST_VERSION, {f"SE-HIST-{c}": wide.loc[c] for c in sorted(gap_counties)}),
             ("LAU", "LAU2024", {lau.at[m, "lau_id"]: wide.loc[m] for m in municipalities if m not in gap_munis})]
 
 
@@ -119,7 +126,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
     lau["county"] = lau["muni"].str[:2]
     lau = lau.set_index("muni")
     cat = pd.concat([pd.read_csv(schema.BOUNDARIES_DIR / f, dtype=str, keep_default_na=False)
-                     for f in ("NUTS2024.regions.csv", "LAU2024.regions.csv")])
+                     for f in ("NUTS2024.regions.csv", "LAU2024.regions.csv", f"{HIST_VERSION}.regions.csv")])
     years = sorted({int(m.group(1)) for p in RAW.glob("*.json") if (m := re.search(r"_(\d{4})", p.name))})
     rows, labels = [], {}
     for year in years:

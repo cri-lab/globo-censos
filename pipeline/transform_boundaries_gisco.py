@@ -11,7 +11,8 @@ Both versions are 1:1M; coordinates are rounded to 5 decimals (~1 m) to keep the
 manageable. The geometries are not versioned (regenerate with the two scripts); the catalogs are.
 
 English names (`name_en`): sub-national regions use the Wikidata labels by NUTS code
-(pipeline/download_wikidata_nuts.py); country-level (NUTS0) rows use the EU short country names of the
+(pipeline/download_wikidata_nuts.py; best-rank codes first, then codes of any non-deprecated statement held by a
+single item); country-level (NUTS0) rows use the EU short country names of the
 EU Vocabularies authority table / Interinstitutional Style Guide (pipeline/download_euvoc_countries.py,
 pipeline/country_names.py), e.g. "Czechia", "Bosnia and Herzegovina", "Kosovo".
 A region whose official name is not in the Latin alphabet and that has no Wikidata label (the Greek NUTS 3
@@ -33,6 +34,7 @@ LEVEL_BY_CODE = {0: "NUTS0", 1: "NUTS1", 2: "NUTS2", 3: "NUTS3"}
 
 
 LABELS_PATH = ROOT / "data" / "raw" / "wikidata" / "nuts_labels" / "nuts_labels_en.json"
+ALLRANKS_PATH = LABELS_PATH.with_name("nuts_labels_en_allranks.csv")
 
 
 def load_english_labels() -> dict[str, str]:
@@ -43,6 +45,17 @@ def load_english_labels() -> dict[str, str]:
     labels: dict[str, str] = {}
     for b in json.loads(LABELS_PATH.read_text(encoding="utf-8"))["results"]["bindings"]:
         labels.setdefault(b["code"]["value"], b["label"]["value"])
+    # Codes Wikidata keeps only at normal rank (a newer code preferred beside them: Brittany FRH0, Canary Islands
+    # ES70), from the all-ranks file, when a single item carries the code (two items, e.g. the city and the state of
+    # Vienna on AT130, leave it out: there is no telling which one the region is).
+    if ALLRANKS_PATH.is_file():
+        with ALLRANKS_PATH.open(encoding="utf-8") as fh:
+            by_code: dict[str, dict[str, str]] = {}
+            for r in csv.DictReader(fh):
+                by_code.setdefault(r["code"], {})[r["item"]] = r["label"]
+        for code, items in by_code.items():
+            if code not in labels and len(items) == 1:
+                labels[code] = next(iter(items.values()))
     return labels
 
 

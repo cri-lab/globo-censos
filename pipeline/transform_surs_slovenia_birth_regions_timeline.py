@@ -17,8 +17,10 @@ Years: every year of the table before 2021 (2021 is on the map from the Census 2
 not duplicated); Slovenia as a whole only in 2015 and 2018 (2011: the Eurostat timeline, with every country). Levels: Slovenia (NUTS 0) and the 12 statistical regions (NUTS 3, matched by name to the NUTS 2024
 catalogue; regions checked to add up to Slovenia). SURS changed the statistical regions in 2015; a region of 2011
 is kept only when its published total equals the population on 1 January 2011 of today's municipalities of that
-NUTS 3 unit (05C4004S, as transform_surs_slovenia_timeline.py), otherwise it is 'no data' that year. Every other
-region of the catalogue at the levels used: explicit 'no data'.
+NUTS 3 unit (05C4004S, as transform_surs_slovenia_timeline.py); otherwise it goes on its historic unit (SIHIST,
+statistical regions before 2015, pipeline/historic_members_si.py; user decision 2026-12-10) when its total equals
+the population on the same date of that unit's municipalities; every region must be one or the other (checked).
+Every other region of the catalogue at the levels used (NUTS 2024 and SIHIST): explicit 'no data'.
 """
 from __future__ import annotations
 
@@ -32,6 +34,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
 import transform_surs_slovenia_timeline as tl  # noqa: E402
+import historic_members_si as hist  # noqa: E402
 
 SOURCE_ID = "eslovenia/surs_birth_regions_timeline"
 RAW = schema.RAW_DIR / "eslovenia" / "surs_birth_regions_timeline"
@@ -111,6 +114,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
     by_name = dict(zip(cat["name"], cat["region_id"]))
     rows = []
     used: set[str] = set()
+    hist_cat = pd.read_csv(schema.BOUNDARIES_DIR / f"{hist.VERSION}.regions.csv", dtype=str)
     for year in years:
         yu_split = all(sum(values[(year, r, g)] for g in YUGOSLAV_LEAVES) == values[(year, r, YUGOSLAV)] for r in regions)
         if year >= tl.REGIONS_FROM and not yu_split:
@@ -128,14 +132,30 @@ def transform() -> tuple[pd.DataFrame, dict]:
         used |= set(leaves)
         national = {} if year in NATIONAL_ELSEWHERE else {"SI": {g: values[(year, COUNTRY, g)] for g in leaves}}
         series = {"NUTS0": national, "NUTS3": {}}
+        hist_series: dict[str, dict] = {}
         check = current_totals(year) if year < tl.REGIONS_FROM else None
+        others = {}
         for r, name in regions.items():
             if r == COUNTRY:
                 continue
             rid = by_name[tl.ALIASES.get(name, name)]
             if check is not None and check[rid] != values[(year, r, TOTAL)]:
+                others[r] = values[(year, r, TOTAL)]
                 continue
             series["NUTS3"][rid] = {g: values[(year, r, g)] for g in leaves}
+        if others:
+            found = hist.match(others, tl.population("05C4004S", year, "OBČINE"))
+            if set(found) != set(others):
+                raise ValueError(f"{year}: regions neither today's nor historic: {sorted(set(others) - set(found))}")
+            hist_series = {u: {g: values[(year, r, g)] for g in leaves} for r, u in found.items()}
+        for rid, s in hist_series.items():
+            total = sum(s.values())
+            rows += [dict(region_id=rid, level="NUTS3", boundary_version=hist.VERSION, year=year, layer=LAYER,
+                          variable=VARIABLE, category=groups[g][0], value=float(n), share=n / total,
+                          source_id=SOURCE_ID) for g, n in s.items() if n > 0]
+        rows += [dict(region_id=rid, level="NUTS3", boundary_version=hist.VERSION, year=year, layer=LAYER,
+                      variable=VARIABLE, category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
+                 for rid in hist_cat.loc[hist_cat["level"] == "NUTS3", "region_id"] if rid not in hist_series]
         if year >= tl.REGIONS_FROM and set(series["NUTS3"]) != set(by_name.values()):
             raise ValueError(f"{year}: regions differ from the catalogue")
         for level, regs in series.items():

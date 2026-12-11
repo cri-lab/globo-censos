@@ -19,16 +19,16 @@ residual. `category` = the Czech row label as printed (abbreviations included). 
 names of the same categories in its bilingual SLDB 2001 tables (A.2, A.6, D.1 of the Ostrava regional office; matched
 through FULL_NAME below), otherwise the label of the same nationality in the 2011 timeline sidecar, otherwise ENGLISH.
 
-Geography: the territorial structure of 1 March 2001. Used: the country (NUTS0 CZ), the kraje whose boundary has not
-changed since (NUTS 3: CZ010 Praha, CZ031 Jihočeský, CZ051 Liberecký, CZ052 Královéhradecký, CZ053 Pardubický,
-CZ072 Zlínský) and the NUTS 2 regions whose outer boundary has not changed, as sums of their kraje (CZ01 = CZ010;
-CZ04 Severozápad = Karlovarský + Ústecký; CZ05 Severovýchod = Liberecký + Královéhradecký + Pardubický).
-Left as 'no data' (CHANGED_NUTS3):
-  - 1 Jan 2005, Act No. 387/2004 Coll.: municipalities moved from Vysočina to Jihomoravský kraj and from
-    Moravskoslezský to Olomoucký kraj -> CZ063, CZ064, CZ071, CZ080 (and NUTS 2 CZ07, CZ08);
-  - 1 Jan 2016, Act No. 15/2015 Coll. § 7 (military areas): Brdy, Středočeský -> Plzeňský (CZ020, CZ032; CZ02, CZ03);
-    Březina, Jihomoravský -> Olomoucký (CZ064, CZ071; CZ06); Hradiště, Karlovarský -> Ústecký (CZ041, CZ042, whose sum
-    CZ04 is unchanged); Libavá, Olomoucký -> Moravskoslezský (CZ071, CZ080).
+Geography: the territorial structure of 1 March 2001: the country (NUTS0 CZ), the 14 kraje (NUTS 3) and the 8
+cohesion regions (NUTS 2) as sums of their kraje. Kraj boundaries changed later (user decision 2026-12-10, hybrid
+rule; sizes measured by pipeline/historic_members_cz.py with ČSÚ's municipal populations of 1 January 2001):
+  - 1 Jan 2005, Act No. 387/2004 Coll.: 25 municipalities moved from Vysočina to Jihomoravský kraj (1.36 % of
+    Vysočina) -> both kraje go on their historic units CZ-HIST-2001-CZ063 / CZ-HIST-2001-CZ064 (CZHIST, HISTORIC);
+    3 municipalities moved from Moravskoslezský to Olomoucký kraj (0.35 % / 0.70 %) -> today's codes with a note;
+  - 1 Jan 2016, Act No. 15/2015 Coll. § 7 (military areas): land of Brdy, Hradiště, Březina and Libavá handed to
+    municipalities across kraj boundaries (at most 0.2 % of any kraj) -> today's codes with a note.
+Every region on today's code whose territory differed (NOTED) must stay under 1 % (checked with
+historic_members_cz.shares when the population file is present); the notes are in config/territory_notes/cz.yaml.
 The okresy are not used (many municipalities changed okres on 1 Jan 2007). Every other region of the levels used gets
 'no data'.
 """
@@ -43,6 +43,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import historic_members_cz as hc  # noqa: E402
 
 SOURCE_ID = "cesko/czso_census2001_timeline"
 RAW = schema.RAW_DIR / "cesko" / "czso_census2001_timeline"
@@ -70,8 +71,11 @@ SECTIONS = {
 OTHER_HEADINGS = ("Osoby podle způsobu bydlení:",)
 CHURCHES = SECTIONS["Obyv. podle náboženského vyznání:"][2][:9]       # = věřící
 KRAJ_ALIASES = {"Vysočina": "Kraj Vysočina"}                          # name in table 111 -> NUTS 2024 name
-CHANGED_NUTS3 = {"CZ020", "CZ032", "CZ041", "CZ042", "CZ063", "CZ064", "CZ071", "CZ080"}
-NUTS2_SUMS = {"CZ01": ["CZ010"], "CZ04": ["CZ041", "CZ042"], "CZ05": ["CZ051", "CZ052", "CZ053"]}
+HISTORIC = {"CZ063": "CZ-HIST-2001-CZ063", "CZ064": "CZ-HIST-2001-CZ064"}   # kraj of 2001 -> CZHIST unit
+NOTED = {"CZ020", "CZ032", "CZ041", "CZ042", "CZ071", "CZ080", "CZ02", "CZ03", "CZ06", "CZ07", "CZ08"}
+NUTS2_SUMS = {"CZ01": ["CZ010"], "CZ02": ["CZ020"], "CZ03": ["CZ031", "CZ032"], "CZ04": ["CZ041", "CZ042"],
+              "CZ05": ["CZ051", "CZ052", "CZ053"], "CZ06": ["CZ063", "CZ064"], "CZ07": ["CZ071", "CZ072"],
+              "CZ08": ["CZ080"]}
 # row label of table 111 -> label of the same category in ČSÚ's bilingual tables (file, Czech column, English column)
 FULL_NAME = {
     "citizenship": ("810pa02.xls", 0, 5, {"Česká republika": "z toho: České republiky",
@@ -149,6 +153,16 @@ def bilingual(variable: str) -> dict[str, str]:
     return {label: en[full] for label, full in names.items()}
 
 
+def check_small() -> None:
+    """The regions kept on today's code (NOTED) changed by less than 1 %, the historic ones by more (Vysočina)."""
+    if not hc.OBY.exists():
+        return
+    shares = hc.shares(YEAR)
+    big = {r for r, v in shares.items() if v >= hc.SMALL}
+    if big - set(HISTORIC) or not set(shares) - set(HISTORIC) <= NOTED or "CZ063" not in big:
+        raise ValueError(f"{YEAR}: territorial changes {shares} do not match HISTORIC/NOTED")
+
+
 def transform() -> tuple[pd.DataFrame, dict]:
     reg = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
     cz = reg[reg["region_id"].str.startswith("CZ")]
@@ -171,7 +185,8 @@ def transform() -> tuple[pd.DataFrame, dict]:
         if sum(r[key] for r in kraje.values()) != country[key]:
             raise ValueError(f"{key}: kraje do not add up to the country")
 
-    units = {"CZ": country} | {rid: r for rid, r in kraje.items() if rid not in CHANGED_NUTS3}
+    check_small()
+    units = {"CZ": country} | {HISTORIC.get(rid, rid): r for rid, r in kraje.items()}
     for n2, parts in NUTS2_SUMS.items():
         units[n2] = {k: sum(kraje[p][k] for p in parts) for k in country}
     en2011 = json.loads(LABELS_2011.read_text(encoding="utf-8")) if LABELS_2011.is_file() else {}
@@ -188,7 +203,8 @@ def transform() -> tuple[pd.DataFrame, dict]:
             if variable == "religion" and sum(cats[c] for c in CHURCHES) != r[BELIEVERS]:
                 raise ValueError(f"{rid}: churches do not add up to the believers")
             level = "NUTS0" if rid == "CZ" else "NUTS2" if len(rid) == 4 else "NUTS3"
-            rows += [dict(region_id=rid, level=level, boundary_version="NUTS2024", year=YEAR, layer=layer,
+            bv = hc.VERSION if rid in HISTORIC.values() else "NUTS2024"
+            rows += [dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer=layer,
                           variable=variable, category=c, value=v, share=v / total, source_id=SOURCE_ID)
                      for c, v in cats.items() if v]
         official = bilingual(variable)

@@ -1,0 +1,53 @@
+# Territory notes for Czechia (pipeline/build_territory_notes.py, user decision 2026-12-10, hybrid rule).
+# Sizes (< 1 % of the people of every region listed) measured by pipeline/historic_members_cz.py with ČSÚ's municipal
+# populations (OBY02A) and its municipality -> kraj relations of the census days (data/raw/cesko/czso_territory/).
+- source: cesko/czso_census2001_timeline
+  regions: [CZ071, CZ080, CZ07, CZ08]
+  from: 2001
+  to: 2001
+  change: >-
+    Huzová, Moravský Beroun and Norberčany belonged to Moravskoslezský kraj (Moravia-Silesia), not Olomoucký kraj
+    (Central Moravia); part of the Libavá military area, in Olomoucký kraj, was later given to Moravskoslezský kraj
+- source: cesko/czso_census2001_timeline
+  regions: [CZ020, CZ032, CZ02, CZ03]
+  from: 2001
+  to: 2001
+  change: >-
+    the Brdy military area, abolished in 2016, belonged to Středočeský kraj; part of its land is now in Plzeňský kraj
+- source: cesko/czso_census2001_timeline
+  regions: [CZ041, CZ042]
+  from: 2001
+  to: 2001
+  change: >-
+    part of the land now in Ústecký kraj belonged to the Hradiště military area, in Karlovarský kraj
+- source: cesko/czso_census2001_timeline
+  regions: [CZ-HIST-2001-CZ064, CZ06, CZ071, CZ07]
+  from: 2001
+  to: 2001
+  change: >-
+    part of the land now in Olomoucký kraj belonged to the Březina military area, in Jihomoravský kraj
+- source: cesko/czso_census2011_timeline
+  regions: [CZ071, CZ080, CZ07, CZ08]
+  from: 2011
+  to: 2011
+  change: >-
+    part of the land now in Moravskoslezský kraj belonged to the Libavá military area, in Olomoucký kraj, and part of
+    the land now in Olomoucký kraj to the Březina military area, in Jihomoravský kraj
+- source: cesko/czso_census2011_timeline
+  regions: [CZ064, CZ06]
+  from: 2011
+  to: 2011
+  change: >-
+    part of the land now in Olomoucký kraj belonged to the Březina military area, in Jihomoravský kraj
+- source: cesko/czso_census2011_timeline
+  regions: [CZ020, CZ032, CZ02, CZ03]
+  from: 2011
+  to: 2011
+  change: >-
+    the Brdy military area, abolished in 2016, belonged to Středočeský kraj; part of its land is now in Plzeňský kraj
+- source: cesko/czso_census2011_timeline
+  regions: [CZ041, CZ042]
+  from: 2011
+  to: 2011
+  change: >-
+    part of the land now in Ústecký kraj belonged to the Hradiště military area, in Karlovarský kraj

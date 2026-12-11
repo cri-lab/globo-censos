@@ -15,7 +15,8 @@ Reference date: the download day (live stock; SOURCE.md). Categories: the Polish
 Levels:
   NUTS0  Poland: every issuing authority, the Head of the Office (second instance) included.
   NUTS2  the voivodeships whose voivode office issued the documents, matched to NUTS 2 2024 by name. Mazowieckie is
-         split into two NUTS 2 regions (PL91, PL92), so it gets 'no data' (a figure is never split).
+         split into two NUTS 2 regions (PL91, PL92), which get 'no data' (a figure is never split); the voivodeship
+         goes on the historic unit PL-HIST-14 (PLHIST, their union: pipeline/build_historic_units.py, 2026-12-10).
 Every other region of the NUTS 2024 catalogue gets an explicit 'no data' row.
 """
 from __future__ import annotations
@@ -40,6 +41,9 @@ EXPECTED_DATE = "2026-11-26"
 # Countries without an English name in the UdSC dictionary (obvious exonyms).
 EN_MISSING = {"Hongkong": "Hong Kong", "Makau": "Macao",
               "Georgia Południowa I Sandwich Południowy": "South Georgia and the South Sandwich Islands"}
+
+
+MAZOWIECKIE, HIST_VERSION = "PL-HIST-14", "PLHIST"   # the whole voivodeship (config/historic_units/pl.yaml)
 
 
 def english(name: str, en) -> str:
@@ -79,13 +83,14 @@ def transform() -> tuple[pd.DataFrame, dict]:
 
     series = {"NUTS0": {"PL": stock.groupby("category")["total"].sum()}, "NUTS2": {}}
     for iid, region in inst.items():
-        if region in n2.index:
-            series["NUTS2"][n2[region]] = stock[stock["institution"] == iid].groupby("category")["total"].sum()
+        rid = n2[region] if region in n2.index else MAZOWIECKIE
+        series["NUTS2"][rid] = stock[stock["institution"] == iid].groupby("category")["total"].sum()
     rows = []
     for level, by_region in series.items():
         for rid, s in by_region.items():
             s = s[s > 0].astype(float)
-            rows += [dict(region_id=rid, level=level, boundary_version="NUTS2024", year=year, layer=LAYER,
+            bv = HIST_VERSION if rid == MAZOWIECKIE else "NUTS2024"
+            rows += [dict(region_id=rid, level=level, boundary_version=bv, year=year, layer=LAYER,
                           variable=VARIABLE, category=c, value=v, share=v / s.sum(), source_id=SOURCE_ID)
                      for c, v in s.items()]
         rows += [dict(region_id=rid, level=level, boundary_version="NUTS2024", year=year, layer=LAYER, variable=VARIABLE,

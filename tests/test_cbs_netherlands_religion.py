@@ -18,9 +18,11 @@ def test_netherlands_religion():
     assert validate.validate(df, validate.load_region_catalog()) == []
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     assert d["value"].isna().all()                                    # percentages only
-    assert d.groupby("level")["region_id"].nunique().to_dict() == {"NUTS0": 1, "NUTS2": 12, "NUTS3": 30}
+    assert d.groupby("level")["region_id"].nunique().to_dict() == {"NUTS0": 1, "NUTS2": 12, "NUTS3": 32}
     nld = d[d["region_id"] == "NL"].set_index("category")["share"]
     assert round(nld["Rooms-kaholiek"], 3) == 0.172 and round(nld[nl.NOT_RELIGIOUS], 3) == 0.571
     assert d.groupby("region_id")["share"].sum().sub(1).abs().max() <= 0.0016
-    assert "NL230" not in set(d["region_id"])                         # no COROP row: province never copied
+    # Flevoland is a single COROP region: it carries the province's figure (user decision 2026-12-10, Q168)
+    fl = d[d["region_id"].isin(["NL23", "NL230"])].pivot(index="category", columns="region_id", values="share")
+    assert (fl["NL23"] == fl["NL230"]).all()
     assert set(labels["religion"]) == set(d["category"])

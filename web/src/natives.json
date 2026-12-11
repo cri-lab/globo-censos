@@ -1685,6 +1685,28 @@
    "unranked": []
   }
  },
+ "france/insee_rp2023_com": {
+  "citizenship": {
+   "foreign_only": false,
+   "merge": true,
+   "native": [
+    "Français"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  },
+  "country_of_birth": {
+   "foreign_only": false,
+   "merge": true,
+   "native": [
+    "Non immigré"
+   ],
+   "neutral": [],
+   "partly_native": [],
+   "unranked": []
+  }
+ },
  "france/insee_rp_timeline": {
   "citizenship": {
    "foreign_only": false,

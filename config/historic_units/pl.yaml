@@ -1,0 +1,12 @@
+# Historic / non-NUTS units of Poland (pipeline/build_historic_units.py, user decision 2026-12-10).
+version: PLHIST
+country: PL
+definition: >-
+  GUS publishes Mazowieckie voivodeship as one unit; NUTS 2024 splits it into PL91 (Warszawski stołeczny) and PL92
+  (Mazowiecki regionalny), which together form the NUTS 2024 NUTS 1 region PL9 "Makroregion województwo mazowieckie"
+  (data/boundaries/NUTS2024.regions.csv, GISCO).
+units:
+  - id: PL-HIST-14          # TERYT voivodeship code 14
+    level: NUTS2
+    name: Mazowieckie
+    nuts2024: [PL91, PL92]

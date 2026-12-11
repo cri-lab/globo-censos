@@ -1,4 +1,24 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+SI-HIST-SI014,NUTS3,SIHIST,2011,culture,country_of_birth,Slovenija,233417.0,0.8987047888929102,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI014,NUTS3,SIHIST,2011,culture,country_of_birth,DRŽAVE NEKDANJE SFRJ,23452.0,0.0902951572041305,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI014,NUTS3,SIHIST,2011,culture,country_of_birth,DRŽAVE EU,1961.0,0.007550264509521573,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI014,NUTS3,SIHIST,2011,culture,country_of_birth,DRUGE EVROPSKE DRŽAVE,569.0,0.0021907702732880036,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI014,NUTS3,SIHIST,2011,culture,country_of_birth,OSTALE DRŽAVE,327.0,0.0012590191201496963,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI015,NUTS3,SIHIST,2011,culture,country_of_birth,Slovenija,38941.0,0.8805798019085523,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI015,NUTS3,SIHIST,2011,culture,country_of_birth,DRŽAVE NEKDANJE SFRJ,4927.0,0.1114151327393605,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI015,NUTS3,SIHIST,2011,culture,country_of_birth,DRŽAVE EU,283.0,0.006399529645877617,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI015,NUTS3,SIHIST,2011,culture,country_of_birth,DRUGE EVROPSKE DRŽAVE,28.0,0.0006331690108995523,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI015,NUTS3,SIHIST,2011,culture,country_of_birth,OSTALE DRŽAVE,43.0,0.0009723666953100267,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI016,NUTS3,SIHIST,2011,culture,country_of_birth,Slovenija,62941.0,0.8970171163082361,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI016,NUTS3,SIHIST,2011,culture,country_of_birth,DRŽAVE NEKDANJE SFRJ,6006.0,0.08559579289409551,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI016,NUTS3,SIHIST,2011,culture,country_of_birth,DRŽAVE EU,973.0,0.013866917496828994,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI016,NUTS3,SIHIST,2011,culture,country_of_birth,DRUGE EVROPSKE DRŽAVE,140.0,0.001995239927601294,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI016,NUTS3,SIHIST,2011,culture,country_of_birth,OSTALE DRŽAVE,107.0,0.0015249333732381318,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI021,NUTS3,SIHIST,2011,culture,country_of_birth,Slovenija,458431.0,0.8597521065690447,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI021,NUTS3,SIHIST,2011,culture,country_of_birth,DRŽAVE NEKDANJE SFRJ,67240.0,0.1261034520913781,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI021,NUTS3,SIHIST,2011,culture,country_of_birth,DRŽAVE EU,4238.0,0.007948043277264432,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI021,NUTS3,SIHIST,2011,culture,country_of_birth,DRUGE EVROPSKE DRŽAVE,1152.0,0.0021604874599831588,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI021,NUTS3,SIHIST,2011,culture,country_of_birth,OSTALE DRŽAVE,2152.0,0.004035910602329651,eslovenia/surs_birth_regions_timeline
 EL,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
 ES,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
 FI,NUTS0,NUTS2024,2011,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
@@ -1415,6 +1435,10 @@ XK004,NUTS3,NUTS2024,2011,culture,country_of_birth,no data,,,eslovenia/surs_birt
 XK005,NUTS3,NUTS2024,2011,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
 XK006,NUTS3,NUTS2024,2011,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
 XK007,NUTS3,NUTS2024,2011,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI014,NUTS3,SIHIST,2015,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI015,NUTS3,SIHIST,2015,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI016,NUTS3,SIHIST,2015,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI021,NUTS3,SIHIST,2015,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
 SI,NUTS0,NUTS2024,2015,culture,country_of_birth,Slovenija,1825258.0,0.8848131296434004,eslovenia/surs_birth_regions_timeline
 SI,NUTS0,NUTS2024,2015,culture,country_of_birth,Bosna in Hercegovina,100880.0,0.04890264747144033,eslovenia/surs_birth_regions_timeline
 SI,NUTS0,NUTS2024,2015,culture,country_of_birth,Črna gora,2843.0,0.0013781743334784382,eslovenia/surs_birth_regions_timeline
@@ -2903,6 +2927,10 @@ XK004,NUTS3,NUTS2024,2015,culture,country_of_birth,no data,,,eslovenia/surs_birt
 XK005,NUTS3,NUTS2024,2015,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
 XK006,NUTS3,NUTS2024,2015,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
 XK007,NUTS3,NUTS2024,2015,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI014,NUTS3,SIHIST,2018,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI015,NUTS3,SIHIST,2018,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI016,NUTS3,SIHIST,2018,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
+SI-HIST-SI021,NUTS3,SIHIST,2018,culture,country_of_birth,no data,,,eslovenia/surs_birth_regions_timeline
 SI,NUTS0,NUTS2024,2018,culture,country_of_birth,Slovenija,1816654.0,0.8789354002167519,eslovenia/surs_birth_regions_timeline
 SI,NUTS0,NUTS2024,2018,culture,country_of_birth,Bosna in Hercegovina,107677.0,0.05209639650100635,eslovenia/surs_birth_regions_timeline
 SI,NUTS0,NUTS2024,2018,culture,country_of_birth,Črna gora,3344.0,0.0016178975073540796,eslovenia/surs_birth_regions_timeline

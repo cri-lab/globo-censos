@@ -10,8 +10,10 @@ One sheet per year; the years of config/timeline.yaml that the workbooks publish
 sheets are register-based counts on 31 October, not the population on 1 January of the newest year: 2011 and 2021 are
 the register-based censuses (Registerzählung), 2016 the annual register-based statistics built the same way
 (Abgestimmte Erwerbsstatistik); Statistik Austria applied record swapping to them for confidentiality.
-A cell published as "." (no figure) makes its column unusable for that sheet: that region gets 'no data' for the
-variable and year, and the hierarchy is recovered from the other columns.
+A cell published as "." (no figure) is filled when it is the only gap of its row, as Austria minus the other eight
+Bundesländer (a difference of published figures; 2021 country of birth, Liechtenstein in Salzburg: exactly 0, which
+kept Salzburg grey before 2026-12-10). Any other gap makes its column unusable for that sheet: that region gets
+'no data' for the variable and year, and the hierarchy is recovered from the other columns.
 
 Categories: the sheets list groups of countries with detailed countries inside them, one label per row and no
 indentation in the data. The hierarchy is recovered from the figures themselves: a row is a group when the rows that
@@ -101,7 +103,25 @@ def block(df: pd.DataFrame) -> tuple[list[str], np.ndarray, list[tuple[str, np.n
         if pd.isna(first):
             continue
         rows.append((norm(label), np.array([num(v) for v in df.iloc[i, 1:11]])))
-    return heads, total, rows
+    return heads, total, [(label, fill_single_gap(vec)) for label, vec in rows]
+
+
+def fill_single_gap(vec: np.ndarray) -> np.ndarray:
+    """A row whose only missing cell ('.') is one Bundesland gets it as Austria minus the other eight Bundesländer.
+
+    This is a difference of published figures of the same row, never an estimate (2021 country of birth:
+    Liechtenstein in Salzburg is '.', and Austria minus the other Bundesländer is exactly 0). The partition checks in
+    transform() then verify the filled column against its published total and against Austria.
+    """
+    gaps = np.isnan(vec)
+    if gaps.sum() != 1 or gaps[0]:
+        return vec
+    rest = vec[0] - np.nansum(vec[1:])
+    if rest < 0:
+        return vec
+    out = vec.copy()
+    out[gaps] = rest
+    return out
 
 
 def parse(rows: list[tuple[str, np.ndarray]], total: np.ndarray) -> list[tuple[str, np.ndarray, str | None]]:

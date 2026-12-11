@@ -93,6 +93,27 @@ test("a derived unit with a boundary version and no figures is not drawn over co
   assert.deepEqual(resolveKeys({ ...base, keys: ["permits"] }), [null, null, "permits"]);
 });
 
+test("a historic unit is drawn over today's regions until one of them has figures as new as its own", () => {
+  const pl = [
+    { country: "PL", boundary_version: "NUTS2024", region_id: "PL91" }, // 0: data in 2021 only
+    { country: "PL", boundary_version: "NUTS2024", region_id: "PL92" }, // 1: no figures
+    { country: "PL", region_id: "PL-HIST-14", historic: true, components: ["PL91", "PL92"] }, // 2: data in 2011
+  ];
+  const years: Record<number, number> = { 0: 2021, 2: 2011 };
+  const base = {
+    props: pl,
+    keys: ["census"],
+    hasData: (_k: string, i: number) => i in years,
+    hasPayload: () => true,
+    versionOf: () => "NUTS2024",
+    yearOf: (_k: string, i: number) => years[i] ?? null,
+  };
+  // Timeline at 2015: only the historic unit has figures, it hides its components.
+  assert.deepEqual(resolveKeys({ ...base, asOf: 2015, laterCutoff: null }), [null, null, "census"]);
+  // Today: PL91 has newer figures, so the historic unit gives way.
+  assert.deepEqual(resolveKeys({ ...base, asOf: null }), ["census", "census", null]);
+});
+
 test("UK nations choose their main variable apart: Northern Ireland keeps its census where the survey covers GB only", () => {
   const props = [
     { country: "UK", region_id: "E06000001" },

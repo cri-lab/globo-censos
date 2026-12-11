@@ -59,7 +59,7 @@ def test_render_lists_missing_modes_and_candidates(tmp_path):
     cands = [{"country": "YY", "modes": ["birthplace"], "source": "Stat office", "url": "https://example.org",
               "status": "todo"}]
     text = fr.render(mat, cands)
-    assert "| YY | Religion |" in text.replace("Ethnicity, Nationality, Language, ", "")
+    assert "| YY | Religion, Form of government |" in text.replace("Ethnicity, Nationality, Language, ", "")
     assert "[Stat office](https://example.org)" in text
 
 

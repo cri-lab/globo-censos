@@ -7,11 +7,12 @@ divided into urban and rural areas", variable 60641 = total, actual place of res
 anonymous use is rate-limited, so pages are fetched slowly), Polish edition (unit names as published).
 
 Fetched: the newest year and the year before (the previous year lets population_gus_poland.py detect gminas whose
-territory changed), for Poland (unit level 0), the regions (level 3 = NUTS 2), the subregions (level 4 = NUTS 3) and every
+territory changed), for Poland (unit level 0), the voivodeships (level 2:
+Mazowieckie, published whole, is drawn as one historic unit), the regions (level 3 = NUTS 2), the subregions (level 4 = NUTS 3) and every
 gmina-level unit (level 6: urban, rural and urban-rural gminas, the urban and rural parts of the latter, and the Warsaw districts), plus the variable's own metadata.
 
 Usage:  .venv\\Scripts\\python.exe pipeline/download_gus_bdl_population.py
-Writes data/raw/polska/gus_bdl_population/60641.variable.json, 60641.level{0,3,4,6}.json + SOURCE.md.
+Writes data/raw/polska/gus_bdl_population/60641.variable.json, 60641.level{0,2,3,4,6}.json + SOURCE.md.
 """
 from __future__ import annotations
 
@@ -41,9 +42,9 @@ SOURCE_MD = """# GUS — Population at 31 December by gmina (Local Data Bank, va
 - **Variable**: {var} — subject P1336 "Population by place of residence and sex divided into urban and rural
   areas"; dimensions "{n1} | {n2} | {n3} | {n4}" (unit: person). "Place of residence" = actual place of residence
   (official population estimate), not the registered residence ("domicile").
-- **API**: BDL REST API v1, {api}/data/by-variable/{var}?unit-level=<0|3|4|6>&year=<y>&lang=pl (JSON, paged, no key);
+- **API**: BDL REST API v1, {api}/data/by-variable/{var}?unit-level=<0|2|3|4|6>&year=<y>&lang=pl (JSON, paged, no key);
   variable metadata {api}/variables/{var}?lang=en.
-- **Selection**: years {prev} and {year} (newest on the download date); Poland (unit level 0), regions (level 3) and
+- **Selection**: years {prev} and {year} (newest on the download date); Poland (unit level 0), voivodeships (level 2), regions (level 3) and
   subregions (level 4), every gmina-level unit (level 6: urban, rural and urban-rural gminas, the town and rural parts of urban-rural gminas, Warsaw districts),
   unit ids and names as published (Polish).
 - **Download date**: {today}
@@ -53,7 +54,8 @@ SOURCE_MD = """# GUS — Population at 31 December by gmina (Local Data Bank, va
   Bank. Raw files versioned.
 - **Files** (SHA-256):
 {files}
-- **Used for** (`pipeline/population_gus_poland.py`): total population of Poland (NUTS 0) and of each gmina (LAU 2024),
+- **Used for** (`pipeline/population_gus_poland.py`): total population of Poland (NUTS 0), of Mazowieckie voivodeship
+  (historic unit PL-HIST-14) and of each gmina (LAU 2024),
   shown in the tooltip and panel (Phase 0c F2), never mixed with the map shares.
 """
 
@@ -89,7 +91,7 @@ def main() -> int:
     year = max(meta["years"])
     years = [year - 1, year]
     files = [write(OUT / f"{VARIABLE}.variable.json", meta)]
-    for level in (0, 3, 4, 6):
+    for level in (0, 2, 3, 4, 6):
         rows = by_variable(level, years)
         files.append(write(OUT / f"{VARIABLE}.level{level}.json", rows))
         print(f"level {level}: {len(rows)} units")

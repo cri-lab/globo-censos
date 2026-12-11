@@ -649,6 +649,7 @@
     "2001"
    ],
    "boundary_versions": [
+    "CZHIST",
     "NUTS2024"
    ]
   },
@@ -754,7 +755,7 @@
    "downloaded": "2026-12-10",
    "licence": "CC BY 4.0 (ČSÚ, https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu); source \"Český statistický úřad, volby.gov.cz\".",
    "url": "https://volby.gov.cz/opendata/ps2025/ps2025_opendata.htm",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "politics/national_election"
    ],
@@ -1249,7 +1250,7 @@
    "downloaded": "2026-12-10",
    "licence": "DST open data, Creative Commons Attribution 4.0 (https://www.dst.dk/en/OmDS/omdatabanken/licens); source \"Statistics Denmark\".",
    "url": "https://www.statbank.dk/FV26TOT",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "politics/national_election"
    ],
@@ -1335,6 +1336,7 @@
    ],
    "boundary_versions": [
     "DEAZR2025",
+    "DEHIST",
     "NUTS2024"
    ]
   },
@@ -1406,6 +1408,7 @@
     "2000"
    ],
    "boundary_versions": [
+    "DEHIST",
     "NUTS2024"
    ]
   },
@@ -1434,6 +1437,7 @@
     "2011"
    ],
    "boundary_versions": [
+    "DEHIST",
     "LAU2024",
     "NUTS2024"
    ]
@@ -1852,6 +1856,7 @@
     "1991"
    ],
    "boundary_versions": [
+    "ELHIST",
     "NUTS2024"
    ]
   },
@@ -1875,6 +1880,7 @@
     "2001"
    ],
    "boundary_versions": [
+    "ELHIST",
     "NUTS2024"
    ]
   },
@@ -1900,6 +1906,7 @@
     "2011"
    ],
    "boundary_versions": [
+    "ELHIST",
     "NUTS2024"
    ]
   },
@@ -1943,7 +1950,8 @@
     "2018"
    ],
    "boundary_versions": [
-    "NUTS2024"
+    "NUTS2024",
+    "SIHIST"
    ]
   },
   {
@@ -1993,7 +2001,8 @@
    ],
    "boundary_versions": [
     "LAU2024",
-    "NUTS2024"
+    "NUTS2024",
+    "SIHIST"
    ]
   },
   {
@@ -2049,7 +2058,8 @@
     "2025"
    ],
    "boundary_versions": [
-    "NUTS2024"
+    "NUTS2024",
+    "SIHIST"
    ]
   },
   {
@@ -2377,6 +2387,8 @@
     "2025"
    ],
    "boundary_versions": [
+    "ELELHIST",
+    "ESELHIST",
     "NUTS2024"
    ]
   },
@@ -2423,6 +2435,8 @@
     "2023"
    ],
    "boundary_versions": [
+    "ELELHIST",
+    "ESELHIST",
     "NUTS2024"
    ]
   },
@@ -2809,6 +2823,27 @@
    ]
   },
   {
+   "source_id": "france/insee_rp2023_com",
+   "title": "INSEE — Recensement de la population 2023: overseas collectivities (Saint-Pierre-et-Miquelon)",
+   "downloaded": "2026-12-10",
+   "licence": "Licence Ouverte / Open Licence 2.0 (Etalab); source: Insee, Recensement de la population 2023, exploitation principale.",
+   "reference": "1 January 2023; values are weighted census estimates (not integers).",
+   "raw_versioned": false,
+   "variables": [
+    "culture/citizenship",
+    "culture/country_of_birth"
+   ],
+   "levels": [
+    "country"
+   ],
+   "years": [
+    "2023"
+   ],
+   "boundary_versions": [
+    "PMADM2022"
+   ]
+  },
+  {
    "source_id": "france/insee_rp_timeline",
    "title": "INSEE — Recensement de la population 2008, 2013 and 2018: nationality and immigration (timeline)",
    "downloaded": "2026-12-02",
@@ -2850,8 +2885,7 @@
    ],
    "levels": [
     "LAU",
-    "NUTS0",
-    "NUTS3"
+    "NUTS0"
    ],
    "years": [
     "2024"
@@ -3399,7 +3433,7 @@
    "downloaded": "2026-12-10",
    "licence": "CC BY 4.0 (Statistics Iceland, https://www.statice.is/about-statistics-iceland/terms-of-use/).",
    "url": "https://px.hagstofa.is/pxen/pxweb/en/Ibuar/Ibuar__kosningar__althingi__althurslit/KOS02121.px",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "politics/national_election"
    ],
@@ -3641,6 +3675,7 @@
     "2001"
    ],
    "boundary_versions": [
+    "ITHIST",
     "LAU2024",
     "NUTS2024"
    ]
@@ -3756,6 +3791,7 @@
     "1991"
    ],
    "boundary_versions": [
+    "ITHIST",
     "NUTS2024"
    ]
   },
@@ -4774,6 +4810,7 @@
    ],
    "boundary_versions": [
     "LAU2024",
+    "NLHIST",
     "NUTS2024"
    ]
   },
@@ -4784,7 +4821,7 @@
    "downloaded": "2026-12-10",
    "licence": "CC0 1.0 (http://creativecommons.org/publicdomain/zero/1.0/deed.nl).",
    "url": "https://data.overheid.nl/dataset/verkiezingsuitslag-tweede-kamer-2025",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "politics/national_election"
    ],
@@ -4943,7 +4980,7 @@
    "downloaded": "2026-12-10",
    "licence": "CC BY 4.0 (SSB, https://www.ssb.no/en/diverse/lisens); source \"Statistics Norway\".",
    "url": "https://www.ssb.no/en/statbank/table/08092",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "politics/national_election"
    ],
@@ -5008,7 +5045,7 @@
    "downloaded": "2026-12-10",
    "licence": "CC BY 4.0, as the BMI publishes its results of this election as open data (\"Ergebnisse der Nationalratswahl 2024 (BMI)\", https://www.data.gv.at/katalog/dataset/e40e3b00-1a98-4338-acb7-42547e6fee55); source \"Bundesministerium für Inneres\".",
    "url": "https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_2024/",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "politics/national_election"
    ],
@@ -5140,7 +5177,8 @@
     "2002"
    ],
    "boundary_versions": [
-    "NUTS2024"
+    "NUTS2024",
+    "PLHIST"
    ]
   },
   {
@@ -5166,7 +5204,8 @@
     "2011"
    ],
    "boundary_versions": [
-    "NUTS2024"
+    "NUTS2024",
+    "PLHIST"
    ]
   },
   {
@@ -5193,7 +5232,8 @@
    ],
    "boundary_versions": [
     "LAU2024",
-    "NUTS2024"
+    "NUTS2024",
+    "PLHIST"
    ]
   },
   {
@@ -5235,7 +5275,8 @@
     "2026"
    ],
    "boundary_versions": [
-    "NUTS2024"
+    "NUTS2024",
+    "PLHIST"
    ]
   },
   {
@@ -5261,7 +5302,8 @@
    ],
    "boundary_versions": [
     "LAU2024",
-    "NUTS2024"
+    "NUTS2024",
+    "PTHIST"
    ]
   },
   {
@@ -5334,7 +5376,8 @@
    ],
    "boundary_versions": [
     "NUTS2024",
-    "PTDIS2024"
+    "PTDIS2024",
+    "PTHIST"
    ]
   },
   {
@@ -5618,7 +5661,7 @@
    "downloaded": "2026-12-10",
    "licence": "opendata.swiss \"Open use. Must provide the source.\" (https://opendata.swiss/terms-of-use#terms_by). Source: FSO, Eidgenössische Wahlen 2023.",
    "url": "https://opendata.swiss/de/dataset/eidg-wahlen-2023",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "politics/national_election"
    ],
@@ -5725,8 +5768,7 @@
    ],
    "levels": [
     "LAU",
-    "NUTS0",
-    "NUTS3"
+    "NUTS0"
    ],
    "years": [
     "2023"
@@ -5925,7 +5967,7 @@
    "downloaded": "2026-12-10",
    "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0), per Statistics Finland's terms of use; source \"Statistics Finland\".",
    "url": "https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__evaa/statfin_evaa_pxt_13sw.px/",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "politics/national_election"
    ],
@@ -6076,7 +6118,7 @@
    "downloaded": "2026-12-10",
    "licence": "CC0 (SCB open data, https://www.scb.se/en/services/open-data-api/).",
    "url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__ME__ME0104__ME0104C/ME0104T3/",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "politics/national_election"
    ],
@@ -6137,7 +6179,8 @@
    ],
    "boundary_versions": [
     "LAU2024",
-    "NUTS2024"
+    "NUTS2024",
+    "SEHIST"
    ]
   },
   {
@@ -6340,6 +6383,29 @@
     "UKCTY2023",
     "UKITL2021",
     "UKLAD2023"
+   ]
+  },
+  {
+   "source_id": "uk/hocl_ge2024",
+   "title": "UK general election 2024 — official results by candidate (House of Commons Library)",
+   "reference": "general election of 4 July 2024.",
+   "downloaded": "2026-12-10",
+   "licence": "Open Parliament Licence v3.0 (https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/).",
+   "url": "https://electionresults.parliament.uk/",
+   "raw_versioned": false,
+   "variables": [
+    "politics/national_election"
+   ],
+   "levels": [
+    "ITL1",
+    "nation"
+   ],
+   "years": [
+    "2024"
+   ],
+   "boundary_versions": [
+    "UKCTRY2023",
+    "UKITL2021"
    ]
   },
   {
@@ -7109,6 +7175,14 @@
    "raw_versioned": true
   },
   {
+   "source_id": "cesko/czso_territory",
+   "title": "ČSÚ — municipalities and their kraj on the census days of 2001 and 2011 (iSMS code-list relation)",
+   "downloaded": "2026-12-10",
+   "licence": "ČSÚ code lists are public classifications published for free reuse with acknowledgement of the source (ČSÚ terms of use, https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu).",
+   "url": "https://apl2.czso.cz/iSMS/cisdata.jsp?kodcis=43",
+   "raw_versioned": false
+  },
+  {
    "source_id": "crna_gora/monstat_population",
    "title": "MONSTAT — Population estimates and main demographic indicators (Statistical Office of Montenegro)",
    "downloaded": "2026-11-28",
@@ -7124,6 +7198,13 @@
    "downloaded": "2026-11-28",
    "licence": "not stated by CYSTAT-DB (QUESTIONS.md Q36): the raw extract is not versioned, regenerate it with pipeline/download_cystat_population.py. Source cited as: Statistical Service of Cyprus (CYSTAT), demographic statistics.",
    "url": "https://cystatdb.cystat.gov.cy/api/v1/en/8.CYSTAT-DB/Population/Population/1820055E.px",
+   "raw_versioned": false
+  },
+  {
+   "source_id": "deutschland/destatis_gebietsaenderungen",
+   "title": "Destatis — territorial changes of the municipalities (Gebietsänderungen), 2001-2023",
+   "downloaded": "2026-12-10",
+   "licence": "as the other GV-ISys publications (../destatis_gv_population/SOURCE.md): reproduction and distribution allowed with the source cited; source: Statistisches Bundesamt (Destatis).",
    "raw_versioned": false
   },
   {
@@ -7202,6 +7283,15 @@
    "reference": "population on 1 January; latest year published: 2025 (each region keeps its latest published year, from 2022 on).",
    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_r_pjanaggr3?format=JSON&lang=EN&age=TOTAL&sex=T&unit=NR&sinceTimePeriod=2022",
    "raw_versioned": true
+  },
+  {
+   "source_id": "europa/eurostat_lau_census2011",
+   "title": "Eurostat — LAU 2 units of the 2011 census round and their NUTS 2010 regions",
+   "downloaded": "2026-12-10",
+   "licence": "Eurostat — free reuse with acknowledgement of the source (https://ec.europa.eu/eurostat/about-us/policies/copyright).",
+   "reference": "LAU units of the 2011 population and housing census, matched to NUTS 2010.",
+   "url": "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28_2011_Census.xlsx",
+   "raw_versioned": false
   },
   {
    "source_id": "europa/eurostat_lau_nuts",
@@ -7514,7 +7604,7 @@
   {
    "source_id": "polska/gus_bdl_population",
    "title": "GUS — Population at 31 December by gmina (Local Data Bank, variable 60641), 2025",
-   "downloaded": "2026-11-27",
+   "downloaded": "2026-12-10",
    "reference": "31 December 2025.",
    "licence": "GUS copyright notice (https://stat.gov.pl/copyright): no objection to copying files and pages, including into own works, on condition that the source is given. Source to cite: Statistics Poland (GUS), Local Data Bank. Raw files versioned.",
    "url": "https://bdl.stat.gov.pl/",
@@ -7552,6 +7642,13 @@
    "downloaded": "2026-11-23",
    "licence": "Open Data Commons Open Database License 1.0 as stated by geoBoundaries (licence source: www.openstreetmap.org/copyright). Attribution \"geoBoundaries (OpenStreetMap contributors)\" is required. Natural Earth: public domain.",
    "raw_versioned": true
+  },
+  {
+   "source_id": "saint_pierre_miquelon/geoboundaries_adm0",
+   "title": "Saint-Pierre-et-Miquelon (territory outline) — geoBoundaries gbOpen SPM ADM0",
+   "downloaded": "2026-12-10",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0) as stated by geoBoundaries (licence source: https://livingatlas.arcgis.com/landcover/). Cited as \"geoBoundaries (Sentinel-2 land cover, CC BY 4.0)\".",
+   "raw_versioned": false
   },
   {
    "source_id": "san_marino/geoboundaries_adm0",
@@ -7624,6 +7721,15 @@
    "downloaded": "2026-11-23",
    "licence": "Open Data Commons Open Database License 1.0 as stated by geoBoundaries (licence source: www.openstreetmap.org/copyright). Attribution \"geoBoundaries (OpenStreetMap contributors)\" is required.",
    "raw_versioned": true
+  },
+  {
+   "source_id": "wikidata/lau_labels",
+   "title": "Wikidata — English and native labels of European settlements (for LAU exonyms)",
+   "downloaded": "2026-12-10",
+   "licence": "CC0 1.0 (Wikidata structured data, https://www.wikidata.org/wiki/Wikidata:Licensing)",
+   "reference": "current Wikidata state at download date",
+   "url": "https://query.wikidata.org/sparql",
+   "raw_versioned": false
   },
   {
    "source_id": "wikidata/nuts_labels",

@@ -22,6 +22,7 @@ extra_covered:
   - WSB   # Akrotiri Sovereign Base Area (Cyprus)
   - GEO   # Georgia
   - ARM   # Armenia
+  - SPM   # Saint Pierre and Miquelon (overseas collectivity of France, user request 2026-12-10)
 
 # Explicitly outside the map (CLAUDE.md): drawn as not covered.
 excluded:
@@ -43,7 +44,7 @@ nuts_to_iso2:
   UK: GB
 
 # Countries drawn by the non-NUTS data layers (ISO alpha-2).
-drawn_iso2: [US, CA, GB, BY, UA, MD, GE, AM, GL, AD, SM, FO, MC, GI, JE, GG, IM]   # BY, UA: oblasts (Belstat 2019, Ukrstat 2001); MD: raioane (BNS 2014); GE: regions (Geostat 2014); AM: marzes (Armstat 2022); GL: municipalities (Statistics Greenland register 2026); AD: parishes (Departament d'Estadística 2025); SM: whole country (Ufficio di Statistica register, Dec 2025); FO: sýslur (Hagstova census 2011); MC: whole country (IMSEE census 2025); GI: whole territory (Census of Gibraltar 2022); JE: whole island (Statistics Jersey census 2021); GG: Guernsey with Herm, Jethou, Lihou (Electronic Census 2023; Alderney and Sark no data); IM: whole island (Isle of Man census 2021); Europe level ADM1
+drawn_iso2: [US, CA, GB, BY, UA, MD, GE, AM, GL, AD, SM, FO, MC, GI, JE, GG, IM, PM]   # BY, UA: oblasts (Belstat 2019, Ukrstat 2001); MD: raioane (BNS 2014); GE: regions (Geostat 2014); AM: marzes (Armstat 2022); GL: municipalities (Statistics Greenland register 2026); AD: parishes (Departament d'Estadística 2025); SM: whole country (Ufficio di Statistica register, Dec 2025); FO: sýslur (Hagstova census 2011); MC: whole country (IMSEE census 2025); GI: whole territory (Census of Gibraltar 2022); JE: whole island (Statistics Jersey census 2021); GG: Guernsey with Herm, Jethou, Lihou (Electronic Census 2023; Alderney and Sark no data); IM: whole island (Isle of Man census 2021); PM: Saint-Pierre-et-Miquelon as one unit (INSEE RP 2023); Europe level ADM1
 
 # NUTS countries only partly inside Europe as a continent (R5): only these NUTS regions are drawn, at
 # any level; the rest of the country (and its NUTS 0 country polygon, whose figures would cover the

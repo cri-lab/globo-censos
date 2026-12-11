@@ -2,7 +2,7 @@
 
 Votes per political nuance of the ministry (the label it gives every candidate: RN, ENS, UG, LR...; the votes of
 the candidates of one nuance in a place are added up) for France (NUTS 0 "FR": every commune, the overseas
-collectivities and French people abroad), its départements (NUTS 3, matched by name) and its communes (GISCO LAU
+collectivities and French people abroad) and its communes (GISCO LAU
 2024 `FR_<INSEE code>`). Share = votes / sum of the candidate votes ("exprimés"; four communes differ by 1-2 votes
 as published). Nuance codes as published.
 
@@ -104,7 +104,9 @@ def build() -> tuple[pd.DataFrame, dict[str, str], dict[str, dict[str, str]]]:
         if new:
             m.loc[m["lau"] == old, "lau"] = new
     e["country"] = COUNTRY
-    rows = (shares(e, "country", "NUTS0") + shares(e.dropna(subset=["nuts3"]), "nuts3", "NUTS3"))
+    # Départements (NUTS 3) are left to EU-NED, which has this election at NUTS 3 from the same official figures
+    # (two sources for one region, level and year are not allowed); the names are still checked above.
+    rows = shares(e, "country", "NUTS0")
     mun = shares(m[m["lau"].isin(lau_ids)], "lau", "LAU")
     cols = ["region_id", "level", "year", "category", "value", "share"]
     data = pd.concat([oe.with_gaps(pd.DataFrame(rows, columns=cols)),

@@ -1,0 +1,30 @@
+# Written by pipeline/transform_cbs_netherlands_timeline_older.py (do not edit by hand): historic units of
+# the Netherlands for CBS figures summed from that year's municipalities (hybrid rule, 2026-12-10).
+version: NLHIST
+country: NL
+definition: 'Unions of NUTS 2024 regions (data/boundaries/NUTS2024.regions.csv, GISCO) over which CBS municipal figures
+  of an older year are summed when the municipalities of that year cannot be given to the single regions without moving
+  1 % or more of a region''s people: the border transfers come from CBS ''Gebieden; overzicht vanaf 1830'' (70739ned, data/raw/nederland/cbs_statline_older_timeline/70739ned.RegioS.json).'
+units:
+- id: NL-HIST-NL126-NL127-NL128
+  level: NUTS3
+  name: Zuidoost-Friesland + Noord-Friesland + Zuidwest-Friesland
+  nuts2024:
+  - NL126
+  - NL127
+  - NL128
+  years: 2000-2013
+- id: NL-HIST-NL127-NL128
+  level: NUTS3
+  name: Noord-Friesland + Zuidwest-Friesland
+  nuts2024:
+  - NL127
+  - NL128
+  years: 2014-2017
+- id: NL-HIST-NL415-NL416
+  level: NUTS3
+  name: Midden-Noord-Brabant + Noordoost-Noord-Brabant
+  nuts2024:
+  - NL415
+  - NL416
+  years: 2000-2020

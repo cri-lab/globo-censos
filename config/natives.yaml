@@ -276,6 +276,9 @@ sources:
     country_of_birth: {native: ["Non immigré"]}
     country_of_birth_detailed: {native: ["Non immigré"]}
     citizenship: {native: ["Français"]}
+  france/insee_rp2023_com:   # INSEE RP 2023, Saint-Pierre-et-Miquelon (overseas collectivity of France): same codes
+    country_of_birth: {native: ["Non immigré"]}
+    citizenship: {native: ["Français"]}
   deutschland/destatis_mz2025:   # Microcensus 2025: whole population, by migration status and immigrants' country of birth
     country_of_birth_migration_status:
       native: ["ohne Migrationshintergrund", "Deutsche ohne eigene Migrationserfahrung",

@@ -58,7 +58,8 @@ def test_provinces_equal_published_rows(result):
         rows = json.loads((t.RAW / f"84727NED.{year}.data.json").read_text(encoding="utf-8"))
         published = {r["Bevolking_1"] for r in rows if r["RegioS"].startswith("PV") and r["Nationaliteit"] == "T001059"}
         for rid, gg in g.groupby("region_id"):
-            assert (round(gg["value"].sum()) in published) or (year < 2019 and rid in MOVED), (year, rid)
+            assert ((round(gg["value"].sum()) in published) or (year < 2019 and rid in MOVED)
+                    or (year < 2002 and rid == "NL32")), (year, rid)   # Loosdrecht (Utrecht) joined Wijdemeren in 2002
 
 
 def test_years_per_variable(result):

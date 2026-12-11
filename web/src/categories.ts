@@ -4,8 +4,31 @@
  * config/categories.yaml by pipeline/build_category_labels.py.
  */
 import labels from "./generated/category_labels.json" with { type: "json" };
+import canon from "./generated/category_canon.json" with { type: "json" };
+import { fold } from "./search.ts";
 
 const LABELS = labels as Record<string, Record<string, Record<string, string>>>;
+/** pipeline/build_category_groups.py: map-mode kind of each variable, and per kind the names that change. */
+const CANON = canon as unknown as {
+  kinds: Record<string, string>;
+  countries: Record<string, string>;
+  canon: Record<string, Record<string, string>>;
+};
+
+/**
+ * Universal name of a group (user request 2026-12-10): the same group reads the same in every census and mode
+ * variable ("Born in Mexico", "Mexico (Mexique)" and, for citizenship, "Mexican" all read "Mexico"; "Russians" reads
+ * "Russian"). Names without a universal form are returned unchanged.
+ */
+export function universalName(variable: string, name: string): string {
+  const kind = CANON.kinds[variable];
+  return (kind && CANON.canon[kind]?.[name]) || name;
+}
+
+/** Universal name of a country the web names itself (Intl.DisplayNames: "Bosnia & Herzegovina"). */
+export function universalCountry(name: string): string {
+  return CANON.countries[fold(name)] ?? name;
+}
 
 /** Census variable of a mode key "<layer>__<variable>[__national]". */
 export function modeVariable(modeKey: string): string {
@@ -43,29 +66,9 @@ function shortLabels(sourceId: string, variable: string): Map<string, string> {
 export function categoryLabel(sourceId: string | null | undefined, variable: string, category: string): string {
   // categories merged for display (regroup.ts: "__home__:Greece", "__continent__:Asian") show their own name
   const merged = /^__(home|continent)__:(.*)$/.exec(category);
-  if (merged) return merged[2];
-  if (!sourceId) return category;
+  if (merged) return merged[1] === "home" ? universalCountry(merged[2]) : merged[2];
+  if (!sourceId) return universalName(variable, category);
   const en = LABELS[sourceId]?.[variable]?.[category];
-  if (en === undefined) return shortLabel(category, [category]);
-  return shortLabels(sourceId, variable).get(en) ?? en;
-}
-
-/** Short display names of every category of every source, per variable: variable -> sourceId -> names. */
-export function allShortLabels(): Map<string, Map<string, Set<string>>> {
-  const out = new Map<string, Map<string, Set<string>>>();
-  for (const [sourceId, byVar] of Object.entries(LABELS)) {
-    for (const variable of Object.keys(byVar)) {
-      const names = new Set(shortLabels(sourceId, variable).values());
-      let bySource = out.get(variable);
-      if (!bySource) out.set(variable, (bySource = new Map()));
-      bySource.set(sourceId, names);
-    }
-  }
-  return out;
-}
-
-/** Whether a source publishes a category whose display name is `name` for a variable. */
-export function sourceHasLabel(sourceId: string, variable: string, name: string): boolean {
-  for (const v of shortLabels(sourceId, variable).values()) if (v === name) return true;
-  return false;
+  if (en === undefined) return universalName(variable, shortLabel(category, [category]));
+  return universalName(variable, shortLabels(sourceId, variable).get(en) ?? en);
 }

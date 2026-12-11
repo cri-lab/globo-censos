@@ -1,0 +1,19 @@
+# Historic units of Sweden (pipeline/build_historic_units.py, user decision 2026-12-10).
+version: SEHIST
+country: SE
+definition: >-
+  SCB counties in the regional division before 1 January 2007, when Heby municipality (0331) moved from Västmanland
+  county (19) to Uppsala county (03). Membership in LAU 2024 municipalities written by pipeline/historic_members_se.py
+  from SCB's own cubes (BE0101E/FolkmRegFlandK, data/raw/sverige/scb_timeline/): the county totals of 2000-2005 equal
+  the sums of exactly these municipalities.
+units:
+  - id: SE-HIST-03
+    level: NUTS3
+    name: Uppsala län
+    name_en: Uppsala County (before 2007, without Heby)
+    lau2024_csv: data/boundaries/sources/se_hist_lau2024.csv
+  - id: SE-HIST-19
+    level: NUTS3
+    name: Västmanlands län
+    name_en: Västmanland County (before 2007, with Heby)
+    lau2024_csv: data/boundaries/sources/se_hist_lau2024.csv

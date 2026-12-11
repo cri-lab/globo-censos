@@ -12,9 +12,10 @@ Writes:
   data/boundaries/LAU2024.nuts2024.csv     (official LAU -> NUTS3 2024 correspondence; versioned)
 
 region_id is GISCO_ID = "<country>_<national LAU code>" (unique across Europe), which is also
-Eurostat's "EU LAU CODE". name is the national name as published by GISCO; name_en is filled
-only for names in a non-Latin script (Cyrillic, Greek), with Eurostat's published Latin name
-("LAU NAME LATIN"), so the English UI can show a readable name (display decision, reversible).
+Eurostat's "EU LAU CODE". name is the national name as published by GISCO; name_en is the English
+exonym from the Wikidata labels where one matches (pipeline/lau_exonyms.py: "Rome" for Roma, "Cologne"
+for "Köln, Stadt"; data/raw/wikidata/lau_labels/, CC0), else, for names in a non-Latin script (Cyrillic,
+Greek), Eurostat's published Latin name ("LAU NAME LATIN"), so the English UI can show a readable name.
 Countries in the geometry but not in Eurostat's table (AL, RS, IS) get an empty nuts3.
 """
 from __future__ import annotations
@@ -26,6 +27,9 @@ import sys
 from pathlib import Path
 
 import openpyxl
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lau_exonyms import exonyms  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 YEAR = 2024
@@ -122,6 +126,14 @@ def main() -> int:
         catalog.append((BOUNDARY_VERSION, LEVEL, rid, name, name_en, country))
         if nuts3:
             corr_rows.append((rid, nuts3, NUTS_VERSION))
+
+    english = exonyms(features)
+    print(f"English exonyms from Wikidata: {len(english)}")
+    for f in features:
+        en = english.get(f["properties"]["region_id"])
+        if en:
+            f["properties"]["name_en"] = en
+    catalog = [(v, lv, rid, name, english.get(rid) or name_en, cc) for v, lv, rid, name, name_en, cc in catalog]
 
     BOUNDARIES_DIR.mkdir(parents=True, exist_ok=True)
     geo_path = BOUNDARIES_DIR / f"{BOUNDARY_VERSION}.geojson"

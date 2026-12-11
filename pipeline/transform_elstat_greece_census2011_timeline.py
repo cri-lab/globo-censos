@@ -34,10 +34,18 @@ Geography (boundary_version NUTS2024, the version of the national timeline sourc
     region gets at least one unit, and each unit's region code agrees with the NUTS 2 of its NUTS 3). NUTS 3 = sum
     of its regional units. ELSTAT's "ΧΑΛΚΙΔΙΚΗΣ ΚΑΙ ΑΓΙΟ ΟΡΟΣ (ΑΥΤΟΔΙΟΙΚΗΤΟ)" (RU 13) includes Mount Athos, which
     is not in EL527 Χαλκιδική (Athos is LAU EL_99010000 -> ELZZZ) and is not published separately (Β09 joins it
-    with the municipality of Aristotelis): EL527 gets 'no data'.
+    with the municipality of Aristotelis): EL527 gets 'no data' and the regional unit as published goes on the
+    historic unit EL-HIST-RU-13 (ELHIST: EL527 plus the LAU of Mount Athos, config/historic_units/el.yaml,
+    pipeline/historic_members_el.py, user decision 2026-12-10). Mount Athos holds 1.7 % of the people of EL527 +
+    Athos (1 746 of 103 831, POPULATION column of the Eurostat LAU 2024 - NUTS 2024 file, i.e. the 2021 census; the
+    2011 tables used here give no figure for Athos alone), above the 1 % limit of a territory note. The other ELHIST
+    NUTS 3 units get 'no data' in citizenship_group.
   - Regions (Περιφέρειες) -> NUTS 2 through their regional units. Central Macedonia (code 112) includes Mount Athos
-    (its regional units, Athos included, add up to it; checked), while EL52 does not: EL52 gets 'no data' in every
-    variable. The other 12 regions are written as published (= the sum of their units; checked).
+    (its regional units, Athos included, add up to it; checked), while EL52 does not. Mount Athos holds 0.1 % of the
+    people of EL52 + Athos (1 746 of 1 795 669, same Eurostat LAU file, measured by pipeline/historic_members_el.py),
+    so Central Macedonia is written on EL52 as published, with a territory note (config/territory_notes/el.yaml,
+    user decision 2026-12-10: small change). The other 12 regions are written as published (= the sum of their
+    units; checked).
   - Municipalities (Β09, Β02) are not used: the project has no geometry of the 2011 municipalities (the Greek
     LAU2024 units are local communities, finer than the published figures).
 Every other NUTS0/2/3 region of the NUTS2024 catalogue gets 'no data' in the three variables.
@@ -72,6 +80,7 @@ COUNTRY = "EL"
 GAP_LEVELS = ("NUTS0", "NUTS2", "NUTS3")
 ATHOS_RU = "13"            # ELSTAT regional unit "Chalkidiki and Agion Oros" (Mount Athos included)
 ATHOS_LAU_RU = "99"        # LAU2024 regional-unit number of Mount Athos (-> ELZZZ, outside every NUTS region)
+ATHOS_HIST, HIST_VERSION = "EL-HIST-RU-13", "ELHIST"   # RU 13 with Mount Athos (config/historic_units/el.yaml)
 VARIABLES = {"citizenship_country": "A04", "citizenship_group": "B07", "place_of_birth": "A01"}
 LABEL_FIXES = {"Περιφέρεια Πελοποννή-σου": "Περιφέρεια Πελοποννήσου"}
 OTHER = "Λοιπά κράτη"
@@ -320,8 +329,8 @@ def transform() -> tuple[pd.DataFrame, dict]:
         raise ValueError("Mount Athos: unexpected regional unit / LAU mapping")
     athos_n3 = ru_map[athos_ru]
     athos_region = next(r for r, rus in units.items() if athos_ru in rus)
-    skip_n2 = {region_n2[athos_region]}                 # EL52 (includes Mount Athos in ELSTAT's figures)
-    skip_n3 = {athos_n3}                                # EL527
+    if region_n2[athos_region] != "EL52" or [ru for ru, n3 in ru_map.items() if n3 == athos_n3] != [athos_ru]:
+        raise ValueError("Mount Athos: expected the only regional unit of EL527, in EL52")
 
     labels: dict[str, dict[str, str]] = {v: {} for v in VARIABLES}
     other_en: dict[str, str] = {}
@@ -344,7 +353,8 @@ def transform() -> tuple[pd.DataFrame, dict]:
     rows = []
 
     def write(rid: str, level: str, variable: str, total: int, part: dict[str, int]) -> None:
-        rows.extend(dict(region_id=rid, level=level, boundary_version=VERSION, year=YEAR, layer="culture",
+        bv = HIST_VERSION if rid == ATHOS_HIST else VERSION
+        rows.extend(dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer="culture",
                          variable=variable, category=c, value=v, share=v / total, source_id=SOURCE_ID)
                     for c, v in part.items() if v)
 
@@ -353,8 +363,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
             if geo == "000":
                 write(COUNTRY, "NUTS0", variable, total, part)
             elif geo in units:
-                if region_n2[geo] not in skip_n2:
-                    write(region_n2[geo], "NUTS2", variable, total, part)
+                write(region_n2[geo], "NUTS2", variable, total, part)
         cats = sorted({c for _, part in source.values() for c in part if part[c]})
         for c in cats:
             if variable == "place_of_birth" and c in columns:
@@ -363,9 +372,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
                 labels[variable][c] = other_en.get(c) or ENGLISH[c]
     n3_sum: dict[str, list] = {}
     for ru, n3 in ru_map.items():
-        if n3 in skip_n3:
-            continue
-        acc = n3_sum.setdefault(n3, [0, {}])
+        acc = n3_sum.setdefault(ATHOS_HIST if ru == athos_ru else n3, [0, {}])
         acc[0] += b07[ru][0]
         for c, v in b07[ru][1].items():
             acc[1][c] = acc[1].get(c, 0) + v
@@ -373,13 +380,16 @@ def transform() -> tuple[pd.DataFrame, dict]:
         write(n3, "NUTS3", "citizenship_group", total, part)
 
     have = {(r["variable"], r["region_id"]) for r in rows}
-    gaps = [dict(region_id=rid, level=level, boundary_version=VERSION, year=YEAR, layer="culture", variable=variable,
+    hist = pd.read_csv(schema.BOUNDARIES_DIR / f"{HIST_VERSION}.regions.csv", dtype=str, keep_default_na=False)
+    hist = hist[hist["level"] == "NUTS3"]
+    gaps = [dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer="culture", variable=variable,
                  category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
             for variable in VARIABLES
-            for level, rid in zip(reg["level"], reg["region_id"])
+            for bv, level, rid in zip(*(pd.concat([reg, hist]) if variable == "citizenship_group" else reg)[
+                ["boundary_version", "level", "region_id"]].T.values)
             if level in GAP_LEVELS and (variable, rid) not in have]
     nat = {v: a[0] for v, a in (("A04", a04["000"]), ("B07", b07["000"]), ("A01", a01["000"]))}
-    print("national totals", nat, "| NUTS3 citizenship groups:", len(n3_sum), "| skipped", sorted(skip_n2 | skip_n3))
+    print("national totals", nat, "| NUTS3 citizenship groups:", len(n3_sum))
     return schema.coerce(pd.DataFrame(rows + gaps, columns=schema.COLUMNS)), labels
 
 

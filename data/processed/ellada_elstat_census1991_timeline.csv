@@ -122,6 +122,9 @@ EL64,NUTS2,NUTS2024,1991,culture,citizenship_group,Χωρίς υπηκοότητ
 EL65,NUTS2,NUTS2024,1991,culture,citizenship_group,Ελληνική (1),599762.0,0.9873795742046794,ellada/elstat_census1991_timeline
 EL65,NUTS2,NUTS2024,1991,culture,citizenship_group,Ξένη,7631.0,0.012562805797559546,ellada/elstat_census1991_timeline
 EL65,NUTS2,NUTS2024,1991,culture,citizenship_group,Χωρίς υπηκοότητα,35.0,5.761999776105151e-05,ellada/elstat_census1991_timeline
+EL-HIST-N-ATT,NUTS3,ELHIST,1991,culture,citizenship_group,Ελληνική (1),3430995.0,0.973771976952989,ellada/elstat_census1991_timeline
+EL-HIST-N-ATT,NUTS3,ELHIST,1991,culture,citizenship_group,Ξένη,91790.0,0.02605148936810309,ellada/elstat_census1991_timeline
+EL-HIST-N-ATT,NUTS3,ELHIST,1991,culture,citizenship_group,Χωρίς υπηκοότητα,622.0,0.00017653367890794336,ellada/elstat_census1991_timeline
 EL411,NUTS3,NUTS2024,1991,culture,citizenship_group,Ελληνική (1),104437.0,0.9938619363925315,ellada/elstat_census1991_timeline
 EL411,NUTS3,NUTS2024,1991,culture,citizenship_group,Ξένη,643.0,0.006119030852096458,ellada/elstat_census1991_timeline
 EL411,NUTS3,NUTS2024,1991,culture,citizenship_group,Χωρίς υπηκοότητα,2.0,1.9032755371995205e-05,ellada/elstat_census1991_timeline
@@ -1917,3 +1920,5 @@ NO,NUTS0,NUTS2024,1991,culture,citizenship_group,no data,,,ellada/elstat_census1
 PL,NUTS0,NUTS2024,1991,culture,citizenship_group,no data,,,ellada/elstat_census1991_timeline
 PT,NUTS0,NUTS2024,1991,culture,citizenship_group,no data,,,ellada/elstat_census1991_timeline
 XK,NUTS0,NUTS2024,1991,culture,citizenship_group,no data,,,ellada/elstat_census1991_timeline
+EL-HIST-NA-ATH,NUTS3,ELHIST,1991,culture,citizenship_group,no data,,,ellada/elstat_census1991_timeline
+EL-HIST-RU-13,NUTS3,ELHIST,1991,culture,citizenship_group,no data,,,ellada/elstat_census1991_timeline

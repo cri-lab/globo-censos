@@ -32,7 +32,9 @@ timeline sidecar or in config/categories.yaml (polska/gus_census2021), compared 
 
 Geography: the country (NUTS0 PL) and the voivodeships (NUTS 2; their boundaries are those of 1999, matched by name
 without hyphens and blanks, and checked to add up to the country), except Mazowieckie, which NUTS 2024 splits into
-PL91 / PL92 (both 'no data', as in the 2011 timeline). Every other NUTS 0 / NUTS 2 region gets 'no data'.
+PL91 / PL92 (both 'no data'): the voivodeship as published goes on the historic unit PL-HIST-14 (PLHIST, the union of
+PL91 and PL92: pipeline/build_historic_units.py, user decision 2026-12-10). Every other NUTS 0 / NUTS 2 region gets
+'no data'.
 """
 from __future__ import annotations
 
@@ -55,6 +57,7 @@ LABELS_2011 = schema.PROCESSED_DIR / "polska_gus_census2011_timeline.labels_en.j
 YEAR = 2002
 BOOK = "nsp2002_ludnosc_stan_i_struktura_demograficzno_spoleczna.xls"
 SPLIT_NUTS2 = {"mazowieckie"}     # PL91 + PL92 in NUTS 2024
+MAZOWIECKIE, HIST_VERSION = "PL-HIST-14", "PLHIST"   # the whole voivodeship (config/historic_units/pl.yaml)
 OTHER_LANGUAGES = "Not published (other languages)"
 OTHER_COUNTRIES = "Not published (other countries of birth)"
 OTHER_CITIZENSHIP = "Not published (other)"
@@ -248,11 +251,10 @@ def transform() -> tuple[pd.DataFrame, dict]:
             for cat in per_key["ogółem"]:
                 _check(sum(per_key[k][cat] for k in voiv), per_key["ogółem"][cat], f"{variable} {cat}")
         for k, items in per_key.items():
-            if k in SPLIT_NUTS2:
-                continue
-            rid = "PL" if k == "ogółem" else pl2[k]
+            rid = "PL" if k == "ogółem" else MAZOWIECKIE if k in SPLIT_NUTS2 else pl2[k]
             denom = sum(items.values())     # = the published total, except for the multiple-response language
-            rows += [dict(region_id=rid, level="NUTS0" if rid == "PL" else "NUTS2", boundary_version="NUTS2024",
+            rows += [dict(region_id=rid, level="NUTS0" if rid == "PL" else "NUTS2",
+                          boundary_version=HIST_VERSION if rid == MAZOWIECKIE else "NUTS2024",
                           year=YEAR, layer=layer, variable=variable, category=c, value=v, share=v / denom,
                           source_id=SOURCE_ID)
                      for c, v in items.items() if v]

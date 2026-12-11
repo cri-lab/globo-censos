@@ -11,9 +11,15 @@ below the constituency), the difference is its own row, `UNATTRIBUTED_CATEGORY`.
 valid votes (rounding of EU-NED's population-weighted apportionments, under 1 %), shares are of the party votes.
 
 Criteria (QUESTIONS.md Q164, revisable):
-- Regions as published, at the NUTS 2024 level EU-NED gives (NUTS 3 in most countries; Attica EL30 before 2023 and
-  the Balearic Islands ES53 at NUTS 2; Ireland NUTS 2; Slovenia NUTS 1). Nothing is split or summed.
-- Not mapped: votes cast abroad (no region); the United Kingdom (EU-NED codes NUTS 2016 = ITL 2 regions, and the map
+- Regions as published, at the NUTS 2024 level EU-NED gives (NUTS 3 in most countries; Ireland NUTS 2; Slovenia
+  NUTS 1). Nothing is split or summed.
+- Attica EL30 (before 2023) and the Balearic Islands ES53, which EU-NED publishes at NUTS 2 while the rest of their
+  country is at NUTS 3, go on derived units drawn at the NUTS 3 level over the whole NUTS 2 region (the exact union
+  of its NUTS 3 regions): EL-ELHIST-EL30 (ELELHIST) and ES-ELHIST-ES53 (ESELHIST), config/historic_units/
+  el_elections.yaml and es_elections.yaml, pipeline/build_historic_units.py (user decision 2026-12-10: a country is
+  covered whole at one level or not at all). The web hides Attica's unit once EL301-EL307 have newer figures (2023).
+- Not mapped: votes cast abroad (no region); Obwalden CH064 in 1999 and Nidwalden CH065 in 2007 and the overseas
+  departments FRY1-FRY5 in 1993/1997 (no rows in EU-NED v2.0: grey); the United Kingdom (EU-NED codes NUTS 2016 = ITL 2 regions, and the map
   has no ITL 2 geometry yet); the two Canary Islands provinces ES701/ES702 (no NUTS 2024 unit); Turkey outside
   Eastern Thrace (TR211-TR213; Istanbul is published only as a whole province: grey, as for every mode).
 - EU-NED's "OTHER" group listed twice in one region and election: its rows are added up (one category).
@@ -52,6 +58,8 @@ UNATTRIBUTED_CATEGORY = "Valid votes not attributed to a party"
 LEVELS = {1: "NUTS1", 2: "NUTS2", 3: "NUTS3"}
 EXCLUDED_COUNTRIES = {"GB"}                       # NUTS 2016 / ITL 2 codes: no geometry yet (Q164)
 TURKEY_KEEP = {"TR211", "TR212", "TR213"}         # Eastern Thrace (config/world_coverage.yaml)
+# EU-NED NUTS 2 regions published inside a NUTS 3 country -> derived unit drawn at NUTS 3 (config/historic_units/).
+DERIVED = {"EL30": ("EL-ELHIST-EL30", "ELELHIST"), "ES53": ("ES-ELHIST-ES53", "ESELHIST")}
 MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "march", "april", "may", "june", "july", "aug", "sept", "oct", "nov", "dec"], 1)}
 
@@ -59,6 +67,16 @@ MONTHS = {m: i for i, m in enumerate(
 def catalog() -> dict[str, set[str]]:
     cat = pd.read_csv(schema.BOUNDARIES_DIR / f"{BV}.regions.csv", dtype=str, keep_default_na=False)
     return {lv: set(g["region_id"]) for lv, g in cat.groupby("level")}
+
+
+def full_catalog() -> dict[tuple[str, str], set[str]]:
+    """{(boundary_version, level): region ids} of NUTS 2024 and the derived election units."""
+    out = {(BV, lv): ids for lv, ids in catalog().items()}
+    for version in sorted({v for _, v in DERIVED.values()}):
+        cat = pd.read_csv(schema.BOUNDARIES_DIR / f"{version}.regions.csv", dtype=str, keep_default_na=False)
+        for lv, g in cat.groupby("level"):
+            out[(version, lv)] = set(g["region_id"])
+    return out
 
 
 def election_order(label: str) -> tuple[int, int]:
@@ -104,6 +122,11 @@ def load() -> pd.DataFrame:
     if not unexpected.empty:
         raise ValueError(f"unexpected EU-NED regions outside NUTS 2024:\n{unexpected}")
     e = e[known].copy()
+    e["boundary_version"] = BV
+    derived = (e["level"] == "NUTS2") & e["nuts2024"].isin(DERIVED)
+    e.loc[derived, "boundary_version"] = e.loc[derived, "nuts2024"].map(lambda c: DERIVED[c][1])
+    e.loc[derived, "nuts2024"] = e.loc[derived, "nuts2024"].map(lambda c: DERIVED[c][0])
+    e.loc[derived, "level"] = "NUTS3"
     order = e["election"].map(election_order)
     e["year"] = order.str[0]
     e["month"] = order.str[1]
@@ -117,31 +140,33 @@ def load() -> pd.DataFrame:
 
 def breakdown(e: pd.DataFrame) -> pd.DataFrame:
     rows = []
-    for (rid, level, year), g in e.groupby(["nuts2024", "level", "year"]):
+    for (rid, bv, level, year), g in e.groupby(["nuts2024", "boundary_version", "level", "year"]):
         valid = float(g["validvote"].iloc[0])
         votes = g["partyvote"].astype(float)
         rest = valid - votes.sum()
         base = max(valid, votes.sum())
         for cat, v in zip(g["category"], votes):
-            rows.append([rid, level, year, cat, v, v / base])
+            rows.append([rid, bv, level, year, cat, v, v / base])
         if rest >= 1:
-            rows.append([rid, level, year, UNATTRIBUTED_CATEGORY, rest, rest / base])
-    return pd.DataFrame(rows, columns=["region_id", "level", "year", "category", "value", "share"])
+            rows.append([rid, bv, level, year, UNATTRIBUTED_CATEGORY, rest, rest / base])
+    return pd.DataFrame(rows, columns=["region_id", "boundary_version", "level", "year", "category", "value", "share"])
 
 
 def with_gaps(data: pd.DataFrame, years_of: dict[tuple[str, str], int] | None, years: list[int]) -> pd.DataFrame:
-    """Add `no data` for the rest of every NUTS 2024 level used: per year (timeline) or once (current file)."""
-    cat = catalog()
+    """Add `no data` for the rest of every (boundary version, level) used: per year (timeline) or once (current
+    file)."""
+    cat = full_catalog()
     gaps = []
-    for level in sorted(data["level"].unique()):
+    for bv, level in sorted(data[["boundary_version", "level"]].drop_duplicates().itertuples(index=False)):
+        sel = (data["boundary_version"] == bv) & (data["level"] == level)
         if years_of is None:
             for year in years:
-                have = set(data.loc[(data["level"] == level) & (data["year"] == year), "region_id"])
-                gaps += [[rid, level, year] for rid in sorted(cat[level] - have)]
+                have = set(data.loc[sel & (data["year"] == year), "region_id"])
+                gaps += [[rid, bv, level, year] for rid in sorted(cat[(bv, level)] - have)]
         else:
-            have = set(data.loc[data["level"] == level, "region_id"])
-            gaps += [[rid, level, max(years)] for rid in sorted(cat[level] - have)]
-    gap = pd.DataFrame(gaps, columns=["region_id", "level", "year"]).assign(
+            have = set(data.loc[sel, "region_id"])
+            gaps += [[rid, bv, level, max(years)] for rid in sorted(cat[(bv, level)] - have)]
+    gap = pd.DataFrame(gaps, columns=["region_id", "boundary_version", "level", "year"]).assign(
         category=schema.NO_DATA_CATEGORY, value=None, share=None)
     return pd.concat([data, gap], ignore_index=True)
 
@@ -168,7 +193,7 @@ def families(e: pd.DataFrame) -> dict[str, dict[str, str]]:
 
 def write(df: pd.DataFrame, labels: dict[str, str], out: Path, source_id: str,
           fams: dict[str, dict[str, str]] | None = None) -> None:
-    df = df.assign(boundary_version=BV, layer=LAYER, variable=VARIABLE, source_id=source_id)
+    df = df.assign(layer=LAYER, variable=VARIABLE, source_id=source_id)
     df = schema.coerce(df[schema.COLUMNS].sort_values(["region_id", "year", "category"]))
     df.to_csv(out, index=False)
     cats = sorted(c for c in df["category"].unique() if c != schema.NO_DATA_CATEGORY)

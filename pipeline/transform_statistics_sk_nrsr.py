@@ -1,7 +1,6 @@
 """National Council election 2023 (ŠÚ SR, volby.statistics.sk) -> common long format, election mode (Q164).
 
-Votes per party for Slovakia (NUTS 0 "SK", votes cast abroad included), the 8 regions (NUTS 3, matched by name) and
-every municipality (GISCO LAU 2024 `SK_<6-digit code>`). Share = votes / valid votes (sum of the party votes, which
+Votes per party for Slovakia (NUTS 0 "SK", votes cast abroad included), and every municipality (GISCO LAU 2024 `SK_<6-digit code>`). Share = votes / valid votes (sum of the party votes, which
 is how the office computes its shares). Party names as published.
 
 Output: data/processed/slovensko_statistics_nrsr.csv (+ .labels_en.json, .families.json)
@@ -65,7 +64,11 @@ def build() -> tuple[pd.DataFrame, dict[str, str], dict[str, dict[str, str]]]:
             raise ValueError(f"municipality {rid} not in LAU 2024")
         return rid
 
-    rows = shares(nat, "k", "NUTS0", lambda k: k) + shares(reg, "Názov kraja", "NUTS3", region)
+    # Regions (NUTS 3) are left to EU-NED, which has this election at NUTS 3 (two sources for one region, level and
+    # year are not allowed); their names and totals are still checked.
+    if any(region(n) is None and n != "Cudzina" for n in reg["Názov kraja"].unique()):
+        raise ValueError("unknown region")
+    rows = shares(nat, "k", "NUTS0", lambda k: k)
     m = shares(mun, "Kód obce", "LAU", municipality)
     cols = ["region_id", "level", "year", "category", "value", "share"]
     data = pd.concat([oe.with_gaps(pd.DataFrame(rows, columns=cols)),

@@ -24,7 +24,7 @@ def test_regions(df):
     d = df[df["category"] != schema.NO_DATA_CATEGORY]
     assert set(d["variable"]) == {"residence_permit_citizenship_country"}
     regions = set(d["region_id"])
-    assert "PL" in regions and len(regions) == 16
+    assert "PL" in regions and len(regions) == 17
     # Mazowieckie is two NUTS 2 regions: never split, so no data there
     assert not {"PL91", "PL92"} & regions
     nd = df[df["category"] == schema.NO_DATA_CATEGORY]

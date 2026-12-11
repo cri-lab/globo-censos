@@ -26,9 +26,13 @@ Geography (the census uses the communes of 5 December 2000; the FSO mutation lis
          census table and no mutation since moved territory into or out of it (renaming and a new district are
          not territorial changes). Merged communes, communes that took over or gave away territory: 'no data'
          (figures of whole communes are never split, nor summed into a merged commune).
-  NUTS3  the published canton row, for a canton whose territory is unchanged: no 2000 commune ended up, wholly or in
-         part, in a commune of another canton in LAU 2024. Bern and Fribourg (Clavaleyres moved from Bern to
-         Fribourg on 1 January 2022, inside Murten/Morat) are 'no data'.
+  NUTS3  the published canton row. A canton whose territory changed (a 2000 commune ended up, wholly or in part, in
+         a commune of another canton in LAU 2024) keeps its published row on today's NUTS 3 region only when the
+         communes that moved hold less than 1 % of the people of every canton involved (user decision 2026-12-10,
+         hybrid rule); the territory note is config/territory_notes/ch.yaml. Measured with the census's own
+         population: the commune rows' total (religion table, "Religionen - Total") over the canton row's total.
+         Only Clavaleyres (moved from Bern to Fribourg on 1 January 2022, inside Murten/Morat) qualifies; a bigger
+         move would leave the cantons 'no data' (the script stops then so that a historic unit is made instead).
   NUTS2  sum of the published canton rows of its cantons (whole cantons, checked to keep their territory inside the
          same NUTS 2 region; checked to add up to Switzerland with the other regions).
   NUTS0  the published Switzerland row (checked against the cantons).
@@ -67,6 +71,7 @@ VARIABLES = {
 # non-region dimensions of each table with more than one value, in table order
 TABLE_DIMS = {"religion": ["Religion"], "language": ["Staatsangehörigkeit (Kategorie)", "Hauptsprache"],
               "birthplace": ["Staatsangehörigkeit (Kategorie)", "Geburtsort"]}
+SMALL_CHANGE = 0.01     # hybrid rule (2026-12-10): moved communes below 1 % of the people -> territory note
 TERRITORIAL_STEPS = {"21", "26", "29"}   # FSO steps: 21 created, 26 territory changed, 29 abolished
 LABELS_EN = {
     "religion": {
@@ -222,13 +227,25 @@ def transform() -> tuple[pd.DataFrame, dict]:
         raise ValueError(f"cantons are not single NUTS 3 regions: {canton_n3}")
     canton_n3 = {k: next(iter(s)) for k, s in canton_n3.items()}
     changed_n3 = set()
+    moved: dict[str, float] = {}            # NUTS 3 region -> people of the 2000 communes that moved in or out
+    pop = tables["religion"]
+    pop_total = {label: sum(v for k, v in pop[label].items() if k == ("Religionen - Total",)) for label in pop}
+    n3_canton = {v: k for k, v in canton_n3.items()}
     for label, n in communes.items():
         ends = {lau_n3[ch_lau[d]] for d in dest[n]}
         if ends != {canton_n3[canton_of[label]]}:
             changed_n3 |= ends | {canton_n3[canton_of[label]]}
+            for r in ends | {canton_n3[canton_of[label]]}:
+                moved[r] = moved.get(r, 0.0) + pop_total[label]
             if {n3_n2[e] for e in ends} != {n3_n2[canton_n3[canton_of[label]]]}:
                 raise ValueError(f"commune {label!r} moved to another NUTS 2 region")
     print("cantons with changed territory:", sorted(changed_n3))
+    for r in sorted(changed_n3):
+        share = moved[r] / pop_total[n3_canton[r]]
+        print(f"  {r}: moved communes hold {moved[r]:.0f} people = {share:.4%} of the canton")
+        if share >= SMALL_CHANGE:
+            raise ValueError(f"{r}: territorial change not small ({share:.2%}); needs a historic unit")
+    changed_n3 = set()                       # all small: the canton rows go on today's regions (territory note)
 
     rows, labels = [], {}
     for variable, (layer, table, dim, total, fixed) in VARIABLES.items():

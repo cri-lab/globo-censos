@@ -26,8 +26,12 @@ Geography: the index page XX names the territory (as in transform_ksh_hungary_ce
 00 -> NUTS0 HU; 01-20 -> NUTS 3 2024 by name (Csongrád = Csongrád-Csanád). The regional tables of the 2011 census
 give every census on the territory of the 2011 publication (their population series go back to 1870 on a constant
 area; the 1990 population of this table equals that series). Balatonvilágos moved from Veszprém to Somogy after
-2011, so HU213 and HU232 stay 'no data' (same rule as for 2001 and 2011). NUTS 2 regions are not published and are
-not summed.
+2011: a small change (user decision 2026-12-10, hybrid rule), so HU213 and HU232 keep their figures on today's code
+with a territory note (config/territory_notes/hu.yaml), as for 2001 and 2011. KSH publishes no 1990 figure for the
+village in the files used here, so the share is measured with the nearest official count in the repository: the
+people of Balatonvilágos in 2001 (census database on today's division minus the 2001 county total of table 1.1.2.3,
+magyarorszag/ksh_census2001_2011_timeline) over the county's 1990 population of this table; it must stay below 1 %
+(checked when those files are present; about 0.3 %). NUTS 2 regions are not published and are not summed.
 """
 from __future__ import annotations
 
@@ -54,6 +58,16 @@ BLOCK = {"hu": "Összesen", "en": "Total"}
 POPULATION = {"hu": "Népesség", "en": "Population"}
 NOT_LEAVES = {"hu": ("Hazai nemzetiségek", "Összesen"), "en": ("Domestic nationalities", "Total")}
 CHANGED = {"HU213", "HU232"}          # Balatonvilágos moved from Veszprém to Somogy after 2011 (see k2011.CHANGED)
+
+
+def moved_share(xx: str, rid: str, population: int) -> float | None:
+    """People of the moved village in 2001 (census database on today's division minus the published 2001 county
+    total) over the 1990 population of the county; None when those files are missing."""
+    pop = k2011.census_population(2001)
+    if pop is None or not k2011.have_raw():
+        return None
+    published = sum(k2011.parse(xx)[0][2001].values())
+    return abs(pop[rid] - published) / population
 
 
 def have_raw() -> bool:
@@ -143,7 +157,11 @@ def transform() -> tuple[pd.DataFrame, dict, list[tuple[str, str, int, int]]]:
                 left_out.append((rid, variable, sum(values.values()), population))
                 continue
             if rid in CHANGED:
-                continue
+                share = moved_share(xx, rid, population)
+                if share is not None:
+                    print(f"  {rid} {variable}: territory differs from today's by {share:.3%} (2001 count)")
+                    if share >= 0.01:
+                        raise ValueError(f"{rid}: territorial change of {share:.2%} is not small")
             parts.add(rid, "NUTS0" if rid == "HU" else "NUTS3", BV, YEAR, layer, variable, population, values,
                       where=f"hu_{xx}_{TABLE}.xls")
     df = parts.frame()

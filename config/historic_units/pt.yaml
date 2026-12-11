@@ -1,0 +1,104 @@
+# Historic / non-NUTS units of Portugal (pipeline/build_historic_units.py, user decision 2026-12-10).
+# Written by pipeline/transform_boundaries_portugal_nuts2002.py: do not edit by hand.
+version: PTHIST
+country: PT
+definition: >-
+  INE's place classification of the 2001/2011 censuses (data/raw/portugal/ine_census2011_timeline/
+  0006351.meta.json) gives the municipalities of each NUTS II / NUTS III region of the 2002 NUTS; the 308
+  municipalities are unchanged since 1998 and each is the union of its LAU 2024 parishes (GISCO). A 2002 region
+  equal to a union of NUTS 2024 NUTS 3 regions lists them; the others list their parishes
+  (data/boundaries/sources/pt_nuts2002_lau2024.csv). PT-HIST-1 is NUTS 2024 PT1 (Continente), where INE's
+  historical census series publishes the 1991 mainland figures.
+units:
+  - id: PT-HIST-1
+    level: NUTS2
+    name: "Continente"
+    nuts2024: [PT1]
+  - id: PT-HIST-16
+    level: NUTS2
+    name: "Centro"
+    nuts2024: [PT191, PT192, PT193, PT194, PT195, PT196, PT1D1, PT1D2]
+  - id: PT-HIST-17
+    level: NUTS2
+    name: "Lisboa"
+    nuts2024: [PT1A0, PT1B0]
+  - id: PT-HIST-18
+    level: NUTS2
+    name: "Alentejo"
+    nuts2024: [PT1C1, PT1C2, PT1C3, PT1C4, PT1D3]
+  - id: PT-HIST-113
+    level: NUTS3
+    name: "Ave"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-114
+    level: NUTS3
+    name: "Grande Porto"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-115
+    level: NUTS3
+    name: "Tâmega"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-116
+    level: NUTS3
+    name: "Entre Douro e Vouga"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-117
+    level: NUTS3
+    name: "Douro"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-118
+    level: NUTS3
+    name: "Alto Trás-os-Montes"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-161
+    level: NUTS3
+    name: "Baixo Vouga"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-162
+    level: NUTS3
+    name: "Baixo Mondego"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-163
+    level: NUTS3
+    name: "Pinhal Litoral"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-164
+    level: NUTS3
+    name: "Pinhal Interior Norte"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-165
+    level: NUTS3
+    name: "Dão-Lafões"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-166
+    level: NUTS3
+    name: "Pinhal Interior Sul"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-167
+    level: NUTS3
+    name: "Serra da Estrela"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-168
+    level: NUTS3
+    name: "Beira Interior Norte"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-169
+    level: NUTS3
+    name: "Beira Interior Sul"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-16A
+    level: NUTS3
+    name: "Cova da Beira"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-16C
+    level: NUTS3
+    name: "Médio Tejo"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-182
+    level: NUTS3
+    name: "Alto Alentejo"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv
+  - id: PT-HIST-183
+    level: NUTS3
+    name: "Alentejo Central"
+    lau2024_csv: data/boundaries/sources/pt_nuts2002_lau2024.csv

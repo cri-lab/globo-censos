@@ -1,0 +1,49 @@
+# Territory notes for Italy (pipeline/build_territory_notes.py, user decision 2026-12-10, hybrid option).
+# Figures drawn on today's NUTS 2024 region although a few municipalities then lay elsewhere (< 1 % of the people,
+# measured by pipeline/istat_territory.py with the same table's municipal populations). The ISTAT transforms fail if a
+# (region, year) they draw this way has no note here.
+
+# ISTAT RCS 2002-2021 (republished on the municipalities of 2020): Montecopiolo and Sassofeltrio moved from Pesaro e
+# Urbino (Marche) to Rimini (Emilia-Romagna) on 17 June 2021.
+- source: italia/istat_rcs_timeline
+  regions: [ITI31, ITH59, ITI3, ITH5]
+  from: 2002
+  to: 2021
+  change: >-
+    Montecopiolo and Sassofeltrio belonged to Pesaro e Urbino (Marche), not Rimini (Emilia-Romagna)
+
+# ISTAT census of 21 October 2001 (foreign residents by continent of citizenship).
+- source: italia/istat_census2001_timeline
+  regions: [ITC43, ITC46]
+  from: 2001
+  to: 2001
+  change: >-
+    Torre de' Busi belonged to Lecco, not Bergamo
+- source: italia/istat_census2001_timeline
+  regions: [ITH33, ITH42, ITH3, ITH4]
+  from: 2001
+  to: 2001
+  change: >-
+    Sappada belonged to Belluno (Veneto), not Udine (Friuli-Venezia Giulia)
+- source: italia/istat_census2001_timeline
+  regions: [ITH5]
+  from: 2001
+  to: 2001
+  change: >-
+    Casteldelci, Maiolo, Montecopiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria, Sassofeltrio and
+    Talamello belonged to Marche (Pesaro e Urbino), not Emilia-Romagna
+
+# ISTAT historical series, census of 20 October 1991 (same regional territory as 2001).
+- source: italia/istat_seriestoriche_timeline
+  regions: [ITH3, ITH4]
+  from: 1991
+  to: 1991
+  change: >-
+    Sappada belonged to Veneto, not Friuli-Venezia Giulia
+- source: italia/istat_seriestoriche_timeline
+  regions: [ITH5]
+  from: 1991
+  to: 1991
+  change: >-
+    Casteldelci, Maiolo, Montecopiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria, Sassofeltrio and
+    Talamello belonged to Marche, not Emilia-Romagna

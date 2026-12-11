@@ -16,10 +16,14 @@ The English label says so (EN_LABELS), and so does the web note.
 Geography (each figure where INE publishes it, nothing spread or summed):
   NUTS0  Portugal -> PT (NUTS2024).
   NUTS2  Região Autónoma dos Açores -> PT20, Região Autónoma da Madeira -> PT30 (NUTS2024; each a single NUTS 2 and
-         NUTS 3 region, unchanged since 1991). "Continente" is not a region of the map (NUTS 1) and is not written.
+         NUTS 3 region, unchanged since 1991). "Continente" (the mainland, NUTS 2024 NUTS 1 PT1) goes, as published,
+         on the historic unit PT-HIST-1 (boundary version PTHIST, drawn at NUTS 2 level: config/historic_units/pt.yaml,
+         user decision 2026-12-10 "either it covers the whole country or nothing"), so the NUTS 2 level covers the
+         whole country; the other PTHIST NUTS 2 units (2002 regions, census 2001) get 'no data'.
   NUTS3  the 18 mainland districts and the 11 islands -> the derived units of PTDIS2024
          (transform_boundaries_portugal_districts.py), region_id PT_<INE code minus 100/200/300>, names checked.
-The other NUTS 2 and NUTS 3 regions of Portugal get no rows here: their 1991 figures exist only by district.
+The mainland NUTS 2 regions get 'no data' (their 1991 figures exist only for the mainland and by district); the
+NUTS 3 regions get no rows here (the districts are the NUTS 3 level of 1991).
 """
 from __future__ import annotations
 
@@ -38,7 +42,9 @@ OUT = schema.PROCESSED_DIR / "portugal_ine_census_historical_timeline.csv"
 LABELS_OUT = schema.PROCESSED_DIR / "portugal_ine_census_historical_timeline.labels_en.json"
 YEAR = 1991
 NUTS, DISTRICTS = "NUTS2024", "PTDIS2024"
-REGIONS = {"PT": ("NUTS0", NUTS, "PT"), "2": ("NUTS2", NUTS, "PT20"), "3": ("NUTS2", NUTS, "PT30")}
+HIST = "PTHIST"
+REGIONS = {"PT": ("NUTS0", NUTS, "PT"), "1": ("NUTS2", HIST, "PT-HIST-1"), "2": ("NUTS2", NUTS, "PT20"),
+           "3": ("NUTS2", NUTS, "PT30")}
 # INE's own English labels (EN edition of the indicator), except "Sem religião", whose content in this series is wider
 # than its name (see the module docstring).
 EN_LABELS = {"Católica": "Catholic", "Outras cristãs": "Other Christian religions", "Outras religiões": "Other religions",
@@ -70,8 +76,6 @@ def transform() -> tuple[pd.DataFrame, dict]:
             level, version, rid = "NUTS3", DISTRICTS, f"PT_{code[1:]}"
             if catalog.get(rid) != name:
                 raise ValueError(f"{code} {name!r} is {rid} {catalog.get(rid)!r} in {DISTRICTS}")
-        elif code == "1":   # Continente (NUTS 1)
-            continue
         else:
             raise ValueError(f"unexpected place {code} {name}")
         total = vals.pop("T")
@@ -87,6 +91,12 @@ def transform() -> tuple[pd.DataFrame, dict]:
                       variable="religion", category=schema.NO_DATA_CATEGORY, value=None, share=None,
                       source_id=SOURCE_ID)
                  for rid in nuts.loc[nuts["level"] == level, "region_id"] if (level, rid) not in have]
+    hist = pd.read_csv(schema.BOUNDARIES_DIR / f"{HIST}.regions.csv", dtype=str)
+    if not ((hist["region_id"] == "PT-HIST-1") & (hist["level"] == "NUTS2")).any():
+        raise ValueError(f"PT-HIST-1 (Continente) not in {HIST}.regions.csv")
+    rows += [dict(region_id=rid, level="NUTS2", boundary_version=HIST, year=YEAR, layer="religion",
+                  variable="religion", category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
+             for rid in hist.loc[hist["level"] == "NUTS2", "region_id"] if ("NUTS2", rid) not in have]
     df = schema.coerce(pd.DataFrame(rows)[schema.COLUMNS])
     missing = set(catalog.index) - set(df.loc[df["boundary_version"] == DISTRICTS, "region_id"])
     if missing:

@@ -147,6 +147,18 @@ export function resolveKeys(input: ResolveInput): (string | null)[] {
       keys[0];
     for (const i of members) if (inVersion(chosen, i) && (!unversioned(chosen, i) || hasPayload(chosen, i))) out[i] = chosen;
   }
+  // A historic unit (a published unit that no longer matches today's regions, e.g. Mazowieckie before its split into
+  // two NUTS 2 regions: pipeline/build_historic_units.py) gives way to today's regions as soon as one of them has
+  // figures for the key as new as its own, so the two never overlap.
+  props.forEach((p, i) => {
+    const key = out[i];
+    if (key === null || p.historic !== true || !Array.isArray(p.components) || !drawable(key, i)) return;
+    const own = yearOf?.(key, i) ?? -Infinity;
+    const byId = indexById(props);
+    const newer = p.components.some((c) => (byId.get(String(c)) ?? []).some((j) =>
+      j !== i && props[j].historic !== true && out[j] === key && drawable(key, j) && (yearOf?.(key, j) ?? -Infinity) >= own));
+    if (newer) out[i] = null;
+  });
   // A derived unit (the union of regions published only together, e.g. German Kreise in the foreigners' register)
   // drawn with figures hides the regions it is made of, which have only "no data" for that key.
   props.forEach((p, i) => {

@@ -45,7 +45,8 @@ def test_fold_and_case():
 def test_processed():
     df = schema.coerce(schema.read_table(PROCESSED))
     cat = pd.read_csv(CATALOG, dtype=str)
-    assert set(df["region_id"]) == set(cat["region_id"])
+    # the seven parishes plus Andorra as one country unit (NUTS 0 "AD")
+    assert set(df["region_id"]) == set(cat["region_id"]) | {"AD"}
     assert set(zip(df["layer"], df["variable"])) == {("culture", "citizenship_country"), ("culture", "country_of_birth")}
     assert {"ANDORRANS", "ANDORRA"} <= set(df["category"]) and "TOTAL" not in set(df["category"])
     shares = df.groupby(["region_id", "variable"])["share"].sum()

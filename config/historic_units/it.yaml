@@ -1,0 +1,57 @@
+# Historic units of Italy (pipeline/build_historic_units.py, user decision 2026-12-10).
+# Written by pipeline/build_istat_historic_config.py: do not edit by hand.
+version: ITHIST
+country: IT
+definition: >-
+  Provinces and regions of the 2001 census (and the 1991 regions, the same territory) whose territory is not one
+  of today's NUTS 2024 regions. Each 2001 municipality of the ISTAT census files is followed through ISTAT's list
+  of administrative changes since 1991 (SITUAS report 129) to the LAU 2024 units it lies in today
+  (pipeline/istat_territory.py); a unit is the union of the NUTS 2024 regions (old Milano, old Ascoli Piceno) or
+  of the LAU 2024 units (data/boundaries/sources/it_hist_lau2024.csv) its municipalities became. Transfers of a
+  piece of land between two existing municipalities are not followed (one between provinces since 1991:
+  Posada / Budoni, 2011, inside the 2001 province of Nuoro).
+units:
+  - id: IT-HIST-ITI3
+    level: NUTS2
+    name: "Marche"
+    lau2024_csv: data/boundaries/sources/it_hist_lau2024.csv
+  - id: IT-HIST-015
+    level: NUTS3
+    name: "Milano"
+    nuts2024: [ITC4C, ITC4D]
+  - id: IT-HIST-041
+    level: NUTS3
+    name: "Pesaro e Urbino"
+    lau2024_csv: data/boundaries/sources/it_hist_lau2024.csv
+  - id: IT-HIST-044
+    level: NUTS3
+    name: "Ascoli Piceno"
+    nuts2024: [ITI34, ITI35]
+  - id: IT-HIST-071
+    level: NUTS3
+    name: "Foggia"
+    lau2024_csv: data/boundaries/sources/it_hist_lau2024.csv
+  - id: IT-HIST-072
+    level: NUTS3
+    name: "Bari"
+    lau2024_csv: data/boundaries/sources/it_hist_lau2024.csv
+  - id: IT-HIST-090
+    level: NUTS3
+    name: "Sassari"
+    lau2024_csv: data/boundaries/sources/it_hist_lau2024.csv
+  - id: IT-HIST-091
+    level: NUTS3
+    name: "Nuoro"
+    lau2024_csv: data/boundaries/sources/it_hist_lau2024.csv
+  - id: IT-HIST-092
+    level: NUTS3
+    name: "Cagliari"
+    lau2024_csv: data/boundaries/sources/it_hist_lau2024.csv
+  - id: IT-HIST-095
+    level: NUTS3
+    name: "Oristano"
+    lau2024_csv: data/boundaries/sources/it_hist_lau2024.csv
+  - id: IT-HIST-099
+    level: NUTS3
+    name: "Rimini"
+    lau2024_csv: data/boundaries/sources/it_hist_lau2024.csv

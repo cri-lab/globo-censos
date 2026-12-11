@@ -23,16 +23,25 @@ Levels and tables:
          31 Dec 2000 from table 3 of the 2005 edition (Germany 1998-2005).
   NUTS2  - the Länder that are a single NUTS 2 2024 unit (Berlin, Brandenburg, Bremen, Hamburg,
            Mecklenburg-Vorpommern, Saarland, Sachsen-Anhalt, Schleswig-Holstein, Thüringen): table 10 (2005, 2015,
-           2020). The other Länder are NUTS 1 units, not drawn (as in transform_destatis_azr.py).
+           2020). The other Länder are NUTS 1 units: in a year where none of their NUTS 2 regions has a figure
+           (2005: no Regierungsbezirke are published), the Land row of table 10 is drawn on the historic unit
+           DE-HIST-L<Land code> of version DEHIST (the union of its NUTS 2 2024 regions, level NUTS2; user decision
+           2026-12-10, config/historic_units/de.yaml).
          - Regierungsbezirke / statistical regions / former Regierungsbezirke and Direktionsbezirke: table 18 (top 5)
            of 2015 and 2020, kept when the Kreise listed under them are exactly the Kreise of one NUTS 2 2024 unit.
   NUTS3  Kreise / kreisfreie Städte, table 18 of 2015 and 2020 (the 5 most frequent citizenships + total). The
          table is on the Kreise of its reference date, in official order (AGS); rows are matched to the Kreise of
-         LAU 2024 in that order and checked by name. Kreise changed after the reference date stay 'no data' (a
-         figure is never split, and top-5 lists cannot be added up): 2015 -> Göttingen (Göttingen + Osterode am
-         Harz merged on 1 Nov 2016); 2015 and 2020 -> Wartburgkreis (Eisenach merged into it on 1 Jul 2021); Kreise
-         whose territory changed later under the same key (BORDER_CHANGES: Bremen, Bremerhaven and seven
-         Thuringian Kreise in 2015, Eichsfeld and Unstrut-Hainich-Kreis in 2020). Kassel city +
+         LAU 2024 in that order and checked by name. Each Kreis of the reference date goes where
+         pipeline/build_germany_historic_units.py places the Kreise of 31 Dec of that year
+         (data/boundaries/sources/de_hist_kreise.csv, user decision 2026-12-10, hybrid rule; a figure is never
+         split, and top-5 lists cannot be added up): on today's NUTS 3 region when it holds the same people, or
+         all but less than 1 % of them (territory note, config/territory_notes/de.yaml); otherwise on a historic
+         unit of version DEHIST: 2015 -> Göttingen and Osterode am Harz (merged on 1 Nov 2016); 2015 and 2020 ->
+         Eisenach and the Wartburgkreis (merged on 1 Jul 2021); the Thuringian Kreise whose municipalities merged
+         across Kreis boundaries in 2019-2024 (2015: seven Kreise and Suhl, 2020: Eichsfeld and
+         Unstrut-Hainich-Kreis). Measured with the Gemeindeverzeichnis of 31 Dec of the year and the populations of
+         the moved pieces published in the Destatis territorial change files. Every DEHIST unit of a level used in a
+         year without a figure that year gets 'no data'. Kassel city +
          district, Cottbus + Spree-Neiße and the whole Saarland are published only together: as in
          destatis_azr2025 (QUESTIONS.md Q65 = B), they are the NUTS3-level units of the derived boundary version
          DEAZR2025 (the Saarland unit takes the Saarland row of table 18).
@@ -74,7 +83,8 @@ NAME = "deutschland_destatis_azr_timeline"
 LABELS_2025 = schema.PROCESSED_DIR / "deutschland_destatis_azr.labels_en.json"
 LAYER = "culture"
 VARIABLE = "foreign_citizenship_country"
-BV, DERIVED_VERSION = "NUTS2024", "DEAZR2025"
+BV, DERIVED_VERSION, HIST_VERSION = "NUTS2024", "DEAZR2025", "DEHIST"
+HIST_KREISE = schema.BOUNDARIES_DIR / "sources" / "de_hist_kreise.csv"   # build_germany_historic_units.py
 WB = {2005: "2010200057005.xls", 2015: "2010200157005_korr03082016.xlsx", 2020: "2010200207005_akt12042021.xlsx"}
 # (year: (workbook year, sheet, kind)) kind "t10" = table 10 (Länder), "t3" = table 3 (Germany, several years)
 NATIONAL = {2000: (2005, "Tabelle 3a", "t3"), 2005: (2005, "Tabelle 10 I", "t10"), 2010: (2015, "Tabelle 3a", "t3"),
@@ -97,19 +107,12 @@ LAND = {"01": "Schleswig-Holstein", "02": "Hamburg", "03": "Niedersachsen", "04"
 AGGREGATE = ("Regierungsbezirk", "Statistische Region", "Direktionsbezirk")
 # Kreise published together with another one (row Kreis: [its Kreise]); the partner has no row of its own
 MERGED = {"06611": ["06611", "06633"], "12052": ["12052", "12071"]}
-# Kreise of the reference date that differ from LAU 2024: {year: {2024 Kreis: [(Kreis of the year, name)]}}; the 2024
-# Kreis is 'no data' that year; SUCCESSOR only places the old Kreise in their NUTS 2 unit
+# Kreise of the reference date whose key is not a Kreis of LAU 2024: {year: {2024 Kreis: [(Kreis of the year, name)]}}
+# (the rows of table 18 in official order); where every Kreis goes is decided by de_hist_kreise.csv; SUCCESSOR only
+# places the old Kreise in their NUTS 2 unit
 EISENACH = {"16063": [("16056", "Eisenach"), ("16063", "Wartburgkreis")]}            # merged 1 Jul 2021
 OLD_KREISE = {2015: {"03159": [("03152", "Göttingen"), ("03156", "Osterode am Harz")], **EISENACH},  # 1 Nov 2016
               2020: EISENACH}
-# Kreise with the same key but another territory than in LAU 2024 (municipalities moved between Kreise later):
-# published area on 31 Dec of the year differs by more than 1 % from 31 Dec 2023 (Destatis Gemeindeverzeichnis,
-# data/raw/deutschland/destatis_gv_population_match/ against ../destatis_gv_population/31122023_Auszug_GV.xlsx,
-# checked by population_match_destatis_germany.py): 'no data' that year, their figure is on another territory.
-# Bremen <-> Bremerhaven and seven Thuringian Kreise changed after 31 Dec 2015; Eichsfeld and Unstrut-Hainich-Kreis
-# again after 31 Dec 2020.
-BORDER_CHANGES = {2015: {"04011", "04012", "16054", "16061", "16064", "16066", "16070", "16072", "16073"},
-                  2020: {"16061", "16064"}}
 SUCCESSOR = {"03152": "03159", "03156": "03159", "16056": "16063"}
 # Table 10/3 names whose ISO code is not found by name in the Destatis code list
 ISO_ALIAS = {"Tschechische Republik": "CZ", "Vereinigte Staaten/USA": "US", "Vereinigte Staaten (USA)": "US",
@@ -276,8 +279,9 @@ def base(name: str) -> str:
     return s.split(",")[0].strip()
 
 
-def kreise(year: int, blocks, kreis_nuts3: dict[str, str], names: dict[str, str]):
-    """Table 18 rows -> ({NUTS 3: counts}, {derived id: counts}, {NUTS 2: counts}, {2024 NUTS 3 left 'no data'})."""
+def kreise(year: int, blocks, kreis_nuts3: dict[str, str], names: dict[str, str], place: dict[str, tuple]):
+    """Table 18 rows -> ({NUTS 3: counts}, {derived id: counts}, {NUTS 2: counts}, {DEHIST unit: counts}).
+    place: {Kreis of the year: (kind, region id)} from de_hist_kreise.csv."""
     nuts2_kreise: dict[str, set[str]] = {}
     for k, n3 in kreis_nuts3.items():
         nuts2_kreise.setdefault(n3[:4], set()).add(k)
@@ -290,7 +294,7 @@ def kreise(year: int, blocks, kreis_nuts3: dict[str, str], names: dict[str, str]
     for v in expected.values():
         v.sort()
     lands = sorted(LAND)
-    n3, merged, n2, problems = {}, {}, {}, []
+    n3, merged, n2, hist, problems = {}, {}, {}, {}, []
     li, queue, agg = -1, [], None
 
     def close_aggregate():
@@ -333,15 +337,20 @@ def kreise(year: int, blocks, kreis_nuts3: dict[str, str], names: dict[str, str]
             agg[1].update(SUCCESSOR.get(m, m) for m in members)
         if len(members) > 1:
             merged[derived_id(kreis_nuts3[m] for m in members)] = counts
-        elif ags in kreis_nuts3 and ags not in OLD_KREISE.get(year, {}) and ags not in BORDER_CHANGES.get(year, ()):
-            n3[kreis_nuts3[ags]] = counts
+        elif ags not in place:
+            problems.append(f"{ags} {nm!r} not in {HIST_KREISE.name} for {year}")
+        elif place[ags][0] == "hist":
+            hist[place[ags][1]] = counts
+        else:
+            if place[ags][1] in n3:
+                problems.append(f"two Kreise on {place[ags][1]}")
+            n3[place[ags][1]] = counts
     close_aggregate()
     if queue or li != len(lands) - 1:
         problems.append(f"table 18 {year} ended early: {queue}")
     if problems:
         raise ValueError("table 18 %d:\n  " % year + "\n  ".join(problems))
-    changed = {kreis_nuts3[k] for k in [*OLD_KREISE.get(year, {}), *BORDER_CHANGES.get(year, ())]}
-    return n3, merged, n2, changed
+    return n3, merged, n2, hist
 
 
 def taken(out_stem: str) -> set[tuple[str, int]]:
@@ -417,7 +426,8 @@ def no_data(year: int, level: str, bv: str, have, cat: pd.DataFrame) -> list[dic
 
 def transform(out_stem: str = NAME) -> tuple[pd.DataFrame, dict]:
     cat = pd.concat([pd.read_csv(schema.BOUNDARIES_DIR / f"{v}.regions.csv", dtype=str, keep_default_na=False)
-                     for v in (BV, DERIVED_VERSION)])
+                     for v in (BV, DERIVED_VERSION, HIST_VERSION)])
+    places = pd.read_csv(HIST_KREISE, dtype={"kreis": str})
     lau = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.nuts2024.csv", dtype=str)
     lau = lau[lau["lau_id"].str.startswith("DE_")]
     kreis_nuts3 = dict(zip(lau["lau_id"].str[3:8], lau["nuts3"]))
@@ -441,22 +451,33 @@ def transform(out_stem: str = NAME) -> tuple[pd.DataFrame, dict]:
         else:
             de, n2 = table3(wb_year, sh, year), {}
         iso_name, name_iso = iso_names(set(de))
-        n3, merged = {}, {}
+        n3, merged, hist = {}, {}, {}
         if year in KREISE:
             blocks = [(n, {(iso_name[c] if c != OTHER5 else c): v for c, v in s.items()}) for n, s in table18(year)]
-            n3, merged, n2_t18, changed = kreise(year, blocks, kreis_nuts3, names)
+            pl = places[places["year"] == year]
+            place = {k: (kind, rid) for k, kind, rid in zip(pl["kreis"], pl["kind"], pl["region_id"])}
+            n3, merged, n2_t18, hist = kreise(year, blocks, kreis_nuts3, names, place)
             n2 = {**n2_t18, **n2}                       # table 10 (all listed citizenships) wins for the Länder
-            for c in {c for s in [*n3.values(), *merged.values(), *n2.values()] for c in s}:
+            for c in {c for s in [*n3.values(), *merged.values(), *n2.values(), *hist.values()] for c in s}:
                 used.setdefault(c, name_iso.get(c) or next((i for i, n in iso_name.items() if n == c), None))
-        for c in {c for s in [de, *n2.values()] for c in s}:
+        # Länder split into several NUTS 2 regions, none of them with a figure this year: the Land unit
+        hist_n2 = {}
+        if kind == "t10":
+            for code, land in LAND.items():
+                units = land_nuts2.get(code, set())
+                if len(units) > 1 and not units & set(n2) and f"DE-HIST-L{code}" in set(cat["region_id"]):
+                    hist_n2[f"DE-HIST-L{code}"] = t10[land]
+        for c in {c for s in [de, *n2.values(), *hist_n2.values()] for c in s}:
             used.setdefault(c, name_iso.get(c))
         rows += series_rows(year, "NUTS0", BV, {"DE": de}) + no_data(year, "NUTS0", BV, {"DE"}, cat)
         if n2:
             rows += series_rows(year, "NUTS2", BV, n2) + no_data(year, "NUTS2", BV, n2, cat)
+            rows += series_rows(year, "NUTS2", HIST_VERSION, hist_n2) + no_data(year, "NUTS2", HIST_VERSION, hist_n2, cat)
         if n3:
             rows += series_rows(year, "NUTS3", BV, n3) + no_data(year, "NUTS3", BV, n3, cat)
             rows += series_rows(year, "NUTS3", DERIVED_VERSION, merged)
             rows += no_data(year, "NUTS3", DERIVED_VERSION, merged, cat)
+            rows += series_rows(year, "NUTS3", HIST_VERSION, hist) + no_data(year, "NUTS3", HIST_VERSION, hist, cat)
     labels = english(set(used), {n: i for n, i in used.items() if i})
     return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), {VARIABLE: labels}
 

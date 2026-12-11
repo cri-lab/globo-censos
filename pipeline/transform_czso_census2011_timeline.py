@@ -41,14 +41,15 @@ English labels: the ones of the same categories in the 2021 census where the wor
 plain English name (ČSÚ publishes no English labels for this file).
 
 Geography: the file is on the territorial structure of 26 March 2011. The country and the kraje (NUTS 3, matched by
-name and checked to add up to the country) are used, and the NUTS 2 cohesion regions as sums of their kraje. Kraje whose
-boundary changed on 1 January 2016 are left as 'no data' (Act No. 15/2015 Coll.): Středočeský and Plzeňský, when the
-Brdy military area (27 inhabitants in this file) was abolished and its land shared among municipalities of both;
-Karlovarský and Ústecký (Hradiště area), Jihomoravský and Olomoucký (Březina area), Olomoucký and Moravskoslezský
-(Libavá area), whose military areas were reduced and land handed to municipalities across the kraj boundary. NUTS 2
-regions containing a changed kraj are 'no data' too (CZ02, CZ03, CZ06, CZ07, CZ08), except Severozápad (CZ04), whose
-only change is between its own two kraje, so the sum of both is still exact. Municipalities are not used (no 2011 municipal boundaries to
-check the many changes since 2011 against). Every other region of the levels used gets 'no data'.
+name and checked to add up to the country) are used, and the NUTS 2 cohesion regions as sums of their kraje. Kraj
+boundaries changed on 1 January 2016 (Act No. 15/2015 Coll.: land of the Brdy military area, abolished, went to
+municipalities of Středočeský and Plzeňský; land of the Hradiště, Březina and Libavá areas to municipalities of
+Ústecký, Olomoucký and Moravskoslezský kraj); no whole municipality changed kraj. These are small changes (user
+decision 2026-12-10, hybrid rule): the people concerned are at most the whole population of those military areas,
+under 0.2 % of every kraj and cohesion region concerned (pipeline/historic_members_cz.py, ČSÚ municipal populations
+of 1 January 2011; checked below to stay under 1 % when that file is present), so every kraj and cohesion region keeps
+its figures on today's code with a territory note (config/territory_notes/cz.yaml; NOTED). Municipalities are not
+used (no 2011 municipal boundaries to check the many changes since 2011 against). Every other region of the levels used gets 'no data'.
 """
 from __future__ import annotations
 
@@ -63,6 +64,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import historic_members_cz as hc  # noqa: E402
 
 SOURCE_ID = "cesko/czso_census2011_timeline"
 RAW = schema.RAW_DIR / "cesko" / "czso_census2011_timeline"
@@ -103,7 +105,8 @@ CITIZENSHIP_EN = {
     "Bývalá jugoslávská republika Makedonie": "Former Yugoslav Republic of Macedonia",
     "Kongo, demokratická republika": "Congo, Democratic Republic",
     "Korea, lidově demokratická republika": "Korea, Democratic People's Republic", "Korea": "Korea",
-    "Sýrie": "Syria",
+    "Sýrie": "Syria", "Spojené království": "United Kingdom", "Kongo": "Congo",
+    "Pobřeží Slonoviny": "Côte d’Ivoire", "Srí Lanka": "Sri Lanka", "Moldavská republika": "Moldova",   # spellings not in the cizinci labels (2026-12-10)
 }
 # Combinations checked but not written. Empty since Q134 = B (2026-12-06): the national citizenship is the sum of the
 # kraje and the Eurostat 2011 figure for Czechia is left out by the Eurostat timeline transform.
@@ -123,9 +126,10 @@ VARIABLES = [
      RESIDUAL_RELIGION),
 ]
 CHURCHES_OF = ("vse5131", ["vse5141", "vse5151", "vse5161", "vse5171", "vse5181"])
-CHANGED_NUTS3 = {"CZ020", "CZ032",          # Středočeský, Plzeňský: Brdy military area abolished 2016
-                 "CZ041", "CZ042",          # Karlovarský, Ústecký: Hradiště military area reduced 2016
-                 "CZ064", "CZ071", "CZ080"}  # Jihomoravský, Olomoucký, Moravskoslezský: Březina, Libavá reduced 2016
+# Kraje left out because their boundary changed: none since 2026-12-10 (small changes, territory notes). The regions
+# whose territory then differed slightly (2016 military areas Brdy, Hradiště, Březina, Libavá):
+NOTED = {"CZ020", "CZ032", "CZ041", "CZ042", "CZ064", "CZ071", "CZ080", "CZ02", "CZ03", "CZ06", "CZ07", "CZ08"}
+CHANGED_NUTS3: set[str] = set()
 INTERNAL_NUTS2 = {"CZ04"}                   # changes only between its own kraje: the sum is still exact
 NUTS3_TO_NUTS2 = lambda r: r[:4]            # noqa: E731
 
@@ -204,7 +208,18 @@ def citizenship_labels(categories) -> dict[str, str]:
     codelist: dict[str, str] = {}
     for per_variable in json.loads(COUNTRY_LABELS.read_text(encoding="utf-8")).values():
         codelist.update(per_variable)
+    # the sidecar holds only the countries the cizinci source uses; the rest from ČSÚ's codelist of countries itself
+    # (code list 86, short and full names, cs -> en by code), downloaded with that source
+    raw = schema.RAW_DIR / "cesko" / "czso_cizinci"
+    cs, en = (pd.read_csv(raw / f"cis86_{x}.csv", dtype=str) for x in ("cs", "en"))
+    en_by_code = dict(zip(en["chodnota"], en["zkrtext"]))
+    for col in ("text", "zkrtext"):
+        for code, name in zip(cs["chodnota"], cs[col]):
+            codelist.setdefault(name, en_by_code.get(code))
     residuals = set(CITIZENSHIP_GROUPS.values())
+    missing = [c for c in categories if c not in residuals and not (CITIZENSHIP_EN.get(c) or codelist.get(c))]
+    if missing:
+        raise ValueError(f"no English name for {missing}")
     return {c: c if c in residuals else CITIZENSHIP_EN.get(c) or codelist[c] for c in categories}
 
 
@@ -246,6 +261,10 @@ def transform() -> tuple[pd.DataFrame, dict]:
     if len(brdy) != 1:
         raise ValueError("Brdy military area not found")
 
+    if hc.OBY.exists():
+        shares = hc.shares(YEAR)
+        if not set(shares) <= NOTED | {"CZ04"} or max(shares.values()) >= hc.SMALL:
+            raise ValueError(f"territorial changes {shares} are not the small ones of NOTED")
     units = {"CZ": ("NUTS0", country.iloc[0])}
     for _, r in kraje.iterrows():
         rid = nuts3_by_name[r["nazev"]]

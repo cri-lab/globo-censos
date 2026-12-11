@@ -51,7 +51,8 @@ def test_portugal_census2001():
     assert pt_total["citizenship_country"] == pt_total["country_of_birth"] == 10356117
     assert pt_total["religion"] == 8699515                                  # aged 15+
     regions = d.drop_duplicates(["variable", "region_id"]).groupby("variable")["region_id"].apply(set)
-    assert regions["citizenship_country"] == {"PT", "PT11", "PT15", "PT20", "PT30", "PT150", "PT200", "PT300"}
+    assert regions["citizenship_country"] == {"PT", "PT11", "PT15", "PT20", "PT30", "PT150", "PT200", "PT300",
+                                              "PT-HIST-16", "PT-HIST-17", "PT-HIST-18"}   # NUTS 2002 regions (Q168)
     assert {"PT111", "PT112", "PT1A0", "PT1B0", "PT1A", "PT1B"} <= regions["religion"]
     assert not regions["religion"] & {"PT16", "PT1C", "PT1D", "PT119", "PT11A"}  # redrawn since 2002
     assert _value(d, "PT", "citizenship_country", "Cabo Verde") == 33145

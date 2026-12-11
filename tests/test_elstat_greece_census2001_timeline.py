@@ -32,7 +32,7 @@ def test_greece_census2001():
     assert total["NUTS2", "EL30"] == 3894573
     assert total["NUTS3", "EL651"] == 102392 + 91326                         # Argolida + Arcadia
     regions = d.drop_duplicates("region_id").groupby("level").size()
-    assert regions["NUTS2"] == 13 and regions["NUTS3"] == 48
+    assert regions["NUTS2"] == 13 and regions["NUTS3"] == 49
     gaps = set(df.loc[df["category"] == schema.NO_DATA_CATEGORY, "region_id"])
     assert {"EL301", "EL302", "EL303", "EL304"} <= gaps                       # Athens nomarchy never split
     assert _value(d, "EL", "Ελληνική (1)") == 10171906

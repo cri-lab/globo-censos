@@ -37,7 +37,8 @@ def test_sweden():
     for y in (2000, 2001):
         assert len(lau[y]) == 288 and not {"SE_0330", "SE_0380"} & set(lau[y])       # Knivsta split from Uppsala 2003
         n3 = set(cob.loc[(cob["level"] == "NUTS3") & (cob["year"] == y), "region_id"])
-        assert len(n3) == 19 and not {"SE121", "SE125"} & n3                       # Heby changed county in 2007
+        assert len(n3) == 21 and not {"SE121", "SE125"} & n3                       # Heby changed county in 2007
+        assert {"SE-HIST-03", "SE-HIST-19"} <= n3                                  # their 2000 counties (Q168)
     se_total = cob[cob["region_id"] == "SE"].groupby("year")["value"].sum()
     j = json.loads((se.RAW / "BefolkningNy_total.json").read_text(encoding="utf-8"))   # SCB's published total
     published = dict(zip(j["dimension"]["Tid"]["category"]["index"], j["value"]))
@@ -119,10 +120,10 @@ def test_italy():
     d = _check(df, list(range(2002, 2025)), "italia/")   # every year of the RCS series before the newest (2025)
     n3 = d[(d["level"] == "NUTS3") & (d["variable"] == "citizenship_country")]
     y2021 = set(n3[n3["year"] == 2021]["region_id"])
-    # Montecopiolo and Sassofeltrio moved from Pesaro e Urbino to Rimini in June 2021: both provinces are left out.
-    assert len(y2021) == 105 and not {"ITI31", "ITH59"} & y2021
+    # Montecopiolo and Sassofeltrio moved from Pesaro e Urbino to Rimini in June 2021: territory note (Q168)
+    assert len(y2021) == 107 and {"ITI31", "ITH59"} <= y2021
     old = set(n3[n3["year"] == 2011]["region_id"])
-    assert not any(r.startswith("ITG2") for r in old)                       # Sardinia before the 2016 reform
+    assert {"ITG2D", "ITG2E", "ITG2F", "ITG2G", "ITG2H"} <= old             # ISTAT republished it on today's provinces
     assert "Serbia" in labels["citizenship_country"].values()
 
 
@@ -171,7 +172,7 @@ def test_austria():
     states = {f"AT{i}" for i in (11, 12, 13, 21, 22, 31, 32, 33, 34)}
     assert set(d["region_id"]) == {"AT"} | states
     birth21 = d[(d["variable"] == "country_of_birth") & (d["year"] == 2021)]
-    assert "AT32" not in set(birth21["region_id"])   # a "." cell in Salzburg's column
+    assert "AT32" in set(birth21["region_id"])   # a "." cell in Salzburg's column = Austria minus the other states (0)
     assert "Österreich" in labels["citizenship_country"]
 
 
@@ -356,9 +357,9 @@ def test_czechia_census2011():
     d = _check(df, [2011], "cesko/")
     regions = set(d["region_id"])
     counts = d.groupby("variable")["region_id"].nunique()                 # country + 7 kraje + 3 cohesion regions
-    assert counts.eq(11).all()
-    assert not regions & {"CZ020", "CZ032", "CZ041", "CZ042", "CZ064", "CZ071", "CZ080",
-                          "CZ02", "CZ03", "CZ06", "CZ07", "CZ08"}         # boundary changed in 2016 (military areas)
+    assert counts.eq(23).all()
+    assert {"CZ020", "CZ032", "CZ041", "CZ042", "CZ064", "CZ071", "CZ080",
+            "CZ02", "CZ03", "CZ06", "CZ07", "CZ08"} <= regions             # military areas 2016: territory notes (Q168)
     assert "CZ04" in regions                                              # change only between its own kraje
     eth = d[(d["variable"] == "ethnicity") & (d["region_id"] == "CZ")].set_index("category")["value"]
     assert eth["národnost česká"] == 6711624 and eth[cz.RESIDUAL_ETHNICITY] > 0
@@ -398,7 +399,7 @@ def test_poland_census2011():
     d = _check(df, [2011], "polska/")
     regions = d.groupby("variable")["region_id"].nunique()
     national_only = ["citizenship", "country_of_birth"]                  # Tab9 / Tab10: country only
-    assert regions.drop(national_only).eq(16).all() and regions[national_only].eq(1).all()   # country + 15 voivodeships
+    assert regions.drop(national_only).eq(17).all() and regions[national_only].eq(1).all()   # country + 15 voivodeships
     pl0 = d[d["region_id"] == "PL"].set_index(["variable", "category"])["value"]
     assert pl0[("citizenship", "Nieposiadający obywatelstwa polskiego")] == 57456
     assert pl0[("country_of_birth", "inny kraj")] == 674866 and pl0["country_of_birth"].sum() == 38511824
@@ -673,7 +674,7 @@ def test_greece_census2011():
     ctz = _national(d, "citizenship_country")
     assert ctz.sum() == 10816286 and ctz["Ελλάδα(1)"] == 9904286
     nd = _df(el11)
-    assert set(nd[nd["category"] == schema.NO_DATA_CATEGORY]["region_id"]) >= {"EL52", "EL527"}   # Mount Athos
+    assert set(nd[nd["category"] == schema.NO_DATA_CATEGORY]["region_id"]) >= {"EL527"}   # Mount Athos
 
 
 import transform_destatis_germany_zensus2011_timeline as de11  # noqa: E402
@@ -814,7 +815,7 @@ def test_slovenia_foreigners():
     si11 = d[(d["region_id"] == "SI") & (d["year"] == 2011)].set_index("category")["value"]
     assert si11["Nekdanja Jugoslavija"] == 72595
     n3 = set(d[(d["level"] == "NUTS3") & (d["year"] == 2011)]["region_id"])
-    assert len(n3) == 8 and not n3 & {"SI034", "SI035", "SI036", "SI041"}
+    assert len(n3) == 12 and not n3 & {"SI034", "SI035", "SI036", "SI041"}   # these on SI-HIST units (Q168)
 
 
 import transform_czso_handbook2012_timeline as czh  # noqa: E402
@@ -874,8 +875,8 @@ def test_portugal_religion_1991():
     df, labels = pthist.transform()
     d = _check(df, [1991], "portugal/")
     assert set(d["variable"]) == {"religion"}
-    assert d.groupby("level")["region_id"].nunique().to_dict() == {"NUTS0": 1, "NUTS2": 2, "NUTS3": 29}
-    assert set(d.loc[d["level"] == "NUTS2", "region_id"]) == {"PT20", "PT30"}
+    assert d.groupby("level")["region_id"].nunique().to_dict() == {"NUTS0": 1, "NUTS2": 3, "NUTS3": 29}
+    assert set(d.loc[d["level"] == "NUTS2", "region_id"]) == {"PT20", "PT30", "PT-HIST-1"}
     assert set(d.loc[d["level"] == "NUTS3", "boundary_version"]) == {"PTDIS2024"}
     # the districts and islands add up to Portugal for every group (nothing dropped or double counted)
     units = d[d["level"] == "NUTS3"].groupby("category")["value"].sum()
@@ -908,11 +909,13 @@ import transform_istat_italy_seriestoriche_timeline as it91  # noqa: E402
 def test_italy_citizenship_1991():
     df = _df(it91)
     d = _check(df, [1991], "italia/")
-    assert d["region_id"].nunique() == 19 and set(d["level"]) == {"NUTS2"}
+    assert d["region_id"].nunique() == 21 and set(d["level"]) == {"NUTS2"}
     pie = d[d["region_id"] == "ITC1"].set_index("category")["value"]
     assert pie["Stranieri residenti"] == 24709 and pie.sum() == 4302565
     nd = set(df[df["category"] == schema.NO_DATA_CATEGORY]["region_id"])
-    assert {"ITI3", "ITH5"} <= nd
+    # Marche 1991 is drawn as its historic unit (IT-HIST-ITI3); Emilia-Romagna carries its figure with a territory
+    # note for the Montefeltro municipalities (Q168)
+    assert "ITI3" in nd and "ITH5" not in nd and "IT-HIST-ITI3" in set(d["region_id"])
 
 
 import transform_acs1_timeline as acs1  # noqa: E402

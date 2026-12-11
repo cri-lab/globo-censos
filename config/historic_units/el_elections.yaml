@@ -1,0 +1,15 @@
+# Election-mode units of Greece that EU-NED publishes at another NUTS level (pipeline/build_historic_units.py,
+# user decision 2026-12-10, hybrid rule). Kept apart from el.yaml (other sources of Greece) to avoid edit conflicts.
+version: ELELHIST
+country: EL
+definition: >-
+  EU-NED v2.0 (data/raw/europa/euned_national, eu_ned_national_nuts2024.tab) publishes Attica (EL30) at NUTS 2 for the elections 1990-2019
+  (regionname "ATTIKI") while the rest of the country is published at NUTS 3. The figure is drawn at the NUTS 3 level
+  over the whole NUTS 2 region, which is the exact union of its NUTS 2024 NUTS 3 regions EL301, EL302, EL303, EL304, EL305, EL306, EL307
+  (data/boundaries/NUTS2024.regions.csv, GISCO: NUTS 3 codes nest in their NUTS 2 code). Nothing is split.
+units:
+  - id: EL-ELHIST-EL30
+    level: NUTS3
+    name: Aττική
+    name_en: Attica
+    nuts2024: [EL301, EL302, EL303, EL304, EL305, EL306, EL307]

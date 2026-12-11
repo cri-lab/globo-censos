@@ -1,0 +1,763 @@
+[
+ {
+  "source": "switzerland/bfs_vz2000_timeline",
+  "regions": [
+   "CH021",
+   "CH022"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "Clavaleyres (53 inhabitants in 2000) belonged to the canton of Bern, not Fribourg (it joined Murten/Morat in 2022)"
+ },
+ {
+  "source": "cesko/czso_census2001_timeline",
+  "regions": [
+   "CZ071",
+   "CZ080",
+   "CZ07",
+   "CZ08"
+  ],
+  "from": 2001,
+  "to": 2001,
+  "change": "Huzová, Moravský Beroun and Norberčany belonged to Moravskoslezský kraj (Moravia-Silesia), not Olomoucký kraj (Central Moravia); part of the Libavá military area, in Olomoucký kraj, was later given to Moravskoslezský kraj"
+ },
+ {
+  "source": "cesko/czso_census2001_timeline",
+  "regions": [
+   "CZ020",
+   "CZ032",
+   "CZ02",
+   "CZ03"
+  ],
+  "from": 2001,
+  "to": 2001,
+  "change": "the Brdy military area, abolished in 2016, belonged to Středočeský kraj; part of its land is now in Plzeňský kraj"
+ },
+ {
+  "source": "cesko/czso_census2001_timeline",
+  "regions": [
+   "CZ041",
+   "CZ042"
+  ],
+  "from": 2001,
+  "to": 2001,
+  "change": "part of the land now in Ústecký kraj belonged to the Hradiště military area, in Karlovarský kraj"
+ },
+ {
+  "source": "cesko/czso_census2001_timeline",
+  "regions": [
+   "CZ-HIST-2001-CZ064",
+   "CZ06",
+   "CZ071",
+   "CZ07"
+  ],
+  "from": 2001,
+  "to": 2001,
+  "change": "part of the land now in Olomoucký kraj belonged to the Březina military area, in Jihomoravský kraj"
+ },
+ {
+  "source": "cesko/czso_census2011_timeline",
+  "regions": [
+   "CZ071",
+   "CZ080",
+   "CZ07",
+   "CZ08"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "part of the land now in Moravskoslezský kraj belonged to the Libavá military area, in Olomoucký kraj, and part of the land now in Olomoucký kraj to the Březina military area, in Jihomoravský kraj"
+ },
+ {
+  "source": "cesko/czso_census2011_timeline",
+  "regions": [
+   "CZ064",
+   "CZ06"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "part of the land now in Olomoucký kraj belonged to the Březina military area, in Jihomoravský kraj"
+ },
+ {
+  "source": "cesko/czso_census2011_timeline",
+  "regions": [
+   "CZ020",
+   "CZ032",
+   "CZ02",
+   "CZ03"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "the Brdy military area, abolished in 2016, belonged to Středočeský kraj; part of its land is now in Plzeňský kraj"
+ },
+ {
+  "source": "cesko/czso_census2011_timeline",
+  "regions": [
+   "CZ041",
+   "CZ042"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "part of the land now in Ústecký kraj belonged to the Hradiště military area, in Karlovarský kraj"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DEA57"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "25 inhabitants (0.01 %) lived in parts that have since moved between Hochsauerlandkreis and Waldeck-Frankenberg"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DE736"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "25 inhabitants (0.01 %) lived in parts that have since moved between Waldeck-Frankenberg and Hochsauerlandkreis"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DEB22"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "1,110 inhabitants (0.97 %) lived in parts that have since moved between Bernkastel-Wittlich and Trier-Saarburg"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DEB25"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "1,110 inhabitants (0.81 %) lived in parts that have since moved between Trier-Saarburg and Bernkastel-Wittlich"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DE141"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "154 inhabitants (0.06 %) lived in parts that have since moved between Reutlingen and Alb-Donau-Kreis"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DE145"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "154 inhabitants (0.08 %) lived in parts that have since moved between Alb-Donau-Kreis and Reutlingen"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DE-HIST-13059"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "drawn with whole municipalities of today: 178 inhabitants (0.16 %) lived in parts of municipalities since divided between Ostvorpommern and Uecker-Randow"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DE-HIST-13062"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "drawn with whole municipalities of today: 178 inhabitants (0.21 %) lived in parts of municipalities since divided between Uecker-Randow and Ostvorpommern"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DE-HIST-16054"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "drawn with whole municipalities of today: 2,957 inhabitants (6.16 %) lived in parts of municipalities since divided between Suhl, Stadt and Ilm-Kreis"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DE-HIST-16061"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "drawn with whole municipalities of today: 4,499 inhabitants (3.94 %) lived in parts of municipalities since divided between Eichsfeld and Unstrut-Hainich-Kreis"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DE-HIST-16063"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "drawn with whole municipalities of today: 3,189 inhabitants (2.20 %) lived in parts of municipalities since divided between Wartburgkreis and Schmalkalden-Meiningen"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DE-HIST-16064"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "drawn with whole municipalities of today: 4,499 inhabitants (3.76 %) lived in parts of municipalities since divided between Unstrut-Hainich-Kreis and Eichsfeld"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DE-HIST-16066"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "drawn with whole municipalities of today: 3,189 inhabitants (2.22 %) lived in parts of municipalities since divided between Schmalkalden-Meiningen and Wartburgkreis"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DE-HIST-16070"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "drawn with whole municipalities of today: 2,957 inhabitants (2.43 %) lived in parts of municipalities since divided between Ilm-Kreis and Suhl, Stadt"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DE-HIST-16072"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "drawn with whole municipalities of today: 2,909 inhabitants (4.29 %) lived in parts of municipalities since divided between Sonneberg and Saalfeld-Rudolstadt"
+ },
+ {
+  "source": "deutschland/regionalstatistik_citizenship_timeline",
+  "regions": [
+   "DE-HIST-16073"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "drawn with whole municipalities of today: 2,909 inhabitants (2.19 %) lived in parts of municipalities since divided between Saalfeld-Rudolstadt and Sonneberg"
+ },
+ {
+  "source": "deutschland/zensus2011_timeline",
+  "regions": [
+   "DEB22"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "1,024 inhabitants (0.92 %) lived in parts that have since moved between Bernkastel-Wittlich and Trier-Saarburg"
+ },
+ {
+  "source": "deutschland/zensus2011_timeline",
+  "regions": [
+   "DEB25"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "1,024 inhabitants (0.72 %) lived in parts that have since moved between Trier-Saarburg and Bernkastel-Wittlich"
+ },
+ {
+  "source": "deutschland/zensus2011_timeline",
+  "regions": [
+   "DED41"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "2 inhabitants (0.00 %) lived in parts that have since moved between Chemnitz, Stadt and Erzgebirgskreis"
+ },
+ {
+  "source": "deutschland/zensus2011_timeline",
+  "regions": [
+   "DED42"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "2 inhabitants (0.00 %) lived in parts that have since moved between Erzgebirgskreis and Chemnitz, Stadt"
+ },
+ {
+  "source": "deutschland/zensus2011_timeline",
+  "regions": [
+   "DE-HIST-16054"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "drawn with whole municipalities of today: 2,424 inhabitants (6.25 %) lived in parts of municipalities since divided between Suhl, Stadt and Ilm-Kreis"
+ },
+ {
+  "source": "deutschland/zensus2011_timeline",
+  "regions": [
+   "DE-HIST-16061"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "drawn with whole municipalities of today: 4,071 inhabitants (3.87 %) lived in parts of municipalities since divided between Eichsfeld and Unstrut-Hainich-Kreis"
+ },
+ {
+  "source": "deutschland/zensus2011_timeline",
+  "regions": [
+   "DE-HIST-16063"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "drawn with whole municipalities of today: 2,784 inhabitants (2.13 %) lived in parts of municipalities since divided between Wartburgkreis and Schmalkalden-Meiningen"
+ },
+ {
+  "source": "deutschland/zensus2011_timeline",
+  "regions": [
+   "DE-HIST-16064"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "drawn with whole municipalities of today: 4,071 inhabitants (3.74 %) lived in parts of municipalities since divided between Unstrut-Hainich-Kreis and Eichsfeld"
+ },
+ {
+  "source": "deutschland/zensus2011_timeline",
+  "regions": [
+   "DE-HIST-16066"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "drawn with whole municipalities of today: 2,784 inhabitants (2.14 %) lived in parts of municipalities since divided between Schmalkalden-Meiningen and Wartburgkreis"
+ },
+ {
+  "source": "deutschland/zensus2011_timeline",
+  "regions": [
+   "DE-HIST-16070"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "drawn with whole municipalities of today: 2,424 inhabitants (2.16 %) lived in parts of municipalities since divided between Ilm-Kreis and Suhl, Stadt"
+ },
+ {
+  "source": "deutschland/zensus2011_timeline",
+  "regions": [
+   "DE-HIST-16072"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "drawn with whole municipalities of today: 2,365 inhabitants (3.94 %) lived in parts of municipalities since divided between Sonneberg and Saalfeld-Rudolstadt"
+ },
+ {
+  "source": "deutschland/zensus2011_timeline",
+  "regions": [
+   "DE-HIST-16073"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "drawn with whole municipalities of today: 2,365 inhabitants (2.02 %) lived in parts of municipalities since divided between Saalfeld-Rudolstadt and Sonneberg"
+ },
+ {
+  "source": "deutschland/destatis_azr_timeline",
+  "regions": [
+   "DED41"
+  ],
+  "from": 2015,
+  "to": 2015,
+  "change": "2 inhabitants (0.00 %) lived in parts that have since moved between Chemnitz, Stadt and Erzgebirgskreis"
+ },
+ {
+  "source": "deutschland/destatis_azr_timeline",
+  "regions": [
+   "DED42"
+  ],
+  "from": 2015,
+  "to": 2015,
+  "change": "2 inhabitants (0.00 %) lived in parts that have since moved between Erzgebirgskreis and Chemnitz, Stadt"
+ },
+ {
+  "source": "deutschland/destatis_azr_timeline",
+  "regions": [
+   "DE-HIST-16054"
+  ],
+  "from": 2015,
+  "to": 2015,
+  "change": "drawn with whole municipalities of today: 2,222 inhabitants (6.04 %) lived in parts of municipalities since divided between Suhl, Stadt and Ilm-Kreis"
+ },
+ {
+  "source": "deutschland/destatis_azr_timeline",
+  "regions": [
+   "DE-HIST-16061"
+  ],
+  "from": 2015,
+  "to": 2015,
+  "change": "drawn with whole municipalities of today: 3,934 inhabitants (3.88 %) lived in parts of municipalities since divided between Eichsfeld and Unstrut-Hainich-Kreis"
+ },
+ {
+  "source": "deutschland/destatis_azr_timeline",
+  "regions": [
+   "DE-HIST-16063"
+  ],
+  "from": 2015,
+  "to": 2015,
+  "change": "drawn with whole municipalities of today: 2,628 inhabitants (2.09 %) lived in parts of municipalities since divided between Wartburgkreis and Schmalkalden-Meiningen"
+ },
+ {
+  "source": "deutschland/destatis_azr_timeline",
+  "regions": [
+   "DE-HIST-16064"
+  ],
+  "from": 2015,
+  "to": 2015,
+  "change": "drawn with whole municipalities of today: 3,934 inhabitants (3.74 %) lived in parts of municipalities since divided between Unstrut-Hainich-Kreis and Eichsfeld"
+ },
+ {
+  "source": "deutschland/destatis_azr_timeline",
+  "regions": [
+   "DE-HIST-16066"
+  ],
+  "from": 2015,
+  "to": 2015,
+  "change": "drawn with whole municipalities of today: 2,628 inhabitants (2.11 %) lived in parts of municipalities since divided between Schmalkalden-Meiningen and Wartburgkreis"
+ },
+ {
+  "source": "deutschland/destatis_azr_timeline",
+  "regions": [
+   "DE-HIST-16070"
+  ],
+  "from": 2015,
+  "to": 2015,
+  "change": "drawn with whole municipalities of today: 2,222 inhabitants (2.03 %) lived in parts of municipalities since divided between Ilm-Kreis and Suhl, Stadt"
+ },
+ {
+  "source": "deutschland/destatis_azr_timeline",
+  "regions": [
+   "DE-HIST-16072"
+  ],
+  "from": 2015,
+  "to": 2015,
+  "change": "drawn with whole municipalities of today: 2,241 inhabitants (3.94 %) lived in parts of municipalities since divided between Sonneberg and Saalfeld-Rudolstadt"
+ },
+ {
+  "source": "deutschland/destatis_azr_timeline",
+  "regions": [
+   "DE-HIST-16073"
+  ],
+  "from": 2015,
+  "to": 2015,
+  "change": "drawn with whole municipalities of today: 2,241 inhabitants (2.05 %) lived in parts of municipalities since divided between Saalfeld-Rudolstadt and Sonneberg"
+ },
+ {
+  "source": "deutschland/destatis_azr_timeline",
+  "regions": [
+   "DE-HIST-16061"
+  ],
+  "from": 2020,
+  "to": 2020,
+  "change": "drawn with whole municipalities of today: 3,855 inhabitants (3.88 %) lived in parts of municipalities since divided between Eichsfeld and Unstrut-Hainich-Kreis"
+ },
+ {
+  "source": "deutschland/destatis_azr_timeline",
+  "regions": [
+   "DE-HIST-16064"
+  ],
+  "from": 2020,
+  "to": 2020,
+  "change": "drawn with whole municipalities of today: 3,855 inhabitants (3.79 %) lived in parts of municipalities since divided between Unstrut-Hainich-Kreis and Eichsfeld"
+ },
+ {
+  "source": "ellada/elstat_census2011_timeline",
+  "regions": [
+   "EL52"
+  ],
+  "from": 2011,
+  "to": 2011,
+  "change": "Mount Athos (Agion Oros, self-governed), which lies outside every NUTS region, is counted in Central Macedonia (0.1 % of the people)"
+ },
+ {
+  "source": "magyarorszag/ksh_census1990_timeline",
+  "regions": [
+   "HU213",
+   "HU232"
+  ],
+  "from": 1990,
+  "to": 1990,
+  "change": "Balatonvilágos belonged to Veszprém county, not Somogy"
+ },
+ {
+  "source": "magyarorszag/ksh_census2001_2011_timeline",
+  "regions": [
+   "HU21",
+   "HU213",
+   "HU23",
+   "HU232"
+  ],
+  "from": 2001,
+  "to": 2011,
+  "change": "Balatonvilágos belonged to Veszprém county (Central Transdanubia), not Somogy (Southern Transdanubia)"
+ },
+ {
+  "source": "italia/istat_rcs_timeline",
+  "regions": [
+   "ITI31",
+   "ITH59",
+   "ITI3",
+   "ITH5"
+  ],
+  "from": 2002,
+  "to": 2021,
+  "change": "Montecopiolo and Sassofeltrio belonged to Pesaro e Urbino (Marche), not Rimini (Emilia-Romagna)"
+ },
+ {
+  "source": "italia/istat_census2001_timeline",
+  "regions": [
+   "ITC43",
+   "ITC46"
+  ],
+  "from": 2001,
+  "to": 2001,
+  "change": "Torre de' Busi belonged to Lecco, not Bergamo"
+ },
+ {
+  "source": "italia/istat_census2001_timeline",
+  "regions": [
+   "ITH33",
+   "ITH42",
+   "ITH3",
+   "ITH4"
+  ],
+  "from": 2001,
+  "to": 2001,
+  "change": "Sappada belonged to Belluno (Veneto), not Udine (Friuli-Venezia Giulia)"
+ },
+ {
+  "source": "italia/istat_census2001_timeline",
+  "regions": [
+   "ITH5"
+  ],
+  "from": 2001,
+  "to": 2001,
+  "change": "Casteldelci, Maiolo, Montecopiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria, Sassofeltrio and Talamello belonged to Marche (Pesaro e Urbino), not Emilia-Romagna"
+ },
+ {
+  "source": "italia/istat_seriestoriche_timeline",
+  "regions": [
+   "ITH3",
+   "ITH4"
+  ],
+  "from": 1991,
+  "to": 1991,
+  "change": "Sappada belonged to Veneto, not Friuli-Venezia Giulia"
+ },
+ {
+  "source": "italia/istat_seriestoriche_timeline",
+  "regions": [
+   "ITH5"
+  ],
+  "from": 1991,
+  "to": 1991,
+  "change": "Casteldelci, Maiolo, Montecopiolo, Novafeltria, Pennabilli, San Leo, Sant'Agata Feltria, Sassofeltrio and Talamello belonged to Marche, not Emilia-Romagna"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL126"
+  ],
+  "from": 2014,
+  "to": 2015,
+  "change": "2 inhabitants of Leeuwarden (Noord-Friesland) later moved to Heerenveen (Zuidoost-Friesland) on 01-01-2016 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL22"
+  ],
+  "from": 2000,
+  "to": 2015,
+  "change": "5 inhabitants of Mook en Middelaar (Limburg) later moved to Berg en Dal (Gelderland) on 01-01-2016 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL225"
+  ],
+  "from": 2000,
+  "to": 2004,
+  "change": "66 inhabitants of Didam (Achterhoek) later moved to Zevenaar (Arnhem/Nijmegen) on 01-01-2005; 3 inhabitants of Zevenaar (Arnhem/Nijmegen) later moved to Montferland (Achterhoek) on 01-01-2007 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL225"
+  ],
+  "from": 2005,
+  "to": 2006,
+  "change": "3 inhabitants of Zevenaar (Arnhem/Nijmegen) later moved to Montferland (Achterhoek) on 01-01-2007 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL226"
+  ],
+  "from": 2000,
+  "to": 2004,
+  "change": "66 inhabitants of Didam (Achterhoek) later moved to Zevenaar (Arnhem/Nijmegen) on 01-01-2005; 3 inhabitants of Zevenaar (Arnhem/Nijmegen) later moved to Montferland (Achterhoek) on 01-01-2007; 5 inhabitants of Mook en Middelaar (Noord-Limburg) later moved to Berg en Dal (Arnhem/Nijmegen) on 01-01-2016 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL226"
+  ],
+  "from": 2005,
+  "to": 2006,
+  "change": "3 inhabitants of Zevenaar (Arnhem/Nijmegen) later moved to Montferland (Achterhoek) on 01-01-2007; 5 inhabitants of Mook en Middelaar (Noord-Limburg) later moved to Berg en Dal (Arnhem/Nijmegen) on 01-01-2016 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL226"
+  ],
+  "from": 2007,
+  "to": 2015,
+  "change": "5 inhabitants of Mook en Middelaar (Noord-Limburg) later moved to Berg en Dal (Arnhem/Nijmegen) on 01-01-2016 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL32"
+  ],
+  "from": 2000,
+  "to": 2011,
+  "change": "10 inhabitants of Uithoorn (North Holland) later moved to Kaag en Braassem (South Holland) on 01-01-2012; 4 inhabitants of Wijdemeren (North Holland) later moved to Stichtse Vecht (Utrecht) on 01-01-2012 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL327"
+  ],
+  "from": 2000,
+  "to": 2011,
+  "change": "4 inhabitants of Wijdemeren (Het Gooi en Vechtstreek) later moved to Stichtse Vecht (Utrecht) on 01-01-2012 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL32B"
+  ],
+  "from": 2000,
+  "to": 2011,
+  "change": "10 inhabitants of Uithoorn (Groot-Amsterdam) later moved to Kaag en Braassem (Agglomeratie Leiden en Bollenstreek) on 01-01-2012 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL35"
+  ],
+  "from": 2000,
+  "to": 2011,
+  "change": "4 inhabitants of Wijdemeren (North Holland) later moved to Stichtse Vecht (Utrecht) on 01-01-2012 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL350"
+  ],
+  "from": 2000,
+  "to": 2011,
+  "change": "4 inhabitants of Wijdemeren (Het Gooi en Vechtstreek) later moved to Stichtse Vecht (Utrecht) on 01-01-2012 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL36"
+  ],
+  "from": 2000,
+  "to": 2011,
+  "change": "10 inhabitants of Uithoorn (North Holland) later moved to Kaag en Braassem (South Holland) on 01-01-2012 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL362"
+  ],
+  "from": 2000,
+  "to": 2003,
+  "change": "113 inhabitants of Maasland (Delft en Westland) later moved to Maassluis (Groot-Rijnmond) on 01-01-2004 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL363"
+  ],
+  "from": 2000,
+  "to": 2011,
+  "change": "10 inhabitants of Uithoorn (Groot-Amsterdam) later moved to Kaag en Braassem (Agglomeratie Leiden en Bollenstreek) on 01-01-2012 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL366"
+  ],
+  "from": 2000,
+  "to": 2003,
+  "change": "113 inhabitants of Maasland (Delft en Westland) later moved to Maassluis (Groot-Rijnmond) on 01-01-2004 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL42"
+  ],
+  "from": 2000,
+  "to": 2015,
+  "change": "5 inhabitants of Mook en Middelaar (Limburg) later moved to Berg en Dal (Gelderland) on 01-01-2016 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL421"
+  ],
+  "from": 2000,
+  "to": 2015,
+  "change": "5 inhabitants of Mook en Middelaar (Noord-Limburg) later moved to Berg en Dal (Arnhem/Nijmegen) on 01-01-2016 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL422"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "23 inhabitants of Susteren (Midden-Limburg) later moved to Sittard-Geleen (Zuid-Limburg) on 01-01-2001; 15 inhabitants of Sittard-Geleen (Zuid-Limburg) later moved to Echt-Susteren (Midden-Limburg) on 01-01-2006 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL422"
+  ],
+  "from": 2001,
+  "to": 2005,
+  "change": "15 inhabitants of Sittard-Geleen (Zuid-Limburg) later moved to Echt-Susteren (Midden-Limburg) on 01-01-2006 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL423"
+  ],
+  "from": 2000,
+  "to": 2000,
+  "change": "23 inhabitants of Susteren (Midden-Limburg) later moved to Sittard-Geleen (Zuid-Limburg) on 01-01-2001; 15 inhabitants of Sittard-Geleen (Zuid-Limburg) later moved to Echt-Susteren (Midden-Limburg) on 01-01-2006 (CBS 70739ned)"
+ },
+ {
+  "source": "nederland/cbs_statline_older_timeline",
+  "regions": [
+   "NL423"
+  ],
+  "from": 2001,
+  "to": 2005,
+  "change": "15 inhabitants of Sittard-Geleen (Zuid-Limburg) later moved to Echt-Susteren (Midden-Limburg) on 01-01-2006 (CBS 70739ned)"
+ },
+ {
+  "source": "eslovenia/surs_census2002",
+  "regions": [
+   "SI-HIST-SI014",
+   "SI-HIST-SI015"
+  ],
+  "from": 2002,
+  "to": 2002,
+  "change": "7 inhabitants, later moved by a municipal boundary change of 2006, were counted in Savinjska, not Zasavska"
+ }
+]

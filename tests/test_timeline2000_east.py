@@ -63,7 +63,7 @@ def test_romania_census1992():
 @pytest.mark.skipif(not hu.have_raw(), reason="run download_ksh_hungary_census1990_timeline.py")
 def test_hungary_census1990():
     df, d, labels, (left_out,) = _data(hu, 1990)
-    assert _counts(d) == {("ethnicity", "NUTS0"): 1, ("ethnicity", "NUTS3"): 18, ("mother_tongue", "NUTS3"): 17}
+    assert _counts(d) == {("ethnicity", "NUTS0"): 1, ("ethnicity", "NUTS3"): 20, ("mother_tongue", "NUTS3"): 19}
     assert _total(d, "HU", "ethnicity") == 10374823
     assert _value(d, "HU", "ethnicity", "Magyar") == 10142072
     assert labels["ethnicity"]["Magyar"] == "Hungarian"
@@ -71,7 +71,7 @@ def test_hungary_census1990():
     assert {(rid, variable) for rid, variable, *_ in left_out} == {("HU", "mother_tongue"), ("HU312", "mother_tongue")}
     assert all(got != population for _, _, got, population in left_out)
     written = set(d["region_id"])
-    assert not {"HU213", "HU232"} & written                                 # Balatonvilágos changed county
+    assert {"HU213", "HU232"} <= written    # Balatonvilágos changed county: figure with a territory note (Q168)
     assert "HU312" not in set(d.loc[d["variable"] == "mother_tongue", "region_id"])
 
 

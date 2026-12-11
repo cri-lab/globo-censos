@@ -1,22 +1,35 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { FOCUS_ZERO, buildGroups, focusColor, groupShare, searchGroups } from "../src/groups.ts";
+import { FOCUS_ZERO, buildGroups, focusColor, groupPublishedBy, groupShare, searchGroups, type GroupIndexFile } from "../src/groups.ts";
 
-const labels = new Map([
-  ["foreign_born_place_of_birth", new Map([["eeuu/acs", new Set(["El Salvador", "Mexico", "Other Central America"])]])],
-  ["country_of_birth", new Map([["espana/ine", new Set(["El Salvador", "Spain"])]])],
-  ["ancestry", new Map([["eeuu/acs", new Set(["Italian", "Asian: Other"])]])],
-]);
-const kinds = (v: string): string[] => (v === "ancestry" ? ["ethnicity"] : ["birthplace"]);
+const index = {
+  sources: ["eeuu/acs", "espana/ine", "canada/census"],
+  groups: {
+    birthplace: [
+      ["El Salvador", [], { foreign_born_place_of_birth: [0], country_of_birth: [1] }],
+      ["Mexico", ["Born in Mexico"], { foreign_born_place_of_birth: [0], immigrant_place_of_birth: [2] }],
+    ],
+    nationality: [["Mexico", ["Mexican", "Mexicans"], { citizenship_country: [1] }]],
+    ethnicity: [["Italian", ["Italians"], { ancestry: [0] }]],
+  },
+} as GroupIndexFile;
 
-test("groups are indexed once per kind with every variable that publishes them, without catch-all rows", () => {
-  const g = buildGroups(labels, kinds);
+test("one entry per group and kind, with every variable and source that publishes it", () => {
+  const g = buildGroups(index);
   const salvador = g.filter((x) => x.label === "El Salvador");
   assert.equal(salvador.length, 1);
   assert.deepEqual([...salvador[0].variables].sort(), ["country_of_birth", "foreign_born_place_of_birth"]);
-  assert.ok(!g.some((x) => x.label.startsWith("Other") || x.label.includes(": ")));
+  assert.ok(groupPublishedBy(salvador[0], "espana/ine", "country_of_birth"));
+  assert.ok(!groupPublishedBy(salvador[0], "eeuu/acs", "country_of_birth"));
   assert.deepEqual(searchGroups(g, "salv").map((x) => x.label), ["El Salvador"]);
   assert.deepEqual(searchGroups(g, "ital").map((x) => `${x.label}/${x.kind}`), ["Italian/ethnicity"]);
+});
+
+test("other names of a group find the group itself (user request 2026-12-10: Mexican = Mexico)", () => {
+  const g = buildGroups(index);
+  assert.deepEqual(searchGroups(g, "mexican").map((x) => `${x.label}/${x.kind}`), ["Mexico/nationality"]);
+  assert.deepEqual(searchGroups(g, "mexico", 4, ["birthplace"]).map((x) => `${x.label}/${x.kind}`),
+    ["Mexico/birthplace", "Mexico/nationality"]);
 });
 
 test("a group's share sums its categories; a source that does not publish it gives null, not 0", () => {

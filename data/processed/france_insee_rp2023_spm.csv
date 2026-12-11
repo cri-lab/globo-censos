@@ -1,0 +1,5 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+PM,country,PMADM2022,2023,culture,citizenship,Etranger,59.57145,0.010288678756476684,france/insee_rp2023_com
+PM,country,PMADM2022,2023,culture,citizenship,Français,5730.42855,0.9897113212435232,france/insee_rp2023_com
+PM,country,PMADM2022,2023,culture,country_of_birth,Non immigré,5589.097119999999,0.9653017478411055,france/insee_rp2023_com
+PM,country,PMADM2022,2023,culture,country_of_birth,Immigré,200.90288,0.03469825215889465,france/insee_rp2023_com

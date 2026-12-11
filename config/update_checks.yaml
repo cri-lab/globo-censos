@@ -149,6 +149,11 @@ sources:
     - {kind: json, url: "https://api.insee.fr/melodi/catalog/DS_ESTIMATION_POPULATION", fields: ["modified"], note: new INSEE population estimates by department (1 January)}
   france/insee_populations_legales:   # INSEE Melodi catalogue: legal populations by commune (next census year each December)
     - {kind: json, url: "https://api.insee.fr/melodi/catalog/DS_POPULATIONS_REFERENCE", fields: ["modified"], note: new legal populations by commune (next census year each December)}
+  france/insee_rp2023_com:   # INSEE RP 2023, overseas collectivities (Saint-Pierre-et-Miquelon): corrected or new files
+    - {kind: links, url: "https://www.insee.fr/fr/statistiques/9005391", pattern: 'statistiques/fichier/9005391/', note: corrected or new files of "Nationalité en 2023" (collectivités d'outre-mer)}
+    - {kind: links, url: "https://www.insee.fr/fr/statistiques/9005340", pattern: 'statistiques/fichier/9005340/', note: corrected or new files of "Immigration en 2023" (collectivités d'outre-mer)}
+  saint_pierre_miquelon/geoboundaries_adm0:
+    - {kind: json, url: "https://www.geoboundaries.org/api/current/gbOpen/SPM/ADM0/", fields: [buildDate, boundaryID], note: new geoBoundaries release of the Saint-Pierre-et-Miquelon outline}
   france/insee_rp2023:   # INSEE census pages of the RP 2023 (a corrected or added file changes the link set; a new RP gets new pages)
     - {kind: links, url: "https://www.insee.fr/fr/statistiques/9005345", pattern: 'statistiques/fichier/9005345/', note: corrected or new files of "Nationalité en 2023" (next RP each October)}
     - {kind: links, url: "https://www.insee.fr/fr/statistiques/9005331", pattern: 'statistiques/fichier/9005331/', note: corrected or new files of "Immigration en 2023"}
@@ -712,11 +717,11 @@ sources:
   schweiz/bfs_nrw:   # next National Council election October 2027: a new dataset on opendata.swiss
     - {kind: http, url: "https://opendata.swiss/api/3/action/package_show?id=eidg-wahlen-2027", note: dataset eidg-wahlen-2027 exists (add its parteien-appendix.csv to download_bfs_nrw.py)}
   norge/ssb_storting:   # next Storting election September 2029: table 08092 gains the year
-    - {kind: hash, url: "https://data.ssb.no/api/v0/en/table/08092", note: table 08092 changed (new election year? update YEAR in download_ssb_storting.py)}
+    - {kind: hash, url: "https://data.ssb.no/api/v0/en/table/08092", note: "table 08092 changed (new election year? update YEAR in download_ssb_storting.py)"}
   sverige/scb_riksdag:   # next Riksdag election September 2030: table ME0104T3 gains the year
-    - {kind: hash, url: "https://api.scb.se/OV0104/v1/doris/en/ssd/ME/ME0104/ME0104C/ME0104T3", note: table ME0104T3 changed (new election year? update YEAR in download_scb_riksdag.py)}
+    - {kind: hash, url: "https://api.scb.se/OV0104/v1/doris/en/ssd/ME/ME0104/ME0104C/ME0104T3", note: "table ME0104T3 changed (new election year? update YEAR in download_scb_riksdag.py)"}
   danmark/dst_folketing:   # next Folketing election: a new FV<yy>TOT table and a new year in FVKOM
-    - {kind: hash, url: "https://api.statbank.dk/v1/tableinfo/FVKOM?format=JSON&lang=en", note: FVKOM changed (new election year? add the new FV<yy>TOT table to download_dst_folketing.py)}
+    - {kind: hash, url: "https://api.statbank.dk/v1/tableinfo/FVKOM?format=JSON&lang=en", note: "FVKOM changed (new election year? add the new FV<yy>TOT table to download_dst_folketing.py)"}
   cesko/volby_ps:   # next Chamber of Deputies election (October 2029 or early): a new psYYYY folder in the open data list
     - {kind: text, url: "https://volby.gov.cz/opendata/opendata.htm", pattern: 'ps20[0-9]{2}', note: new Chamber of Deputies election in the open data (update BASE/CODES in download_volby_ps.py)}
   suomi/statfi_evaa:   # next Parliamentary election (April 2027): table 13sw gains a year
@@ -739,5 +744,57 @@ sources:
     - {kind: text, url: "https://www.data.gouv.fr/api/1/datasets/?q=elections%20legislatives%20resultats%20definitifs&sort=-created&page_size=5", pattern: 'elections-legislatives-[a-z0-9-]*20(2[5-9]|[3-9][0-9])-resultats', note: new legislative election results (update URL in download_interieur_legislatives.py)}
   eslovenia/dvk_dz:   # next National Assembly election: a new dzYYYY results site
     - {kind: text, url: "https://www.dvk-rs.si/", pattern: 'dz20(2[7-9]|[3-9][0-9])', note: new National Assembly election (update URL in download_dvk_dz.py)}
+  uk/hocl_ge2024:   # next general election: a new general-elections/<n> page on the Library's results site
+    - {kind: text, url: "https://electionresults.parliament.uk/general-elections", pattern: '>20(2[5-9]|[3-9][0-9])  - ', note: new UK general election (update URL in download_hocl_ge.py)}
   europa/euned_national:   # EU-NED (Dataverse): a new version adds elections (Switzerland 2023, Norway 2021/2025, the United Kingdom 2024 are missing in v2.0)
     - {kind: json, url: "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/IQRYP5", fields: ["data.latestVersion.versionNumber", "data.latestVersion.versionMinorNumber"], note: new EU-NED version (update the file ids in download_euned_national.py, re-run download + transform)}
+  # ---------------------------------------------------------------- reference files added 2026-12-10/11 (rescue after the shutdown)
+  belgique/statbel_popstranger:   # Statbel foreign-nationality table (yearly file on the population structure page)
+    - {kind: links, url: "https://statbel.fgov.be/en/themes/population/structure-population", pattern: 'popstranger', note: new or corrected popstranger file (new reference year)}
+  cesko/czso_territory:
+    - kind: manual
+      reason: CZSO code-list relations (municipality to district/region) used only to draw the historic units of past censuses; they change only with a territorial reform. Re-run pipeline/historic_members_cz.py when a census needs a newer date.
+  deutschland/destatis_gebietsaenderungen:   # yearly list of German municipal boundary and name changes
+    - {kind: links, url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Namens-Grenz-Aenderung/namens-grenz-aenderung.html", pattern: 'Namens-Grenz-Aenderung/20[0-9]{2}\.xlsx', note: new yearly list of municipal changes (historic units of Germany)}
+  deutschland/destatis_gv_population_match:
+    - kind: manual
+      reason: Past Gemeindeverzeichnis extracts (31 December of each matched year) are final; a new year is added only together with a new data year that needs its population.
+  eire/cso_language2022:
+    - kind: manual
+      reason: Reads the same Census 2022 SAPS files as eire/cso_saps2022, which carries the update probe; the 2022 census is final.
+  europa/eurostat_lau_census2011:
+    - {kind: http, url: "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28_2011_Census.xlsx", note: the 2011 LAU census file changed (correction)}
+  europa/euvoc_countries:
+    - kind: manual
+      reason: EU Vocabularies country names are only used as display names of country categories (config/category_groups.yaml); refresh them by hand when a country is renamed.
+  fonts/inter:
+    - kind: manual
+      reason: Web font, not data; update only on purpose.
+  italia/astat_sgz2024:
+    - kind: manual
+      reason: The 2024 South Tyrol language-group count is final; the next count follows the next census (about 2031). Check the ASTAT publications page by hand.
+  italia/istat_lingue2024:
+    - kind: manual
+      reason: One-off ISTAT report on languages and dialects (survey year 2024); a next edition would be a new source. Check ISTAT press releases by hand.
+  latvija/csp_pia77:
+    - {kind: pxweb, url: "https://data.stat.gov.lv/api/v1/en/OSP_OD/apsekojumi/pieaug_izgl", table: PIA77.px}
+  norge/ssb_population_match:
+    - kind: manual
+      reason: Population of past years from SSB table 07459, matched to fixed data years; past years do not change. The live population source norge/ssb_population carries the probe.
+  portugal/ine_estimativas_match:
+    - kind: manual
+      reason: INE population estimate for a fixed past year, matched to a fixed data year; it changes only if INE revises the series (check with the next census revision).
+  wikidata/lau_labels:
+    - kind: manual
+      reason: Wikidata labels change continuously; refresh them only with a new LAU version (europa/gisco_lau).
+  world/ches_2024:
+    - {kind: http, url: "https://github.com/chesdata/chesdata.github.io/releases/download/ches-europe/CHES_2024_final_v2.csv", note: "CHES 2024 file changed (a new CHES wave gets a new file name, check chesdata.eu by hand)"}
+  world/parlgov_partyfacts:
+    - kind: manual
+      reason: Fixed Dataverse versions (ParlGov 2024, Party Facts 1.1); a new version is a deliberate update of the party families. Check doi:10.7910/DVN/2VZ5ZC and doi:10.7910/DVN/TJINLQ by hand.
+  world/undyb_language:
+    - kind: manual
+      reason: UN Demographic Yearbook census tables are final for the census rounds used; a new census round is a new download.
+  world/wikidata_party_colours:
+    - kind: manual
+      reason: Wikidata party colours change continuously; refresh them only when new parties are added to the election mode.

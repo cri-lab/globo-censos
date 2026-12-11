@@ -1,0 +1,7 @@
+# Territory notes of Switzerland (pipeline/build_territory_notes.py, user decision 2026-12-10, hybrid rule).
+- source: switzerland/bfs_vz2000_timeline
+  regions: [CH021, CH022]
+  from: 2000
+  to: 2000
+  change: >-
+    Clavaleyres (53 inhabitants in 2000) belonged to the canton of Bern, not Fribourg (it joined Murten/Morat in 2022)

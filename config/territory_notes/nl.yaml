@@ -1,0 +1,150 @@
+# Written by pipeline/transform_cbs_netherlands_timeline_older.py (do not edit by hand).
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL126
+  from: 2014
+  to: 2015
+  change: 2 inhabitants of Leeuwarden (Noord-Friesland) later moved to Heerenveen (Zuidoost-Friesland) on 01-01-2016 (CBS
+    70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL22
+  from: 2000
+  to: 2015
+  change: 5 inhabitants of Mook en Middelaar (Limburg) later moved to Berg en Dal (Gelderland) on 01-01-2016 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL225
+  from: 2000
+  to: 2004
+  change: 66 inhabitants of Didam (Achterhoek) later moved to Zevenaar (Arnhem/Nijmegen) on 01-01-2005; 3 inhabitants of
+    Zevenaar (Arnhem/Nijmegen) later moved to Montferland (Achterhoek) on 01-01-2007 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL225
+  from: 2005
+  to: 2006
+  change: 3 inhabitants of Zevenaar (Arnhem/Nijmegen) later moved to Montferland (Achterhoek) on 01-01-2007 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL226
+  from: 2000
+  to: 2004
+  change: 66 inhabitants of Didam (Achterhoek) later moved to Zevenaar (Arnhem/Nijmegen) on 01-01-2005; 3 inhabitants of
+    Zevenaar (Arnhem/Nijmegen) later moved to Montferland (Achterhoek) on 01-01-2007; 5 inhabitants of Mook en Middelaar
+    (Noord-Limburg) later moved to Berg en Dal (Arnhem/Nijmegen) on 01-01-2016 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL226
+  from: 2005
+  to: 2006
+  change: 3 inhabitants of Zevenaar (Arnhem/Nijmegen) later moved to Montferland (Achterhoek) on 01-01-2007; 5 inhabitants
+    of Mook en Middelaar (Noord-Limburg) later moved to Berg en Dal (Arnhem/Nijmegen) on 01-01-2016 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL226
+  from: 2007
+  to: 2015
+  change: 5 inhabitants of Mook en Middelaar (Noord-Limburg) later moved to Berg en Dal (Arnhem/Nijmegen) on 01-01-2016
+    (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL32
+  from: 2000
+  to: 2011
+  change: 10 inhabitants of Uithoorn (North Holland) later moved to Kaag en Braassem (South Holland) on 01-01-2012; 4 inhabitants
+    of Wijdemeren (North Holland) later moved to Stichtse Vecht (Utrecht) on 01-01-2012 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL327
+  from: 2000
+  to: 2011
+  change: 4 inhabitants of Wijdemeren (Het Gooi en Vechtstreek) later moved to Stichtse Vecht (Utrecht) on 01-01-2012 (CBS
+    70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL32B
+  from: 2000
+  to: 2011
+  change: 10 inhabitants of Uithoorn (Groot-Amsterdam) later moved to Kaag en Braassem (Agglomeratie Leiden en Bollenstreek)
+    on 01-01-2012 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL35
+  from: 2000
+  to: 2011
+  change: 4 inhabitants of Wijdemeren (North Holland) later moved to Stichtse Vecht (Utrecht) on 01-01-2012 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL350
+  from: 2000
+  to: 2011
+  change: 4 inhabitants of Wijdemeren (Het Gooi en Vechtstreek) later moved to Stichtse Vecht (Utrecht) on 01-01-2012 (CBS
+    70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL36
+  from: 2000
+  to: 2011
+  change: 10 inhabitants of Uithoorn (North Holland) later moved to Kaag en Braassem (South Holland) on 01-01-2012 (CBS
+    70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL362
+  from: 2000
+  to: 2003
+  change: 113 inhabitants of Maasland (Delft en Westland) later moved to Maassluis (Groot-Rijnmond) on 01-01-2004 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL363
+  from: 2000
+  to: 2011
+  change: 10 inhabitants of Uithoorn (Groot-Amsterdam) later moved to Kaag en Braassem (Agglomeratie Leiden en Bollenstreek)
+    on 01-01-2012 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL366
+  from: 2000
+  to: 2003
+  change: 113 inhabitants of Maasland (Delft en Westland) later moved to Maassluis (Groot-Rijnmond) on 01-01-2004 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL42
+  from: 2000
+  to: 2015
+  change: 5 inhabitants of Mook en Middelaar (Limburg) later moved to Berg en Dal (Gelderland) on 01-01-2016 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL421
+  from: 2000
+  to: 2015
+  change: 5 inhabitants of Mook en Middelaar (Noord-Limburg) later moved to Berg en Dal (Arnhem/Nijmegen) on 01-01-2016
+    (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL422
+  from: 2000
+  to: 2000
+  change: 23 inhabitants of Susteren (Midden-Limburg) later moved to Sittard-Geleen (Zuid-Limburg) on 01-01-2001; 15 inhabitants
+    of Sittard-Geleen (Zuid-Limburg) later moved to Echt-Susteren (Midden-Limburg) on 01-01-2006 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL422
+  from: 2001
+  to: 2005
+  change: 15 inhabitants of Sittard-Geleen (Zuid-Limburg) later moved to Echt-Susteren (Midden-Limburg) on 01-01-2006 (CBS
+    70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL423
+  from: 2000
+  to: 2000
+  change: 23 inhabitants of Susteren (Midden-Limburg) later moved to Sittard-Geleen (Zuid-Limburg) on 01-01-2001; 15 inhabitants
+    of Sittard-Geleen (Zuid-Limburg) later moved to Echt-Susteren (Midden-Limburg) on 01-01-2006 (CBS 70739ned)
+- source: nederland/cbs_statline_older_timeline
+  regions:
+  - NL423
+  from: 2001
+  to: 2005
+  change: 15 inhabitants of Sittard-Geleen (Zuid-Limburg) later moved to Echt-Susteren (Midden-Limburg) on 01-01-2006 (CBS
+    70739ned)

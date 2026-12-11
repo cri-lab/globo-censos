@@ -25,12 +25,15 @@ def test_cell_reads_value_and_status():
 
 @needs_raw
 def test_region_map_exact_regions():
-    mapping, exact = si.region_map()
+    mapping, exact, historic = si.region_map()
     assert len(mapping) == 12 and len(set(mapping.values())) == 12
     exact_ids = {mapping[c] for c in exact}
     # Regions changed in 2015 (Litija, Šmartno pri Litiji -> Zasavska; Radeče -> Posavska) are not exact.
     assert not exact_ids & {"SI034", "SI035", "SI036", "SI041"}
     assert len(exact_ids) == 8
+    # the other four go on their historic units (statistical regions before 2015)
+    assert {mapping[c] for c in historic} == {"SI034", "SI035", "SI036", "SI041"}
+    assert set(historic.values()) == {"SI-HIST-SI014", "SI-HIST-SI015", "SI-HIST-SI016", "SI-HIST-SI021"}
 
 
 @needs_raw
@@ -39,8 +42,8 @@ def test_transform_partitions_and_modes():
     data = df[(df["category"] != schema.NO_DATA_CATEGORY) & (df["level"] != "LAU")]
     sums = data.groupby(["region_id", "variable"])["share"].sum()
     assert ((sums - 1).abs() < 1e-9).all()
-    # Religion and languages only in exact regions; ethnicity may use every 2002 region.
-    exact = set(report["exact_regions"]) | {"SI"}
+    # Religion and languages only in exact regions or historic units; ethnicity may use every 2002 region.
+    exact = set(report["exact_regions"]) | {"SI", "SI-HIST-SI014", "SI-HIST-SI015", "SI-HIST-SI016", "SI-HIST-SI021"}
     for var in ("religion", "mother_tongue", "language_at_home"):
         assert set(data.loc[data["variable"] == var, "region_id"]) <= exact
     assert "SI041" in set(data.loc[data["variable"] == "ethnicity", "region_id"])

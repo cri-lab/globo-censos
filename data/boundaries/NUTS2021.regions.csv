@@ -142,7 +142,7 @@ NUTS2021,NUTS2,DE21,Oberbayern,Upper Bavaria
 NUTS2021,NUTS2,CH06,Zentralschweiz,Central Switzerland
 NUTS2021,NUTS2,BG32,Северен централен,Severen Tsentralen Planning Region
 NUTS2021,NUTS2,AT34,Vorarlberg,
-NUTS2021,NUTS2,BE10,Région de Bruxelles-Capitale/ Brussels Hoofdstedelijk Gewest,
+NUTS2021,NUTS2,BE10,Région de Bruxelles-Capitale/ Brussels Hoofdstedelijk Gewest,Brussels-Capital Region
 NUTS2021,NUTS2,BE21,Prov. Antwerpen,Antwerp
 NUTS2021,NUTS2,BE33,Prov. Liège,Liege
 NUTS2021,NUTS1,NL1,Noord-Nederland,Northern Netherlands
@@ -234,7 +234,7 @@ NUTS2021,NUTS2,ES24,Aragón,Aragon
 NUTS2021,NUTS2,ES30,Comunidad de Madrid,Community of Madrid
 NUTS2021,NUTS1,RO1,Macroregiunea Unu,Macroregion one
 NUTS2021,NUTS1,UKG,West Midlands (England),West Midlands
-NUTS2021,NUTS2,ES70,Canarias,
+NUTS2021,NUTS2,ES70,Canarias,Canary Islands
 NUTS2021,NUTS2,DE22,Niederbayern,Lower Bavaria
 NUTS2021,NUTS2,BG31,Северозападен,Severozapaden Planning Region
 NUTS2021,NUTS2,FI19,Länsi-Suomi,
@@ -252,7 +252,7 @@ NUTS2021,NUTS2,ES23,La Rioja,
 NUTS2021,NUTS1,MK0,Северна Македонија,North Macedonia
 NUTS2021,NUTS1,RO3,Macroregiunea Trei,Macroregion three
 NUTS2021,NUTS2,CZ07,Střední Morava,Central Moravia
-NUTS2021,NUTS2,FRB0,Centre — Val de Loire,
+NUTS2021,NUTS2,FRB0,Centre — Val de Loire,Centre-Val de Loire
 NUTS2021,NUTS2,RO21,Nord-Est,
 NUTS2021,NUTS2,SE11,Stockholm,
 NUTS2021,NUTS2,SE12,Östra Mellansverige,East Middle Sweden
@@ -424,7 +424,7 @@ NUTS2021,NUTS2,HU31,Észak-Magyarország,Northern Hungary
 NUTS2021,NUTS2,RO32,Bucureşti-Ilfov,București-Ilfov
 NUTS2021,NUTS2,RS11,Београдски регион,City of Belgrade
 NUTS2021,NUTS2,ITC2,Valle d’Aosta/Vallée d’Aoste,Aosta Valley
-NUTS2021,NUTS2,NL33,Zuid-Holland,
+NUTS2021,NUTS2,NL33,Zuid-Holland,South Holland
 NUTS2021,NUTS2,ITF1,Abruzzo,
 NUTS2021,NUTS2,HR03,Jadranska Hrvatska,Adriatic Croatia
 NUTS2021,NUTS2,IE06,Eastern and Midland,Eastern & Midland Region
@@ -446,7 +446,7 @@ NUTS2021,NUTS2,UKL1,West Wales and The Valleys,West Wales
 NUTS2021,NUTS3,AT332,Innsbruck,
 NUTS2021,NUTS3,AT333,Osttirol,Lienz District
 NUTS2021,NUTS3,AT334,Tiroler Oberland,Tyrolean Oberland
-NUTS2021,NUTS2,FRL0,Provence-Alpes-Côte d’Azur,
+NUTS2021,NUTS2,FRL0,Provence-Alpes-Côte d’Azur,Provence-Alpes-Côte d'Azur
 NUTS2021,NUTS2,IS00,Ísland,Iceland
 NUTS2021,NUTS2,FRY1,Guadeloupe,
 NUTS2021,NUTS2,FRY2,Martinique,
@@ -493,7 +493,7 @@ NUTS2021,NUTS3,BE335,Arr. Verviers — communes francophones,Arrondissement of V
 NUTS2021,NUTS3,BE336,Bezirk Verviers — Deutschsprachige Gemeinschaft,Arrondissement of Verviers
 NUTS2021,NUTS3,DE226,Kelheim,
 NUTS2021,NUTS3,DE219,Eichstätt,Eichstätt district
-NUTS2021,NUTS2,FRH0,Bretagne,
+NUTS2021,NUTS2,FRH0,Bretagne,Brittany
 NUTS2021,NUTS2,UKG3,West Midlands,
 NUTS2021,NUTS3,AT123,Sankt Pölten,St. Pölten
 NUTS2021,NUTS3,DE949,Emsland,Emsland District
@@ -870,7 +870,7 @@ NUTS2021,NUTS3,EL645,Φωκίδα,Fokida
 NUTS2021,NUTS3,DK032,Sydjylland,Southern Jutland
 NUTS2021,NUTS3,EL527,Χαλκιδική,Chalkidiki
 NUTS2021,NUTS3,EL531,"Γρεβενά, Κοζάνη","Grevena, Kozani"
-NUTS2021,NUTS3,DEG0I,Saalfeld-Rudolstadt,
+NUTS2021,NUTS3,DEG0I,Saalfeld-Rudolstadt,Saalfeld-Rudolstadt District
 NUTS2021,NUTS3,EL612,Λάρισα,Larisa
 NUTS2021,NUTS3,EL621,Ζάκυνθος,Zakynthos
 NUTS2021,NUTS3,DEB17,Mayen-Koblenz,
@@ -1039,7 +1039,7 @@ NUTS2021,NUTS3,DE27A,Lindau (Bodensee),Lindau District
 NUTS2021,NUTS3,DE27B,Ostallgäu,
 NUTS2021,NUTS3,DEG09,Unstrut-Hainich-Kreis,
 NUTS2021,NUTS3,DEG0A,Kyffhäuserkreis,
-NUTS2021,NUTS3,DEG0B,Schmalkalden-Meiningen,
+NUTS2021,NUTS3,DEG0B,Schmalkalden-Meiningen,Schmalkalden-Meiningen District
 NUTS2021,NUTS3,DEA57,Hochsauerlandkreis,
 NUTS2021,NUTS3,DEA58,Märkischer Kreis,
 NUTS2021,NUTS3,DE91C,Göttingen,Göttingen district
@@ -1108,7 +1108,7 @@ NUTS2021,NUTS3,NL112,Delfzijl en omgeving,Delfzijl
 NUTS2021,NUTS3,DEG0L,Greiz,Greiz District
 NUTS2021,NUTS3,DEG0M,Altenburger Land,
 NUTS2021,NUTS3,FRG03,Mayenne,
-NUTS2021,NUTS3,FI193,Keski-Suomi,
+NUTS2021,NUTS3,FI193,Keski-Suomi,Central Finland
 NUTS2021,NUTS3,HR035,Splitsko-dalmatinska županija,Split-Dalmatia County
 NUTS2021,NUTS3,ES423,Cuenca,Cuenca Province
 NUTS2021,NUTS3,FRI22,Creuse,
@@ -1148,7 +1148,7 @@ NUTS2021,NUTS3,ES614,Granada,Province of Granada
 NUTS2021,NUTS3,ES615,Huelva,Province of Huelva
 NUTS2021,NUTS3,DE11D,Ostalbkreis,
 NUTS2021,NUTS3,DE121,"Baden-Baden, Stadtkreis",Baden-Baden
-NUTS2021,NUTS3,FI195,Pohjanmaa,
+NUTS2021,NUTS3,FI195,Pohjanmaa,Ostrobothnia
 NUTS2021,NUTS3,EL301,Βόρειος Τομέας Αθηνών,Voreios Tomeas Athinon
 NUTS2021,NUTS3,EL302,Δυτικός Τομέας Αθηνών,Dytikos Tomeas Athinon
 NUTS2021,NUTS3,DE734,"Kassel, Landkreis",Landkreis Kassel
@@ -1169,7 +1169,7 @@ NUTS2021,NUTS3,HU221,Győr-Moson-Sopron,Győr-Moson-Sopron County
 NUTS2021,NUTS3,DEG01,"Erfurt, Kreisfreie Stadt",Erfurt
 NUTS2021,NUTS3,DEG02,"Gera, Kreisfreie Stadt",Gera
 NUTS2021,NUTS3,DEG03,"Jena, Kreisfreie Stadt",Jena
-NUTS2021,NUTS3,DEG04,"Suhl, Kreisfreie Stadt",
+NUTS2021,NUTS3,DEG04,"Suhl, Kreisfreie Stadt",Suhl
 NUTS2021,NUTS3,DEG05,"Weimar, Kreisfreie Stadt",Weimar
 NUTS2021,NUTS3,ES415,Salamanca,Province of Salamanca
 NUTS2021,NUTS3,DEB1B,Westerwaldkreis,
@@ -1204,7 +1204,7 @@ NUTS2021,NUTS3,DEF0C,Schleswig-Flensburg,Schleswig-Flensburg District
 NUTS2021,NUTS3,DED42,Erzgebirgskreis,
 NUTS2021,NUTS3,DED43,Mittelsachsen,Mittelsachsen District
 NUTS2021,NUTS3,FRC13,Saône-et-Loire,
-NUTS2021,NUTS3,FI1B1,Helsinki-Uusimaa,
+NUTS2021,NUTS3,FI1B1,Helsinki-Uusimaa,Uusimaa
 NUTS2021,NUTS3,ES230,La Rioja,Province of La Rioja
 NUTS2021,NUTS3,DE408,Havelland,Havelland District
 NUTS2021,NUTS3,FI1C4,Kymenlaakso,
@@ -1213,7 +1213,7 @@ NUTS2021,NUTS3,DE40A,Oberhavel,Oberhavel District
 NUTS2021,NUTS3,ES421,Albacete,Albacete Province
 NUTS2021,NUTS3,DEE0C,Salzlandkreis,
 NUTS2021,NUTS3,ES424,Guadalajara,Guadalajara Province
-NUTS2021,NUTS3,FI194,Etelä-Pohjanmaa,
+NUTS2021,NUTS3,FI194,Etelä-Pohjanmaa,South Ostrobothnia
 NUTS2021,NUTS3,DEG06,Eichsfeld,
 NUTS2021,NUTS3,DEG07,Nordhausen,
 NUTS2021,NUTS3,DEG0P,Wartburgkreis,
@@ -1257,11 +1257,11 @@ NUTS2021,NUTS1,TRC,Güneydoğu Anadolu,Southeast Anatolia Region (statistical)
 NUTS2021,NUTS3,FRJ13,Hérault,
 NUTS2021,NUTS3,FRD12,Manche,
 NUTS2021,NUTS3,FRK22,Ardèche,
-NUTS2021,NUTS3,FI1D1,Etelä-Savo,
+NUTS2021,NUTS3,FI1D1,Etelä-Savo,South Savo
 NUTS2021,NUTS3,FRE21,Aisne,
 NUTS2021,NUTS3,FRM02,Haute-Corse,
 NUTS2021,NUTS3,FRY10,Guadeloupe,
-NUTS2021,NUTS3,FI1D3,Pohjois-Karjala,
+NUTS2021,NUTS3,FI1D3,Pohjois-Karjala,North Karelia
 NUTS2021,NUTS3,FI1D8,Kainuu,
 NUTS2021,NUTS3,FRE22,Oise,
 NUTS2021,NUTS3,FRF21,Ardennes,
@@ -1280,7 +1280,7 @@ NUTS2021,NUTS3,FRC22,Jura,
 NUTS2021,NUTS3,ITG2E,Nuoro,
 NUTS2021,NUTS3,ITG11,Trapani,Province of Trapani
 NUTS2021,NUTS3,FRJ27,Tarn,
-NUTS2021,NUTS3,FI1D2,Pohjois-Savo,
+NUTS2021,NUTS3,FI1D2,Pohjois-Savo,North Savo
 NUTS2021,NUTS3,FRJ25,Lot,
 NUTS2021,NUTS3,FRC23,Haute-Saône,
 NUTS2021,NUTS3,NL321,Kop van Noord-Holland,
@@ -1483,9 +1483,9 @@ NUTS2021,NUTS3,HU333,Csongrád,Csongrád-Csanád County
 NUTS2021,NUTS3,ITH32,Vicenza,Province of Vicenza
 NUTS2021,NUTS3,ITH33,Belluno,Province of Belluno
 NUTS2021,NUTS3,RS125,Севернобачка област,North Bačka District
-NUTS2021,NUTS3,LV006,Rīga,
+NUTS2021,NUTS3,LV006,Rīga,Riga Region
 NUTS2021,NUTS3,ITC46,Bergamo,Province of Bergamo
-NUTS2021,NUTS3,PT185,Lezíria do Tejo,
+NUTS2021,NUTS3,PT185,Lezíria do Tejo,Lezíria do Tejo Subregion
 NUTS2021,NUTS3,IS001,Höfuðborgarsvæði,Capital Region
 NUTS2021,NUTS3,ITC48,Pavia,Province of Pavia
 NUTS2021,NUTS3,ITF21,Isernia,province of Isernia
@@ -1500,7 +1500,7 @@ NUTS2021,NUTS3,ITI12,Lucca,Province of Lucca
 NUTS2021,NUTS3,ITF46,Foggia,Province of Foggia
 NUTS2021,NUTS3,ITF47,Bari,Province of Bari
 NUTS2021,NUTS3,ITF48,Barletta-Andria-Trani,Province of Barletta-Andria-Trani
-NUTS2021,NUTS3,LV008,Vidzeme,
+NUTS2021,NUTS3,LV008,Vidzeme,Vidzeme Region
 NUTS2021,NUTS3,ITC11,Torino,Province of Turin
 NUTS2021,NUTS3,ITF61,Cosenza,Province of Cosenza
 NUTS2021,NUTS3,LT022,Kauno apskritis,Kaunas County
@@ -1509,7 +1509,7 @@ NUTS2021,NUTS1,TR1,İstanbul,Istanbul Province
 NUTS2021,NUTS3,PL842,Łomżyński,
 NUTS2021,NUTS3,FRB02,Eure-et-Loir,
 NUTS2021,NUTS3,ITF62,Crotone,Province of Crotone
-NUTS2021,NUTS3,LV003,Kurzeme,
+NUTS2021,NUTS3,LV003,Kurzeme,Kurzeme Region
 NUTS2021,NUTS3,ITC4B,Mantova,Province of Mantua
 NUTS2021,NUTS1,TRA,Kuzeydoğu Anadolu,Northeast Anatolia Region (statistical)
 NUTS2021,NUTS2,TR63,"Hatay, Kahramanmaraş, Osmaniye",Hatay Subregion
@@ -1687,7 +1687,7 @@ NUTS2021,NUTS3,ITH59,Rimini,Province of Rimini
 NUTS2021,NUTS3,ITC20,Valle d’Aosta/Vallée d’Aoste,Aosta Valley
 NUTS2021,NUTS3,ITC31,Imperia,Province of Imperia
 NUTS2021,NUTS3,PL712,Łódzki,
-NUTS2021,NUTS3,PT181,Alentejo Litoral,
+NUTS2021,NUTS3,PT181,Alentejo Litoral,Alentejo Litoral Subregion
 NUTS2021,NUTS3,PL637,Chojnicki,
 NUTS2021,NUTS3,PL638,Starogardzki,
 NUTS2021,NUTS3,PL711,Miasto Łódź,
@@ -1714,7 +1714,7 @@ NUTS2021,NUTS3,UKF24,West Northamptonshire,
 NUTS2021,NUTS3,UKF25,North Northamptonshire,
 NUTS2021,NUTS3,PL623,Ełcki,
 NUTS2021,NUTS3,PL633,Trójmiejski,
-NUTS2021,NUTS3,PT184,Baixo Alentejo,
+NUTS2021,NUTS3,PT184,Baixo Alentejo,Lower Alentejo
 NUTS2021,NUTS3,PL213,Miasto Kraków,Kraków
 NUTS2021,NUTS3,IE062,Mid-East,"Mid-East Region, Ireland"
 NUTS2021,NUTS3,UKD44,Lancaster and Wyre,
@@ -1722,7 +1722,7 @@ NUTS2021,NUTS3,UKE21,York,
 NUTS2021,NUTS3,UKM62,"Inverness & Nairn and Moray, Badenoch & Strathspey",
 NUTS2021,NUTS3,ITG2D,Sassari,
 NUTS2021,NUTS3,PL921,Radomski,
-NUTS2021,NUTS3,PT16B,Oeste,
+NUTS2021,NUTS3,PT16B,Oeste,Oeste Subregion
 NUTS2021,NUTS3,TR901,Trabzon,Trabzon Province
 NUTS2021,NUTS3,PL824,Tarnobrzeski,
 NUTS2021,NUTS3,PL634,Gdański,
@@ -1731,7 +1731,7 @@ NUTS2021,NUTS3,UKJ14,Oxfordshire,
 NUTS2021,NUTS3,UKJ21,Brighton and Hove,
 NUTS2021,NUTS3,UKJ22,East Sussex CC,East Sussex
 NUTS2021,NUTS3,UKC22,Tyneside,Tyne and Wear
-NUTS2021,NUTS3,ITH10,Bolzano-Bozen,
+NUTS2021,NUTS3,ITH10,Bolzano-Bozen,South Tyrol
 NUTS2021,NUTS3,TR611,Antalya,Antalya Province
 NUTS2021,NUTS3,TR612,Isparta,Isparta Province
 NUTS2021,NUTS3,TR833,Çorum,Çorum Province
@@ -1756,9 +1756,9 @@ NUTS2021,NUTS3,IE042,West,"West Region, Ireland"
 NUTS2021,NUTS3,ITH57,Ravenna,Province of Ravenna
 NUTS2021,NUTS3,ITI42,Rieti,Province of Rieti
 NUTS2021,NUTS3,ITI43,Roma,Province of Rome
-NUTS2021,NUTS3,PT16E,Região de Coimbra,
-NUTS2021,NUTS3,PT16F,Região de Leiria,
-NUTS2021,NUTS3,PT16G,Viseu Dão Lafões,
+NUTS2021,NUTS3,PT16E,Região de Coimbra,Coimbra Region
+NUTS2021,NUTS3,PT16F,Região de Leiria,Região de Leiria Subregion
+NUTS2021,NUTS3,PT16G,Viseu Dão Lafões,Viseu Dão Lafões Subregion
 NUTS2021,NUTS3,PL722,Sandomiersko-jędrzejowski,
 NUTS2021,NUTS3,TRC21,Şanlıurfa,Şanlıurfa Province
 NUTS2021,NUTS3,ITH43,Gorizia,Province of Gorizia
@@ -1832,7 +1832,7 @@ NUTS2021,NUTS3,TR422,Sakarya,Sakarya Province
 NUTS2021,NUTS3,TR423,Düzce,Düzce Province
 NUTS2021,NUTS2,TR61,"Antalya, Isparta, Burdur",Antalya Subregion
 NUTS2021,NUTS2,TR62,"Adana, Mersin",Adana Subregion
-NUTS2021,NUTS3,PT187,Alentejo Central,
+NUTS2021,NUTS3,PT187,Alentejo Central,Central Alentejo
 NUTS2021,NUTS3,RO124,Harghita,
 NUTS2021,NUTS3,TR211,Tekirdağ,Tekirdağ Province
 NUTS2021,NUTS3,TR212,Edirne,Edirne Province

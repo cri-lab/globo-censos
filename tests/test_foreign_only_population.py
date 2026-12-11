@@ -41,6 +41,7 @@ def test_foreign_only_regions_have_a_population():
                 if not row or m["sources"][row[1]] not in fo:
                     continue
                 nodata = len(row) == 2 if v2 else bool(row[2])
-                if not nodata and "population" not in props[i]:
+                # the current population, or a same-date one (historic units carry only older years, Q168)
+                if not nodata and "population" not in props[i] and not props[i].get("population_match"):
                     missing.setdefault((gj.stem, mf.stem), []).append(str(props[i].get("name") or props[i].get("region_id")))
     assert not missing, {k: v[:5] for k, v in missing.items()}

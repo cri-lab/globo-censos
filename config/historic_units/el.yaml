@@ -1,0 +1,26 @@
+# Historic / non-NUTS units of Greece (pipeline/build_historic_units.py, user decision 2026-12-10).
+version: ELHIST
+country: EL
+definition: >-
+  ELSTAT census tables published on units that are not one of today's NUTS 2024 regions. The nomos of Attica of the
+  1991 census covered the whole region of Attica (EL30, NUTS 2024 EL301-EL307); the nomarchy of Athens of the 2001
+  census is the union of the four sectors of Athens (EL301-EL304), as the 2011 Kallikratis regional units kept the
+  territory of the former nomarchies (see transform_elstat_greece_census2001_timeline.py). The 2011 regional unit
+  "Chalkidiki and Agion Oros" is NUTS 3 EL527 plus the LAU of Mount Athos (outside every NUTS region), listed by
+  pipeline/historic_members_el.py from the Eurostat LAU 2024 - NUTS 2024 correspondence.
+units:
+  - id: EL-HIST-N-ATT         # 1991 census: Greater Athens + rest of the nomos of Attica
+    level: NUTS3
+    name: Νομός Αττικής
+    name_en: Attica (nomos, 1991)
+    nuts2024: [EL30]
+  - id: EL-HIST-NA-ATH        # 2001 census: Νομαρχία Αθηνών (code A1)
+    level: NUTS3
+    name: Νομαρχία Αθηνών
+    name_en: Athens (nomarchy, 2001)
+    nuts2024: [EL301, EL302, EL303, EL304]
+  - id: EL-HIST-RU-13         # 2011 census: regional unit 13, Mount Athos included
+    level: NUTS3
+    name: Χαλκιδικής και Άγιο Όρος
+    name_en: Chalkidiki and Mount Athos (2011)
+    lau2024_csv: data/boundaries/sources/el_hist_lau2024.csv

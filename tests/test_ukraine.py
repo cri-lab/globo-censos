@@ -48,7 +48,8 @@ def test_catalog_has_the_27_first_level_units():
 
 def test_processed_file_partitions_each_total():
     df = schema.coerce(schema.read_table(PROCESSED))
-    assert set(df["region_id"]) == set(tu.TERRITORY_ISO.values())
+    # the oblasts plus Ukraine as one country unit ("UA")
+    assert set(df["region_id"]) == set(tu.TERRITORY_ISO.values()) | {"UA"}
     assert set(df["variable"]) == {"ethnicity", "mother_tongue", "place_of_birth", "citizenship_country"}
     assert set(df["year"]) == {2001}
     cz = df[df["variable"] == "citizenship_country"]
@@ -59,11 +60,11 @@ def test_processed_file_partitions_each_total():
     cz_sums = cz.groupby("region_id")["share"].sum()
     assert (cz_sums >= 1 - 1e-9).all() and (cz_sums < 1.0001).all()
     assert (cz_sums > 1 + 1e-9).sum() == 10
-    assert cz[cz["category"] == tu.CZ_NOT_STATED]["region_id"].nunique() == 17
+    assert cz[cz["category"] == tu.CZ_NOT_STATED]["region_id"].nunique() == 17 + 1   # 17 oblasts and the country
     # Same total population in both variables of a region (the same census table).
     totals = df.groupby(["region_id", "variable"])["value"].sum().unstack()
     assert (totals.nunique(axis=1) == 1).all()
-    assert int(totals["ethnicity"].sum()) == 48_240_902  # "Total population" of the Ukraine table (k_t=00)
+    assert int(totals["ethnicity"].drop("UA").sum()) == int(totals.at["UA", "ethnicity"]) == 48_240_902  # "Total population" of the Ukraine table (k_t=00)
     assert (df["value"] > 0).all()
     ns = df[df["category"] == tu.NOT_STATED]
     assert ns["share"].max() < 0.05

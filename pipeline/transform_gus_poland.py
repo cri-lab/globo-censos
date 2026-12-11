@@ -37,8 +37,9 @@ no English edition, so build_categories.py marks them needs_review (QUESTIONS.md
 Geography:
   country            -> NUTS0 PL (NUTS2024)
   voivodeship (2-digit TERYT) -> NUTS2: the NUTS2 of its gminas in the official LAU 2024 -> NUTS 2024
-                        correspondence (must be unique: Mazowieckie is split into PL91/PL92 -> not used, those
-                        two regions stay 'no data'); name checked
+                        correspondence (must be unique: Mazowieckie is split into PL91/PL92, which stay 'no
+                        data'; the voivodeship goes on the historic unit PL-HIST-14, PLHIST = PL91 + PL92:
+                        pipeline/build_historic_units.py, user decision 2026-12-10); name checked
   gmina (7-digit TERYT)-> LAU 2024: GISCO codes PL_<13 digits> carry the voivodeship in digits 5-6, the powiat in
                         10-11 and the gmina number in 12-13 (= TERYT digits 1-6); name checked
   NUTS3 subregions: not published by GUS. Sum of the gmina figures of each subregion (user decision 2026-11-25,
@@ -290,6 +291,8 @@ def catalog() -> tuple[pd.DataFrame, dict[str, str]]:
     return reg, dict(zip(corr.iloc[:, 0], corr.iloc[:, 1]))
 
 
+# The whole voivodeship of Mazowieckie (config/historic_units/pl.yaml): NUTS 2024 splits it into PL91 and PL92.
+MAZOWIECKIE, HIST_VERSION, MAZOWIECKIE_NUTS2 = "PL-HIST-14", "PLHIST", {"PL91", "PL92"}
 GMINA_PREFIX = re.compile(r"^(gm\.|M\.)\s*(m\.?-w\.|m\.|w\.)?\s*")
 
 
@@ -325,6 +328,9 @@ def targets(gminas: dict[str, str], voivs: dict[str, str], reg: pd.DataFrame,
     vt = {}
     for code, nm in voivs.items():
         n2 = nuts2_of.get(code, set())
+        if n2 == MAZOWIECKIE_NUTS2 and nm.casefold() == "mazowieckie":
+            vt[code] = (MAZOWIECKIE, "NUTS2", HIST_VERSION)
+            continue
         if len(n2) != 1:
             print(f"voivodeship {code} {nm}: gminas in NUTS2 {sorted(n2)} -> not used")
             continue

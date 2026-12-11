@@ -48,8 +48,9 @@ def test_transform():
     data = hu[hu["category"] != schema.NO_DATA_CATEGORY]
     nd = hu[hu["category"] == schema.NO_DATA_CATEGORY]
     for y in (2001, 2011):
-        assert set(nd.loc[nd["year"] == y, "region_id"]) == t.changed_regions(y)
-        assert data.loc[data["year"] == y, "region_id"].nunique() == 1 + 8 + 20 - 4
+        # Balatonvilágos (< 1 %): the changed counties keep their figures (territory note), nothing is 'no data'
+        assert nd.loc[nd["year"] == y, "region_id"].empty
+        assert data.loc[data["year"] == y, "region_id"].nunique() == 1 + 8 + 20
     assert (data.groupby(["region_id", "year"])["share"].sum() - 1).abs().max() < 1e-9
     tot = data.groupby(["region_id", "year"])["value"].sum()
     assert tot[("HU", 2001)] == 10198315 and tot[("HU", 2011)] == 9937628      # census populations (table)

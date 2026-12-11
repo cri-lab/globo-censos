@@ -20,6 +20,9 @@ Estilo de mapa tipo gran estrategia: cada región con el color de su categoría 
 - **Vista continental** (interruptor): en país de nacimiento y nacionalidad, cada país se funde en su continente: European (incluido el propio país), American, African, Asian, Oceanian. Armenia y Georgia = Europa; Turquía, Azerbaiyán y Kazajistán = Asia; Egipto = África.
 - **Antigüedad**: sin atenuar colores; el nombre del lugar (tooltip y título del panel) en amarillo ≥2 años, naranja ≥3, rojo ≥5, morado intenso ≥10 (también contorno en el mapa, petición del usuario 2026-12-10) respecto al año actual o al de la línea temporal. Tooltip: 5 categorías mayores + «Other».
 
+## Cobertura completa por país (decisión del usuario 2026-12-10, Q168)
+«O se cubre el país entero o nada; mejor entero»: ninguna región suelta en gris porque su frontera cambió. Si la unidad publicada no coincide con la región NUTS 2024: **redibujo real → unidad histórica** exacta (`config/historic_units/<cc>.yaml`, `pipeline/build_historic_units.py`, versión `<CC>HIST`, unión de NUTS 2024 o de LAU 2024 con pertenencia sacada de fichero oficial); **cambio pequeño (< 1 % de la población) → cifra en la región actual con nota de territorio** (`config/territory_notes/<cc>.yaml`). Las regiones que la fuente no publica siguen en `no data`.
+
 ## Idioma de publicación (decisión del usuario, 2026-11-17) — obligatorio
 El mapa se publica **en inglés**. Aplica a todas las sesiones, también a las nocturnas:
 - **Toda la web en inglés**: interfaz, leyendas, panel de desglose, nombres de capas y modos, mensajes de "no data", página de metodología y fuentes.

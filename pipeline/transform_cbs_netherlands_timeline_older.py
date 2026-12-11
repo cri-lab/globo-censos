@@ -43,12 +43,27 @@ date may still have had a few residents in the reference year; CBS records none.
   LAU    a 2024 municipality gets data only when it is alone in its group (unchanged territory, possibly renamed or
          renumbered, or an exact union of whole older municipalities): the exact sum of the group's older
          municipalities (register counts, no rounding).
-  NUTS3, NUTS2   a region of NUTS 2024 gets data when every group touching its 2024 municipalities (Eurostat LAU 2024
-         - NUTS 2024 correspondence) lies wholly inside it: the exact sum of those groups. (The published province
-         and COROP rows of the older years are not used: their territories changed, e.g. Vijfheerenlanden moved from
-         Zuid-Holland to Utrecht in 2019.)
+  NUTS3, NUTS2   each municipality of the reference year is given to the NUTS 2024 region (Eurostat LAU 2024 -
+         NUTS 2024 correspondence) of its 2024 municipality; an abolished one to the region that received most of its
+         inhabitants when it was abolished (counts of the 70739ned notes, followed through later abolitions), so
+         Leerdam and Zederik count in Utrecht (Vijfheerenlanden, 2019) in every year. A region's figure is the exact
+         sum of its municipalities: whole published municipalities, nothing split. It covers today's region except
+         for the transfers of the 70739ned notes dated after 1 January of the reference year that cross a region
+         border (between municipalities given to different regions). Hybrid rule (user decision 2026-12-10), measured
+         with those notes' own inhabitant counts against the region's people in the reference year (this source's
+         municipal totals):
+           < 1 %   the figure goes on today's region code with a territory note (config/territory_notes/nl.yaml,
+                   written here) naming every crossing transfer, e.g. the 5 inhabitants Mook en Middelaar (Limburg)
+                   handed to Berg en Dal (Gelderland) in 2016;
+           >= 1 %  the region is joined with the region it exchanged most people with, repeatedly, until the union
+                   passes the 1 % test; the figure goes on that union as a historic unit (version NLHIST, an exact
+                   union of NUTS 2024 regions, config/historic_units/nl.yaml written here; geometry by
+                   pipeline/build_historic_units.py nl), e.g. Haaren (2021) split between Midden- and
+                   Noordoost-Noord-Brabant. The member regions are 'no data' in those years.
+         (The published province and COROP rows of the older years are not used: their territories changed.)
   NUTS0  the published national row (checked equal to the sum of the municipalities).
-Every other region of the NUTS 2024 and LAU 2024 catalogues gets an explicit 'no data' row, for every year.
+Every other region of the NUTS 2024 and LAU 2024 catalogues and every NLHIST unit gets an explicit 'no data' row, for
+every year.
 """
 from __future__ import annotations
 
@@ -60,6 +75,7 @@ from datetime import date
 from pathlib import Path
 
 import pandas as pd
+import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
@@ -75,6 +91,10 @@ EXTRA_EN = {"Canada en overig Noord-Amerika": "Canada and other North America", 
 # True (Q108.1, 2026-12-06): changes that moved no inhabitants on their date (CBS note "... met 0 inwoners") are
 # ignored. False: strict, every change links its municipalities.
 IGNORE_EMPTY_CHANGES = True
+NOTE_SHARE = 0.01            # hybrid rule (2026-12-10): crossing transfers below this share of the region -> note
+HIST_VERSION = "NLHIST"
+HIST_CONFIG = schema.ROOT / "config" / "historic_units" / "nl.yaml"
+NOTES_CONFIG = schema.ROOT / "config" / "territory_notes" / "nl.yaml"
 
 # variable -> table spec. leaf_groups: CategoryGroupID of the leaves; extra: other leaf codes; continent: group ->
 # continent code (for the English label of "Overig <continent>").
@@ -219,18 +239,178 @@ def year_levels(data: dict[str, dict[str, float]], year: int, lau: pd.DataFrame,
     lau_series = {lau.loc[next(iter(n)), "lau_id"]: s for (o, n), s in zip(comps, gsum) if len(n) == 1}
     levels = [("NUTS0", "NUTS2024", {"NL": pd.Series(data["NL01"])}), ("LAU", "LAU2024", lau_series)]
     for level, width in (("NUTS3", 5), ("NUTS2", 4)):
-        region_of = lau["nuts3"].str[:width]
-        series: dict[str, pd.Series] = {}
-        ok: dict[str, bool] = {}
-        for (o, n), s in zip(comps, gsum):
-            regs = set(region_of.loc[sorted(n)])
-            for r in regs:
-                ok[r] = ok.get(r, True) and len(regs) == 1
-            if len(regs) == 1:
-                r = regs.pop()
-                series[r] = series.get(r, 0.0) + s
-        levels.append((level, "NUTS2024", {r: s for r, s in series.items() if ok[r]}))
+        series, _units, _notes = nuts_units(data, year, lau, width)
+        levels.append((level, "NUTS2024", {r: v for r, v in series.items() if not r.startswith("NL-HIST")}))
+        levels.append((level, HIST_VERSION, {r: v for r, v in series.items() if r.startswith("NL-HIST")}))
     return levels
+
+
+def transfers() -> list[tuple[date, str, str, int]]:
+    """Every dated transfer of inhabitants of 70739ned: (date, from municipality, to municipality, inhabitants), each
+    once (CBS records it on both municipalities). Direction from the note heading: "..., overgegaan naar:" (from the
+    municipality of the note) or "..., ontvangen van:" / "... uit:" (to it)."""
+    seen: dict[tuple[date, str, str], set[int]] = {}
+    for it in load("70739ned.RegioS"):
+        owner = it["Key"].strip()
+        if not owner.startswith("GM"):
+            continue
+        current = direction = None
+        lines = (it.get("Description") or "").splitlines()
+        for i, line in enumerate(lines):
+            m = re.search(r"per (\d\d)-(\d\d)-(\d{4})", line)
+            if m:
+                current = date(int(m[3]), int(m[2]), int(m[1]))
+                if line.startswith("Opgeheven"):
+                    ABOLISHED[owner] = current
+                direction = ("out" if "overgegaan naar" in line else
+                             "in" if ("ontvangen van" in line or "uit:" in line) else None)
+                continue
+            if line.startswith("Begindatum"):
+                current = direction = None
+            for code in re.findall(r"\((GM\d{4})\)", line):
+                if current is None or direction is None:
+                    if line.startswith("-"):   # a listed municipality must belong to a transfer
+                        raise ValueError(f"{owner}: municipality listed outside a dated transfer: {line!r}")
+                    if line.startswith("nieuwe naam:") and code != owner:
+                        RENAMED[owner] = code  # renamed with a new code: same territory
+                    continue                   # e.g. "oude naam: ... (GMxxxx)" under Naamswijziging
+                nxt = re.search(r"(\d+) inwoner", lines[i + 1]) if i + 1 < len(lines) else None
+                if nxt is None:
+                    raise ValueError(f"{owner}: transfer without inhabitants: {line!r}")
+                src, dst = (owner, code) if direction == "out" else (code, owner)
+                if src != dst:
+                    seen.setdefault((current, src, dst), set()).add(int(nxt[1]))
+    out = []
+    for (d, src, dst), n in sorted(seen.items()):
+        if len(n) != 1:
+            raise ValueError(f"70739ned {d} {src}->{dst}: inhabitants differ between the two notes: {sorted(n)}")
+        out.append((d, src, dst, n.pop()))
+    return out
+
+
+_CACHE: dict = {}
+ABOLISHED: dict[str, date] = {}  # municipality -> date of its "Opgeheven per" note, by transfers()
+RENAMED: dict[str, str] = {}   # municipality -> its new code after a name change (70739ned "nieuwe naam"), by transfers()
+
+
+def home_regions(lau: pd.DataFrame, width: int):
+    """{municipality code (any year): NUTS 2024 region of `width` characters}: a 2024 municipality's own region; an
+    abolished one's region is the one that received most of its inhabitants on its abolition date ("Opgeheven per")
+    (followed through later abolitions and code changes)."""
+    key = ("home", width)
+    if key in _CACHE:
+        return _CACHE[key]
+    outs: dict[str, list[tuple[date, str, int]]] = {}
+    for d, src, dst, n in transfers_cached():
+        outs.setdefault(src, []).append((d, dst, n))
+    memo: dict[str, str] = {}
+
+    def home(code: str, depth: int = 0) -> str:
+        if code in memo:
+            return memo[code]
+        if code in lau.index:
+            memo[code] = lau.loc[code, "nuts3"][:width]
+            return memo[code]
+        if code in RENAMED and code not in ABOLISHED:
+            memo[code] = home(RENAMED[code], depth + 1)
+            return memo[code]
+        if code not in ABOLISHED or depth > 50:
+            raise ValueError(f"{code}: not a 2024 municipality and neither abolished nor renamed in 70739ned")
+        last = ABOLISHED[code]
+        weight: dict[str, int] = {}
+        for d, dst, n in outs[code]:
+            if d == last:
+                r = home(dst, depth + 1)
+                weight[r] = weight.get(r, 0) + n
+        best = sorted(weight.items(), key=lambda kv: -kv[1])
+        if len(best) > 1 and best[0][1] == best[1][1]:
+            raise ValueError(f"{code}: tie between regions {best[:2]}")
+        memo[code] = best[0][0]
+        return memo[code]
+
+    class Lazy(dict):   # only the municipalities of 2000 onwards and their successors are looked up
+        def __missing__(self, code: str) -> str:
+            return home(code)
+
+    _CACHE[key] = Lazy()
+    return _CACHE[key]
+
+
+def transfers_cached():
+    if "transfers" not in _CACHE:
+        _CACHE["transfers"] = transfers()
+    return _CACHE["transfers"]
+
+
+def region_names() -> dict[str, str]:
+    if "names" not in _CACHE:
+        cat = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
+        cat = cat[cat["region_id"].str.startswith("NL")]
+        _CACHE["names"] = {r: (en or n) for r, n, en in zip(cat["region_id"], cat["name"], cat["name_en"])}
+    return _CACHE["names"]
+
+
+def hist_id(members: frozenset[str]) -> str:
+    return "NL-HIST-" + "-".join(sorted(members))
+
+
+def nuts_units(data: dict[str, dict[str, float]], year: int, lau: pd.DataFrame, width: int
+               ) -> tuple[dict[str, pd.Series], dict[str, frozenset[str]], dict[str, tuple]]:
+    """Figures of one NUTS level and year by the hybrid rule (module doc): ({region or NLHIST id: leaf counts},
+    {NLHIST id: member regions}, {region: crossing transfers that need a territory note})."""
+    home = home_regions(lau, width)
+    old = sorted(k for k in data if k.startswith("GM"))
+    frame = pd.DataFrame({k: data[k] for k in old}).T
+    by_region = frame.groupby(pd.Series({k: home[k] for k in old})).sum()
+    regions = sorted(set(lau["nuts3"].str[:width]))
+    if sorted(by_region.index) != regions:
+        raise ValueError(f"{year}: regions without municipalities: {sorted(set(regions) - set(by_region.index))}")
+    start = date(year, 1, 1)
+    cross = [(d, src, dst, n) for d, src, dst, n in transfers_cached()
+             if start < d <= GEOMETRY_DATE and n > 0 and home[src] != home[dst]]
+    unit_of = {r: frozenset([r]) for r in regions}
+
+    def moved(unit: frozenset[str]) -> list[tuple]:
+        return [t for t in cross if (home[t[1]] in unit) != (home[t[2]] in unit)]
+
+    while True:
+        for unit in sorted(set(unit_of.values()), key=sorted):
+            mv = moved(unit)
+            pop = by_region.loc[sorted(unit)].sum().sum()
+            if sum(t[3] for t in mv) >= NOTE_SHARE * pop:
+                partner: dict[str, int] = {}
+                for _d, src, dst, n in mv:
+                    other = home[dst] if home[src] in unit else home[src]
+                    partner[other] = partner.get(other, 0) + n
+                merged = unit | unit_of[max(sorted(partner), key=lambda r: partner[r])]
+                for r in merged:
+                    unit_of[r] = merged
+                break
+        else:
+            break
+    series, units, notes = {}, {}, {}
+    for unit in sorted(set(unit_of.values()), key=sorted):
+        s = by_region.loc[sorted(unit)].sum()
+        if len(unit) == 1:
+            r = next(iter(unit))
+            series[r] = s
+            if moved(unit):
+                notes[r] = tuple(moved(unit))
+        else:
+            series[hist_id(unit)] = s
+            units[hist_id(unit)] = unit
+    return series, units, notes
+
+
+def note_text(trs: tuple, width: int, names: dict[str, str], munis: dict[str, str], lau: pd.DataFrame) -> str:
+    """English, completes "Territory as in <year>: "."""
+    home = home_regions(lau, width)
+    parts = [f"{n:,} inhabitant{'s' if n != 1 else ''} of {munis.get(src, src)} ({names[home[src]]}) later moved to "
+             f"{munis.get(dst, dst)} ({names[home[dst]]}) on {d:%d-%m-%Y}" for d, src, dst, n in trs]
+    if len(parts) > 6:
+        rest = sum(t[3] for t in trs[5:])
+        parts = parts[:5] + [f"{len(trs) - 5} more transfers moved {rest:,} inhabitants"]
+    return "; ".join(parts) + " (CBS 70739ned)"
 
 
 def regions_with_data(variable: str) -> dict[int, set[str]]:
@@ -250,6 +430,22 @@ def transform() -> tuple[pd.DataFrame, dict]:
                      for f in ("NUTS2024.regions.csv", "LAU2024.regions.csv")])
     links = change_links()
     rows, labels_en = [], {}
+    hist_units: dict[str, tuple[str, frozenset[str]]] = {}
+    hist_years: dict[str, set[int]] = {}
+    note_years: dict[tuple[str, str, tuple], set[int]] = {}
+    for variable, spec in SPECS.items():
+        leaves, _nl, _en = labels(spec)
+        for year in spec["years"]:
+            data = counts(spec, year, leaves)
+            for level, width in (("NUTS3", 5), ("NUTS2", 4)):
+                _s, units, notes = nuts_units(data, year, lau, width)
+                for uid, members in units.items():
+                    hist_units[uid] = (level, members)
+                    hist_years.setdefault(uid, set()).add(year)
+                for r, trs in notes.items():
+                    note_years.setdefault((level, r, trs), set()).add(year)
+    write_configs(hist_units, hist_years, note_years, lau)
+    hist_cat = {level: sorted(u for u, (lv, _m) in hist_units.items() if lv == level) for level in ("NUTS3", "NUTS2")}
     for variable, spec in SPECS.items():
         leaves, nl, en = labels(spec)
         labels_en[variable] = {}
@@ -259,7 +455,7 @@ def transform() -> tuple[pd.DataFrame, dict]:
             levels = year_levels(data, year, lau, links)
             stats = {}
             for level, bv, series in levels:
-                stats[level] = len(series)
+                stats[level if bv != HIST_VERSION else level + "hist"] = len(series)
                 for rid, s in series.items():
                     s = s[s > 0]
                     tot = s.sum()
@@ -271,11 +467,46 @@ def transform() -> tuple[pd.DataFrame, dict]:
                 rows += [dict(region_id=rid, level=level, boundary_version=bv, year=year, layer=LAYER,
                               variable=variable, category=schema.NO_DATA_CATEGORY, value=None, share=None,
                               source_id=SOURCE_ID)
-                         for rid in cat.loc[(cat["boundary_version"] == bv) & (cat["level"] == level), "region_id"]
+                         for rid in (hist_cat.get(level, []) if bv == HIST_VERSION else
+                                     cat.loc[(cat["boundary_version"] == bv) & (cat["level"] == level), "region_id"])
                          if rid not in series]
             print(variable, year, f"{len(old)} municipalities;", "regions with data", stats,
                   "; Netherlands", int(sum(data["NL01"].values())))
     return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), labels_en
+
+
+def write_configs(hist_units, hist_years, note_years, lau) -> None:
+    """config/historic_units/nl.yaml and config/territory_notes/nl.yaml from the hybrid rule (module doc)."""
+    names = region_names()
+    munis = {it["Key"].strip(): it["Title"].strip() for it in load("70739ned.RegioS")}
+    units = [dict(id=uid, level=level, name=" + ".join(names[r] for r in sorted(members)),
+                  nuts2024=sorted(members), years=f"{min(hist_years[uid])}-{max(hist_years[uid])}")
+             for uid, (level, members) in sorted(hist_units.items())]
+    head = ("# Written by pipeline/transform_cbs_netherlands_timeline_older.py (do not edit by hand): historic units of\n"
+            "# the Netherlands for CBS figures summed from that year's municipalities (hybrid rule, 2026-12-10).\n")
+    cfg = dict(version=HIST_VERSION, country="NL", definition=(
+        "Unions of NUTS 2024 regions (data/boundaries/NUTS2024.regions.csv, GISCO) over which CBS municipal figures "
+        "of an older year are summed when the municipalities of that year cannot be given to the single regions "
+        "without moving 1 % or more of a region's people: the border transfers come from CBS 'Gebieden; overzicht "
+        "vanaf 1830' (70739ned, data/raw/nederland/cbs_statline_older_timeline/70739ned.RegioS.json)."), units=units)
+    HIST_CONFIG.parent.mkdir(parents=True, exist_ok=True)
+    HIST_CONFIG.write_text(head + yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False, width=118), encoding="utf-8")
+    notes = []
+    for (level, r, trs), years in sorted(note_years.items(), key=lambda kv: (kv[0][1], min(kv[1]))):
+        ys = sorted(years)
+        runs, startyr = [], ys[0]
+        for a, b in zip(ys, ys[1:] + [None]):
+            if b != a + 1:
+                runs.append((startyr, a))
+                startyr = b
+        for lo, hi in runs:
+            notes.append({"source": SOURCE_ID, "regions": [r], "from": lo, "to": hi,
+                          "change": note_text(trs, len(r), names, munis, lau)})
+    NOTES_CONFIG.parent.mkdir(parents=True, exist_ok=True)
+    NOTES_CONFIG.write_text(
+        "# Written by pipeline/transform_cbs_netherlands_timeline_older.py (do not edit by hand).\n"
+        + yaml.safe_dump(notes, allow_unicode=True, sort_keys=False, width=118), encoding="utf-8")
+    print(HIST_CONFIG, len(units), "historic units;", NOTES_CONFIG, len(notes), "territory notes")
 
 
 def main(argv: list[str] | None = None) -> int:

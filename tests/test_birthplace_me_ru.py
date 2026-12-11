@@ -33,7 +33,8 @@ def test_national_column_matches_published_totals():
 
 def test_subjects_partition_their_total():
     df, labels = rb.transform()
-    assert set(df["region_id"]) == set(SUBJECTS)
+    # the European federal subjects plus Russia as one country unit ("RU")
+    assert set(df["region_id"]) == set(SUBJECTS) | {"RU"}
     assert set(df["variable"]) == {"country_of_birth"} and set(df["year"]) == {2021}
     sums = df.groupby("region_id")["share"].sum()
     assert ((sums - 1).abs() < 1e-9).all()

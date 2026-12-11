@@ -1,0 +1,269 @@
+# Territory notes of Germany: written by pipeline/build_germany_historic_units.py.
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DEA57
+  from: 2000
+  to: 2000
+  change: 25 inhabitants (0.01 %) lived in parts that have since moved between Hochsauerlandkreis and Waldeck-Frankenberg
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DE736
+  from: 2000
+  to: 2000
+  change: 25 inhabitants (0.01 %) lived in parts that have since moved between Waldeck-Frankenberg and Hochsauerlandkreis
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DEB22
+  from: 2000
+  to: 2000
+  change: 1,110 inhabitants (0.97 %) lived in parts that have since moved between Bernkastel-Wittlich and Trier-Saarburg
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DEB25
+  from: 2000
+  to: 2000
+  change: 1,110 inhabitants (0.81 %) lived in parts that have since moved between Trier-Saarburg and Bernkastel-Wittlich
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DE141
+  from: 2000
+  to: 2000
+  change: 154 inhabitants (0.06 %) lived in parts that have since moved between Reutlingen and Alb-Donau-Kreis
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DE145
+  from: 2000
+  to: 2000
+  change: 154 inhabitants (0.08 %) lived in parts that have since moved between Alb-Donau-Kreis and Reutlingen
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DE-HIST-13059
+  from: 2000
+  to: 2000
+  change: 'drawn with whole municipalities of today: 178 inhabitants (0.16 %) lived in parts of municipalities since
+    divided between Ostvorpommern and Uecker-Randow'
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DE-HIST-13062
+  from: 2000
+  to: 2000
+  change: 'drawn with whole municipalities of today: 178 inhabitants (0.21 %) lived in parts of municipalities since
+    divided between Uecker-Randow and Ostvorpommern'
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DE-HIST-16054
+  from: 2000
+  to: 2000
+  change: 'drawn with whole municipalities of today: 2,957 inhabitants (6.16 %) lived in parts of municipalities
+    since divided between Suhl, Stadt and Ilm-Kreis'
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DE-HIST-16061
+  from: 2000
+  to: 2000
+  change: 'drawn with whole municipalities of today: 4,499 inhabitants (3.94 %) lived in parts of municipalities
+    since divided between Eichsfeld and Unstrut-Hainich-Kreis'
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DE-HIST-16063
+  from: 2000
+  to: 2000
+  change: 'drawn with whole municipalities of today: 3,189 inhabitants (2.20 %) lived in parts of municipalities
+    since divided between Wartburgkreis and Schmalkalden-Meiningen'
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DE-HIST-16064
+  from: 2000
+  to: 2000
+  change: 'drawn with whole municipalities of today: 4,499 inhabitants (3.76 %) lived in parts of municipalities
+    since divided between Unstrut-Hainich-Kreis and Eichsfeld'
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DE-HIST-16066
+  from: 2000
+  to: 2000
+  change: 'drawn with whole municipalities of today: 3,189 inhabitants (2.22 %) lived in parts of municipalities
+    since divided between Schmalkalden-Meiningen and Wartburgkreis'
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DE-HIST-16070
+  from: 2000
+  to: 2000
+  change: 'drawn with whole municipalities of today: 2,957 inhabitants (2.43 %) lived in parts of municipalities
+    since divided between Ilm-Kreis and Suhl, Stadt'
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DE-HIST-16072
+  from: 2000
+  to: 2000
+  change: 'drawn with whole municipalities of today: 2,909 inhabitants (4.29 %) lived in parts of municipalities
+    since divided between Sonneberg and Saalfeld-Rudolstadt'
+- source: deutschland/regionalstatistik_citizenship_timeline
+  regions:
+  - DE-HIST-16073
+  from: 2000
+  to: 2000
+  change: 'drawn with whole municipalities of today: 2,909 inhabitants (2.19 %) lived in parts of municipalities
+    since divided between Saalfeld-Rudolstadt and Sonneberg'
+- source: deutschland/zensus2011_timeline
+  regions:
+  - DEB22
+  from: 2011
+  to: 2011
+  change: 1,024 inhabitants (0.92 %) lived in parts that have since moved between Bernkastel-Wittlich and Trier-Saarburg
+- source: deutschland/zensus2011_timeline
+  regions:
+  - DEB25
+  from: 2011
+  to: 2011
+  change: 1,024 inhabitants (0.72 %) lived in parts that have since moved between Trier-Saarburg and Bernkastel-Wittlich
+- source: deutschland/zensus2011_timeline
+  regions:
+  - DED41
+  from: 2011
+  to: 2011
+  change: 2 inhabitants (0.00 %) lived in parts that have since moved between Chemnitz, Stadt and Erzgebirgskreis
+- source: deutschland/zensus2011_timeline
+  regions:
+  - DED42
+  from: 2011
+  to: 2011
+  change: 2 inhabitants (0.00 %) lived in parts that have since moved between Erzgebirgskreis and Chemnitz, Stadt
+- source: deutschland/zensus2011_timeline
+  regions:
+  - DE-HIST-16054
+  from: 2011
+  to: 2011
+  change: 'drawn with whole municipalities of today: 2,424 inhabitants (6.25 %) lived in parts of municipalities
+    since divided between Suhl, Stadt and Ilm-Kreis'
+- source: deutschland/zensus2011_timeline
+  regions:
+  - DE-HIST-16061
+  from: 2011
+  to: 2011
+  change: 'drawn with whole municipalities of today: 4,071 inhabitants (3.87 %) lived in parts of municipalities
+    since divided between Eichsfeld and Unstrut-Hainich-Kreis'
+- source: deutschland/zensus2011_timeline
+  regions:
+  - DE-HIST-16063
+  from: 2011
+  to: 2011
+  change: 'drawn with whole municipalities of today: 2,784 inhabitants (2.13 %) lived in parts of municipalities
+    since divided between Wartburgkreis and Schmalkalden-Meiningen'
+- source: deutschland/zensus2011_timeline
+  regions:
+  - DE-HIST-16064
+  from: 2011
+  to: 2011
+  change: 'drawn with whole municipalities of today: 4,071 inhabitants (3.74 %) lived in parts of municipalities
+    since divided between Unstrut-Hainich-Kreis and Eichsfeld'
+- source: deutschland/zensus2011_timeline
+  regions:
+  - DE-HIST-16066
+  from: 2011
+  to: 2011
+  change: 'drawn with whole municipalities of today: 2,784 inhabitants (2.14 %) lived in parts of municipalities
+    since divided between Schmalkalden-Meiningen and Wartburgkreis'
+- source: deutschland/zensus2011_timeline
+  regions:
+  - DE-HIST-16070
+  from: 2011
+  to: 2011
+  change: 'drawn with whole municipalities of today: 2,424 inhabitants (2.16 %) lived in parts of municipalities
+    since divided between Ilm-Kreis and Suhl, Stadt'
+- source: deutschland/zensus2011_timeline
+  regions:
+  - DE-HIST-16072
+  from: 2011
+  to: 2011
+  change: 'drawn with whole municipalities of today: 2,365 inhabitants (3.94 %) lived in parts of municipalities
+    since divided between Sonneberg and Saalfeld-Rudolstadt'
+- source: deutschland/zensus2011_timeline
+  regions:
+  - DE-HIST-16073
+  from: 2011
+  to: 2011
+  change: 'drawn with whole municipalities of today: 2,365 inhabitants (2.02 %) lived in parts of municipalities
+    since divided between Saalfeld-Rudolstadt and Sonneberg'
+- source: deutschland/destatis_azr_timeline
+  regions:
+  - DED41
+  from: 2015
+  to: 2015
+  change: 2 inhabitants (0.00 %) lived in parts that have since moved between Chemnitz, Stadt and Erzgebirgskreis
+- source: deutschland/destatis_azr_timeline
+  regions:
+  - DED42
+  from: 2015
+  to: 2015
+  change: 2 inhabitants (0.00 %) lived in parts that have since moved between Erzgebirgskreis and Chemnitz, Stadt
+- source: deutschland/destatis_azr_timeline
+  regions:
+  - DE-HIST-16054
+  from: 2015
+  to: 2015
+  change: 'drawn with whole municipalities of today: 2,222 inhabitants (6.04 %) lived in parts of municipalities
+    since divided between Suhl, Stadt and Ilm-Kreis'
+- source: deutschland/destatis_azr_timeline
+  regions:
+  - DE-HIST-16061
+  from: 2015
+  to: 2015
+  change: 'drawn with whole municipalities of today: 3,934 inhabitants (3.88 %) lived in parts of municipalities
+    since divided between Eichsfeld and Unstrut-Hainich-Kreis'
+- source: deutschland/destatis_azr_timeline
+  regions:
+  - DE-HIST-16063
+  from: 2015
+  to: 2015
+  change: 'drawn with whole municipalities of today: 2,628 inhabitants (2.09 %) lived in parts of municipalities
+    since divided between Wartburgkreis and Schmalkalden-Meiningen'
+- source: deutschland/destatis_azr_timeline
+  regions:
+  - DE-HIST-16064
+  from: 2015
+  to: 2015
+  change: 'drawn with whole municipalities of today: 3,934 inhabitants (3.74 %) lived in parts of municipalities
+    since divided between Unstrut-Hainich-Kreis and Eichsfeld'
+- source: deutschland/destatis_azr_timeline
+  regions:
+  - DE-HIST-16066
+  from: 2015
+  to: 2015
+  change: 'drawn with whole municipalities of today: 2,628 inhabitants (2.11 %) lived in parts of municipalities
+    since divided between Schmalkalden-Meiningen and Wartburgkreis'
+- source: deutschland/destatis_azr_timeline
+  regions:
+  - DE-HIST-16070
+  from: 2015
+  to: 2015
+  change: 'drawn with whole municipalities of today: 2,222 inhabitants (2.03 %) lived in parts of municipalities
+    since divided between Ilm-Kreis and Suhl, Stadt'
+- source: deutschland/destatis_azr_timeline
+  regions:
+  - DE-HIST-16072
+  from: 2015
+  to: 2015
+  change: 'drawn with whole municipalities of today: 2,241 inhabitants (3.94 %) lived in parts of municipalities
+    since divided between Sonneberg and Saalfeld-Rudolstadt'
+- source: deutschland/destatis_azr_timeline
+  regions:
+  - DE-HIST-16073
+  from: 2015
+  to: 2015
+  change: 'drawn with whole municipalities of today: 2,241 inhabitants (2.05 %) lived in parts of municipalities
+    since divided between Saalfeld-Rudolstadt and Sonneberg'
+- source: deutschland/destatis_azr_timeline
+  regions:
+  - DE-HIST-16061
+  from: 2020
+  to: 2020
+  change: 'drawn with whole municipalities of today: 3,855 inhabitants (3.88 %) lived in parts of municipalities
+    since divided between Eichsfeld and Unstrut-Hainich-Kreis'
+- source: deutschland/destatis_azr_timeline
+  regions:
+  - DE-HIST-16064
+  from: 2020
+  to: 2020
+  change: 'drawn with whole municipalities of today: 3,855 inhabitants (3.79 %) lived in parts of municipalities
+    since divided between Unstrut-Hainich-Kreis and Eichsfeld'

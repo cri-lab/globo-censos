@@ -24,7 +24,8 @@ Checks and exclusions:
     population changed by more than CHANGE between the two years (i.e. lost territory to a new gmina) is skipped,
     since its LAU 2024 polygon no longer matches the figure (nothing is reallocated). Every new gmina must have such
     a changed gmina in its powiat, or the script stops.
-Poland (NUTS 0) gets the published total, newer than Eurostat. NUTS 2 and NUTS 3 keep Eurostat (BDL publishes them
+Poland (NUTS 0) gets the published total, newer than Eurostat; Mazowieckie voivodeship (BDL level 2) goes on its
+historic unit PL-HIST-14 (user decision 2026-12-10). NUTS 2 and NUTS 3 keep Eurostat (BDL publishes them
 under its own unit ids; gminas are never summed here).
 
 Writes:
@@ -96,6 +97,19 @@ def nuts_rows(year: int, total: int, regions: list[dict], subregions: list[dict]
             + [(r, "NUTS3", "NUTS2024", v) for r, v in sorted(n3.items())])
 
 
+def mazowieckie_row(year: int, regions: list[dict]) -> list[tuple]:
+    """Mazowieckie voivodeship as published (BDL unit level 2) for its historic unit PL-HIST-14 (PLHIST, the union of
+    PL91 and PL92: config/historic_units/pl.yaml). Checked against the two regions it is made of (both published)."""
+    voivs = json.loads((RAW / f"{VARIABLE}.level2.json").read_text(encoding="utf-8"))
+    (maz,) = [u for u in voivs if u["name"].strip().casefold() == "mazowieckie"]
+    value = values(maz)[year]
+    parts = [values(u)[year] for u in regions if u["name"].strip().casefold() in
+             ("region warszawski stołeczny", "region mazowiecki regionalny")]
+    if len(parts) != 2 or sum(parts) != value:
+        raise SystemExit(f"Mazowieckie {value} != its two regions {parts}")
+    return [("PL-HIST-14", "NUTS2", "PLHIST", value)]
+
+
 def lau_keys(lau: dict[str, str]) -> dict[str, tuple[str, str]]:
     out: dict[str, tuple[str, str]] = {}
     for rid, name in lau.items():
@@ -161,7 +175,8 @@ def main() -> int:
     lau = cat[cat["region_id"].str.startswith("PL_")].set_index("region_id")["name"].to_dict()
     level = {lv: json.loads((RAW / f"{VARIABLE}.level{lv}.json").read_text(encoding="utf-8")) for lv in (3, 4)}
     nuts = pd.read_csv(schema.BOUNDARIES_DIR / "NUTS2024.regions.csv", dtype=str, keep_default_na=False)
-    out, notes = build(year, total, units, lau, nuts_rows(year, total, level[3], level[4], nuts))
+    extra = nuts_rows(year, total, level[3], level[4], nuts) + mazowieckie_row(year, level[3])
+    out, notes = build(year, total, units, lau, extra)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     out.to_csv(OUT, index=False)
     print(f"{OUT.relative_to(schema.ROOT)}: {len(out)} regions, 31 Dec {year}; Poland {total}")

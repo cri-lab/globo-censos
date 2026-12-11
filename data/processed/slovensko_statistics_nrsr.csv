@@ -1,17 +1,5 @@
 region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
 AL,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AL011,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AL012,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AL013,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AL014,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AL015,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AL021,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AL022,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AL031,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AL032,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AL033,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AL034,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AL035,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 AL_AL111,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 AL_AL112,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 AL_AL113,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -74,41 +62,6 @@ AL_AL355,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statist
 AL_AL356,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 AL_AL357,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 AT,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT111,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT112,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT113,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT121,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT122,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT123,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT124,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT125,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT126,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT127,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT130,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT211,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT212,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT213,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT221,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT222,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT223,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT224,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT225,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT226,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT311,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT312,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT313,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT314,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT315,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT321,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT322,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT323,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT331,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT332,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT333,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT334,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT335,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT341,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-AT342,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 AT_10101,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 AT_10201,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 AT_10301,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -2204,50 +2157,6 @@ AT_80424,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statist
 AT_90001,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 BA,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 BE,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE100,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE211,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE212,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE213,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE223,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE224,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE225,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE231,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE232,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE233,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE234,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE235,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE236,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE241,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE242,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE251,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE252,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE253,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE254,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE255,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE256,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE257,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE258,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE310,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE323,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE328,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE329,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE32A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE32B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE32C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE32D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE331,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE332,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE334,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE335,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE336,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE341,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE342,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE343,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE344,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE345,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE351,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE352,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BE353,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 BE_11001,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 BE_11002,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 BE_11004,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -2830,34 +2739,6 @@ BE_93056,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statist
 BE_93088,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 BE_93090,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 BG,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG311,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG312,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG313,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG314,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG315,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG321,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG322,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG323,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG324,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG325,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG331,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG332,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG333,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG334,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG341,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG342,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG343,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG344,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG411,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG412,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG413,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG414,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG415,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG421,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG422,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG423,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG424,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-BG425,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 BG_BGS01,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 BG_BGS04,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 BG_BGS06,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -3124,32 +3005,6 @@ BG_VTR28,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statist
 BG_VTR31,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 BG_VTR32,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CH,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH011,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH012,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH013,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH021,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH022,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH023,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH024,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH025,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH031,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH032,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH033,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH040,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH051,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH052,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH053,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH054,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH055,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH056,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH057,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH061,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH062,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH063,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH064,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH065,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH066,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CH070,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CH_CH0001,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CH_CH0002,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CH_CH0003,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -5331,7 +5186,6 @@ CH_CH9758,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statis
 CH_CH9759,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CH_CH9760,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CY,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CY000,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CY_1000,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CY_1010,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CY_1011,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -5948,20 +5802,6 @@ CY_6368,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statisti
 CY_6369,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CY_6370,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CZ,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ010,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ020,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ031,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ032,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ041,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ042,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ051,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ052,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ053,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ063,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ064,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ071,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ072,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-CZ080,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CZ_500011,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CZ_500020,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CZ_500046,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -12221,406 +12061,6 @@ CZ_599956,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statis
 CZ_599964,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 CZ_599999,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 DE,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE111,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE112,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE113,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE114,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE115,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE116,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE117,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE118,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE119,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE11A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE11B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE11C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE11D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE121,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE122,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE123,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE124,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE125,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE126,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE127,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE128,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE129,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE12A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE12B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE12C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE131,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE132,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE133,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE134,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE135,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE136,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE137,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE138,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE139,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE13A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE141,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE142,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE143,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE144,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE145,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE146,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE147,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE148,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE149,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE211,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE212,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE213,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE214,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE215,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE216,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE217,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE218,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE219,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21E,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21F,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21G,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21H,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21I,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21J,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21K,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21L,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21M,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE21N,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE221,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE222,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE223,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE224,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE225,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE226,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE227,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE228,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE229,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE22A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE22B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE22C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE231,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE232,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE233,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE234,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE235,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE236,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE237,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE238,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE239,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE23A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE241,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE242,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE243,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE244,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE245,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE246,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE247,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE248,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE249,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE24A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE24B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE24C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE24D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE251,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE252,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE253,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE254,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE255,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE256,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE257,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE258,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE259,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE25A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE25B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE25C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE261,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE262,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE263,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE264,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE265,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE266,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE267,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE268,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE269,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE26A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE26B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE26C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE271,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE272,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE273,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE274,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE275,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE276,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE277,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE278,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE279,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE27A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE27B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE27C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE27D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE27E,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE300,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE401,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE402,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE403,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE404,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE405,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE406,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE407,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE408,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE409,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE40A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE40B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE40C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE40D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE40E,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE40F,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE40G,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE40H,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE40I,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE501,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE502,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE600,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE711,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE712,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE713,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE714,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE715,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE716,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE717,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE718,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE719,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE71A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE71B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE71C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE71D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE71E,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE721,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE722,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE723,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE724,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE725,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE731,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE732,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE733,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE734,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE735,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE736,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE737,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE803,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE804,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE80J,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE80K,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE80L,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE80M,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE80N,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE80O,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE911,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE912,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE913,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE914,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE916,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE917,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE918,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE91A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE91B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE91C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE922,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE923,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE925,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE926,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE927,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE928,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE929,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE931,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE932,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE933,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE934,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE935,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE936,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE937,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE938,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE939,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE93A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE93B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE941,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE942,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE943,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE944,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE945,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE946,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE947,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE948,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE949,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE94A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE94B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE94C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE94D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE94E,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE94F,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE94G,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DE94H,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA14,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA15,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA16,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA17,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA18,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA19,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA1A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA1B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA1C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA1D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA1E,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA1F,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA23,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA24,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA26,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA27,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA28,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA29,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA2A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA2B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA2C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA2D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA31,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA32,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA33,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA34,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA35,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA36,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA37,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA38,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA41,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA42,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA43,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA44,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA45,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA46,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA47,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA51,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA52,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA53,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA54,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA55,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA56,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA57,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA58,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA59,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA5A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA5B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEA5C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB14,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB15,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB17,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB18,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB1A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB1B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB1C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB1D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB23,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB24,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB25,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB31,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB32,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB33,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB34,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB35,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB36,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB37,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB38,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB39,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB3A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB3B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB3C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB3D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB3E,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB3F,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB3G,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB3H,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB3I,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB3J,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEB3K,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEC01,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEC02,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEC03,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEC04,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEC05,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEC06,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DED21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DED2C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DED2D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DED2E,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DED2F,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DED41,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DED42,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DED43,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DED44,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DED45,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DED51,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DED52,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DED53,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE01,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE02,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE03,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE04,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE05,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE06,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE07,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE08,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE09,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE0A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE0B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE0C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE0D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEE0E,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF01,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF02,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF03,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF04,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF05,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF06,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF07,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF08,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF09,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF0A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF0B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF0C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF0D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF0E,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEF0F,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG01,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG02,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG03,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG05,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG06,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG07,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG09,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0E,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0G,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0J,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0K,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0L,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0M,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0Q,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0R,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0S,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0T,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0U,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DEG0V,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 DE_01001000,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 DE_01002000,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 DE_01003000,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -23600,17 +23040,6 @@ DE_16077048,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/stat
 DE_16077049,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 DE_16077052,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 DK,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DK011,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DK012,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DK013,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DK014,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DK021,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DK022,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DK031,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DK032,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DK041,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DK042,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-DK050,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 DK_101,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 DK_147,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 DK_151,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -23711,11 +23140,6 @@ DK_849,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistic
 DK_851,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 DK_860,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 EE,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EE001,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EE004,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EE008,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EE009,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EE00A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 EE_0130,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 EE_0141,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 EE_0145,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -23796,58 +23220,6 @@ EE_0917,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statisti
 EE_0919,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 EE_0928,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 EL,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL301,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL302,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL303,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL304,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL305,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL306,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL307,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL411,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL412,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL413,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL421,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL422,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL431,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL432,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL433,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL434,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL511,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL512,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL513,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL514,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL515,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL521,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL522,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL523,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL524,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL525,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL526,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL527,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL531,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL532,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL533,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL541,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL542,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL543,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL611,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL612,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL613,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL621,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL622,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL623,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL624,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL631,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL632,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL633,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL641,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL642,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL643,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL644,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL645,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL651,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL652,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-EL653,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 EL_01010101,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 EL_01010102,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 EL_01010103,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -29991,65 +29363,6 @@ EL_74070008,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/stat
 EL_74070009,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 EL_99010000,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 ES,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES111,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES112,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES113,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES114,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES120,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES130,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES211,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES212,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES213,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES220,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES230,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES241,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES242,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES243,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES300,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES411,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES412,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES413,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES414,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES415,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES416,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES417,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES418,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES419,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES421,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES422,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES423,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES424,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES425,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES431,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES432,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES511,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES512,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES513,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES514,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES521,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES522,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES523,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES531,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES532,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES533,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES611,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES612,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES613,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES614,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES615,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES616,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES617,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES618,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES620,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES630,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES640,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES703,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES704,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES705,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES706,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES707,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES708,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ES709,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 ES_01001,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 ES_01002,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 ES_01003,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -38183,25 +37496,6 @@ ES_50903,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statist
 ES_51001,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 ES_52001,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 FI,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI196,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI198,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI199,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI19A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI19B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI1B1,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI1C1,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI1C2,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI1C5,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI1C6,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI1C7,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI1D5,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI1D7,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI1D8,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI1D9,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI1DA,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI1DB,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI1DC,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FI200,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 FI_005,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 FI_009,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 FI_010,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -38512,107 +37806,6 @@ FI_981,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistic
 FI_989,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 FI_992,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 FR,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FR101,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FR102,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FR103,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FR104,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FR105,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FR106,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FR107,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FR108,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRB01,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRB02,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRB03,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRB04,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRB05,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRB06,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRC11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRC12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRC13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRC14,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRC21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRC22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRC23,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRC24,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRD11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRD12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRD13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRD21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRD22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRE11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRE12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRE21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRE22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRE23,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRF11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRF12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRF21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRF22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRF23,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRF24,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRF31,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRF32,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRF33,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRF34,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRG01,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRG02,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRG03,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRG04,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRG05,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRH01,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRH02,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRH03,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRH04,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRI11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRI12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRI13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRI14,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRI15,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRI21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRI22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRI23,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRI31,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRI32,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRI33,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRI34,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRJ11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRJ12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRJ13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRJ14,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRJ15,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRJ21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRJ22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRJ23,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRJ24,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRJ25,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRJ26,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRJ27,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRJ28,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRK11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRK12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRK13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRK14,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRK21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRK22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRK23,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRK24,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRK25,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRK26,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRK27,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRK28,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRL01,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRL02,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRL03,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRL04,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRL05,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRL06,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRM01,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRM02,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRY10,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRY20,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRY30,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRY40,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-FRY50,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 FR_01001,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 FR_01002,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 FR_01004,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -73560,27 +72753,6 @@ FR_97616,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statist
 FR_97617,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 FR_97801,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 HR,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR021,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR022,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR023,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR024,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR025,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR026,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR027,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR028,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR031,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR032,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR033,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR034,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR035,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR036,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR037,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR050,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR061,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR062,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR063,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR064,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HR065,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 HR_00019,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 HR_00027,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 HR_00035,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -74138,26 +73310,6 @@ HR_06289,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statist
 HR_06297,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 HR_06319,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 HU,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU110,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU120,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU211,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU212,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU213,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU221,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU222,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU223,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU231,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU232,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU233,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU311,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU312,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU313,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU321,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU322,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU323,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU331,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU332,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-HU333,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 HU_01508,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 HU_01526,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 HU_02015,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -77314,14 +76466,6 @@ HU_34403,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statist
 HU_34412,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 HU_34421,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IE,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-IE041,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-IE042,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-IE051,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-IE052,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-IE053,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-IE061,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-IE062,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-IE063,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IE_01310400,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IE_01310401,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IE_01310402,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -77489,8 +76633,6 @@ IE_13260428,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/stat
 IE_13260429,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IE_13260430,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IS,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-IS001,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-IS002,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IS_0000,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IS_1000,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IS_1100,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -77556,113 +76698,6 @@ IS_8720,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statisti
 IS_8721,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IS_8722,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IT,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC14,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC15,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC16,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC17,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC18,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC20,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC31,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC32,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC33,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC34,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC41,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC42,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC43,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC44,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC46,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC47,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC48,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC49,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC4A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC4B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC4C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITC4D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF14,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF31,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF32,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF33,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF34,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF35,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF43,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF44,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF45,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF46,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF47,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF48,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF51,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF52,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF61,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF62,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF63,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF64,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITF65,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG14,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG15,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG16,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG17,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG18,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG19,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG2D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG2E,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG2F,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG2G,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITG2H,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH10,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH20,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH31,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH32,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH33,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH34,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH35,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH36,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH37,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH41,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH42,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH43,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH44,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH51,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH52,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH53,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH54,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH55,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH56,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH57,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH58,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITH59,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI14,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI15,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI16,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI17,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI18,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI19,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI1A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI31,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI32,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI33,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI34,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI35,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI41,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI42,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI43,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI44,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ITI45,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IT_001001,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IT_001002,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IT_001003,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -85564,7 +84599,6 @@ IT_111105,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statis
 IT_111106,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 IT_111107,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LI,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LI000,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LI_LI00001001,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LI_LI00001002,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LI_LI00001003,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -85577,16 +84611,6 @@ LI_LI00002003,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/st
 LI_LI00002004,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LI_LI00002005,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LT,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LT011,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LT021,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LT022,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LT023,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LT024,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LT025,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LT026,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LT027,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LT028,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LT029,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LT_11,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LT_12,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LT_13,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -85648,7 +84672,6 @@ LT_89,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics
 LT_91,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LT_94,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LU,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LU000,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LU_0101,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LU_0102,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LU_0103,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -85750,11 +84773,6 @@ LU_1206,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statisti
 LU_1207,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LU_1209,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LV,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LV005,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LV009,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LV00A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LV00B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-LV00C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LV_0001000,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LV_0002000,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LV_0003000,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -85799,16 +84817,7 @@ LV_0054000,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/stati
 LV_0055000,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 LV_0056000,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 ME,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-ME000,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 MK,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-MK001,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-MK002,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-MK003,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-MK004,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-MK005,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-MK006,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-MK007,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-MK008,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 MK_MK00101,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 MK_MK00102,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 MK_MK00103,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -85890,8 +84899,6 @@ MK_MK00815,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/stati
 MK_MK00816,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 MK_MK00817,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 MT,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-MT001,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-MT002,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 MT_MT01101,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 MT_MT01103,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 MT_MT01104,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -85961,46 +84968,6 @@ MT_MT02663,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/stati
 MT_MT02664,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 MT_MT02666,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 NL,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL112,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL114,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL115,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL126,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL127,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL128,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL131,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL132,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL133,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL211,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL212,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL213,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL221,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL224,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL225,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL226,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL230,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL321,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL323,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL325,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL327,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL328,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL32A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL32B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL341,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL342,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL350,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL361,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL362,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL363,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL364,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL365,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL366,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL411,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL414,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL415,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL416,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL421,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL422,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NL423,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 NL_GM0014,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 NL_GM0034,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 NL_GM0037,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -86344,23 +85311,6 @@ NL_GM1982,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statis
 NL_GM1991,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 NL_GM1992,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 NO,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO020,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO060,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO071,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO072,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO073,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO081,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO083,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO084,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO085,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO092,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO093,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO094,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO0A1,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO0A2,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO0A3,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO0B1,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-NO0B2,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 NO_0301,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 NO_1101,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 NO_1103,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -86719,79 +85669,6 @@ NO_5632,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statisti
 NO_5634,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 NO_5636,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 PL,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL213,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL214,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL217,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL218,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL219,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL21A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL224,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL225,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL227,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL228,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL229,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL22A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL22B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL22C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL411,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL414,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL415,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL416,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL417,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL418,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL424,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL426,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL427,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL428,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL431,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL432,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL514,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL515,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL516,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL517,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL518,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL523,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL524,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL613,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL616,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL617,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL618,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL619,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL621,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL622,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL623,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL633,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL634,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL636,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL637,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL638,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL711,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL712,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL713,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL714,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL715,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL721,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL722,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL811,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL812,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL814,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL815,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL821,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL822,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL823,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL824,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL841,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL842,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL843,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL911,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL912,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL913,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL921,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL922,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL923,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL924,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL925,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PL926,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 PL_1001121200101,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 PL_1001121200102,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 PL_1001121200103,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -89270,32 +88147,6 @@ PL_1007142733803,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko
 PL_1007142733804,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 PL_1007142733805,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 PT,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT111,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT112,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT119,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT11A,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT11B,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT11C,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT11D,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT11E,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT150,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT191,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT192,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT193,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT194,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT195,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT196,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT1A0,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT1B0,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT1C1,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT1C2,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT1C3,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT1C4,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT1D1,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT1D2,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT1D3,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT200,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-PT300,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 PT_010103,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 PT_010109,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 PT_010112,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -92389,48 +91240,6 @@ PT_480203,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statis
 PT_480204,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 PT_490101,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 RO,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO111,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO112,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO113,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO114,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO115,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO116,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO121,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO122,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO123,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO124,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO125,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO126,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO211,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO212,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO213,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO214,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO215,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO216,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO221,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO222,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO223,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO224,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO225,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO226,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO311,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO312,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO313,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO314,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO315,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO316,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO317,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO321,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO322,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO411,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO412,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO413,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO414,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO415,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO421,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO422,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO423,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RO424,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 RO_100004,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 RO_10006,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 RO_100086,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -95613,31 +94422,6 @@ RO_99879,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statist
 RO_99922,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 RO_99968,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 RS,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS110,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS121,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS122,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS123,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS124,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS125,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS126,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS127,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS211,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS212,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS213,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS214,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS215,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS216,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS217,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS218,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS221,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS222,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS223,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS224,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS225,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS226,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS227,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS228,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-RS229,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 RS_70017,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 RS_70025,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 RS_70033,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -95807,27 +94591,6 @@ RS_80462,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statist
 RS_80489,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 RS_80497,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 SE,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE110,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE121,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE122,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE123,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE124,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE125,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE211,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE212,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE213,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE214,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE221,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE224,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE231,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE232,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE311,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE312,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE313,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE321,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE322,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE331,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SE332,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 SE_0114,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 SE_0115,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 SE_0117,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -96119,18 +94882,6 @@ SE_2582,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statisti
 SE_2583,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 SE_2584,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 SI,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SI031,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SI032,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SI033,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SI034,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SI035,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SI036,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SI037,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SI038,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SI041,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SI042,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SI043,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-SI044,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 SI_001,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 SI_002,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 SI_003,LAU,LAU2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
@@ -96368,206 +95119,6 @@ SK,NUTS0,NUTS2024,2023,politics,national_election,Sloboda a Solidarita,187645.0,
 SK,NUTS0,NUTS2024,2023,politics,national_election,Slovenská národná strana,166995.0,0.05626713334968611,slovensko/statistics_nrsr
 SK,NUTS0,NUTS2024,2023,politics,national_election,Slovenské Hnutie Obrody,1332.0,0.0004488027882378628,slovensko/statistics_nrsr
 SK,NUTS0,NUTS2024,2023,politics,national_election,Vlastenecký blok,1262.0,0.00042521705612326037,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,Demokrati,18658.0,0.04439717122107688,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,HLAS - sociálna demokracia,43542.0,0.1036092630136204,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,KARMA,347.0,0.0008256950591549832,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,Komunistická strana Slovenska,859.0,0.00204401168822516,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,Kotlebovci - Ľudová strana Naše Slovensko,2414.0,0.005744172544092592,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,Kresťanskodemokratické hnutie,20599.0,0.04901582859807925,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,"Maďarské fórum, Občianski demokrati Slovenska, Za regióny, Rómska koalícia, Demokratická strana",328.0,0.0007804840904980821,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,"Modrí, Most - Híd",1255.0,0.002986303456021625,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,MySlovensko,436.0,0.0010374727544425727,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,"OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ",25930.0,0.061701074593339233,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,PRINCÍP,118.0,0.00028078391060601735,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,Pirátska strana - Slovensko,1152.0,0.002741212415407898,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,Progresívne Slovensko,130315.0,0.3100877568696877,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,REPUBLIKA,13237.0,0.031497768005863146,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana,85.0,0.0002022595966229786,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,SME RODINA,7496.0,0.01783691689748056,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,SMER - sociálna demokracia,77921.0,0.1854149415112837,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,SPOLOČNE OBČANIA SLOVENSKA,254.0,0.0006043992652027831,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,SPRAVODLIVOSŤ,202.0,0.00048066398256284325,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA,300.0,0.0007138573998458068,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,SZÖVETSÉG - Magyarok. Nemzetiségek. Regiók. | ALIANCIA - Maďari. Národnosti. Regióny,3832.0,0.009118338520697105,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,Sloboda a Solidarita,52568.0,0.12508685265031458,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,Slovenská národná strana,18131.0,0.04314316172201441,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,Slovenské Hnutie Obrody,138.0,0.0003283744039290711,slovensko/statistics_nrsr
-SK010,NUTS3,NUTS2024,2023,politics,national_election,Vlastenecký blok,135.0,0.00032123582993061307,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,Demokrati,9065.0,0.029246747045481677,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,HLAS - sociálna demokracia,37548.0,0.12114251054205692,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,KARMA,328.0,0.0010582386134493093,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,Komunistická strana Slovenska,1244.0,0.004013563521740674,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,Kotlebovci - Ľudová strana Naše Slovensko,2519.0,0.008127143497801251,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,Kresťanskodemokratické hnutie,14155.0,0.04566880357736273,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,"Maďarské fórum, Občianski demokrati Slovenska, Za regióny, Rómska koalícia, Demokratická strana",781.0,0.0025197693814143617,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,"Modrí, Most - Híd",1609.0,0.005191176612926643,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,MySlovensko,318.0,0.00102597524108805,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,"OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ",29136.0,0.09400256171176548,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,PRINCÍP,98.0,0.0003161810491403424,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,Pirátska strana - Slovensko,874.0,0.0028198187443740745,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,Progresívne Slovensko,52919.0,0.1707345401985488,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,REPUBLIKA,13585.0,0.04382979135277094,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana,87.0,0.0002806913395429571,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,SME RODINA,6813.0,0.021981035589726052,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,SMER - sociálna demokracia,68239.0,0.22016202665599824,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,SPOLOČNE OBČANIA SLOVENSKA,258.0,0.0008323950069204934,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,SPRAVODLIVOSŤ,122.0,0.00039361314280736507,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA,188.0,0.0006065514003916774,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,SZÖVETSÉG - Magyarok. Nemzetiségek. Regiók. | ALIANCIA - Maďari. Národnosti. Regióny,39350.0,0.12695637024155587,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,Sloboda a Solidarita,16621.0,0.053624951201649305,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,Slovenská národná strana,13755.0,0.04437826868291235,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,Slovenské Hnutie Obrody,130.0,0.00041942384069637264,slovensko/statistics_nrsr
-SK021,NUTS3,NUTS2024,2023,politics,national_election,Vlastenecký blok,207.0,0.0006678518078780702,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,Demokrati,9509.0,0.028403897508199463,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,HLAS - sociálna demokracia,54928.0,0.1640729080166558,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,KARMA,449.0,0.0013411872942666484,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,Komunistická strana Slovenska,1543.0,0.0046090244878695735,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,Kotlebovci - Ľudová strana Naše Slovensko,3561.0,0.010636899676800746,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,Kresťanskodemokratické hnutie,18238.0,0.05447789281255041,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,"Maďarské fórum, Občianski demokrati Slovenska, Za regióny, Rómska koalícia, Demokratická strana",100.0,0.0002987054107498103,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,"Modrí, Most - Híd",463.0,0.0013830060517716217,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,MySlovensko,389.0,0.0011619640478167622,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,"OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ",19869.0,0.05934977806187981,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,PRINCÍP,108.0,0.00032260184360979514,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,Pirátska strana - Slovensko,996.0,0.002975105891068111,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,Progresívne Slovensko,55684.0,0.16633112092192437,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,REPUBLIKA,18271.0,0.05457646559809785,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana,88.0,0.0002628607614598331,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,SME RODINA,7460.0,0.02228342364193585,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,SMER - sociálna demokracia,98664.0,0.29471470646219283,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,SPOLOČNE OBČANIA SLOVENSKA,260.0,0.0007766340679495068,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,SPRAVODLIVOSŤ,193.0,0.000576501442747134,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA,255.0,0.0007616987974120163,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,SZÖVETSÉG - Magyarok. Nemzetiségek. Regiók. | ALIANCIA - Maďari. Národnosti. Regióny,104.0,0.00031065362717980276,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,Sloboda a Solidarita,18878.0,0.056389607441349195,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,Slovenská národná strana,24377.0,0.07281541797848126,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,Slovenské Hnutie Obrody,181.0,0.0005406567934571567,slovensko/statistics_nrsr
-SK022,NUTS3,NUTS2024,2023,politics,national_election,Vlastenecký blok,210.0,0.0006272813625746017,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,Demokrati,7869.0,0.02190603982005256,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,HLAS - sociálna demokracia,51753.0,0.1440720903300521,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,KARMA,258.0,0.000718230813772215,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,Komunistická strana Slovenska,968.0,0.0026947574718275357,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,Kotlebovci - Ľudová strana Naše Slovensko,2894.0,0.008056434011848024,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,Kresťanskodemokratické hnutie,14607.0,0.040663556189033896,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,"Maďarské fórum, Občianski demokrati Slovenska, Za regióny, Rómska koalícia, Demokratická strana",753.0,0.002096231793684023,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,"Modrí, Most - Híd",1253.0,0.003488151975413122,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,MySlovensko,308.0,0.0008574228319451249,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,"OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ",26850.0,0.07474611375885261,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,PRINCÍP,130.0,0.0003618992472495657,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,Pirátska strana - Slovensko,1060.0,0.0029508707852656897,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,Progresívne Slovensko,51813.0,0.1442391207518596,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,REPUBLIKA,16042.0,0.04465836711059641,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana,67.0,0.00018651730435169926,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,SME RODINA,7224.0,0.02011046278562202,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,SMER - sociálna demokracia,90920.0,0.25310676584561936,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,SPOLOČNE OBČANIA SLOVENSKA,231.0,0.0006430671239588437,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,SPRAVODLIVOSŤ,143.0,0.0003980891719745223,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA,296.0,0.0008240167475836265,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,SZÖVETSÉG - Magyarok. Nemzetiségek. Regiók. | ALIANCIA - Maďari. Národnosti. Regióny,49987.0,0.13915582824818493,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,Sloboda a Solidarita,17261.0,0.04805186851365195,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,Slovenská národná strana,16235.0,0.045195648300743844,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,Slovenské Hnutie Obrody,185.0,0.0005150104672397666,slovensko/statistics_nrsr
-SK023,NUTS3,NUTS2024,2023,politics,national_election,Vlastenecký blok,109.0,0.00030343859961694356,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,Demokrati,11139.0,0.02802461557040496,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,HLAS - sociálna demokracia,63776.0,0.16045406972063442,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,KARMA,283.0,0.0007119998389823685,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,Komunistická strana Slovenska,1364.0,0.0034316882698655505,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,Kotlebovci - Ľudová strana Naše Slovensko,3826.0,0.009625835278963046,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,Kresťanskodemokratické hnutie,37303.0,0.09385063601964415,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,"Maďarské fórum, Občianski demokrati Slovenska, Za regióny, Rómska koalícia, Demokratická strana",100.0,0.0002515900491103776,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,"Modrí, Most - Híd",317.0,0.0007975404556798969,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,MySlovensko,335.0,0.0008428266645197649,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,"OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ",27438.0,0.0690312776749054,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,PRINCÍP,149.0,0.0003748691731744626,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,Pirátska strana - Slovensko,1038.0,0.0026115047097657195,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,Progresívne Slovensko,61652.0,0.15511029707753,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,REPUBLIKA,22301.0,0.056107096852105305,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana,127.0,0.00031951936237017953,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,SME RODINA,8032.0,0.02020771274454553,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,SMER - sociálna demokracia,102512.0,0.2579099911440303,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,SPOLOČNE OBČANIA SLOVENSKA,464.0,0.001167377827872152,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,SPRAVODLIVOSŤ,175.0,0.00044028258594316076,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA,279.0,0.0007019362370179535,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,SZÖVETSÉG - Magyarok. Nemzetiségek. Regiók. | ALIANCIA - Maďari. Národnosti. Regióny,113.0,0.0002842967554947267,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,Sloboda a Solidarita,22130.0,0.05567687786812656,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,Slovenská národná strana,32250.0,0.08113779083809677,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,Slovenské Hnutie Obrody,160.0,0.0004025440785766041,slovensko/statistics_nrsr
-SK031,NUTS3,NUTS2024,2023,politics,national_election,Vlastenecký blok,209.0,0.0005258232026406892,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,Demokrati,7625.0,0.02401128609171839,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,HLAS - sociálna demokracia,62776.0,0.19768295025491325,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,KARMA,231.0,0.0007274238802868129,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,Komunistická strana Slovenska,1375.0,0.004329904049326267,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,Kotlebovci - Ľudová strana Naše Slovensko,4228.0,0.013314061324037422,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,Kresťanskodemokratické hnutie,13631.0,0.04292430697917552,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,"Maďarské fórum, Občianski demokrati Slovenska, Za regióny, Rómska koalícia, Demokratická strana",651.0,0.0020500127535355633,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,"Modrí, Most - Híd",1142.0,0.0035961821267858885,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,MySlovensko,352.0,0.0011084554366275242,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,"OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ",23533.0,0.0741059141765782,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,PRINCÍP,246.0,0.0007746591971885539,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,Pirátska strana - Slovensko,1479.0,0.004657402246511672,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,Progresívne Slovensko,47532.0,0.14967927219823718,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,REPUBLIKA,16463.0,0.05184233481022424,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana,84.0,0.00026451777464975014,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,SME RODINA,8678.0,0.027327205338220615,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,SMER - sociálna demokracia,72692.0,0.22890864374809092,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,SPOLOČNE OBČANIA SLOVENSKA,298.0,0.0009384082957812564,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,SPRAVODLIVOSŤ,146.0,0.00045975708451028,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA,559.0,0.0017603028098715514,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,SZÖVETSÉG - Magyarok. Nemzetiségek. Regiók. | ALIANCIA - Maďari. Národnosti. Regióny,16444.0,0.05178250340881537,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,Sloboda a Solidarita,16333.0,0.05143296206374248,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,Slovenská národná strana,20768.0,0.06539887076102394,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,Slovenské Hnutie Obrody,165.0,0.000519588485919152,slovensko/statistics_nrsr
-SK032,NUTS3,NUTS2024,2023,politics,national_election,Vlastenecký blok,128.0,0.0004030747042281907,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,Demokrati,10830.0,0.026596201875732133,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,HLAS - sociálna demokracia,65810.0,0.16161551666130486,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,KARMA,243.0,0.0005967568841923276,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,Komunistická strana Slovenska,1264.0,0.0031041181136588565,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,Kotlebovci - Ľudová strana Naše Slovensko,2566.0,0.006301556233899229,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,Kresťanskodemokratické hnutie,57333.0,0.14079778782468608,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,"Maďarské fórum, Občianski demokrati Slovenska, Za regióny, Rómska koalícia, Demokratická strana",209.0,0.0005132600361983394,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,"Modrí, Most - Híd",490.0,0.0012033369269721832,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,MySlovensko,280.0,0.0006876211011269619,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,"OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ",60195.0,0.1478262577940624,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,PRINCÍP,477.0,0.0011714116615627172,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,Pirátska strana - Slovensko,1197.0,0.002939580207317762,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,Progresívne Slovensko,44128.0,0.1083690855376092,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,REPUBLIKA,21273.0,0.05224201315812093,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana,137.0,0.0003364431816228349,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,SME RODINA,9639.0,0.02367135640629566,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,SMER - sociálna demokracia,89786.0,0.22049552923494786,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,SPOLOČNE OBČANIA SLOVENSKA,340.0,0.0008349684799398823,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,SPRAVODLIVOSŤ,160.0,0.0003929263435011211,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA,229.0,0.0005623758291359795,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,SZÖVETSÉG - Magyarok. Nemzetiségek. Regiók. | ALIANCIA - Maďari. Národnosti. Regióny,297.0,0.0007293695251239559,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,Sloboda a Solidarita,16717.0,0.04105343552692651,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,Slovenská národná strana,23337.0,0.05731076298928539,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,Slovenské Hnutie Obrody,156.0,0.00038310318491359304,slovensko/statistics_nrsr
-SK041,NUTS3,NUTS2024,2023,politics,national_election,Vlastenecký blok,108.0,0.0002652252818632567,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,Demokrati,10863.0,0.029875169479639068,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,HLAS - sociálna demokracia,54854.0,0.15085819263887704,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,KARMA,252.0,0.0006930445281109312,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,Komunistická strana Slovenska,1223.0,0.003363466102697098,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,Kotlebovci - Ľudová strana Naše Slovensko,2770.0,0.007617989455822536,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,Kresťanskodemokratické hnutie,24729.0,0.06800911958593339,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,"Maďarské fórum, Občianski demokrati Slovenska, Za regióny, Rómska koalícia, Demokratická strana",526.0,0.001446592943596626,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,"Modrí, Most - Híd",1208.0,0.0033222134522143047,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,MySlovensko,298.0,0.0008195526562581645,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,"OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ",48978.0,0.1346981543564174,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,PRINCÍP,483.0,0.0013283353455459514,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,Pirátska strana - Slovensko,1472.0,0.004048260100711471,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,Progresívne Slovensko,53392.0,0.1468374343051541,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,REPUBLIKA,18075.0,0.04970944383176619,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana,96.0,0.0002640169630898785,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,SME RODINA,10008.0,0.027523768402119834,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,SMER - sociálna demokracia,76752.0,0.21108156199035788,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,SPOLOČNE OBČANIA SLOVENSKA,287.0,0.0007893007125707827,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,SPRAVODLIVOSŤ,188.0,0.0005170332193843454,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA,198.0,0.0005445349863728745,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,SZÖVETSÉG - Magyarok. Nemzetiségek. Regiók. | ALIANCIA - Maďari. Národnosti. Regióny,19782.0,0.05440399545670809,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,Sloboda a Solidarita,20885.0,0.057437440355542844,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,Slovenská národná strana,15945.0,0.04385156746320951,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,Slovenské Hnutie Obrody,206.0,0.0005665363999636977,slovensko/statistics_nrsr
-SK042,NUTS3,NUTS2024,2023,politics,national_election,Vlastenecký blok,143.0,0.00039327526793596487,slovensko/statistics_nrsr
 SK_500011,LAU,LAU2024,2023,politics,national_election,Demokrati,1592.0,0.03569906940239937,slovensko/statistics_nrsr
 SK_500011,LAU,LAU2024,2023,politics,national_election,HLAS - sociálna demokracia,6936.0,0.15553313151698622,slovensko/statistics_nrsr
 SK_500011,LAU,LAU2024,2023,politics,national_election,KARMA,37.0,0.0008296894270658146,slovensko/statistics_nrsr
@@ -140818,93 +139369,5 @@ SK_599972,LAU,LAU2024,2023,politics,national_election,SRDCE vlastenci a dôchodc
 SK_599972,LAU,LAU2024,2023,politics,national_election,Sloboda a Solidarita,1.0,0.001869158878504673,slovensko/statistics_nrsr
 SK_599972,LAU,LAU2024,2023,politics,national_election,Slovenská národná strana,1.0,0.001869158878504673,slovensko/statistics_nrsr
 TR,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR100,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR211,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR212,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR213,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR221,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR222,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR310,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR321,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR322,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR323,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR331,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR332,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR333,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR334,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR411,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR412,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR413,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR421,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR422,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR423,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR424,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR425,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR510,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR521,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR522,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR611,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR612,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR613,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR621,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR622,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR631,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR632,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR633,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR711,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR712,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR713,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR714,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR715,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR721,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR722,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR723,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR811,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR812,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR813,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR821,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR822,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR823,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR831,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR832,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR833,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR834,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR901,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR902,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR903,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR904,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR905,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TR906,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRA11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRA12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRA13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRA21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRA22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRA23,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRA24,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRB11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRB12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRB13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRB14,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRB21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRB22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRB23,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRB24,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRC11,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRC12,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRC13,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRC21,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRC22,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRC31,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRC32,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRC33,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-TRC34,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 UA,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
 XK,NUTS0,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-XK001,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-XK002,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-XK003,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-XK004,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-XK005,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-XK006,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr
-XK007,NUTS3,NUTS2024,2023,politics,national_election,no data,,,slovensko/statistics_nrsr

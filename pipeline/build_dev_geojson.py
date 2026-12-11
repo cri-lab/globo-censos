@@ -151,7 +151,7 @@ AREAS: dict[str, dict] = {
             ],
             # First-level regions of European countries outside NUTS (Belarus and Ukraine oblasts, Moldova raioane:
             # geoBoundaries; Georgia regions and Armenia marzes: official geometry via OCHA COD-AB; Greenland municipalities:
-            # geoBoundaries; Andorra parishes: geoBoundaries; San Marino as one unit: geoBoundaries ADM0; Faroe Islands sýslur: OpenStreetMap; Monaco as one unit: geoBoundaries ADM0; Gibraltar as one unit: geoBoundaries ADM0; Jersey as one unit: Natural Earth; Bailiwick of Guernsey split into Guernsey, Alderney and Sark: geoBoundaries ADM0; federal subjects of European Russia up to
+            # geoBoundaries; Andorra parishes: geoBoundaries; San Marino as one unit: geoBoundaries ADM0; Faroe Islands sýslur: OpenStreetMap; Monaco as one unit: geoBoundaries ADM0; Gibraltar as one unit: geoBoundaries ADM0; Jersey as one unit: Natural Earth; Bailiwick of Guernsey split into Guernsey, Alderney and Sark: geoBoundaries ADM0; Saint-Pierre-et-Miquelon (France, outside NUTS) as one unit: geoBoundaries ADM0; federal subjects of European Russia up to
             # the Urals: geoBoundaries ADM1, the rest of Russia stays "not covered" in the world background).
             "ADM1": [("BYOBL2005.geojson", "BYOBL2005"), ("UAOBL2017.geojson", "UAOBL2017"),
                      ("MDRAI2020.geojson", "MDRAI2020"), ("GEADM2019.geojson", "GEADM2019"),
@@ -161,10 +161,18 @@ AREAS: dict[str, dict] = {
                      ("GIADM2021.geojson", "GIADM2021"),
                      ("JENE511.geojson", "JENE511"),
                      ("GGISL2021.geojson", "GGISL2021"), ("IMADM2021.geojson", "IMADM2021"),
+                     ("PMADM2022.geojson", "PMADM2022"),
                      ("RUSUBJ2017.geojson", "RUSUBJ2017")],
         },
     },
 }
+# Historic units (pipeline/build_historic_units.py, user decision 2026-12-10): per country, the published units that
+# no longer match a NUTS 2024 region (e.g. Mazowieckie, split into PL91/PL92), rebuilt from today's official polygons
+# and drawn over the NUTS 2 / NUTS 3 regions they cover only while they have the newest figures (web/src/unified.ts).
+HISTORIC_VERSIONS = sorted(p.stem for p in BOUNDARIES.glob("*HIST.geojson"))
+for _level in ("NUTS2", "NUTS3"):
+    AREAS["europe"]["levels"][_level] += [(f"{v}.geojson", v) for v in HISTORIC_VERSIONS]
+
 # Data levels shown together with a geometry level (Kosovo and Georgia municipalities and Cyprus districts sit with the LAU; Belarus and Ukraine
 # oblasts, Moldova raioane, Georgia regions, Armenia marzes, Greenland municipalities, Andorra parishes and the Guernsey islands form the ADM1 level, drawn under every Detail option because those countries
 # have no other level).
@@ -181,7 +189,7 @@ OVERLAPPING = {("europe", "NUTS0"), ("europe", "NUTS2"), ("europe", "NUTS3")}
 # for `mode_versions`.
 COMPLEMENTARY_VERSIONS = {"FOADM2026", "MDADM2024", "GEADM2024", "AMADM2024", "BYADM2019", "GLADM2026", "RUADM2017",
                           "UAADM2017", "ADADM2007",
-                          "DEAZR2025", "PTDIS2024", "EHAK2017"}
+                          "DEAZR2025", "PTDIS2024", "EHAK2017", *HISTORIC_VERSIONS}
 # Countries drawn by another area or level (GISCO NUTS 2021 still includes the United Kingdom; NUTS 2024 has
 # Ukraine only as a NUTS 0 polygon without data, which would cover its oblasts of the ADM1 level).
 EXCLUDED_COUNTRIES = {("europe", "NUTS2021"): {"UK"}, ("europe", "NUTS2024"): {"UA"}}

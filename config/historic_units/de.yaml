@@ -1,0 +1,202 @@
+# Historic units of Germany: written by pipeline/build_germany_historic_units.py (do not edit by hand);
+# drawn by pipeline/build_historic_units.py (user decision 2026-12-10).
+version: DEHIST
+country: DE
+definition: 'Kreise of an older reference date (2000, 9 May 2011, 2015, 2020) whose territory is not one of today''s
+  NUTS 3 regions, rebuilt from the Destatis Gemeindeverzeichnis of that date and the Destatis territorial change
+  files 2001-2023 (data/raw/deutschland/destatis_gv_population_match/, data/raw/deutschland/destatis_gebietsaenderungen/):
+  the union of the NUTS 3 2024 regions when the Kreis is exactly those, else of the LAU 2024 municipalities holding
+  most of their people from it. Länder that NUTS 2024 splits into several NUTS 2 regions, for sources that publish
+  only the Land: the union of those NUTS 2 regions (data/boundaries/NUTS2024.regions.csv, GISCO).'
+units:
+- id: DE-HIST-03152
+  level: NUTS3
+  name: Göttingen (2000, 2011, 2015)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-03156
+  level: NUTS3
+  name: Osterode am Harz (2000, 2011, 2015)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-05313
+  level: NUTS3
+  name: Aachen, Stadt (2000)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-05354
+  level: NUTS3
+  name: Aachen (2000)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-07135
+  level: NUTS3
+  name: Cochem-Zell (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-07140
+  level: NUTS3
+  name: Rhein-Hunsrück-Kreis (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13001
+  level: NUTS3
+  name: Greifswald, Hansestadt (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13002
+  level: NUTS3
+  name: Neubrandenburg, Stadt (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13005
+  level: NUTS3
+  name: Stralsund, Hansestadt (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13006
+  level: NUTS3
+  name: Wismar, Hansestadt (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13051
+  level: NUTS3
+  name: Bad Doberan (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13052
+  level: NUTS3
+  name: Demmin (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13053
+  level: NUTS3
+  name: Güstrow (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13054
+  level: NUTS3
+  name: Ludwigslust (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13055
+  level: NUTS3
+  name: Mecklenburg-Strelitz (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13056
+  level: NUTS3
+  name: Müritz (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13057
+  level: NUTS3
+  name: Nordvorpommern (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13058
+  level: NUTS3
+  name: Nordwestmecklenburg (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13059
+  level: NUTS3
+  name: Ostvorpommern (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13060
+  level: NUTS3
+  name: Parchim (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13061
+  level: NUTS3
+  name: Rügen (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-13062
+  level: NUTS3
+  name: Uecker-Randow (2000, 2011)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-16054
+  level: NUTS3
+  name: Suhl, Stadt (2000, 2011, 2015)
+  nuts2024:
+  - DEG0S
+- id: DE-HIST-16056
+  level: NUTS3
+  name: Eisenach, Stadt (2000, 2011, 2015, 2020)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-16061
+  level: NUTS3
+  name: Eichsfeld (2000, 2011, 2015, 2020)
+  nuts2024:
+  - DEG06
+- id: DE-HIST-16063
+  level: NUTS3
+  name: Wartburgkreis (2000, 2011, 2015)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-16064
+  level: NUTS3
+  name: Unstrut-Hainich-Kreis (2000, 2011, 2015, 2020)
+  nuts2024:
+  - DEG09
+- id: DE-HIST-16066
+  level: NUTS3
+  name: Schmalkalden-Meiningen (2000, 2011, 2015)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-16070
+  level: NUTS3
+  name: Ilm-Kreis (2000, 2011, 2015)
+  nuts2024:
+  - DEG0T
+- id: DE-HIST-16072
+  level: NUTS3
+  name: Sonneberg (2000, 2011, 2015)
+  nuts2024:
+  - DEG0V
+- id: DE-HIST-16073
+  level: NUTS3
+  name: Saalfeld-Rudolstadt (2000, 2011, 2015)
+  nuts2024:
+  - DEG0U
+- id: DE-HIST-16063-2020
+  level: NUTS3
+  name: Wartburgkreis (2020)
+  lau2024_csv: data/boundaries/sources/de_hist_lau.csv
+- id: DE-HIST-L08
+  level: NUTS2
+  name: Baden-Württemberg
+  nuts2024:
+  - DE11
+  - DE12
+  - DE13
+  - DE14
+- id: DE-HIST-L09
+  level: NUTS2
+  name: Bayern
+  nuts2024:
+  - DE21
+  - DE22
+  - DE23
+  - DE24
+  - DE25
+  - DE26
+  - DE27
+- id: DE-HIST-L03
+  level: NUTS2
+  name: Niedersachsen
+  nuts2024:
+  - DE91
+  - DE92
+  - DE93
+  - DE94
+- id: DE-HIST-L05
+  level: NUTS2
+  name: Nordrhein-Westfalen
+  nuts2024:
+  - DEA1
+  - DEA2
+  - DEA3
+  - DEA4
+  - DEA5
+- id: DE-HIST-L06
+  level: NUTS2
+  name: Hessen
+  nuts2024:
+  - DE71
+  - DE72
+  - DE73
+- id: DE-HIST-L07
+  level: NUTS2
+  name: Rheinland-Pfalz
+  nuts2024:
+  - DEB1
+  - DEB2
+  - DEB3
+- id: DE-HIST-L14
+  level: NUTS2
+  name: Sachsen
+  nuts2024:
+  - DED2
+  - DED4
+  - DED5

@@ -33,7 +33,8 @@ Q16 = B; never paints).
 Polish wording in the 2021 census (config/categories.yaml, polska/gus_census2021), otherwise ENGLISH below.
 
 Geography: the country (NUTS0 PL) and the voivodeships (NUTS 2, by name), except Mazowieckie, which NUTS 2024 splits
-into PL91 / PL92 (both stay 'no data', as in 2021). The powiat tables are not used: the powiats would have to be summed
+into PL91 / PL92 (both stay 'no data'): the voivodeship as published goes on the historic unit PL-HIST-14 (PLHIST, the
+union of PL91 and PL92: pipeline/build_historic_units.py, user decision 2026-12-10). The powiat tables are not used: the powiats would have to be summed
 into the NUTS 3 subregions and their boundary changes since 2011 could not be checked.
 """
 from __future__ import annotations
@@ -75,6 +76,7 @@ CROSS = {
                                    "nieustalone": "Not established"}),
 }
 SPLIT_NUTS2 = {"Mazowieckie"}     # PL91 + PL92 in NUTS 2024
+MAZOWIECKIE, HIST_VERSION = "PL-HIST-14", "PLHIST"   # the whole voivodeship (config/historic_units/pl.yaml)
 ROUNDING = 5                      # sample-survey estimates: the head rows may miss the total by a few persons
 ENGLISH: dict[str, dict[str, str]] = {   # plain English names of the 2011 categories not in the 2021 census
     "ethnicity": {
@@ -219,15 +221,15 @@ def transform() -> tuple[pd.DataFrame, dict]:
         for name, entries in voiv.items():
             if name not in pl2 and name not in SPLIT_NUTS2:
                 raise ValueError(f"{vsheet}: no NUTS 2 region named {name!r}")
-            if name in SPLIT_NUTS2:
-                continue
+            rid = MAZOWIECKIE if name in SPLIT_NUTS2 else pl2[name]
             where = f"{vsheet} {name}"
-            per_region[pl2[name]] = (religion_items(entries, where) if variable == "religion"
-                                     else multi_items(entries, spec[3], spec[4], where))
-            totals[pl2[name]] = entries[0][1]
+            per_region[rid] = (religion_items(entries, where) if variable == "religion"
+                               else multi_items(entries, spec[3], spec[4], where))
+            totals[rid] = entries[0][1]
         for rid, items in per_region.items():
             denom = sum(items.values())     # religion: = the published total, up to ROUNDING (checked above)
-            rows += [dict(region_id=rid, level="NUTS0" if rid == "PL" else "NUTS2", boundary_version="NUTS2024",
+            rows += [dict(region_id=rid, level="NUTS0" if rid == "PL" else "NUTS2",
+                          boundary_version=HIST_VERSION if rid == MAZOWIECKIE else "NUTS2024",
                           year=YEAR, layer=layer, variable=variable, category=c, value=v, share=v / denom,
                           source_id=SOURCE_ID)
                      for c, v in items.items() if v]

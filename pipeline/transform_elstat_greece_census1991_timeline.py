@@ -25,8 +25,10 @@ Geography (boundary_version NUTS2024), same rules as the 2001 timeline source, w
 (NOMOS_NUTS3) and region -> NUTS 2 table are reused; the nomoi of 1991 are the nomoi of 2001 (matched by name):
   - a nomos, or two whole nomoi, = one current NUTS 3 region (summed where two);
   - Attica: table 17 gives "0. ΠΕΡΙΦΕΡΕΙΑ ΠΡΩΤΕΥΟΥΣΗΣ" (Greater Athens) and "ΝΟΜΟΣ ΑΤΤΙΚΗΣ (ΥΠΟΛΟΙΠΟ)" (rest of the
-    nomos of Attica): together the region of Attica (EL30, NUTS 2); neither is a NUTS 3 region, so EL301-EL307 get
-    'no data' (never split);
+    nomos of Attica): together the nomos of Attica of 1991, which was the whole region of Attica (EL30, NUTS 2).
+    Neither part is a NUTS 3 region, so EL301-EL307 get 'no data' (never split); their sum, the nomos, goes at NUTS 3
+    on the historic unit EL-HIST-N-ATT (ELHIST, the union of EL301-EL307: config/historic_units/el.yaml,
+    pipeline/build_historic_units.py, user decision 2026-12-10). The other ELHIST NUTS 3 units get 'no data';
   - Άγιον Όρος (Mount Athos) is in no NUTS 2/3 polygon: it counts in EL only;
   - NUTS 2 = sum of the whole nomoi of the region (composition from Μ02 of 2001), NUTS 0 = the "ΣΥΝΟΛΟ ΕΛΛΑΔΟΣ"
     block as published.
@@ -66,6 +68,7 @@ CAPITAL = "0. ΠΕΡΙΦΕΡΕΙΑ ΠΡΩΤΕΥΟΥΣΗΣ"
 REST_OF_ATTICA = "ΑΤΤΙΚΗΣ(ΥΠΟΛΟΙΠΟ)"
 ATHOS = "ΑΓΙΟΝΟΡΟΣ"
 ATTICA_NUTS2 = "EL30"
+ATTICA_HIST, HIST_VERSION = "EL-HIST-N-ATT", "ELHIST"   # nomos of Attica (config/historic_units/el.yaml)
 
 ENGLISH_GROUP = {GREEK: "Greek (dual Greek and other citizenship included)", FOREIGN: "Foreign",
                  STATELESS: "Stateless"}
@@ -235,10 +238,12 @@ def transform() -> tuple[pd.DataFrame, dict]:
         part = areas[a][1]
         if a == CAPITAL:
             add(n2.setdefault(ATTICA_NUTS2, {}), part)
+            add(n3.setdefault(ATTICA_HIST, {}), part)
             continue
         k = nomos_key(a.split(" ", 1)[1])
         if k == REST_OF_ATTICA:
             add(n2.setdefault(ATTICA_NUTS2, {}), part)
+            add(n3.setdefault(ATTICA_HIST, {}), part)
             continue
         if k == ATHOS:
             continue                                   # in no NUTS 2 / NUTS 3 polygon: country figure only
@@ -253,14 +258,15 @@ def transform() -> tuple[pd.DataFrame, dict]:
         raise ValueError(f"nomoi of 2001 missing in 1991: {sorted(expected - seen)}")
     if set(n2) != set(el.loc[el["level"] == "NUTS2", "region_id"]):
         raise ValueError("the nomoi do not cover the 13 NUTS 2 regions")
-    if not set(n3) <= set(el.loc[el["level"] == "NUTS3", "region_id"]):
+    if not set(n3) - {ATTICA_HIST} <= set(el.loc[el["level"] == "NUTS3", "region_id"]):
         raise ValueError("unknown NUTS 3 codes")
 
     rows = []
 
     def write(rid: str, level: str, variable: str, part: dict[str, int]) -> None:
         total = sum(part.values())
-        rows.extend(dict(region_id=rid, level=level, boundary_version=VERSION, year=YEAR, layer="culture",
+        bv = HIST_VERSION if rid == ATTICA_HIST else VERSION
+        rows.extend(dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer="culture",
                          variable=variable, category=c, value=v, share=v / total, source_id=SOURCE_ID)
                     for c, v in part.items() if v)
 
@@ -271,10 +277,12 @@ def transform() -> tuple[pd.DataFrame, dict]:
     for rid, part in sorted(n3.items()):
         write(rid, "NUTS3", "citizenship_group", part)
     have = {(r["variable"], r["region_id"]) for r in rows}
-    gaps = [dict(region_id=rid, level=level, boundary_version=VERSION, year=YEAR, layer="culture", variable=variable,
+    hist = pd.read_csv(schema.BOUNDARIES_DIR / f"{HIST_VERSION}.regions.csv", dtype=str, keep_default_na=False)
+    cat = pd.concat([reg, hist[hist["level"] == "NUTS3"]])
+    gaps = [dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer="culture", variable=variable,
                  category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
             for variable, levels in (("citizenship_country", ("NUTS0",)), ("citizenship_group", GAP_LEVELS))
-            for level, rid in zip(reg["level"], reg["region_id"])
+            for bv, level, rid in zip(cat["boundary_version"], cat["level"], cat["region_id"])
             if level in levels and (variable, rid) not in have]
     missing = set(national) - set(ENGLISH)
     if missing:

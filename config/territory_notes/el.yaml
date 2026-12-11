@@ -1,0 +1,8 @@
+# Territory notes for Greece (pipeline/build_territory_notes.py, user decision 2026-12-10).
+- source: ellada/elstat_census2011_timeline
+  regions: [EL52]
+  from: 2011
+  to: 2011
+  change: >-
+    Mount Athos (Agion Oros, self-governed), which lies outside every NUTS region, is counted in Central Macedonia
+    (0.1 % of the people)

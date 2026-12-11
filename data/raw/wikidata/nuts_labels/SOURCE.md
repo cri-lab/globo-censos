@@ -14,3 +14,16 @@ SELECT ?code ?label WHERE {
   FILTER(LANG(?label) = "en")
 }
 ```
+
+Second file, `nuts_labels_en_allranks.csv` (download date 2026-12-10): every non-deprecated NUTS code statement with its
+item, used only for codes missing from the first file and carried by a single item:
+
+```sparql
+SELECT ?item ?code ?label WHERE {
+  ?item p:P605 ?statement .
+  ?statement ps:P605 ?code .
+  FILTER NOT EXISTS { ?statement wikibase:rank wikibase:DeprecatedRank }
+  ?item rdfs:label ?label .
+  FILTER(LANG(?label) = "en")
+}
+```

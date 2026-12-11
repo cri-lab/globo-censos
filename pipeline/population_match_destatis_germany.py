@@ -16,6 +16,8 @@ Only additions of published municipality populations (record type 60), on the te
   NUTS3  a district (key digits 1-5) that is in LAU 2024 under the same key with the same area (within 1 %) as in
          the edition of 31 December 2023: districts merged or changed later get nothing.
   DEAZR2025 units: sum of their NUTS 3 components when every one has a figure.
+  DEHIST units (historic Kreise "DE-HIST-<5-digit key>" and Länder "DE-HIST-L<2-digit key>", Q168): the
+         municipalities under that key in the edition of the same date (the unit's own territory on that date).
 Only the regions and years the foreigners timeline carries are written.
 """
 from __future__ import annotations
@@ -63,7 +65,7 @@ def municipalities(path: Path) -> tuple[int, pd.DataFrame]:
 
 def main() -> int:
     tl = pd.read_csv(TIMELINE, dtype={"region_id": str})
-    tl = tl[(tl["category"] != "no data") & tl["region_id"].str.startswith(("DE", "DEAZR"))]
+    tl = tl[(tl["category"] != "no data") & tl["region_id"].str.startswith(("DE", "DEAZR", "DE-HIST-"))]
     wanted = set(map(tuple, tl[["boundary_version", "level", "region_id", "year"]].drop_duplicates().values))
     lau = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.nuts2024.csv", dtype=str)
     lau = lau[lau["lau_id"].str.startswith("DE_")]
@@ -106,6 +108,16 @@ def main() -> int:
             parts = [rec.get(("NUTS2024", "NUTS3", c)) for c in p["components"]]
             if all(x is not None for x in parts):
                 rec[("DEAZR2025", "NUTS3", p["region_id"])] = sum(parts)
+        # Historic units (DEHIST, Q168): a Kreis or Land of that reference date, keyed by its own official key, so its
+        # population is the sum of the municipalities under that key in the edition of the same date.
+        for version, level, rid, y in wanted:
+            if version != "DEHIST" or y != year:
+                continue
+            key = rid.removeprefix("DE-HIST-").split("-")[0]   # "16063-2020": the same key, another date
+            prefix = key[1:] if key.startswith("L") else key
+            sel = gem["ags"].str.startswith(prefix)
+            if len(prefix) in (2, 5) and sel.any():
+                rec[(version, level, rid)] = int(gem.loc[sel, "population"].sum())
         for (version, level, rid), value in rec.items():
             if (version, level, rid, year) in wanted:
                 rows.append({"region_id": rid, "level": level, "boundary_version": version, "year": year,

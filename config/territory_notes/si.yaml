@@ -1,0 +1,10 @@
+# Territory notes for Slovenia (pipeline/build_territory_notes.py, user decision 2026-12-10, hybrid rule).
+# The 2002 census regions Savinjska and Zasavska are drawn on their historic units (SIHIST, municipalities of
+# 2007-2014); they differ from them by 7 inhabitants (a settlement moved between municipalities in 2006), measured
+# in pipeline/transform_surs_slovenia.py with SURS's 05W2207S and 0558601S.
+- source: eslovenia/surs_census2002
+  regions: [SI-HIST-SI014, SI-HIST-SI015]
+  from: 2002
+  to: 2002
+  change: >-
+    7 inhabitants, later moved by a municipal boundary change of 2006, were counted in Savinjska, not Zasavska

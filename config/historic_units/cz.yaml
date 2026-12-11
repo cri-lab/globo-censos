@@ -1,0 +1,19 @@
+# Historic units of Czechia (pipeline/build_historic_units.py, user decision 2026-12-10).
+# Members: data/boundaries/sources/cz_hist_lau2024.csv, written by pipeline/historic_members_cz.py.
+version: CZHIST
+country: CZ
+definition: >-
+  Kraj Vysočina and Jihomoravský kraj as on the census day of 1 March 2001, before 25 municipalities moved from the
+  first to the second on 1 January 2005 (Act No. 387/2004 Coll.; 1.36 % of Vysočina's people). Membership from ČSÚ's
+  iSMS relation municipality -> kraj valid on 1 March 2001 (data/raw/cesko/czso_territory/), drawn with the LAU 2024
+  polygons of the same municipalities (a municipality created later goes with the one it was split from). The small
+  areas of the Březina military area handed to Olomoucký kraj in 2016 are not drawn in the 2001 Jihomoravský unit.
+units:
+  - id: CZ-HIST-2001-CZ063
+    level: NUTS3
+    name: Kraj Vysočina
+    lau2024_csv: data/boundaries/sources/cz_hist_lau2024.csv
+  - id: CZ-HIST-2001-CZ064
+    level: NUTS3
+    name: Jihomoravský kraj
+    lau2024_csv: data/boundaries/sources/cz_hist_lau2024.csv

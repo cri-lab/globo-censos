@@ -1,5 +1,11 @@
 region_id,level,boundary_version,year,population,source_id,for_source
 SI,NUTS0,NUTS2024,2011,2050189,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI01,NUTS2,SIHIST,2011,1083643,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI02,NUTS2,SIHIST,2011,966546,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI014,NUTS3,SIHIST,2011,259726,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI015,NUTS3,SIHIST,2011,44222,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI016,NUTS3,SIHIST,2011,70167,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI021,NUTS3,SIHIST,2011,533213,eslovenia/surs_population,eslovenia/surs_foreigners
 SI031,NUTS3,NUTS2024,2011,119145,eslovenia/surs_population,eslovenia/surs_foreigners
 SI032,NUTS3,NUTS2024,2011,323119,eslovenia/surs_population,eslovenia/surs_foreigners
 SI033,NUTS3,NUTS2024,2011,72494,eslovenia/surs_population,eslovenia/surs_foreigners
@@ -9,6 +15,12 @@ SI042,NUTS3,NUTS2024,2011,203427,eslovenia/surs_population,eslovenia/surs_foreig
 SI043,NUTS3,NUTS2024,2011,119146,eslovenia/surs_population,eslovenia/surs_foreigners
 SI044,NUTS3,NUTS2024,2011,110760,eslovenia/surs_population,eslovenia/surs_foreigners
 SI,NUTS0,NUTS2024,2013,2058821,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI01,NUTS2,SIHIST,2013,1082181,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI02,NUTS2,SIHIST,2013,976640,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI014,NUTS3,SIHIST,2013,260217,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI015,NUTS3,SIHIST,2013,43502,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI016,NUTS3,SIHIST,2013,70211,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI021,NUTS3,SIHIST,2013,541718,eslovenia/surs_population,eslovenia/surs_foreigners
 SI031,NUTS3,NUTS2024,2013,118022,eslovenia/surs_population,eslovenia/surs_foreigners
 SI032,NUTS3,NUTS2024,2013,323238,eslovenia/surs_population,eslovenia/surs_foreigners
 SI033,NUTS3,NUTS2024,2013,72100,eslovenia/surs_population,eslovenia/surs_foreigners
@@ -18,6 +30,12 @@ SI042,NUTS3,NUTS2024,2013,203984,eslovenia/surs_population,eslovenia/surs_foreig
 SI043,NUTS3,NUTS2024,2013,119002,eslovenia/surs_population,eslovenia/surs_foreigners
 SI044,NUTS3,NUTS2024,2013,111936,eslovenia/surs_population,eslovenia/surs_foreigners
 SI,NUTS0,NUTS2024,2014,2061085,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI01,NUTS2,SIHIST,2014,1079655,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI02,NUTS2,SIHIST,2014,981430,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI014,NUTS3,SIHIST,2014,259853,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI015,NUTS3,SIHIST,2014,42983,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI016,NUTS3,SIHIST,2014,69958,eslovenia/surs_population,eslovenia/surs_foreigners
+SI-HIST-SI021,NUTS3,SIHIST,2014,546314,eslovenia/surs_population,eslovenia/surs_foreigners
 SI031,NUTS3,NUTS2024,2014,117133,eslovenia/surs_population,eslovenia/surs_foreigners
 SI032,NUTS3,NUTS2024,2014,323328,eslovenia/surs_population,eslovenia/surs_foreigners
 SI033,NUTS3,NUTS2024,2014,71546,eslovenia/surs_population,eslovenia/surs_foreigners

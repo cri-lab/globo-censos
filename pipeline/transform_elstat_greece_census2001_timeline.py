@@ -30,7 +30,9 @@ up one (NOMOS_NUTS3 below, checked against the NUTS 3 names and against the Μ02
   - two nomoi = one NUTS 3 region (summed): Γρεβενών + Κοζάνης (EL531), Άρτης + Πρεβέζης (EL541), Καρδίτσης +
     Τρικάλων (EL611), Αργολίδος + Αρκαδίας (EL651), Λακωνίας + Μεσσηνίας (EL653);
   - Νομαρχία Αθηνών covers four NUTS 3 regions (EL301–EL304, the four sectors of Athens): never split, so EL301–EL304
-    get 'no data'; the nomarchy counts only in EL30 and EL.
+    get 'no data'; the nomarchy as published goes at NUTS 3 on the historic unit EL-HIST-NA-ATH (ELHIST, the exact
+    union of EL301-EL304: config/historic_units/el.yaml, pipeline/build_historic_units.py, user decision
+    2026-12-10), and counts in EL30 and EL. The other ELHIST NUTS 3 units get 'no data'.
   - Άγιον Όρος (Mount Athos, self-governed) is in no NUTS 2/3 polygon (ELZZZ): it counts in EL only. ELSTAT's region
     "Κεντρική Μακεδονία" includes it; EL52 is written as the sum of its seven nomoi without Athos, which is the area
     of the EL52 polygon (the published regional total with Athos is not used for EL52).
@@ -73,6 +75,7 @@ FOREIGN = "Ξένη"
 STATELESS = "Χωρίς υπηκοότητα - Αδιευκρίνιστη υπηκοότητα"
 ATHOS = "65"
 ATHENS = "A1"
+ATHENS_HIST, HIST_VERSION = "EL-HIST-NA-ATH", "ELHIST"   # nomarchy of Athens (config/historic_units/el.yaml)
 
 # Μ02 region code (NUTS II of 2001) -> current NUTS 2 code
 REGION_NUTS2 = {
@@ -345,6 +348,8 @@ def transform() -> tuple[pd.DataFrame, dict]:
         add(n2_sum.setdefault(REGION_NUTS2[region], {}), part)
         if NOMOS_NUTS3[c]:
             add(n3_sum.setdefault(NOMOS_NUTS3[c], {}), part)
+        elif c == ATHENS:
+            add(n3_sum.setdefault(ATHENS_HIST, {}), part)
     for region, (name, total) in regions.items():
         n2 = REGION_NUTS2[region]
         expect = total - (nomoi[ATHOS][2] if nomoi[ATHOS][0] == region else 0)
@@ -355,7 +360,8 @@ def transform() -> tuple[pd.DataFrame, dict]:
 
     def write(rid: str, level: str, part: dict[str, int]) -> None:
         total = sum(part.values())
-        rows.extend(dict(region_id=rid, level=level, boundary_version=VERSION, year=YEAR, layer="culture",
+        bv = HIST_VERSION if rid == ATHENS_HIST else VERSION
+        rows.extend(dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer="culture",
                          variable=VARIABLE, category=c, value=v, share=v / total, source_id=SOURCE_ID)
                     for c, v in part.items() if v)
 
@@ -365,9 +371,12 @@ def transform() -> tuple[pd.DataFrame, dict]:
     for n3, part in sorted(n3_sum.items()):
         write(n3, "NUTS3", part)
     have = {r["region_id"] for r in rows}
-    gaps = [dict(region_id=rid, level=level, boundary_version=VERSION, year=YEAR, layer="culture", variable=VARIABLE,
+    hist = pd.read_csv(schema.BOUNDARIES_DIR / f"{HIST_VERSION}.regions.csv", dtype=str, keep_default_na=False)
+    cat = pd.concat([reg, hist[hist["level"] == "NUTS3"]])
+    gaps = [dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer="culture", variable=VARIABLE,
                  category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
-            for level, rid in zip(reg["level"], reg["region_id"]) if level in GAP_LEVELS and rid not in have]
+            for bv, level, rid in zip(cat["boundary_version"], cat["level"], cat["region_id"])
+            if level in GAP_LEVELS and rid not in have]
     labels = {VARIABLE: {c: ENGLISH[c] for c in sorted({r["category"] for r in rows})}}
     print("national total", t17, "| NUTS2", len(n2_sum), "| NUTS3", len(n3_sum), "| no data", len(gaps))
     return schema.coerce(pd.DataFrame(rows + gaps, columns=schema.COLUMNS)), labels

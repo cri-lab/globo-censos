@@ -30,7 +30,7 @@ def test_italy_census2001():
     assert set(d["variable"]) == {"foreign_citizenship_country"}
     assert d[d["region_id"] == "IT"]["value"].sum() == 1334889         # foreign and stateless residents, 21 Oct 2001
     n2 = set(d[d["level"] == "NUTS2"]["region_id"])
-    assert not {"ITH3", "ITH4", "ITH5", "ITI3"} & n2                   # municipalities moved between these regions
+    assert "ITI3" not in n2 and "IT-HIST-ITI3" in n2                  # Marche with the Montefeltro (moved 2009/2021)
     assert "ITI4" in n2 and "ITG2" in n2                               # Lazio; Sardinia (whole region unchanged)
     n3 = set(d[d["level"] == "NUTS3"]["region_id"])
     assert not {"ITC4C", "ITC4D", "ITF47", "ITF48", "ITI35"} & n3      # provinces split after 2001

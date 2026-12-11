@@ -5,18 +5,25 @@ Reads   data/raw/italia/istat_rcs_timeline/<year>/Dati_RCS_{cittadinanza,nascita
 Writes  data/processed/italia_istat_rcs_timeline.parquet and the .labels_en.json sidecar
 
 Same files, categories, checks and labels as transform_istat_rcs.py (whole resident population on 1 January by single
-citizenship and by single country of birth), one block per year. Each year is published in the municipalities and
-provinces of that year, while the map uses LAU 2024 and NUTS 2024, so only units whose territory did not change are
-kept (never split or reassigned). From ISTAT's list of changes (SITUAS report 129), every change effective between
-1 January of the year and 1 January 2024 (both included, to be safe) except a plain change of name:
-  LAU    every municipality named in such a change (as itself or as the related municipality: extinctions, creations,
-         mergers, transfers of territory, changes of province, renumbering) gets 'no data' for that year; the others
-         keep their code and territory and are matched by code to LAU 2024.
-  NUTS 3 a province named in a change between two provinces (change of province, transfer of territory or merger
-         across provinces) gets 'no data'; the others are the published province rows, matched one to one to NUTS
-         2024 as in the base transform (e.g. the Sardinian provinces before the 2016 reform are left out of 2006 and
-         2011, Pesaro e Urbino and Rimini out of 2021: Montecopiolo and Sassofeltrio changed province in June 2021).
-  NUTS 2 the sum of its NUTS 3 units, only when all of them are kept.
+citizenship and by single country of birth), one block per year.
+
+Geography. ISTAT republished the older years on a recent territory, not on the municipalities and provinces of each
+year: the 2002-2020 files already have the 107 provinces of 2017-2025 (Monza e della Brianza, Fermo,
+Barletta-Andria-Trani, Sud Sardegna...) and the municipalities valid on 1 January 2020 (plus Baranzate from 2004 and
+Mappano from 2017, the years they were created, both inside one province); 2021-2024 are on the territory of their
+own 1 January. So the published codes are followed forward from that date (1 January 2020 for 2002-2020, 1 January
+of the year afterwards; the script fails if a code cannot be followed) through ISTAT's list of changes (SITUAS report
+129) to LAU 2024, and compared with today's regions (istat_territory.py):
+  NUTS 3 the published province rows. Every province lies in its NUTS 2024 region except, in 2002-2021, Pesaro e
+         Urbino (ITI31) and Rimini (ITH59): Montecopiolo and Sassofeltrio moved from the first to the second in June
+         2021. Measured with the same file's municipal totals they are 0.68-0.75 % of Pesaro e Urbino's people and
+         0.72-0.86 % of Rimini's (under the 1 % of the user's rule): the figures are drawn on today's regions with a
+         territory note (config/territory_notes/it.yaml; the script fails if a note is missing).
+  NUTS 2 sums of the published provinces of each region (Marche ITI3 and Emilia-Romagna ITH5 with the same note,
+         0.16-0.17 % and 0.05-0.06 % of their people).
+  LAU    as before, from ISTAT's list of changes: every municipality named in a change (other than a plain change of
+         name) between 1 January of the year and 1 January 2024 gets 'no data'; the others are matched by code to LAU
+         2024 (never split or reassigned).
   NUTS 0 the published "IT" row (the country did not change).
 English labels: SITUAS names valid on 1 January of the year; a code not yet in that list (2006: Serbia, Montenegro
 and Kosovo, which the RCS series already gives under their later codes) takes the name of the newest list
@@ -32,6 +39,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema  # noqa: E402
+import istat_territory as itt  # noqa: E402
 import transform_istat_rcs as base  # noqa: E402
 
 SOURCE_ID = "italia/istat_rcs_timeline"
@@ -43,6 +51,7 @@ LABELS_OUT = schema.PROCESSED_DIR / "italia_istat_rcs_timeline.labels_en.json"
 SPLIT_YEAR = 2014
 OUT_LATE = schema.PROCESSED_DIR / f"italia_istat_rcs_timeline_{SPLIT_YEAR}.parquet"
 LAU_DATE = "2024-01-01"
+REPUBLISHED_UNTIL = 2020      # files up to this year are on the municipalities of 1 January of this year
 NAME_CHANGE = "CD-"
 newest_names: dict[int, str] = {}
 
@@ -63,10 +72,32 @@ def changed_units(ch: pd.DataFrame, year: int) -> tuple[set[str], set[str]]:
     return munis, provs
 
 
-def transform_year(year: int, ch: pd.DataFrame, lau: pd.DataFrame, cat: pd.DataFrame) -> tuple[list[dict], dict, dict]:
+def geography(year: int, ch_all: pd.DataFrame, lau: pd.DataFrame) -> dict[str, list]:
+    """Published provinces / regions of the year's file compared with NUTS 2024 (istat_territory.classify)."""
+    df = base.read_kind("cittadinanza", year)
+    m = df[df["territory"].str.len() == 6].groupby("territory")["value"].sum()
+    munis = pd.DataFrame({"muni": m.index, "prov": m.index.str[:3], "pop": m.values})
+    start = f"{min(year, REPUBLISHED_UNTIL)}-01-01"
+    desc = itt.descendants(munis["muni"], start, ch_all, set(lau["muni"]))
+    return itt.classify(munis, desc, lau)
+
+
+def transform_year(year: int, ch: pd.DataFrame, ch_all: pd.DataFrame, lau: pd.DataFrame, cat: pd.DataFrame,
+                   notes: dict[str, set[int]]) -> tuple[list[dict], dict, dict]:
     en = {**newest_names, **base.english_names(year)}
-    munis_changed, provs_changed = changed_units(ch, year)
-    prov_nuts3 = lau.drop_duplicates("prov").set_index("prov")["nuts3"]
+    munis_changed, _ = changed_units(ch, year)
+    geo = geography(year, ch_all, lau)
+    for units in geo.values():
+        for u in units:
+            if u.kind not in ("plain", "note"):
+                raise ValueError(f"{year}: {u.level} {u.code} is not drawn on a NUTS 2024 region ({u.kind})")
+            if u.kind == "note":
+                notes.setdefault(u.target, set()).add(year)
+    prov_unit = {u.code: u.target for u in geo["NUTS3"]}
+    reg_of_prov = {}
+    for u in geo["NUTS2"]:
+        for mcode in u.munis:
+            reg_of_prov[mcode[:3]] = u.target
     lau_ids = set(lau["muni"])
     rows, labels, info = [], {}, {}
     for kind, variable in base.KINDS.items():
@@ -85,11 +116,13 @@ def transform_year(year: int, ch: pd.DataFrame, lau: pd.DataFrame, cat: pd.DataF
         base.check_sums(kind, wide)
         wide.columns = [names[c] for c in wide.columns]
         t = wide.index.to_series()
-        prov = wide[(t.str.len() == 3) & t.isin(prov_nuts3.index) & ~t.isin(provs_changed)]
-        n3 = prov.set_axis([prov_nuts3[p] for p in prov.index])
-        all_n3 = pd.Series(prov_nuts3.values)
-        complete = [n2 for n2, g in all_n3.groupby(all_n3.str[:4]) if set(g) <= set(n3.index)]
-        n2 = n3.groupby(n3.index.str[:4]).sum().loc[complete]
+        prov = wide[t.str.len() == 3]
+        if set(prov.index) != set(prov_unit):
+            raise ValueError(f"{year}: province rows differ from the provinces of the municipalities")
+        if len(set(prov_unit.values())) != len(prov_unit):
+            raise ValueError(f"{year}: two provinces on one NUTS 3 region")
+        n3 = prov.set_axis([prov_unit[p] for p in prov.index])
+        n2 = prov.groupby([reg_of_prov[p] for p in prov.index]).sum()
         munis = [m for m in wide.index if len(m) == 6 and m in lau_ids and m not in munis_changed]
         series = [("NUTS0", "NUTS2024", {"IT": wide.loc["IT"]}), ("NUTS2", "NUTS2024", dict(n2.iterrows())),
                   ("NUTS3", "NUTS2024", dict(n3.iterrows())),
@@ -111,15 +144,12 @@ def transform_year(year: int, ch: pd.DataFrame, lau: pd.DataFrame, cat: pd.DataF
 
 
 def transform() -> tuple[pd.DataFrame, dict]:
-    lau = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.nuts2024.csv", dtype=str)
-    lau = lau[lau["lau_id"].str.startswith("IT_")].copy()
-    lau["muni"] = lau["lau_id"].str[3:]
-    lau["prov"] = lau["muni"].str[:3]
-    if lau.groupby("prov")["nuts3"].nunique().max() != 1 or lau.groupby("nuts3")["prov"].nunique().max() != 1:
-        raise ValueError("ISTAT provinces are not one NUTS 3 unit each")
+    lau = itt.lau_table()
     cat = pd.concat([pd.read_csv(schema.BOUNDARIES_DIR / f, dtype=str, keep_default_na=False)
                      for f in ("NUTS2024.regions.csv", "LAU2024.regions.csv")])
     ch = changes()
+    ch_all = itt.load_changes(RAW / "situas_variazioni_comuni.json")
+    notes: dict[str, set[int]] = {}
     global newest_names
     newest_names = base.english_names(base.newest_year())
     rows, labels = [], {}
@@ -127,13 +157,14 @@ def transform() -> tuple[pd.DataFrame, dict]:
     try:
         for folder in sorted(p for p in RAW.iterdir() if p.is_dir() and p.name.isdigit()):
             base.RAW = folder
-            r, lab, info = transform_year(int(folder.name), ch, lau, cat)
+            r, lab, info = transform_year(int(folder.name), ch, ch_all, lau, cat, notes)
             print(folder.name, info)
             rows += r
             for variable, names in lab.items():
                 labels.setdefault(variable, {}).update(names)
     finally:
         base.RAW = saved
+    itt.check_notes(SOURCE_ID, notes)
     return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), labels
 
 

@@ -15,19 +15,27 @@ never derived (the web divides by the region's population, QUESTIONS.md Q58.3). 
 foreign residents by single citizenship per municipality any more (the DaWinci warehouse is offline), so continents
 are the only breakdown; the newer register years (italia/istat_rcs_timeline, 2006-2021) give single citizenships.
 
-Geography (2001 census units, kept only where the territory is today's, never split or reassigned): from ISTAT's list
-of changes (SITUAS report 129), every change effective from the census day (21 October 2001) to 1 January 2024 except a
-plain change of name, as transform_istat_rcs_timeline.py:
-  LAU    the sections of each 2001 municipality are summed; a municipality named in such a change gets 'no data'; the
-         others keep their code and territory and are matched by code to LAU 2024.
-  NUTS 3 a 2001 province = the sum of its municipalities; kept when its code is a province of LAU 2024 and it is not
-         named in a change between two provinces (e.g. Milano, Bergamo: Monza e Brianza; Ascoli Piceno: Fermo; Bari
-         and Foggia: Barletta-Andria-Trani; the Sardinian provinces; Pesaro e Urbino and Rimini).
-  NUTS 2 a region (workbook R01-R20; Trentino-Alto Adige split into its two provinces, NUTS ITH1/ITH2) = the sum of its
-         municipalities; kept unless a municipality moved between regions (a change between two provinces of different
-         regions: Marche / Emilia-Romagna 2009 and 2021, Veneto / Friuli-Venezia Giulia 2017). Provinces created after
-         2001 and abolished before 2024 (Sardinia 2005-2016) get the region of the provinces they exchange
-         municipalities with.
+Geography (2001 census units, never split or estimated; user decision 2026-12-10, hybrid option). Every 2001
+municipality is followed through ISTAT's list of changes (SITUAS report 129) from the census day to LAU 2024 and the
+2001 provinces and regions are compared with today's regions (istat_territory.py; populations = P1 of this census):
+  NUTS 3 a 2001 province = the sum of its municipalities, drawn
+           - on its NUTS 2024 region when its territory is today's;
+           - on today's region with a territory note (config/territory_notes/it.yaml) when the municipalities that
+             left or joined hold under 1 % of its people: Bergamo / Lecco (Torre de' Busi, 2018: 0.18 % / 0.56 %),
+             Belluno / Udine (Sappada, 2017: 0.65 % / 0.26 %);
+           - on a historic unit (boundary version ITHIST, config/historic_units/it.yaml, built by
+             build_istat_historic_config.py and build_historic_units.py) otherwise: Milano (= Milano + Monza e della
+             Brianza today) and Ascoli Piceno (= Ascoli Piceno + Fermo) as unions of NUTS 2024 regions; Foggia and Bari
+             (Barletta-Andria-Trani, 2009), Pesaro e Urbino and Rimini (Valmarecchia 2009, Montecopiolo and
+             Sassofeltrio 2021: 5.7 % / 7.3 %) and the four Sardinian provinces of 2001 (reforms of 2005 and 2016) as
+             unions of the LAU 2024 units their municipalities became.
+  NUTS 2 a region (the 2001 provinces grouped by the NUTS 2 region most of their people live in today; Trentino-Alto
+         Adige is two NUTS 2 units, its provinces) = the sum of its municipalities, by the same rule: Veneto / Friuli-
+         Venezia Giulia (Sappada: 0.03 % / 0.11 %) and Emilia-Romagna (the nine municipalities from Marche: 0.50 %)
+         with a territory note; Marche (1.35 %) on a historic unit of LAU 2024 units.
+  LAU    the sections of each 2001 municipality are summed; a municipality named in a change (other than a plain change
+         of name) from the census day to 1 January 2024 gets 'no data'; the others keep their code and territory and
+         are matched by code to LAU 2024.
   NUTS 0 Italy = every section.
 Every other region of the levels used across Europe: explicit 'no data'.
 """
@@ -43,6 +51,7 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import istat_territory as itt  # noqa: E402
 import schema  # noqa: E402
 
 SOURCE_ID = "italia/istat_census2001_timeline"
@@ -113,76 +122,59 @@ def changes() -> pd.DataFrame:
     return df[(df["date"] >= CENSUS_DAY) & (df["date"] <= LAU_DATE)]
 
 
+def geography(munis: pd.DataFrame) -> dict[str, list]:
+    """2001 provinces and regions compared with NUTS 2024 (istat_territory.classify; populations = P1)."""
+    lau = itt.lau_table()
+    ch_all = itt.load_changes(RAW / "situas_variazioni_comuni.json")
+    desc = itt.descendants(munis["muni"], CENSUS_DAY, ch_all, set(lau["muni"]))
+    return itt.classify(pd.DataFrame({"muni": munis["muni"], "prov": munis["prov"], "pop": munis[POP]}), desc, lau)
+
+
 def transform() -> tuple[pd.DataFrame, dict]:
     munis, names = read_sections()
-    lau = pd.read_csv(schema.BOUNDARIES_DIR / "LAU2024.nuts2024.csv", dtype=str)
-    lau = lau[lau["lau_id"].str.startswith("IT_")].copy()
-    lau["muni"] = lau["lau_id"].str[3:]
-    lau["prov"] = lau["muni"].str[:3]
-    if lau.groupby("prov")["nuts3"].nunique().max() != 1:
-        raise ValueError("an ISTAT province in two NUTS 3 units")
-    prov_nuts3 = lau.drop_duplicates("prov").set_index("prov")["nuts3"]
+    lau = itt.lau_table()
     muni_nuts3 = lau.set_index("muni")["nuts3"]
     ch = changes()
     munis_changed = set(ch["PRO_COM_T"]) | set(ch["PRO_COM_T_REL"])
-    across = ch[ch["COD_UTS"] != ch["COD_UTS_REL"]]
-    provs_changed = set(across["COD_UTS"]) | set(across["COD_UTS_REL"])
-
-    # NUTS 2 of each 2001 region (or Trentino province), from its municipalities that did not change
-    munis["unit"] = [f"{r:02d}" + (p if r == TRENTINO else "") for r, p in zip(munis["reg"], munis["prov"])]
-    stable = munis[munis["muni"].isin(muni_nuts3.index) & ~munis["muni"].isin(munis_changed)]
-    unit_n2 = stable.groupby("unit")["muni"].apply(lambda s: set(muni_nuts3[s].str[:4]))
-    if (unit_n2.map(len) != 1).any() or len(unit_n2) != munis["unit"].nunique():
-        raise ValueError(f"2001 regions do not map one to one to NUTS 2: {unit_n2[unit_n2.map(len) != 1]}")
-    unit_n2 = unit_n2.map(lambda s: next(iter(s)))
-    # NUTS 2 of every province code in the changes: 2001 provinces, LAU 2024 provinces, then the partners of the rest
-    prov_n2 = {**munis.drop_duplicates("prov").set_index("prov")["unit"].map(unit_n2).to_dict(),
-               **prov_nuts3.str[:4].to_dict()}
-    pairs = list(zip(across["COD_UTS"], across["COD_UTS_REL"]))
-    for _ in range(5):
-        for a, b in pairs:
-            if a in prov_n2 and b not in prov_n2:
-                prov_n2[b] = prov_n2[a]
-            elif b in prov_n2 and a not in prov_n2:
-                prov_n2[a] = prov_n2[b]
-    unknown = {p for pair in pairs for p in pair} - set(prov_n2)
-    if unknown:
-        raise ValueError(f"provinces without a region: {sorted(unknown)}")
-    n2_changed = {prov_n2[x] for a, b in pairs if prov_n2[a] != prov_n2[b] for x in (a, b)}
-
+    geo = geography(munis)
+    hist = itt.load_hist()
     values = munis.set_index("muni")[[*ITEMS, POP]]
-    series = {
-        ("NUTS0", "NUTS2024"): {"IT": values.sum()},
-        ("NUTS2", "NUTS2024"): {n2: g.sum() for n2, g in values.groupby(munis.set_index("muni")["unit"].map(unit_n2))
-                                if n2 not in n2_changed},
-        ("NUTS3", "NUTS2024"): {prov_nuts3[p]: g.sum() for p, g in values.groupby(munis.set_index("muni")["prov"])
-                                if p in prov_nuts3.index and p not in provs_changed},
-        ("LAU", "LAU2024"): {f"IT_{m}": values.loc[m] for m in values.index
-                             if m in muni_nuts3.index and m not in munis_changed},
-    }
-    if len(series[("NUTS3", "NUTS2024")]) != len({p for p in munis["prov"]
-                                                  if p in prov_nuts3.index and p not in provs_changed}):
-        raise ValueError("two 2001 provinces on one NUTS 3 unit")
+    entries = [("NUTS0", "NUTS2024", "IT", values.sum())]
+    notes: dict[str, set[int]] = {}
+    for level in ("NUTS2", "NUTS3"):
+        for u in geo[level]:
+            rid, bv = itt.region_for(u, hist)
+            entries.append((level, bv, rid, values.loc[u.munis].sum()))
+            if u.kind == "note":
+                notes.setdefault(u.target, set()).add(YEAR)
+            print(level, u.code, "->", bv, rid, u.kind, f"{u.share:.4%}")
+    itt.check_notes(SOURCE_ID, notes)
+    entries += [("LAU", "LAU2024", f"IT_{m}", values.loc[m]) for m in values.index
+                if m in muni_nuts3.index and m not in munis_changed]
+    keys = [(lv, rid) for lv, _, rid, _ in entries]
+    if len(keys) != len(set(keys)):
+        raise ValueError("two 2001 units on one region")
     cat = pd.concat([pd.read_csv(schema.BOUNDARIES_DIR / f, dtype=str, keep_default_na=False)
-                     for f in ("NUTS2024.regions.csv", "LAU2024.regions.csv")])
+                     for f in ("NUTS2024.regions.csv", "LAU2024.regions.csv", f"{itt.HIST_VERSION}.regions.csv")])
     rows, pops = [], []
-    for (level, bv), data in series.items():
-        for rid, s in data.items():
-            pop, s = int(s[POP]), s[ITEMS]
-            tot = s.sum()
-            if tot == 0:          # a municipality without foreign residents: no breakdown to show
-                continue
-            rows += [dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer=LAYER, variable=VARIABLE,
-                          category=names[c], value=v, share=v / tot, source_id=SOURCE_ID)
-                     for c, v in s.items() if v > 0]
-            pops.append(dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, population=pop,
-                             source_id=SOURCE_ID, for_source=MATCH_FOR))
-        done = {r["region_id"] for r in rows if r["level"] == level}
+    for level, bv, rid, s in entries:
+        pop, s = int(s[POP]), s[ITEMS]
+        tot = s.sum()
+        if tot == 0:          # a municipality without foreign residents: no breakdown to show
+            continue
+        rows += [dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer=LAYER, variable=VARIABLE,
+                      category=names[c], value=v, share=v / tot, source_id=SOURCE_ID)
+                 for c, v in s.items() if v > 0]
+        pops.append(dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, population=pop,
+                         source_id=SOURCE_ID, for_source=MATCH_FOR))
+    used = {(lv, bv) for lv, bv, _, _ in entries}
+    done = {(r["boundary_version"], r["region_id"]) for r in rows}
+    for level, bv in sorted(used):
         rows += [dict(region_id=rid, level=level, boundary_version=bv, year=YEAR, layer=LAYER, variable=VARIABLE,
                       category=schema.NO_DATA_CATEGORY, value=None, share=None, source_id=SOURCE_ID)
                  for rid in cat.loc[(cat["boundary_version"] == bv) & (cat["level"] == level), "region_id"]
-                 if rid not in done]
-        print(level, len(data), "units kept")
+                 if (bv, rid) not in done]
+        print(level, bv, sum(1 for e in entries if e[:2] == (level, bv)), "units kept")
     labels = {VARIABLE: {names[c]: EN[c] for c in ITEMS}}
     transform.population = pd.DataFrame(pops)
     return schema.coerce(pd.DataFrame(rows, columns=schema.COLUMNS)), labels
