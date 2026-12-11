@@ -248,6 +248,22 @@ links:
     'Politisko partiju apvienība "Saskaņas Centrs"': SC   # the name of the 2010-2014 alliance (SC in EU-NED)
     'Politiskā partija "Stabilitātei!"': S
     '"PROGRESĪVIE"': P
+  CY:   # Ministry of Interior 2026 names as published (Greek) -> EU-NED 2021 (the same party)
+    ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ: DISY
+    ΑΚΕΛ - ΑΡΙΣΤΕΡΑ - ΚΟΙΝΩΝΙΚΗ ΣΥΜΜΑΧΙΑ: AKEL
+    ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ (Ε.ΛΑ.Μ.): ELAM
+    ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ: DIKO
+    ΕΔΕΚ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΟΜΜΑ: EDEK
+    ΕΝΕΡΓΟΙ ΠΟΛΙΤΕΣ - ΚΙΝ. ΕΝΩΜ. ΚΥΠΡΙΩΝ ΚΥΝΗΓΩΝ: EP
+    ΔΗΜΟΚΡΑΤΙΚΗ ΠΑΡΑΤΑΞΗ - ΣΥΝ. ΔΗΜΟΚΡ. ΔΥΝΑΜΕΩΝ: DIPA
+    ΚΙΝΗΜΑ ΟΙΚΟΛΟΓΩΝ - ΣΥΝΕΡΓΑΣΙΑ ΠΟΛΙΤΩΝ: KOP
+  PT:   # SGMAI 2025 names as published -> EU-NED 2024 (the same party or coalition)
+    AD - COLIGAÇÃO PSD/CDS: AD
+    PSD/CDS/PPM: AD                        # the Azores list of the same coalition (with the PPM, as AD in 2024)
+    CDU - Coligação Democrática Unitária: PCP-PEV
+    ALTERNATIVA DEMOCRÁTICA NACIONAL: ADN
+    Partido da Terra: MPT
+    Partido Comunista dos Trabalhadores Portugueses: PCTP/MRPP
   GB:   # House of Commons Library 2024 names -> EU-NED 2019 (same party; Reform UK is the Brexit Party renamed in 2021)
     Conservative: CONSERVATIVES
     Liberal Democrat: LIB DEMS

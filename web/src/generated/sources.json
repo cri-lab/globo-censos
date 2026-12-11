@@ -992,6 +992,29 @@
    ]
   },
   {
+   "source_id": "cyprus/moi_parliament",
+   "title": "Parliamentary election 2026 — official results (Cyprus, Ministry of Interior)",
+   "reference": "election of 24 May 2026.",
+   "downloaded": "2026-12-11",
+   "licence": "none stated on the results site. Shown with citation (\"Υπουργείο Εσωτερικών — Υπηρεσία Εκλογών, results.elections.moi.gov.cy\"); the files are not versioned.",
+   "url": "https://results.elections.moi.gov.cy/",
+   "raw_versioned": false,
+   "variables": [
+    "politics/national_election"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "danmark/dst_bef5",
    "title": "DST (Statistics Denmark) — BEF5: Population 1 January by sex, age and country of birth, 2026",
    "downloaded": "2026-11-30",

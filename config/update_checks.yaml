@@ -742,6 +742,9 @@ sources:
     - {kind: text, url: "https://results.cik.bg/", pattern: 'pe20(2[6-9]|[3-9][0-9])(0[5-9]|1[0-2])|pe20(2[7-9]|[3-9][0-9])[0-9]{2}', note: new National Assembly election (update URL in download_cik_bg_ns.py)}
   latvija/cvk_saeima:   # next Saeima election (2030): a new SV<YYYY> folder on the CVK results site
     - {kind: text, url: "https://dati.cvk.lv/", pattern: 'SV20(2[7-9]|[3-9][0-9])', note: new Saeima election (update BASE in download_cvk_lv_saeima.py)}
+  cyprus/moi_parliament:   # next parliamentary election (2031): a new parliamentary election in the results API
+    - kind: manual
+      reason: The 2026 parliamentary result is final; the next election is due in 2031. Check https://results.elections.moi.gov.cy/ by hand and update ELECTION in download_moi_cy_parliament.py.
   italia/eligendo_camera:
     - kind: manual
       reason: The 2022 Chamber of Deputies result is final; the next general election is due by 2027. Check the Eligendo open-data page (https://elezionistorico.interno.gov.it/) by hand and add its camera-YYYYMMDD.zip to download_eligendo_camera.py.
