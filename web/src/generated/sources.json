@@ -2828,7 +2828,7 @@
    "downloaded": "2026-12-10",
    "licence": "Licence Ouverte / Open Licence 2.0 (Etalab); source: Insee, Recensement de la population 2023, exploitation principale.",
    "reference": "1 January 2023; values are weighted census estimates (not integers).",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "culture/citizenship",
     "culture/country_of_birth"
@@ -3649,6 +3649,29 @@
    ],
    "years": [
     "2024"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
+   "source_id": "italia/eligendo_camera",
+   "title": "Chamber of Deputies election 2022 — official results by comune (Ministero dell'Interno, Eligendo)",
+   "reference": "election of 25 September 2022.",
+   "downloaded": "2026-12-10",
+   "licence": "none stated on the Eligendo open-data pages; shown with citation (\"Ministero dell'Interno - Eligendo\"); the files are not versioned.",
+   "url": "https://elezionistorico.interno.gov.it/",
+   "raw_versioned": false,
+   "variables": [
+    "politics/national_election"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0"
+   ],
+   "years": [
+    "2022"
    ],
    "boundary_versions": [
     "LAU2024",
@@ -6392,7 +6415,7 @@
    "downloaded": "2026-12-10",
    "licence": "Open Parliament Licence v3.0 (https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/).",
    "url": "https://electionresults.parliament.uk/",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "politics/national_election"
    ],
@@ -7180,7 +7203,7 @@
    "downloaded": "2026-12-10",
    "licence": "ČSÚ code lists are public classifications published for free reuse with acknowledgement of the source (ČSÚ terms of use, https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu).",
    "url": "https://apl2.czso.cz/iSMS/cisdata.jsp?kodcis=43",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "crna_gora/monstat_population",
@@ -7205,7 +7228,7 @@
    "title": "Destatis — territorial changes of the municipalities (Gebietsänderungen), 2001-2023",
    "downloaded": "2026-12-10",
    "licence": "as the other GV-ISys publications (../destatis_gv_population/SOURCE.md): reproduction and distribution allowed with the source cited; source: Statistisches Bundesamt (Destatis).",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "deutschland/destatis_gv_population",
@@ -7648,7 +7671,7 @@
    "title": "Saint-Pierre-et-Miquelon (territory outline) — geoBoundaries gbOpen SPM ADM0",
    "downloaded": "2026-12-10",
    "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0) as stated by geoBoundaries (licence source: https://livingatlas.arcgis.com/landcover/). Cited as \"geoBoundaries (Sentinel-2 land cover, CC BY 4.0)\".",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "san_marino/geoboundaries_adm0",
@@ -7729,7 +7752,7 @@
    "licence": "CC0 1.0 (Wikidata structured data, https://www.wikidata.org/wiki/Wikidata:Licensing)",
    "reference": "current Wikidata state at download date",
    "url": "https://query.wikidata.org/sparql",
-   "raw_versioned": false
+   "raw_versioned": true
   },
   {
    "source_id": "wikidata/nuts_labels",

@@ -738,6 +738,9 @@ sources:
     - {kind: text, url: "https://px.hagstofa.is/pxen/api/v1/en/Ibuar/kosningar/althingi/althurslit/KOS02121.px", pattern: '"20(2[5-9]|[3-9][0-9])"', note: new Althingi election in KOS02121 (add the year to YEARS in download_hagstofa_althingi.py)}
   belgie/ibz_chamber:   # next federal election (2029): a new Chamber election date in the API
     - {kind: text, url: "https://api.electionresults.belgium.be/election/dates?ElectionTypes=Chamber&PageSize=200", pattern: '20(2[5-9]|[3-9][0-9])-', note: new Chamber election in the IBZ API (update DATE in download_ibz_chamber.py)}
+  italia/eligendo_camera:
+    - kind: manual
+      reason: The 2022 Chamber of Deputies result is final; the next general election is due by 2027. Check the Eligendo open-data page (https://elezionistorico.interno.gov.it/) by hand and add its camera-YYYYMMDD.zip to download_eligendo_camera.py.
   slovensko/statistics_nrsr:   # next National Council election: a new nrsrYYYY folder on the election server
     - {kind: text, url: "https://volby.statistics.sk/", pattern: 'nrsr20(2[4-9]|[3-9][0-9])', note: new National Council election (update URL in download_statistics_sk_nrsr.py)}
   france/interieur_legislatives:   # next legislative election: a new results dataset on data.gouv.fr
