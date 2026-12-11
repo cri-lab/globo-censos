@@ -749,6 +749,11 @@ sources:
     - {kind: text, url: "https://www.eleicoes.mai.gov.pt/", pattern: 'legislativas20(2[6-9]|[3-9][0-9])', note: new Assembly of the Republic election (update SITE in download_sgmai_pt_ar.py)}
   luxembourg/legislatives2023:   # next Chamber election (2028): a new "Elections législatives" dataset on data.public.lu
     - {kind: text, url: "https://data.public.lu/api/1/datasets/?q=elections%20legislatives&sort=-created&page_size=5", pattern: 'elections-legislatives-20(2[4-9]|[3-9][0-9])', note: new Chamber of Deputies election (update URL in download_lu_legislatives.py)}
+  moldova/cec_parliament2025:   # the platform shows the newest election: a new election round in its results file
+    - {kind: text, url: "https://pv-data.cec.md/GetElectionResults.json", pattern: '"ElectionRoundId":(?!20179)\d+', note: new election on the CEC results platform (check that it is a parliamentary election; download_cec_md_parliament.py)}
+  armenia/cec_parliament2026:
+    - kind: manual
+      reason: The June 2026 National Assembly result is final; the next regular election is due in 2031 (or earlier if snap). Check the CEC page (https://www.elections.am/Elections/Parliamentary) by hand and update the file URLs in download_cec_am_parliament.py.
   italia/eligendo_camera:
     - kind: manual
       reason: The 2022 Chamber of Deputies result is final; the next general election is due by 2027. Check the Eligendo open-data page (https://elezionistorico.interno.gov.it/) by hand and add its camera-YYYYMMDD.zip to download_eligendo_camera.py.

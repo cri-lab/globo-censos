@@ -64,6 +64,8 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "cyprus/moi_parliament", note: "note.moi_parliament" },
   { source: "portugal/sgmai_ar2025", note: "note.sgmai_ar2025" },
   { source: "luxembourg/legislatives2023", note: "note.lu_legislatives" },
+  { source: "moldova/cec_parliament2025", note: "note.md_parliament" },
+  { source: "armenia/cec_parliament2026", note: "note.am_parliament" },
   { source: "france/interieur_legislatives", note: "note.interieur_legislatives" },
   { source: "eslovenia/dvk_dz", note: "note.dvk_dz" },
   { source: "uk/hocl_ge2024", note: "note.hocl_ge2024" },

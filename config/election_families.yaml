@@ -220,6 +220,11 @@ parties:
   # --- United Kingdom 2024 (House of Commons Library): candidates without a party, as flagged in the file
   - {country: GB, abbr: Independent, class: Independents, why: candidates standing as independents}
   - {country: GB, abbr: Speaker, class: Independents, why: the Commons Speaker (no party)}
+  # --- Moldova 2025 (CEC; not in EU-NED, ParlGov or CHES): the independent candidates, by their name as published
+  - {country: MD, abbr: "ANDREI NĂSTASE", class: Independents, why: independent candidate}
+  - {country: MD, abbr: "OLESEA STAMATE", class: Independents, why: independent candidate}
+  - {country: MD, abbr: "VICTORIA SANDUŢA", class: Independents, why: independent candidate}
+  - {country: MD, abbr: "TATIANA CREŢU", class: Independents, why: independent candidate}
 
 # Official national sources (pipeline/official_elections.py): an official party name -> the EU-NED abbreviation of the
 # same party in that country, where the names differ beyond case, spaces and punctuation. Links only: the family is

@@ -1,0 +1,773 @@
+region_id,level,boundary_version,year,layer,variable,category,value,share,source_id
+MD-AN,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,304.0,0.009942438513867086,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,2426.0,0.0793432757718472,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",7865.0,0.2572278911564626,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,98.0,0.003205128205128205,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,18.0,0.0005886970172684458,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,112.0,0.003663003663003663,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,31.0,0.0010138670852956567,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,23.0,0.0007522239665096808,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,65.0,0.0021258503401360546,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,85.0,0.002779958137100994,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,290.0,0.009484563055991628,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,102.0,0.0033359497645211933,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,173.0,0.00565803244374673,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,23.0,0.0007522239665096808,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,153.0,0.0050039246467817895,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,2453.0,0.08022632129774987,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,14454.0,0.472723704866562,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1699.0,0.05556645735217164,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,47.0,0.0015371533228676086,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,75.0,0.0024529042386185244,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,23.0,0.0007522239665096808,moldova/cec_parliament2025
+MD-AN,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,57.0,0.0018642072213500786,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,211.0,0.004287659263172868,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,5403.0,0.10979252606124647,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",20426.0,0.41506980146715167,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,172.0,0.003495153522586414,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,25.0,0.0005080165003759322,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,143.0,0.002905854382150332,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,36.0,0.0007315437605413423,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,41.0,0.0008331470606165288,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,103.0,0.002093027981548841,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,82.0,0.0016662941212330577,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,243.0,0.004937920383654061,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,33.0,0.0006705817804962305,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,352.0,0.007152872325293125,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,52.0,0.001056674320781939,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,369.0,0.007498323545548759,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,919.0,0.018674686553819268,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,13074.0,0.2656723090365975,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,7149.0,0.1452723984475016,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,46.0,0.0009347503606917152,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,198.0,0.004023490682977383,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,60.0,0.0012192396009022373,moldova/cec_parliament2025
+MD-BA,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,74.0,0.0015037288411127593,moldova/cec_parliament2025
+MD-BD,raion,MDRAI2020,2025,politics,national_election,no data,,,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,198.0,0.00877270713336287,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1532.0,0.06787771377935313,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",10943.0,0.4848471422241914,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,54.0,0.0023925564909171465,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,12.0,0.0005316792202038103,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,58.0,0.0025697828976517503,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,13.0,0.0005759858218874612,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,14.0,0.0006202924235711121,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,65.0,0.0028799291094373063,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,58.0,0.0025697828976517503,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,234.0,0.010367744793974303,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,28.0,0.0012405848471422243,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,320.0,0.014178112538768276,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,15.0,0.000664599025254763,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,152.0,0.006734603455914931,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,1210.0,0.05361098803721755,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,6096.0,0.27009304386353566,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1395.0,0.06180770934869295,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,34.0,0.0015064244572441294,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,83.0,0.0036774479397430216,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,22.0,0.000974745237040319,moldova/cec_parliament2025
+MD-BR,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,34.0,0.0015064244572441294,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,48.0,0.005476951163852123,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,589.0,0.06720675490643542,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",3702.0,0.42240985851209495,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,30.0,0.0034230944774075764,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,5.0,0.0005705157462345961,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,10.0,0.0011410314924691922,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,6.0,0.0006846188954815153,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,9.0,0.001026928343222273,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,14.0,0.001597444089456869,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,11.0,0.0012551346417161114,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,59.0,0.006732085805568233,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,2.0,0.00022820629849383843,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,48.0,0.005476951163852123,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,10.0,0.0011410314924691922,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,35.0,0.003993610223642172,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,618.0,0.07051574623459607,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,3133.0,0.3574851665905979,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,379.0,0.04324509356458238,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,6.0,0.0006846188954815153,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,29.0,0.0033089913281606573,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,7.0,0.0007987220447284345,moldova/cec_parliament2025
+MD-BS,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,14.0,0.001597444089456869,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,316.0,0.007934913619927682,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,3360.0,0.08437123342707915,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",11272.0,0.28304539975893933,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,124.0,0.003113700281237445,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,20.0,0.000502209722780233,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,135.0,0.003389915628766573,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,23.0,0.000577541181197268,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,54.0,0.0013559662515066292,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,105.0,0.0026366010445962236,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,113.0,0.0028374849337083168,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,442.0,0.01109883487344315,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,150.0,0.003766572920851748,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,111.0,0.0027872639614302933,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,26.0,0.0006528726396143029,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,199.0,0.004996986741663319,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,3895.0,0.09780534351145038,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,17662.0,0.4435014061872238,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1538.0,0.03861992768179992,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,72.0,0.0018079550020088388,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,111.0,0.0027872639614302933,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,38.0,0.0009541984732824427,moldova/cec_parliament2025
+MD-CA,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,58.0,0.0014564081960626758,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,332.0,0.013231308783676073,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1184.0,0.04718635421648334,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",4227.0,0.1684600669536107,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,83.0,0.003307827195919018,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,14.0,0.0005579467559381476,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,80.0,0.003188267176789415,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,24.0,0.0009564801530368245,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,28.0,0.0011158935118762952,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,72.0,0.0028694404591104736,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,54.0,0.002152080344332855,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,327.0,0.013032042085126734,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,23.0,0.0009166268133269568,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,113.0,0.004503427387215049,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,63.0,0.002510760401721664,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,158.0,0.0062968276741590945,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,1838.0,0.07325043838673681,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,14895.0,0.5936154949784792,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1414.0,0.05635262234975291,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,24.0,0.0009564801530368245,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,77.0,0.003068707157659812,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,22.0,0.0008767734736170891,moldova/cec_parliament2025
+MD-CL,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,40.0,0.0015941335883947075,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,191.0,0.010191558614801772,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1507.0,0.08041193106024225,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",3897.0,0.2079398111093325,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,69.0,0.003681767248279174,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,12.0,0.0006403073475268129,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,78.0,0.004161997758924283,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,19.0,0.0010138199669174537,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,21.0,0.0011205378581719224,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,46.0,0.002454511498852783,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,31.0,0.0016541273144442667,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,146.0,0.007790406061576223,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,24.0,0.0012806146950536258,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,98.0,0.005229176671468972,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,23.0,0.0012272557494263914,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,158.0,0.008430713409103036,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,1863.0,0.0994077157035377,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,9568.0,0.5105383917613788,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,840.0,0.0448215143268769,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,19.0,0.0010138199669174537,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,77.0,0.004108638813297049,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,27.0,0.001440691531935329,moldova/cec_parliament2025
+MD-CM,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,27.0,0.001440691531935329,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,388.0,0.013407512353571306,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1617.0,0.055876153287950515,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",4154.0,0.14354331524931754,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,120.0,0.004146653305228239,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,20.0,0.0006911088842047065,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,102.0,0.0035246553094440028,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,24.0,0.0008293306610456478,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,19.0,0.0006565534399944711,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,178.0,0.006150869069421887,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,78.0,0.0026953246483983552,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,696.0,0.024050589170323784,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,40.0,0.001382217768409413,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,192.0,0.006634645288365182,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,35.0,0.0012094405473582362,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,309.0,0.010677632260962714,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,2164.0,0.07477798127094924,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,16965.0,0.5862331110266422,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1614.0,0.05577248695531981,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,37.0,0.001278551435778707,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,68.0,0.002349770206296002,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,54.0,0.0018659939873527074,moldova/cec_parliament2025
+MD-CR,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,65.0,0.002246103873665296,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,297.0,0.010040567951318458,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1268.0,0.04286680189317106,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",6800.0,0.22988505747126436,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,86.0,0.00290736984448952,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,18.0,0.0006085192697768763,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,80.0,0.002704530087897228,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,31.0,0.0010480054090601758,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,22.0,0.0007437457741717377,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,73.0,0.0024678837052062204,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,76.0,0.0025693035835023664,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,271.0,0.00916159567275186,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,324.0,0.010953346855983773,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,179.0,0.006051386071670047,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,31.0,0.0010480054090601758,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,214.0,0.007234617985125084,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,3624.0,0.12251521298174442,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,14654.0,0.4954022988505747,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1359.0,0.04594320486815416,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,30.0,0.0010141987829614604,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,80.0,0.002704530087897228,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,26.0,0.000878972278566599,moldova/cec_parliament2025
+MD-CS,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,37.0,0.0012508451656524679,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,149.0,0.00838869496678302,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1050.0,0.05911496453102128,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",3585.0,0.20183537889877265,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,52.0,0.0029275982434410538,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,15.0,0.000844499493300304,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,50.0,0.0028149983110010135,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,17.0,0.0009570994257403446,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,37.0,0.00208309875014075,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,47.0,0.0026460984123409526,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,24.0,0.0013511991892804864,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,147.0,0.008276095034342979,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,42.0,0.0023645985812408513,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,59.0,0.0033216980069811957,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,13.0,0.0007318995608602634,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,183.0,0.010302893818263709,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,1728.0,0.09728634162819502,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,9378.0,0.5279810832113501,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1072.0,0.060353563787861726,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,25.0,0.0014074991555005068,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,48.0,0.002702398378560973,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,15.0,0.000844499493300304,moldova/cec_parliament2025
+MD-CT,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,26.0,0.0014637991217205269,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,2481.0,0.006702561345591195,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,53612.0,0.14483583992738217,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",78712.0,0.21264490472961473,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,1269.0,0.0034282750292443476,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,147.0,0.00039712878589355326,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,1848.0,0.004992476165518955,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,337.0,0.0009104244955518875,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,334.0,0.000902319826452019,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,697.0,0.0018829847875360996,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,1164.0,0.0031446116107489526,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,2814.0,0.007602179615676591,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,710.0,0.0019181050203021961,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,1885.0,0.005092433751083999,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,256.0,0.0006915984298554397,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,1767.0,0.004773650099822508,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,9213.0,0.02488943880569596,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,194999.0,0.5268007899350816,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,15242.0,0.041177122140064894,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,376.0,0.0010157851938501772,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,1036.0,0.0027988123958212325,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,359.0,0.0009698587356175893,moldova/cec_parliament2025
+MD-CU,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,899.0,0.0024286991735939074,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,118.0,0.00807776560788609,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1057.0,0.07235761226725082,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",7029.0,0.4811746987951807,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,51.0,0.003491237677984666,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,9.0,0.0006161007667031764,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,36.0,0.0024644030668127055,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,17.0,0.0011637458926615552,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,17.0,0.0011637458926615552,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,28.0,0.0019167579408543264,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,20.0,0.0013691128148959474,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,95.0,0.006503285870755751,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,25.0,0.0017113910186199342,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,194.0,0.01328039430449069,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,10.0,0.0006845564074479737,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,142.0,0.009720700985761227,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,860.0,0.05887185104052574,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,3689.0,0.2525328587075575,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1047.0,0.07167305585980285,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,21.0,0.0014375684556407447,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,102.0,0.006982475355969332,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,14.0,0.0009583789704271632,moldova/cec_parliament2025
+MD-DO,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,27.0,0.001848302300109529,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,329.0,0.011545480067377878,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,2391.0,0.08390651319483436,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",8506.0,0.2984980348119034,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,150.0,0.005263896687254351,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,19.0,0.0006667602470522178,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,73.0,0.0025617630544637845,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,51.0,0.0017897248736664796,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,37.0,0.0012984278495227401,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,56.0,0.0019651880965749578,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,59.0,0.002070466030320045,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,211.0,0.007404548006737788,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,35.0,0.0012282425603593486,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,423.0,0.014844188658057271,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,52.0,0.0018248175182481751,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,165.0,0.005790286355979787,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,1698.0,0.059587310499719257,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,9044.0,0.3173778775968557,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,4959.0,0.17402442448062885,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,52.0,0.0018248175182481751,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,84.0,0.0029477821448624366,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,50.0,0.0017546322290847838,moldova/cec_parliament2025
+MD-DR,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,52.0,0.0018248175182481751,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,115.0,0.009025979122517855,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1390.0,0.10909661721999843,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",3987.0,0.31292677183894513,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,42.0,0.0032964445490934777,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,7.0,0.0005494074248489129,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,40.0,0.0031394709991366455,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,11.0,0.0008633545247625775,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,12.0,0.0009418412997409936,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,37.0,0.0029040106742013972,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,43.0,0.0033749313240718937,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,126.0,0.009889333647280433,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,15.0,0.0011773016246762421,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,109.0,0.00855505847264736,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,15.0,0.0011773016246762421,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,59.0,0.004630719723726552,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,720.0,0.05651047798445962,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,5089.0,0.3994191978651597,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,834.0,0.06545797033199906,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,20.0,0.0015697354995683227,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,28.0,0.0021976296993956516,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,13.0,0.0010203280747194097,moldova/cec_parliament2025
+MD-DU,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,29.0,0.002276116474374068,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,145.0,0.005558111008892978,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,2319.0,0.08889144434222632,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",11090.0,0.4250996626801595,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,69.0,0.0026448942042318307,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,22.0,0.0008432996013492793,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,50.0,0.001916590003066544,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,25.0,0.000958295001533272,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,37.0,0.0014182766022692425,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,54.0,0.0020699172033118675,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,40.0,0.0015332720024532351,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,181.0,0.006938055811100889,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,479.0,0.018360932229377493,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,201.0,0.007704691812327507,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,15.0,0.0005749770009199632,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,942.0,0.03610855565777369,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,1639.0,0.0628258203005213,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,7176.0,0.2750689972401104,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1416.0,0.05427782888684453,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,32.0,0.0012266176019625882,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,86.0,0.003296534805274456,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,30.0,0.0011499540018399263,moldova/cec_parliament2025
+MD-ED,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,40.0,0.0015332720024532351,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,211.0,0.006834672194869137,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1654.0,0.05357605597305001,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",8515.0,0.2758162736460223,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,54.0,0.0017491578129048976,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,25.0,0.0008097952837522674,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,88.0,0.0028504793988079814,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,49.0,0.0015871987561544441,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,26.0,0.0008421870951023582,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,82.0,0.002656128530707437,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,49.0,0.0015871987561544441,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,202.0,0.0065431458927183205,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,31.0,0.0010041461518528116,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,92.0,0.0029800466442083443,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,79.0,0.002558953096657165,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,1404.0,0.04547810313552734,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,1401.0,0.045380927701477065,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,9427.0,0.305357605597305,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,7235.0,0.23435475511790618,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,53.0,0.0017167660015548068,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,123.0,0.0039841927960611555,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,33.0,0.001068929774552993,moldova/cec_parliament2025
+MD-FA,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,39.0,0.0012632806426535372,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,278.0,0.009312296921582421,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,2409.0,0.080695407496734,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",8537.0,0.28596790942283856,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,99.0,0.003316249623153452,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,22.0,0.0007369443607007671,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,91.0,0.0030482698556259,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,44.0,0.0014738887214015342,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,26.0,0.000870934244464543,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,91.0,0.0030482698556259,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,66.0,0.0022108330821023012,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,273.0,0.009144809566877701,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,47.0,0.0015743811342243661,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,1147.0,0.03842159916926272,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,34.0,0.0011389140119920946,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,187.0,0.00626402706595652,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,2056.0,0.06887080025458078,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,11248.0,0.3767795531437376,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,2907.0,0.09737714802532409,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,48.0,0.00160787860516531,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,147.0,0.004924128228318762,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,32.0,0.0010719190701102067,moldova/cec_parliament2025
+MD-FL,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,64.0,0.0021438381402204133,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,64.0,0.0011199188058865733,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,6555.0,0.11470418394666387,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",47061.0,0.8235077956848128,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,57.0,0.0009974276864927294,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,19.0,0.0003324758954975764,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,79.0,0.0013823997760162388,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,9.0,0.00015748858207779935,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,61.0,0.00106742261186064,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,38.0,0.0006649517909951528,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,76.0,0.0013299035819903057,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,79.0,0.0013823997760162388,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,20.0,0.00034997462683955413,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,241.0,0.004217194253416628,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,9.0,0.00015748858207779935,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,103.0,0.0018023693282237037,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,178.0,0.0031147741788720316,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,1825.0,0.03193518469910932,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,400.0,0.0069994925367910825,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,46.0,0.0008049416417309746,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,147.0,0.002572313507270723,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,36.0,0.0006299543283111974,moldova/cec_parliament2025
+MD-GA,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,44.0,0.0007699441790470191,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,122.0,0.006325176275404396,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,2828.0,0.14661965989216094,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",5996.0,0.3108668602239735,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,44.0,0.0022812111157196184,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,10.0,0.0005184570717544588,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,47.0,0.002436748237245956,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,19.0,0.0009850684363334715,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,13.0,0.0006739941932807963,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,69.0,0.003577353795105765,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,34.0,0.0017627540439651597,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,135.0,0.006999170468685193,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,16.0,0.0008295313148071339,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,87.0,0.004510576524263791,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,31.0,0.001607216922438822,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,145.0,0.007517627540439651,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,1002.0,0.05194939858979677,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,6050.0,0.31366652841144754,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,2507.0,0.1299771878888428,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,27.0,0.0013998340937370385,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,62.0,0.003214433844877644,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,14.0,0.0007258399004562423,moldova/cec_parliament2025
+MD-GL,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,30.0,0.0015553712152633762,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,507.0,0.013349482608810132,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,2250.0,0.05924326601542958,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",5261.0,0.1385239211143,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,147.0,0.0038705600463413994,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,17.0,0.0004476157876721346,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,121.0,0.0031859711946075463,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,45.0,0.0011848653203085915,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,36.0,0.0009478922562468733,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,111.0,0.0029226677900945257,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,98.0,0.0025803733642275994,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,365.0,0.009610574264725244,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,119.0,0.003133310513704942,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,185.0,0.004871112983490877,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,26.0,0.0006845888517338529,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,736.0,0.019379130572158298,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,3757.0,0.09892308907554175,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,22038.0,0.5802680428657943,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1914.0,0.050396271623792094,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,54.0,0.0014218383843703098,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,100.0,0.0026330340451302036,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,38.0,0.0010005529371494774,moldova/cec_parliament2025
+MD-HI,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,54.0,0.0014218383843703098,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,487.0,0.011656294877932025,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,2455.0,0.05876017233125898,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",3602.0,0.08621349928195308,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,126.0,0.003015797032072762,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,22.0,0.0005265677357587362,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,162.0,0.0038774533269506943,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,27.0,0.000646242221158449,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,29.0,0.0006941120153183342,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,67.0,0.0016036381043561512,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,61.0,0.001460028721876496,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,362.0,0.008664432742939205,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,545.0,0.013044518908568694,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,95.0,0.002273815222594543,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,37.0,0.0008855911919578745,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,847.0,0.020272857826711344,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,3414.0,0.08171373863092389,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,27396.0,0.6557204404021063,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1839.0,0.04401627573001436,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,32.0,0.0007659167065581618,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,67.0,0.0016036381043561512,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,40.0,0.0009573958831977022,moldova/cec_parliament2025
+MD-IA,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,68.0,0.0016275730014360939,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,122.0,0.007261904761904762,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,764.0,0.045476190476190476,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",3480.0,0.20714285714285716,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,40.0,0.002380952380952381,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,6.0,0.00035714285714285714,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,38.0,0.002261904761904762,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,12.0,0.0007142857142857143,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,21.0,0.00125,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,39.0,0.0023214285714285715,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,29.0,0.0017261904761904762,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,133.0,0.007916666666666667,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,939.0,0.05589285714285714,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,155.0,0.009226190476190476,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,19.0,0.001130952380952381,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,596.0,0.035476190476190474,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,1684.0,0.10023809523809524,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,7950.0,0.4732142857142857,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,687.0,0.04089285714285714,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,16.0,0.0009523809523809524,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,43.0,0.0025595238095238097,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,7.0,0.0004166666666666667,moldova/cec_parliament2025
+MD-LE,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,20.0,0.0011904761904761906,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,224.0,0.01056155405723985,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,996.0,0.04696119571879862,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",2347.0,0.11066056862652647,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,79.0,0.003724833796972983,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,15.0,0.0007072469234758829,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,156.0,0.007355368004149182,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,25.0,0.0011787448724598047,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,26.0,0.001225894667358197,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,61.0,0.002876137488801924,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,24.0,0.0011315950775614126,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,162.0,0.007638266773539535,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,23.0,0.0010844452826630204,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,921.0,0.04342496110141921,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,28.0,0.0013201942571549813,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,381.0,0.017964071856287425,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,1864.0,0.08788721769060305,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,12203.0,0.5753689471450799,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1537.0,0.0724692347588288,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,33.0,0.0015559432316469422,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,49.0,0.0023103399500212173,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,27.0,0.0012730444622565892,moldova/cec_parliament2025
+MD-NI,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,28.0,0.0013201942571549813,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,101.0,0.005938731110719115,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1481.0,0.08708178985123773,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",9190.0,0.5403657317575116,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,31.0,0.001822778855765273,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,6.0,0.0003527959075674722,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,52.0,0.0030575645322514257,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,7.0,0.00041159522549538425,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,33.0,0.0019403774916210972,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,54.0,0.00317516316810725,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,42.0,0.0024695713529723057,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,94.0,0.005527135885223731,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,45.0,0.0026459693067560418,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,179.0,0.010525077909096254,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,9.0,0.0005291938613512083,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,211.0,0.012406656082789439,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,986.0,0.05797612747692127,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,3515.0,0.2066796025166108,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,843.0,0.049567825013229844,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,26.0,0.0015287822661257128,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,54.0,0.00317516316810725,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,16.0,0.0009407890868465926,moldova/cec_parliament2025
+MD-OC,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,32.0,0.0018815781736931851,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,539.0,0.012627682503982758,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,3005.0,0.07040108705838254,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",10190.0,0.23873114047418237,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,134.0,0.003139349639209071,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,47.0,0.0011011151719613906,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,158.0,0.003701621216380845,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,78.0,0.0018273826258082655,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,61.0,0.0014291069253115922,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,155.0,0.0036313372692343736,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,188.0,0.004404460687845562,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,696.0,0.016305875737981444,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,215.0,0.005037016212163808,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,305.0,0.007145534626557961,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,40.0,0.0009371192952862899,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,320.0,0.007496954362290319,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,4053.0,0.09495361259488333,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,20247.0,0.4743463592915378,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1718.0,0.04024927373254615,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,68.0,0.0015931028019866929,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,234.0,0.005482147877424797,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,62.0,0.0014525349076937495,moldova/cec_parliament2025
+MD-OR,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,171.0,0.00400618498734889,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,202.0,0.012106682649086006,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1033.0,0.06191189691339526,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",3854.0,0.23098591549295774,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,233.0,0.013964638897213066,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,10.0,0.0005993407252022775,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,86.0,0.005154330236739587,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,18.0,0.0010788133053640995,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,20.0,0.001198681450404555,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,49.0,0.0029367695534911597,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,39.0,0.0023374288282888823,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,207.0,0.012406353011687144,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,124.0,0.007431824992508241,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,153.0,0.009169913095594846,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,19.0,0.0011387473778843272,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,118.0,0.007072220557386874,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,1634.0,0.09793227449805214,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,7842.0,0.470002996703626,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,910.0,0.054540005993407255,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,31.0,0.0018579562481270601,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,54.0,0.0032364399160922986,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,16.0,0.000958945160323644,moldova/cec_parliament2025
+MD-RE,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,33.0,0.001977824393167516,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,212.0,0.009232645239961677,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1561.0,0.06798188311122724,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",9290.0,0.404581482449264,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,48.0,0.0020904102430101905,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,14.0,0.000609702987544639,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,48.0,0.0020904102430101905,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,32.0,0.0013936068286734605,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,20.0,0.0008710042679209128,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,51.0,0.002221060883198328,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,35.0,0.0015242574688615973,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,171.0,0.007447086490723805,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,31.0,0.0013500566152774148,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,256.0,0.011148854629387684,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,28.0,0.001219405975089278,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,335.0,0.01458932148767529,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,1137.0,0.049516592631303896,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,6877.0,0.2994948175246059,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,2592.0,0.1128821531225503,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,32.0,0.0013936068286734605,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,136.0,0.0059228290218622075,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,23.0,0.0010016549081090498,moldova/cec_parliament2025
+MD-RI,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,33.0,0.0014371570420695062,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,138.0,0.0097837646224743,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,600.0,0.042538107054236086,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",3606.0,0.2556540233959589,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,43.0,0.0030485643388869195,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,11.0,0.0007798652959943283,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,44.0,0.003119461183977313,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,21.0,0.001488833746898263,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,10.0,0.0007089684509039348,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,31.0,0.002197802197802198,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,24.0,0.0017015242821694435,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,139.0,0.009854661467564694,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,22.0,0.0015597305919886565,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,265.0,0.018787663948954272,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,24.0,0.0017015242821694435,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,621.0,0.04402694080113435,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,1711.0,0.12130450194966325,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,5613.0,0.3979439914923786,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1090.0,0.07727756114852889,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,24.0,0.0017015242821694435,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,33.0,0.0023395958879829848,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,13.0,0.0009216589861751152,moldova/cec_parliament2025
+MD-SD,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,22.0,0.0015597305919886565,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,329.0,0.011368348306841742,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1588.0,0.054872149274360744,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",7901.0,0.27301313061506566,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,121.0,0.004181064270905322,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,21.0,0.0007256392536281963,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,75.0,0.002591568762957844,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,27.0,0.0009329647546648238,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,27.0,0.0009329647546648238,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,117.0,0.004042847270214236,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,66.0,0.0022805805114029026,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,286.0,0.009882515549412578,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,34.0,0.0011748445058742225,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,117.0,0.004042847270214236,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,55.0,0.0019004837595024188,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,228.0,0.007878369039391845,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,2142.0,0.07401520387007601,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,12458.0,0.4304768486523842,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,3100.0,0.10711817553559087,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,51.0,0.0017622667588113338,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,92.0,0.003178991015894955,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,32.0,0.0011057360055286801,moldova/cec_parliament2025
+MD-SI,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,73.0,0.0025224602626123015,moldova/cec_parliament2025
+MD-SN,raion,MDRAI2020,2025,politics,national_election,no data,,,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,393.0,0.011843056894889103,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1750.0,0.05273625843780135,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",11778.0,0.3549300867888139,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,102.0,0.0030737704918032786,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,24.0,0.0007232401157184186,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,132.0,0.003977820636451302,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,35.0,0.001054725168756027,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,31.0,0.0009341851494696239,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,90.0,0.0027121504339440695,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,93.0,0.0028025554484088716,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,255.0,0.007684426229508197,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,43.0,0.0012958052073288333,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,198.0,0.005966730954676953,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,33.0,0.0009944551591128256,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,296.0,0.008919961427193828,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,2299.0,0.06928037608486018,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,12541.0,0.37792309546769526,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,2826.0,0.08516152362584378,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,52.0,0.00156702025072324,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,111.0,0.0033449855351976856,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,28.0,0.0008437801350048216,moldova/cec_parliament2025
+MD-SO,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,74.0,0.002229990356798457,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,362.0,0.010499753458827624,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1579.0,0.0457986483742785,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",4471.0,0.12968065666966383,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,110.0,0.0031905328189807697,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,17.0,0.0004930823447515735,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,117.0,0.0033935667256431825,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,33.0,0.000957159845694231,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,30.0,0.0008701453142674827,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,81.0,0.0023493923485222033,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,73.0,0.0021173535980508747,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,470.0,0.013632276590190562,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,39.0,0.0011311889085477275,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,146.0,0.004234707196101749,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,28.0,0.0008121356266496505,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,431.0,0.012501087681642835,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,2309.0,0.06697218435478725,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,21762.0,0.631203410969632,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,2205.0,0.06395568059865997,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,25.0,0.0007251210952229023,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,97.0,0.0028134698494648607,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,39.0,0.0011311889085477275,moldova/cec_parliament2025
+MD-ST,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,53.0,0.0015372567218725527,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,304.0,0.013408609738884969,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1032.0,0.04551870148200424,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",5375.0,0.23707657021877204,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,79.0,0.0034844742413549755,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,17.0,0.0007498235709244884,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,56.0,0.0024700070571630206,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,21.0,0.0009262526464361327,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,32.0,0.0014114326040931546,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,53.0,0.0023376852505292874,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,56.0,0.0024700070571630206,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,222.0,0.00979181369089626,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,948.0,0.041813690896259706,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,86.0,0.003793225123500353,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,41.0,0.0018083980239943544,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,168.0,0.007410021171489062,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,2289.0,0.10096153846153846,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,10661.0,0.47022759350741,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1096.0,0.048341566690190546,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,32.0,0.0014114326040931546,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,52.0,0.0022935779816513763,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,17.0,0.0007498235709244884,moldova/cec_parliament2025
+MD-SV,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,35.0,0.0015437544107268879,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,30.0,0.0019274012206874397,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,1636.0,0.10510761323482172,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",12375.0,0.7950530035335689,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,24.0,0.0015419209765499518,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,7.0,0.00044972695149373597,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,35.0,0.0022486347574686796,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,8.0,0.0005139736588499839,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,10.0,0.00064246707356248,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,16.0,0.0010279473176999679,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,46.0,0.0029553485383874076,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,27.0,0.0017346610986186959,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,11.0,0.0007067137809187279,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,49.0,0.0031480886604561514,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,2.0,0.00012849341471249598,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,34.0,0.0021843880501124318,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,112.0,0.0071956312238997755,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,950.0,0.061034371988435594,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,108.0,0.0069386443944747835,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,17.0,0.0010921940250562159,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,50.0,0.0032123353678123997,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,10.0,0.00064246707356248,moldova/cec_parliament2025
+MD-TA,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,8.0,0.0005139736588499839,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,1247.0,0.05386841764223076,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,945.0,0.04082249773208346,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",3298.0,0.14246835716445636,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,99.0,0.004276642619551601,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,18.0,0.0007775713853730182,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,78.0,0.0033694760032830793,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,33.0,0.0014255475398505335,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,17.0,0.0007343729750745173,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,91.0,0.003931055337163592,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,35.0,0.0015119443604475356,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,291.0,0.012570737396863796,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,56.0,0.002419110976716057,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,103.0,0.004449436260745605,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,25.0,0.0010799602574625253,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,143.0,0.0061773726726856455,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,2298.0,0.09926994686595533,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,13179.0,0.5693118493239449,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,1055.0,0.04557432286491857,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,16.0,0.0006911745647760162,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,54.0,0.002332714156119055,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,25.0,0.0010799602574625253,moldova/cec_parliament2025
+MD-TE,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,43.0,0.0018575316428355436,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,ANDREI NĂSTASE,529.0,0.013482859691601887,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ALTERNATIVA”,2029.0,0.051714030839811395,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,"Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”",9552.0,0.24345609787179814,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Blocul Electoral „ÎMPREUNĂ”,130.0,0.0033133681661781573,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Blocul electoral „Blocul Unirea Națiunii”,32.0,0.0008155983178284694,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,OLESEA STAMATE,155.0,0.003950554351981649,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul Liberal,55.0,0.0014018096087676818,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR,33.0,0.0008410857652606091,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța Liberalilor și Democraților pentru Europa,88.0,0.002242895374028291,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Alianța „MOLDOVENII”,110.0,0.0028036192175353637,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Coaliţia pentru Unitate şi Bunăstare,538.0,0.013712246718491142,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Liga Oraşelor şi Comunelor,62.0,0.0015802217407926596,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic MIŞCAREA RESPECT MOLDOVA,319.0,0.008130495730852555,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic NOUA OPȚIUNE ISTORICĂ,54.0,0.0013763221613355423,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic Partidul Social Democrat European,1358.0,0.03461195361284567,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Democraţia Acasă”,3392.0,0.08645342168981776,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Acțiune și Solidaritate”,16804.0,0.42829106664967503,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Partidul Nostru”,3690.0,0.09404868102459539,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul Politic „Uniunea Creștin-Socială din Moldova”,69.0,0.0017586338728176373,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,Partidul politic Partidul Naţional Moldovenesc,139.0,0.0035427551930674143,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,TATIANA CREŢU,29.0,0.0007391359755320505,moldova/cec_parliament2025
+MD-UN,raion,MDRAI2020,2025,politics,national_election,VICTORIA SANDUŢA,68.0,0.0017331464253854977,moldova/cec_parliament2025

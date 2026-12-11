@@ -916,6 +916,62 @@ armenia/armstat_ilcs2024:
   - en: Yerevan
     original: Yerevan
     status: ok
+armenia/cec_parliament2026:
+  national_election:
+  - en: '"National Democratic Pole" All-Armenian Party'
+    original: «ԱԶԳԱՅԻՆ-ԺՈՂՈՎՐԴԱՎԱՐԱԿԱՆ ԲԵՎԵՌ» ՀԱՄԱՀԱՅԿԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: Prosperous Armenia
+    original: «ԲԱՐԳԱՎԱՃ ՀԱՅԱՍՏԱՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: '"I Am Against All" Democratic Party'
+    original: «ԲՈԼՈՐԻՆ ԴԵՄ ԵՄ» ԺՈՂՈՎՐԴԱՎԱՐԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: '"Democratic Consolidation" Party'
+    original: «ԺՈՂՈՎՐԴԱՎԱՐԱԿԱՆ ՀԱՄԱԽՄԲՈՒՄ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: Bright Armenia
+    original: «ԼՈՒՍԱՎՈՐ ՀԱՅԱՍՏԱՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: Armenian National Congress
+    original: «ՀԱՅ ԱԶԳԱՅԻՆ ԿՈՆԳՐԵՍ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: Armenia Alliance
+    original: «ՀԱՅԱՍՏԱՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆՆԵՐԻ ԴԱՇԻՆՔ
+    status: ok
+  - en: '"For the Republic" Alliance of Defenders of Democracy Party'
+    original: «ՀԱՆՈՒՆ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ» ԺՈՂՈՎՐԴԱՎԱՐՈՒԹՅԱՆ ՊԱՇՏՊԱՆՆԵՐԻ ԴԱՇԻՆՔ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: Republic Party
+    original: «ՀԱՆՐԱՊԵՏՈՒԹՅՈՒՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: '"Wings of Unity" Party'
+    original: «ՄԻԱՍՆՈՒԹՅԱՆ ԹԵՎԵՐ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: '"New Force" Reformist Party'
+    original: «ՆՈՐ ՈՒԺ» ՌԵՖՈՐՄԻՍՏԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: Civil Contract
+    original: «ՔԱՂԱՔԱՑԻԱԿԱՆ ՊԱՅՄԱՆԱԳԻՐ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: '"Kochari National Revival and Awakening of the Nation" Party'
+    original: «ՔՈՉԱՐԻ ԱԶԳԱՅԻՆ ՎԵՐԱԾՆՈՒՆԴ ԵՎ ԱԶԳԻ ԶԱՐԹՈՆՔ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: Democracy, Law, Order Party
+    original: ԴԵՄՈԿՐԱՏԻԱ ՕՐԵՆՔ ԿԱՐԳԱՊԱՀՈՒԹՅՈՒՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: Meritocratic Party of Armenia
+    original: ՀԱՅԱՍՏԱՆԻ ՇՆՈՐՀԱՊԵՏԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: Strong Armenia Alliance
+    original: ՈՒԺԵՂ ՀԱՅԱՍՏԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆՆԵՐԻ ԴԱՇԻՆՔ
+    status: ok
+  - en: Party of Reformists
+    original: ՌԵՖՈՐՄԻՍՏՆԵՐԻ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
+  - en: Christian-Democratic Party
+    original: ՔՐԻՍՏՈՆԵԱ-ԺՈՂՈՎՐԴԱՎԱՐԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ
+    status: ok
 balgariya/cik_ns:
   national_election:
   - en: Alliance for Rights and Freedoms
@@ -62402,6 +62458,77 @@ moldova/bns_rpl2024_migration:
     status: ok
   - en: born in the country with one parent born in another country
     original: born in the country with one parent born in another country
+    status: ok
+moldova/cec_parliament2025:
+  national_election:
+  - en: ANDREI NĂSTASE
+    original: ANDREI NĂSTASE
+    status: ok
+  - en: Alternative Electoral Bloc
+    original: Blocul Electoral „ALTERNATIVA”
+    status: ok
+  - en: Patriotic Electoral Bloc (Socialists, Communists, Heart and Future of Moldova)
+    original: Blocul Electoral „Patriotic al Socialiștilor, Comuniştilor, Inima și Viitorul Moldovei”
+    status: ok
+  - en: Together Electoral Bloc
+    original: Blocul Electoral „ÎMPREUNĂ”
+    status: ok
+  - en: Nation's Union Bloc
+    original: Blocul electoral „Blocul Unirea Națiunii”
+    status: ok
+  - en: OLESEA STAMATE
+    original: OLESEA STAMATE
+    status: ok
+  - en: Liberal Party
+    original: Partidul Liberal
+    status: ok
+  - en: Alliance for the Union of Romanians
+    original: Partidul Politic ALIANȚA PENTRU UNIREA ROMÂNILOR
+    status: ok
+  - en: Alliance of Liberals and Democrats for Europe
+    original: Partidul Politic Alianța Liberalilor și Democraților pentru Europa
+    status: ok
+  - en: Alliance of Moldovans
+    original: Partidul Politic Alianța „MOLDOVENII”
+    status: ok
+  - en: Coalition for Unity and Welfare
+    original: Partidul Politic Coaliţia pentru Unitate şi Bunăstare
+    status: ok
+  - en: League of Cities and Communes
+    original: Partidul Politic Liga Oraşelor şi Comunelor
+    status: ok
+  - en: Respect Moldova Movement
+    original: Partidul Politic MIŞCAREA RESPECT MOLDOVA
+    status: ok
+  - en: New Historical Option
+    original: Partidul Politic NOUA OPȚIUNE ISTORICĂ
+    status: ok
+  - en: European Social Democratic Party
+    original: Partidul Politic Partidul Social Democrat European
+    status: ok
+  - en: Democracy at Home Party
+    original: Partidul Politic „Democraţia Acasă”
+    status: ok
+  - en: Greater Moldova Party (withdrawn)
+    original: Partidul Politic „MOLDOVA MARE”
+    status: ok
+  - en: Party of Action and Solidarity
+    original: Partidul Politic „Partidul Acțiune și Solidaritate”
+    status: ok
+  - en: Our Party
+    original: Partidul Politic „Partidul Nostru”
+    status: ok
+  - en: Christian-Social Union of Moldova
+    original: Partidul Politic „Uniunea Creștin-Socială din Moldova”
+    status: ok
+  - en: Moldovan National Party
+    original: Partidul politic Partidul Naţional Moldovenesc
+    status: ok
+  - en: TATIANA CREŢU
+    original: TATIANA CREŢU
+    status: ok
+  - en: VICTORIA SANDUŢA
+    original: VICTORIA SANDUŢA
     status: ok
 monaco/census2000_timeline:
   citizenship_country:

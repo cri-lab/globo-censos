@@ -167,6 +167,29 @@
    ]
   },
   {
+   "source_id": "armenia/cec_parliament2026",
+   "title": "National Assembly election 2026 — results by marz (Armenia)",
+   "reference": "election of 7 June 2026.",
+   "downloaded": "2026-12-11",
+   "licence": "none stated; the raw files are not versioned (regenerate them with the download script) and the source is cited.",
+   "url": "https://www.elections.am/Elections/Parliamentary",
+   "raw_versioned": false,
+   "variables": [
+    "politics/national_election"
+   ],
+   "levels": [
+    "NUTS0",
+    "marz"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "AMADM2023",
+    "AMADM2024"
+   ]
+  },
+  {
    "source_id": "balgariya/cik_ns",
    "title": "National Assembly election 2026 — official results (Central Election Commission of Bulgaria)",
    "reference": "election of 19 April 2026.",
@@ -4403,7 +4426,7 @@
    "downloaded": "2026-12-11",
    "licence": "Creative Commons CC0 (data.public.lu).",
    "url": "https://data.public.lu/fr/datasets/elections-legislatives-2023-donnees-officieuses/",
-   "raw_versioned": false,
+   "raw_versioned": true,
    "variables": [
     "politics/national_election"
    ],
@@ -4791,6 +4814,29 @@
    ],
    "boundary_versions": [
     "MDADM2024"
+   ]
+  },
+  {
+   "source_id": "moldova/cec_parliament2025",
+   "title": "Parliamentary election 2025 — results by raion (Republic of Moldova)",
+   "reference": "election of 28 September 2025.",
+   "downloaded": "2026-12-11",
+   "licence": "none stated; the raw JSON files are not versioned (regenerate them with the download script) and the source is cited.",
+   "url": "https://pv.cec.md/preliminare",
+   "raw_versioned": false,
+   "variables": [
+    "politics/national_election"
+   ],
+   "levels": [
+    "NUTS0",
+    "raion"
+   ],
+   "years": [
+    "2025"
+   ],
+   "boundary_versions": [
+    "MDADM2024",
+    "MDRAI2020"
    ]
   },
   {
