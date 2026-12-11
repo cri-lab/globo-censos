@@ -4397,6 +4397,29 @@
    ]
   },
   {
+   "source_id": "luxembourg/legislatives2023",
+   "title": "Chamber of Deputies election 2023 — results by commune (Luxembourg)",
+   "reference": "election of 8 October 2023.",
+   "downloaded": "2026-12-11",
+   "licence": "Creative Commons CC0 (data.public.lu).",
+   "url": "https://data.public.lu/fr/datasets/elections-legislatives-2023-donnees-officieuses/",
+   "raw_versioned": false,
+   "variables": [
+    "politics/national_election"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0"
+   ],
+   "years": [
+    "2023"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "luxembourg/statec_census_timeline",
    "title": "STATEC Luxembourg — population by citizenship and by country of birth at the censuses 2001 and 2011",
    "downloaded": "2026-12-03",

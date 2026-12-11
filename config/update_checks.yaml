@@ -747,6 +747,8 @@ sources:
       reason: The 2026 parliamentary result is final; the next election is due in 2031. Check https://results.elections.moi.gov.cy/ by hand and update ELECTION in download_moi_cy_parliament.py.
   portugal/sgmai_ar2025:   # next Assembly of the Republic election: a new legislativasYYYY site of the SGMAI
     - {kind: text, url: "https://www.eleicoes.mai.gov.pt/", pattern: 'legislativas20(2[6-9]|[3-9][0-9])', note: new Assembly of the Republic election (update SITE in download_sgmai_pt_ar.py)}
+  luxembourg/legislatives2023:   # next Chamber election (2028): a new "Elections législatives" dataset on data.public.lu
+    - {kind: text, url: "https://data.public.lu/api/1/datasets/?q=elections%20legislatives&sort=-created&page_size=5", pattern: 'elections-legislatives-20(2[4-9]|[3-9][0-9])', note: new Chamber of Deputies election (update URL in download_lu_legislatives.py)}
   italia/eligendo_camera:
     - kind: manual
       reason: The 2022 Chamber of Deputies result is final; the next general election is due by 2027. Check the Eligendo open-data page (https://elezionistorico.interno.gov.it/) by hand and add its camera-YYYYMMDD.zip to download_eligendo_camera.py.
