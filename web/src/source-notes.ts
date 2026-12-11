@@ -59,6 +59,7 @@ export const SOURCE_NOTES: SourceNote[] = [
   { source: "belgie/ibz_chamber", note: "note.ibz_chamber" },
   { source: "slovensko/statistics_nrsr", note: "note.statistics_nrsr" },
   { source: "italia/eligendo_camera", note: "note.eligendo_camera" },
+  { source: "balgariya/cik_ns", note: "note.cik_ns" },
   { source: "france/interieur_legislatives", note: "note.interieur_legislatives" },
   { source: "eslovenia/dvk_dz", note: "note.dvk_dz" },
   { source: "uk/hocl_ge2024", note: "note.hocl_ge2024" },

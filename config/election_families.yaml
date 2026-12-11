@@ -225,6 +225,17 @@ parties:
 # same party in that country, where the names differ beyond case, spaces and punctuation. Links only: the family is
 # the one EU-NED's party already gets above.
 links:
+  BG:   # CIK 2026 names as published -> EU-NED 2024 (the same party or the same joint list)
+    "ПП ИМА ТАКЪВ НАРОД": ITN
+    "БСП – ОБЕДИНЕНА ЛЕВИЦА": BSP
+    "КОАЛИЦИЯ ПРОДЪЛЖАВАМЕ ПРОМЯНАТА – ДЕМОКРАТИЧНА БЪЛГАРИЯ": PP-DB
+    "ВЪЗРАЖДАНЕ": REVIVAL
+    "ПП МЕЧ": MECH
+    "СИНЯ БЪЛГАРИЯ": SINYA
+    "АЛИАНС ЗА ПРАВА И СВОБОДИ – АПС": APS
+    "ПП ВЕЛИЧИЕ": VELICHIE
+    "ГЕРБ-СДС": GERB-SDS
+    "Движение за права и свободи - ДПС": DPS-NN   # DPS led by Peevski ("DPS-New Beginning" in 2024)
   GB:   # House of Commons Library 2024 names -> EU-NED 2019 (same party; Reform UK is the Brexit Party renamed in 2021)
     Conservative: CONSERVATIVES
     Liberal Democrat: LIB DEMS

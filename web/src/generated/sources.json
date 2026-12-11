@@ -167,6 +167,29 @@
    ]
   },
   {
+   "source_id": "balgariya/cik_ns",
+   "title": "National Assembly election 2026 — official results (Central Election Commission of Bulgaria)",
+   "reference": "election of 19 April 2026.",
+   "downloaded": "2026-12-11",
+   "licence": "open data under the Bulgarian Access to Public Information Act (Directive 2003/98/EC on the re-use of public sector information, as amended); no named licence. Shown with citation (\"Централна избирателна комисия, results.cik.bg\"); the files are not versioned.",
+   "url": "https://results.cik.bg/pe202604/opendata/index.html",
+   "raw_versioned": false,
+   "variables": [
+    "politics/national_election"
+   ],
+   "levels": [
+    "LAU",
+    "NUTS0"
+   ],
+   "years": [
+    "2026"
+   ],
+   "boundary_versions": [
+    "LAU2024",
+    "NUTS2024"
+   ]
+  },
+  {
    "source_id": "balgariya/nsi_census1992_timeline",
    "title": "NSI — Population by religion and census year, with the census of 4 December 1992 (timeline)",
    "downloaded": "2026-12-03",
